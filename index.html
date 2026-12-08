@@ -101,7 +101,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
       <div class="ov" id="ovMap"><div class="card">
         <h3 id="mapTitle"></h3>
         <p class="mute" id="mapInfo" style="margin:0"></p>
-        <div class="row" style="margin-top:8px"><button class="ghost" id="btnBack" data-t="back"></button><label class="tg"><span data-t="timer"></span> <select id="optTimer" style="width:auto;min-height:44px"></select></label></div>
+        <div class="row" style="margin-top:8px"><button class="ghost" id="btnBack" data-t="back"></button><label class="tg"><span data-t="timer"></span> <select id="optTimer" style="width:auto;min-height:44px"></select></label><label class="tg"><span data-t="mode"></span> <select id="optMode" style="width:auto;min-height:44px"></select></label></div>
         <div class="chs" id="chs"></div>
       </div></div>
 
@@ -187,7 +187,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  loaded:f=>`Caricato "${f}".`,copied:'Prompt copiato: incollalo in una chat con Claude, poi copia il risultato nel mazzo e premi Salva.',copyFail:'Copia non riuscita: il prompt è nel riquadro, selezionalo e copialo.',notesHere:'(incolla qui i tuoi appunti)',
  genShort:'Incolla almeno qualche paragrafo di appunti.',genReading:'Claude sta leggendo i tuoi appunti…',genWriting:n=>`Sto scrivendo le domande… (${n})`,genAdded:(n,c)=>`Aggiunte ${n} domande in ${c} capitoli. Controllale a destra, poi gioca la campagna.`,
  genRate:'Troppe richieste: riprova tra un minuto.',genNA:'Generazione non disponibile qui: usa "Copia prompt per la chat".',genFail:m=>`Generazione non riuscita (${m}). Riprova o usa il prompt.`,noQ:'nessuna domanda riconosciuta',challenge:x=>x+' ti sfida!',monLegend:(a,b,c)=>`Mostri: ${a} (risposta multipla), ${b} (una parola), ${c} (risposta aperta).`,
- cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
+ cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
  hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Wähle die Kampagne (eine pro Fach)',homeP:'Jedes Fach ist eine Kampagne. Darin findest du die Kapitel, und am Ende jedes Kapitels wartet ein Boss.',
@@ -209,7 +209,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  loaded:f=>`«${f}» geladen.`,copied:'Prompt kopiert: Füge ihn in einen Chat mit Claude ein, kopiere das Ergebnis in den Stapel und klicke auf Speichern.',copyFail:'Kopieren fehlgeschlagen: Der Prompt steht im Feld, markiere und kopiere ihn.',notesHere:'(hier deine Notizen einfügen)',
  genShort:'Füge mindestens ein paar Absätze Notizen ein.',genReading:'Claude liest deine Notizen…',genWriting:n=>`Fragen werden geschrieben… (${n})`,genAdded:(n,c)=>`${n} Fragen in ${c} Kapiteln hinzugefügt. Prüfe sie rechts und spiele dann die Kampagne.`,
  genRate:'Zu viele Anfragen: Versuch es in einer Minute nochmal.',genNA:'Erstellen ist hier nicht verfügbar: Nutze «Prompt für den Chat kopieren».',genFail:m=>`Erstellen fehlgeschlagen (${m}). Versuch es nochmal oder nutze den Prompt.`,noQ:'keine Fragen erkannt',challenge:x=>x+' fordert dich heraus!',monLegend:(a,b,c)=>`Monster: ${a} (Multiple Choice), ${b} (ein Wort), ${c} (offene Antwort).`,
- cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
+ cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
  hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'Choisis la campagne (une par matière)',homeP:'Chaque matière est une campagne. Tu y trouves les chapitres, et un boss t’attend à la fin de chacun.',
@@ -231,7 +231,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  loaded:f=>`« ${f} » chargé.`,copied:'Prompt copié : colle-le dans un chat avec Claude, puis copie le résultat dans le paquet et clique sur Enregistrer.',copyFail:'Copie impossible : le prompt est dans le champ, sélectionne-le et copie-le.',notesHere:'(colle tes notes ici)',
  genShort:'Colle au moins quelques paragraphes de notes.',genReading:'Claude lit tes notes…',genWriting:n=>`Écriture des questions… (${n})`,genAdded:(n,c)=>`${n} questions ajoutées en ${c} chapitres. Vérifie-les à droite, puis joue la campagne.`,
  genRate:'Trop de demandes : réessaie dans une minute.',genNA:'Création indisponible ici : utilise « Copier le prompt pour le chat ».',genFail:m=>`Création échouée (${m}). Réessaie ou utilise le prompt.`,noQ:'aucune question reconnue',challenge:x=>x+' te défie !',monLegend:(a,b,c)=>`Monstres : ${a} (QCM), ${b} (un mot), ${c} (réponse ouverte).`,
- cls:'Classe',race:'Peuple',scales:'Écailles',healed:'Le paladin récupère un cœur !',timer:'Temps de réponse',tOpts:['Pas de minuteur','Court','Normal','Long','Très long'],
+ cls:'Classe',race:'Peuple',scales:'Écailles',healed:'Le paladin récupère un cœur !',timer:'Temps de réponse',mode:'Mode',modeOpts:['Normal','Entraînement (sans game over)'],noLoss:'Aucun cœur perdu (entraînement).',tOpts:['Pas de minuteur','Court','Normal','Long','Très long'],
  perk:{mage:'Mage : +30 % de temps pour répondre.',knight:'Chevalier : commence avec 4 cœurs au lieu de 3.',paladin:'Paladin : toutes les 5 bonnes réponses d\u2019affilée, il récupère un cœur.',barb:'Barbare : +50 % de points.',archer:'Archer : se déplace plus vite et esquive mieux.',rogue:'Voleur : pièces doublées.'}}};
 const tr=k=>T[lang][k]??T.it[k];
 const NM={'Prato':['Wiese','Prairie'],'Foresta':['Wald','Forêt'],'Deserto':['Wüste','Désert'],'Rovine':['Ruinen','Ruines'],'Neve':['Schnee','Neige'],'Vulcano':['Vulkan','Volcan'],
@@ -286,7 +286,7 @@ Réponds seulement avec les questions dans le format, rien d'autre.
 
 NOTES :
 `}[lang])+notes}
-function gradePrompt(q,v){return `You are a university professor grading an exam answer. The student may answer in ${LG[lang]} or in German. Question: "${q.q}". Expected key concepts: ${q.keys.join(', ')}. Model answer: "${q.exp}". Student answer: "${v}". Judge whether the answer is substantially correct: synonyms and paraphrases count, as long as the main concepts are there. Reply only with JSON {"ok":true|false,"feedback":"one or two direct sentences in ${LG[lang]} on what is right or what is missing"}.`}
+function gradePrompt(q,v){return `You are a university professor grading an exam answer. The student may answer in ${LG[lang]} or in German. Question: "${q.q}". Expected key concepts: ${q.keys.join(', ')}. Model answer: "${q.exp}". Student answer: "${v}". Judge whether the answer is substantially correct: synonyms and paraphrases count, as long as the main concepts are there. Ignore spelling mistakes, typos, missing accents or umlauts and grammar errors: judge only the content. Reply only with JSON {"ok":true|false,"feedback":"one or two direct sentences in ${LG[lang]} on what is right or what is missing"}.`}
 function applyLang(){
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
@@ -320,7 +320,22 @@ function parse(txt,defName){
   return res}
 function hash(s){let h=5381;for(const c of s)h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)}
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
-function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++){d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));if(i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d[i][j]=Math.min(d[i][j],d[i-2][j-2]+1)}return d[a.length][b.length]}
+/* tolleranza agli errori di battitura: cresce con la lunghezza della parola */
+const tol=n=>n<=3?0:n<=5?1:n<=8?2:n<=12?3:Math.floor(n/4);
+const STOP=new Set('il lo la i gli le l un una uno di del della dei degli delle da in e ed der die das den dem des ein eine einer eines und von im zu les un une de du d et au aux the a an of and'.split(' '));
+const fold=s=>String(s).toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue');
+const toks=s=>norm(s).split(' ').filter(w=>w&&!STOP.has(w));
+/* a = scritto dal giocatore, b = riferimento; numeri e anni devono essere esatti */
+const near=(a,b)=>a===b||(!/\d/.test(a+b)&&lev(a,b)<=tol(b.length));
+function fuzzyEq(v,ans){
+  for(const f of [x=>x,fold]){const n=norm(f(v)),m=norm(f(ans));if(!n||!m)continue;
+    if(n===m||n.replace(/ /g,'')===m.replace(/ /g,''))return true;
+    const dn=(n.match(/\d+/g)||[]).join(' '),dm=(m.match(/\d+/g)||[]).join(' ');if(dn!==dm)continue;
+    const ln=n.replace(/\d/g,''),lm=m.replace(/\d/g,'');if(lm.trim()&&(near(ln,lm)||near(ln.replace(/ /g,''),lm.replace(/ /g,''))))return true;
+    const tv=toks(f(v)),ta=toks(f(ans));const a2=ta.length?ta:m.split(' ');
+    if(tv.length&&tv.length<=a2.length+3&&a2.every(w=>tv.some(t=>near(t,w)))&&tv.join('').length<=a2.join('').length*2+6)return true}
+  return false}
 
 /* ---------- stato salvato ---------- */
 const BUILTIN=[{id:'bwl',name:'BWL I'},{id:'eu',name:'Europäische Integration'},{id:'welt',name:'Weltpolitik seit 1945'}];
@@ -332,6 +347,7 @@ let wallet=store.get('ab_wallet',{shells:0,owned:['none','cap','wand']});
 let look=Object.assign({skin:0,hair:1,suit:0,acc:0,hat:'none',weapon:'wand',cls:'mage',race:'human'},store.get('ab_look',{}));
 let timerMul=store.get('ab_tmul',store.get('ab_timer',true)?1:0);
 const TMUL=[0,.6,1,1.6,2.5];
+let easy=store.get('ab_easy',false);
 let customTxt=store.get('aa_deck','');
 const saveAll=()=>{store.set('ab_prog',prog);store.set('ab_wallet',wallet);store.set('ab_look',look);store.set('aa_stats',stats)};
 
@@ -585,10 +601,10 @@ function newRun(campId,chIdx){
   const qs=mixed?camp.chapters.flatMap(c=>c.qs):camp.chapters[chIdx].qs;
   const boss=bossFor(campId,chIdx);
   S={state:'play',campId,ch:chIdx,qs,goal:Math.min(mixed?12:8,Math.max(3,qs.length-4)),bossHp:mixed?6:Math.min(4,Math.max(2,qs.length-8)),bossDef:boss,
-     p:{x:W/2,y:H/2},target:null,mons:[],pearls:[],parts:[],shots:[],boss:null,hearts:look.cls==='knight'?4:3,streak:0,score:0,combo:1,kills:0,spawnT:1,pearlT:2,t:0,recent:[],answered:0,right:0,miss:[],shells:0};
+     p:{x:W/2,y:H/2},target:null,mons:[],pearls:[],parts:[],shots:[],boss:null,hearts:look.cls==='knight'?4:3,easy,errs:0,streak:0,score:0,combo:1,kills:0,spawnT:1,pearlT:2,t:0,recent:[],answered:0,right:0,miss:[],shells:0};
   scene(campId,chIdx);S.p.y=Math.max(S.p.y,room.top+20);hud();show(null)}
 function hud(){
-  $('hHearts').textContent=S?'♥'.repeat(Math.max(0,S.hearts))||'–':'♥♥♥';$('hScore').textContent=S?S.score:0;$('hCombo').textContent='x'+(S?S.combo:1);
+  $('hHearts').textContent=S?(S.easy?'♥∞':'♥'.repeat(Math.max(0,S.hearts))||'–'):'♥♥♥';$('hScore').textContent=S?S.score:0;$('hCombo').textContent='x'+(S?S.combo:1);
   $('hGoal').textContent=!S?'–':S.boss?`Boss ${S.boss.hp}/${S.bossHp}`:`${S.kills}/${S.goal}`;$('hShells').textContent=wallet.shells}
 
 function pickQ(pref){
@@ -684,7 +700,7 @@ function tick(dt){if(!tMax||answered)return;tLeft-=dt;const f=Math.max(0,tLeft/t
   if(tLeft<=0){const q=cur.q;if(q.type==='mc')$('qBody').querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});resolve(false,'@timeout')}}
 async function check(){
   if(answered)return;const q=cur.q,v=$('ans').value.trim();if(!v)return;
-  if(q.type==='short'){const n=norm(v);resolve(q.ans.some(a=>{const m=norm(a);return n===m||(m.length>4&&lev(n,m)<=(m.length>9?2:1))}));return}
+  if(q.type==='short'){const n=norm(v);resolve(q.ans.some(a=>fuzzyEq(v,a)));return}
   answered='checking';$('btnAns').disabled=true;$('btnAns').textContent=tr('checking');
   const kw=keyCheck(v,q.keys);let ok=kw.ok,note=tr('kw')(kw.hit.length,q.keys.length,kw.miss);
   if(sample){try{
@@ -692,15 +708,18 @@ async function check(){
     if(r&&typeof r.ok==='boolean'){ok=r.ok;note=String(r.feedback||note)}}catch(e){}}
   answered=false;resolve(ok,note)}
 function keyCheck(v,keys){const n=norm(v);const hit=[],miss=[];
-  for(const k of keys){const words=norm(k).split(' ').filter(w=>w.length>2);const ok=words.length&&words.every(w=>n.includes(w.slice(0,Math.max(4,w.length-2))));(ok?hit:miss).push(k)}
+  const tv=[...new Set([...n.split(' '),...norm(fold(v)).split(' ')])].filter(Boolean);
+  const wordOk=w=>{const st=w.slice(0,Math.max(4,w.length-2));return n.includes(st)||tv.some(t=>near(t,w)||(t.length>=st.length&&near(t.slice(0,st.length),st)))};
+  const partOk=p=>{const words=norm(p).split(' ').filter(w=>w.length>2&&!STOP.has(w));return words.length&&words.filter(wordOk).length>=Math.max(1,Math.ceil(words.length*.6))};
+  for(const k of keys){const alts=[k,...k.split(/[()\/]/)].map(x=>x.trim()).filter(Boolean);(alts.some(partOk)?hit:miss).push(k)}
   return{ok:hit.length>=Math.ceil(keys.length/2),hit,miss}}
 function resolve(ok,note){
   if(answered===true)return;answered=true;const q=cur.q;const s=stats[q.id]||{r:0,w:0};ok?s.r++:s.w++;stats[q.id]=s;
   S.answered++;let html='';
   if(ok){S.right++;const pts=Math.round((isBoss?300:MON[q.type].pts)*S.combo*(look.cls==='barb'?1.5:1));S.score+=pts;S.combo=Math.min(5,S.combo+1);const sh=(S.combo>3?2:1)*(look.cls==='rogue'?2:1);S.shells+=sh;wallet.shells+=sh;S.streak++;
     html=`<strong>${esc(tr('good')(pts,sh))}</strong>`;if(look.cls==='paladin'&&S.streak%5===0&&S.hearts<3){S.hearts++;html+=`<br>${esc(tr('healed'))}`}}
-  else{S.hearts--;S.combo=1;S.streak=0;const right=q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):q.keys.join(', ');
-    html=`<strong>${esc(note==='@timeout'?tr('timeout'):tr('wrong'))} ${esc(tr('lostHeart'))}</strong><br>${esc(tr('rightAns'))} ${esc(right)}`;S.miss.push(q)}
+  else{if(S.easy)S.errs++;else S.hearts--;S.combo=1;S.streak=0;const right=q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):q.keys.join(', ');
+    html=`<strong>${esc(note==='@timeout'?tr('timeout'):tr('wrong'))} ${esc(S.easy?tr('noLoss'):tr('lostHeart'))}</strong><br>${esc(tr('rightAns'))} ${esc(right)}`;S.miss.push(q)}
   if(note&&note!=='@timeout')html+=`<br><span class="mute">${esc(note)}</span>`;
   if(q.exp)html+=`<br>${esc(q.exp)}`;
   const fb=$('qFb');fb.innerHTML=html;fb.className='fb on '+(ok?'ok':'no');cur.ok=ok;
@@ -725,7 +744,7 @@ function missList(){const uniq=[...new Map(S.miss.map(q=>[q.id,q])).values()];
 function endScreen(title,stats,btns){S.state='over';$('endTitle').textContent=title;$('endStats').textContent=stats;$('endMiss').innerHTML=missList();
   $('endBtns').innerHTML='';btns.forEach(([l,f,g])=>{const b=document.createElement('button');b.textContent=l;if(g)b.className='ghost';b.onclick=f;$('endBtns').append(b)});show('ovEnd');$('endBtns').firstChild.focus()}
 function win(){
-  if(S.state==='over')return;const stars=Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
+  if(S.state==='over')return;const stars=S.easy?Math.max(1,Math.min(3,(look.cls==='knight'?4:3)-S.errs)):Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
   const P=prog[S.campId]=prog[S.campId]||{};const k=S.ch<0?'mix':S.ch;const old=P[k]||{stars:0,best:0};P[k]={stars:Math.max(old.stars,stars),best:Math.max(old.best,S.score),boss:true};saveAll();
   const acc=Math.round(S.right/S.answered*100);const nextCh=S.ch>=0&&S.ch+1<camp.chapters.length?S.ch+1:null;const cid=S.campId,ch=S.ch;
   const btns=[];if(nextCh!=null)btns.push([tr('nextCh'),()=>newRun(cid,nextCh)]);btns.push([tr('replay'),()=>newRun(cid,ch),nextCh!=null],[tr('map'),()=>openMap(cid),true]);
@@ -754,7 +773,9 @@ function openMap(id){
   if(camp.chapters.length>1){const p=P.mix;rows.push(`<button class="ch ghost" data-i="-1"><span class="n">∞</span><span><strong>${esc(tr('mixed'))}</strong><br><span class="mute">${esc(nm(roomOf(id,-1).n))} · ${esc(tr('mixedSub'))} · Boss: ${esc(nm(bossFor(id,-1).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${starHtml(p?p.stars:0)}</span></button>`)}
   $('chs').innerHTML=rows.join('');
   $('chs').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>newRun(id,+b.dataset.i));
-  $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');show('ovMap')}
+  $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');
+  $('optMode').innerHTML=tr('modeOpts').map((o,i)=>`<option value="${i}"${(i===1)===easy?' selected':''}>${esc(o)}</option>`).join('');show('ovMap')}
+$('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;
 $('btnGoDeck').onclick=()=>$('deck').scrollIntoView({behavior:'smooth'});
