@@ -1,0 +1,930 @@
+# Materia: BWL I
+## Chapitre 1: Notions de base et orientation client (Grundbegriffe und Kundenorientierung)
+? Quelle formule décrit correctement le besoin solvable (Bedarf) ?
+* Besoin (Bedürfnis) + pouvoir d'achat (Kaufkraft) + temps (Zeit)
+- Besoin (Bedürfnis) + demande (Nachfrage) + temps (Zeit)
+- Besoin (Bedürfnis) + offre (Angebot) + pouvoir d'achat (Kaufkraft)
+- Somme de tous les besoins d'une économie sur une période donnée
+> Le Bedarf est un besoin qui se manifeste dans un fait économique objectivement constatable : le pouvoir d'achat et le temps nécessaires sont présents.
+
+? Comment la demande (Nachfrage) est-elle définie dans le cours ?
+* Besoin solvable global (gesamtwirtschaftlicher Bedarf) de biens et services déterminés sur une période donnée
+- Sentiment d'un manque accompagné du désir de l'éliminer
+- Besoin individuel soutenu par le pouvoir d'achat et le temps
+- Quantité maximale théoriquement vendable sur un marché
+> La Nachfrage est le Bedarf agrégé au niveau de l'économie sur une période, p. ex. la demande annuelle de voyages dans les mers du Sud en Suisse.
+
+? Quel niveau de la pyramide de Maslow (Bedürfnispyramide) comprend la reconnaissance, le statut et le prestige ?
+* Besoins d'estime (Wertschätzungsbedürfnisse / Ich-Bedürfnisse)
+- Besoins sociaux (soziale Bedürfnisse)
+- Besoins de sécurité (Sicherheitsbedürfnisse)
+- Accomplissement de soi (Selbstverwirklichung)
+> Le quatrième niveau (Wertschätzung) comprend Anerkennung, Status, Prestige et Leistung ; le niveau social concerne l'amitié et l'appartenance.
+
+? Comment s'appelle le niveau le plus élevé de la pyramide de Maslow ?
+= accomplissement de soi | réalisation de soi | Selbstverwirklichung
+> Au cinquième niveau se trouvent le développement de la personnalité, l'autonomie et la créativité ; il ne devient pertinent que lorsque les niveaux inférieurs sont largement satisfaits.
+
+? Quelle variante du principe économique (ökonomisches Prinzip) prévoit d'atteindre un objectif donné avec un minimum de moyens ?
+* Principe du minimum (Minimumprinzip)
+- Principe du maximum (Maximumprinzip)
+- Principe de l'optimum (Optimumprinzip)
+- Principe d'efficacité (Effektivitätsprinzip)
+> Minimumprinzip : objectif donné, moyens minimaux ; Maximumprinzip : moyens donnés, résultat maximal ; Optimumprinzip : meilleur rapport entre les deux.
+
+? Exercice 1.08 : chiffre d'affaires 108, matériel 36, loyer 8, amortissements 22. Quelle est la valeur ajoutée brute (Bruttowertschöpfung) ?
+* 64
+- 42
+- 86
+- 72
+> Bruttowertschöpfung = valeur de la production 108 − prestations préalables (Vorleistungen : matériel 36 + loyer 8) = 64.
+
+? Avec les mêmes données (chiffre d'affaires 108, matériel 36, loyer 8, amortissements 22), quelle est la valeur ajoutée nette (Nettowertschöpfung) ?
+= 42
+> 64 − amortissements (Abschreibungen) 22 = 42 ; c'est la part qui peut être consommée au maximum sans entamer la substance.
+
+? Lequel des éléments suivants n'est PAS une prestation préalable (Vorleistung) dans le calcul de la valeur ajoutée ?
+* Salaires (Löhne)
+- Matériel acheté (Material)
+- Loyer (Miete)
+- Prestations de tiers (Fremdleistungen)
+> Les salaires, intérêts, bénéfices et impôts ne sont pas des Vorleistungen mais font partie de la valeur ajoutée, qui est répartie entre les facteurs travail, capital et État.
+
+? Comment s'appelle la plus-value qui peut être consommée au maximum sans mettre en danger la substance de l'entreprise ?
+= valeur ajoutée nette | Nettowertschöpfung | Netto-Wertschöpfung
+> La Nettowertschöpfung s'obtient en soustrayant les amortissements (Abschreibungen) de la Bruttowertschöpfung.
+
+? Selon l'exercice du cours, dans quelles deux catégories l'école primaire (Primarschule) se range-t-elle ?
+* Besoin existentiel et collectif (Existenz- und Kollektivbedürfnis)
+- Besoin de choix et individuel (Wahl- und Individualbedürfnis)
+- Besoin de luxe et collectif (Luxus- und Kollektivbedürfnis)
+- Besoin de base et individuel (Grund- und Individualbedürfnis)
+> La logique de l'exercice demande deux catégories par cas ; les cours privés d'espagnol, en revanche, sont un Wahl- et Individualbedürfnis.
+
+? Comment s'appellent les besoins satisfaits par la collectivité, comme le tunnel du Gothard ou l'école publique ?
+= besoins collectifs | Kollektivbedürfnisse | Kollektivbedürfnis
+> Le contraire sont les Individualbedürfnisse, satisfaits par l'individu (Playstation, fitness, maison de vacances).
+
+? Quelle subdivision de la BWL suit le cycle de vie de l'entreprise (fondation, chiffre d'affaires, dissolution) ?
+* Subdivision génétique (genetisch)
+- Subdivision fonctionnelle (funktionell)
+- Subdivision institutionnelle (institutionell)
+- Subdivision sectorielle (sektoriell)
+> Fonctionnelle = Marketing, Beschaffung, Produktion, Finanzierung ; institutionnelle = industrie, commerce, banques, tourisme ; génétique = cycle de vie.
+
+? Lequel de ces éléments est un facteur de production de gestion (betriebswirtschaftlicher Produktionsfaktor) mais pas un facteur d'économie politique ?
+* Facteur dispositif (dispositiver Faktor / Management)
+- Travail (Arbeit)
+- Sol (Boden)
+- Capital (Kapital)
+> Du point de vue de la gestion d'entreprise, les facteurs sont Werkstoffe, Betriebsmittel, ausführende Arbeit et dispositiver Faktor ; le travail, le sol et le capital sont les facteurs de la VWL.
+
+? Distinguez les besoins existentiels, de base et de luxe (Existenz-, Grund-, Luxusbedürfnisse) et expliquez de quoi dépend la délimitation.
+~ autoconservation, contexte socioculturel, revenu, niveau de bien-être, pays riche/pauvre
+> Les Existenzbedürfnisse servent à l'autoconservation, les Grundbedürfnisse découlent du contexte social et culturel et incluent les besoins existentiels, les Luxusbedürfnisse dépendent du revenu et de la classe sociale. La délimitation dépend du bien-être : ce qui est un besoin de base dans un pays riche (voiture, compte bancaire) est un luxe dans un pays pauvre.
+
+? Pourquoi une entreprise sans bénéfice crée-t-elle aussi de la valeur ajoutée (Wertschöpfung) ?
+~ salaires, intérêts, impôts, utilité économique, autofinancement
+> Même sans bénéfice, l'entreprise paie des salaires, des intérêts et des impôts, qui font partie de la valeur ajoutée ; elle peut donc être utile à l'économie. À long terme, elle doit toutefois être économiquement autonome (selbsttragend).
+
+? Décrivez la chaîne de valeur (Wertschöpfungskette) et les trois types de processus.
+~ processus métier, processus de support, processus de management, utilité client
+> La valeur pour le client croît le long des fonctions, des fournisseurs aux clients, grâce aux Geschäftsprozesse (marketing, innovation, achats, production, vente), soutenus par les Unterstützungsprozesse (finances, personnel, informatique) et pilotés par les Managementprozesse. Seuls les processus métier créent directement de l'utilité pour le client.
+
+## Chapitre 2: Entreprise et environnement, St. Galler Management-Modell (Unternehmung und Umwelt)
+? Quelles sont les quatre sphères environnementales (Umweltsphären) du St. Galler Management-Modell ?
+* Société, nature, technologie, économie (Gesellschaft, Natur, Technologie, Wirtschaft)
+- Politique, économie, société, technologie (Politik, Wirtschaft, Gesellschaft, Technologie)
+- Société, nature, droit, économie (Gesellschaft, Natur, Recht, Wirtschaft)
+- Clients, fournisseurs, État, concurrence (Kunden, Lieferanten, Staat, Konkurrenz)
+> Les Umweltsphären du SGMM sont Gesellschaft, Natur, Technologie et Wirtschaft ; les clients et les fournisseurs sont en revanche des Anspruchsgruppen.
+
+? Quels sont les trois moments ordonnateurs (Ordnungsmomente) du SGMM ?
+* Stratégie, structure, culture (Strategie, Struktur, Kultur)
+- Ressources, normes et valeurs, intérêts (Ressourcen, Normen und Werte, Anliegen und Interessen)
+- Optimisation, renouvellement, contrôle (Optimierung, Erneuerung, Kontrolle)
+- Processus normatifs, stratégiques, opérationnels (normativ, strategisch, operativ)
+> Stratégie = ce que nous faisons, structure = comment nous nous organisons, culture = ce sur quoi nous nous orientons ; ils doivent être coordonnés entre eux.
+
+? Quel moment ordonnateur répond à la question « WORAN » (sur quoi nous nous orientons), avec des normes, des valeurs et une mentalité communes ?
+= culture | Kultur | Unternehmenskultur
+> Selon le cours 2 (VL 2) : Strategie = WAS, Struktur = WIE, Kultur = WORAN.
+
+? Quels sont les thèmes d'interaction (Interaktionsthemen) du SGMM ?
+* Ressources, normes et valeurs, préoccupations et intérêts (Ressourcen, Normen und Werte, Anliegen und Interessen)
+- Stratégie, structure, culture (Strategie, Struktur, Kultur)
+- Optimisation et renouvellement (Optimierung und Erneuerung)
+- Société, nature, technologie, économie (Gesellschaft, Natur, Technologie, Wirtschaft)
+> Les Interaktionsthemen décrivent l'objet de l'échange entre l'entreprise et les groupes d'intérêt.
+
+? Quel est le focus du concept stratégique des parties prenantes (strategisches Stakeholder-Konzept) ?
+* Les groupes qui peuvent nuire à l'entreprise (pouvoir), avec pour objectif le bénéfice et la minimisation du risque
+- Exclusivement les bailleurs de fonds propres (Eigenkapitalgeber)
+- Tous les groupes d'intérêt ayant des prétentions légitimes
+- L'État et les ONG comme seuls acteurs pertinents
+> Shareholder-Value-Ansatz : seulement les actionnaires ; strategisches Stakeholder-Konzept : groupes ayant du pouvoir ; normativ-kritisches Konzept : tous les groupes légitimes.
+
+? Comment s'appelle le concept de gestion des parties prenantes qui poursuit le bénéfice et un comportement éthiquement légitime envers tous les groupes ayant des prétentions justifiées ?
+= concept normatif-critique | normativ-kritisches Konzept | normativ-kritisches Anspruchsgruppenkonzept
+> C'est le concept qui correspond à un Leitbild orienté vers toutes les parties prenantes, comme le montre la solution du cas Alpenfrisch.
+
+? Quelle propriété de l'entreprise en tant que système signifie qu'à long terme les produits doivent couvrir les coûts ?
+* Économiquement autonome (wirtschaftlich selbsttragend)
+- Autonome (autonom)
+- Orientée vers un but (zweckorientiert)
+- Ouverte (offen)
+> Autonom = fixe elle-même ses objectifs ; zweckorientiert = crée de l'utilité pour d'autres systèmes par la Wertschöpfung ; offen = échange continu avec l'environnement.
+
+? Quels sont les deux modes de développement (Entwicklungsmodi) du SGMM ?
+* Optimisation et renouvellement (Optimierung und Erneuerung)
+- Croissance et consolidation (Wachstum und Konsolidierung)
+- Efficience et efficacité (Effizienz und Effektivität)
+- Centralisation et décentralisation (Zentralisation und Dezentralisation)
+> Optimierung = petites améliorations continues ; Erneuerung = changement fondamental.
+
+? Comment s'appellent les stratégies pour gérer les controverses (Issues) entre l'entreprise et les groupes d'intérêt ?
+= gestion des enjeux | Issue Management | Issue-Management
+> Un Issue est une question controversée entre l'entreprise et les Anspruchsgruppen ; les issues peuvent être stratégiques, économiques, sociaux ou écologiques.
+
+? Quel exemple représente une relation concurrente entre objectifs (konkurrierende Zielbeziehung) ?
+* Prix bas pour les clients contre bénéfice élevé
+- Meilleure qualité et plus grande satisfaction des clients
+- Réduction des rebuts et réduction des coûts du matériel
+- Un objectif qui n'influence pas l'autre
+> Les objectifs peuvent être komplementär (ils se favorisent), konkurrierend (conflit, p. ex. salaires élevés vs bénéfice) ou indifferent (neutres).
+
+? Menuiserie : 24'000 bâtons, 8 collaborateurs à 1'800 heures. Quelle est la productivité du travail (Arbeitsproduktivität) ?
+* 1,67 bâton par heure
+- 12 bâtons par heure
+- 3'000 bâtons par heure
+- 1,47 bâton par heure
+> Heures = 8 × 1'800 = 14'400 ; productivité = 24'000 / 14'400 = 1,67 (rapport de quantités, mesure de l'efficience).
+
+? Menuiserie : 24'000 bâtons à CHF 22, 14'400 heures à CHF 25/h. Calculez l'économicité du travail (Wirtschaftlichkeit), arrondie à deux décimales.
+= 1,47 | 1.47
+> Produit 24'000 × 22 = 528'000 ; coût 14'400 × 25 = 360'000 ; 528'000 / 360'000 = 1,47.
+
+? Que signifie un coefficient d'économicité (Wirtschaftlichkeit) égal à 1 ?
+* Les produits et les coûts s'équilibrent : bénéfice nul
+- La productivité est maximale
+- L'entreprise atteint pleinement ses objectifs
+- L'output en quantité est égal à l'input en quantité
+> Wirtschaftlichkeit = Ertrag / Aufwand (rapport de valeurs) ; avec une valeur de 1, le bénéfice est nul.
+
+? Avec quel indicateur mesure-t-on l'efficience (« faire les choses de la bonne manière ») ?
+= productivité | Produktivität
+> L'efficience (Effizienz) se mesure par la Produktivität = Output / Input ; l'efficacité (Effektivität) par la Wirtschaftlichkeit.
+
+? Décrivez le schéma standard de l'analyse de l'environnement (Umweltanalyse) demandé à l'examen.
+~ sphère environnementale, partie prenante, attente, mesure
+> Pour chacune des quatre sphères (Gesellschaft, Natur, Technologie, Wirtschaft), on indique une partie prenante, son attente dans la crise et une mesure de Stakeholdermanagement ; chaque élément vaut 0,5 point. Exemple VW : Natur, organisations environnementales, motorisations vertes, objectifs de développement à long terme.
+
+? Pourquoi l'analyse de l'environnement gagne-t-elle en importance dans une situation de crise ?
+~ parties prenantes en réseau, réseaux sociaux, effet scandale, mondialisation, moins de biens libres
+> Les groupes d'intérêt deviennent plus nombreux et se connectent via les réseaux sociaux, les médias relaient immédiatement les comportements fautifs, la mondialisation augmente la pression et rend la prestation plus substituable. De plus, il existe de moins en moins de biens libres.
+
+? Pourquoi productivité et économicité (Produktivität und Wirtschaftlichkeit) ne sont-elles pas synonymes ?
+~ rapport de quantités, rapport de valeurs, prix en baisse, coûts en hausse
+> La productivité est un rapport de quantités (output/input), l'économicité un rapport de valeurs (produits/coûts). Si la productivité augmente mais que les prix baissent ou que les coûts (salaires, matériel) augmentent, le bénéfice peut tout de même stagner.
+
+## Chapitre 3: Formes juridiques (Rechtsformen)
+? Quel est le capital minimum d'une GmbH (Sàrl) ?
+* CHF 20'000, entièrement libérés
+- CHF 100'000
+- CHF 50'000
+- Aucun capital minimum
+> La GmbH exige un capital social (Stammkapital) de CHF 20'000 entièrement libéré ; seul le patrimoine social répond des dettes. La AG exige en revanche CHF 100'000.
+
+? Quel est le capital-actions minimum (Aktienkapital) d'une AG (SA) ?
+= 100000 | 100'000 | CHF 100'000 | 100 000
+> L'Aktienkapital minimum de la AG est de CHF 100'000, divisé en actions ; seul le patrimoine social répond des dettes.
+
+? Dans une société en commandite (Kommanditgesellschaft), comment l'associé commanditaire (Kommanditär) répond-il ?
+* Seulement jusqu'à concurrence de la commandite (Kommanditsumme)
+- De manière illimitée avec son patrimoine privé
+- De manière solidaire et illimitée avec le Komplementär
+- Il ne répond d'aucune manière
+> Le Komplementär répond de manière illimitée, le Kommanditär seulement jusqu'à concurrence de la Kommanditsumme inscrite.
+
+? Laquelle des formes suivantes possède une personnalité juridique propre (eigene Rechtspersönlichkeit) ?
+* Société coopérative (Genossenschaft)
+- Société en nom collectif (Kollektivgesellschaft)
+- Société simple (Einfache Gesellschaft)
+- Entreprise individuelle (Einzelunternehmung)
+> Les personnes morales / corporations (Körperschaften : AG, GmbH, Genossenschaft, Verein) agissent par leurs organes ; les sociétés de personnes n'ont pas de personnalité juridique propre.
+
+? Combien de personnes faut-il au minimum pour fonder une coopérative (Genossenschaft) ?
+= 7 | sept | sieben
+> La Genossenschaft poursuit des buts économiques par l'entraide commune (gemeinsame Selbsthilfe) et se fonde avec au moins 7 membres, des statuts et une inscription au registre du commerce.
+
+? Quelle forme juridique est prévue pour un but idéal (idealer Zweck), p. ex. le sport ou la culture ?
+= association | Verein
+> Le Verein poursuit un but idéal, la Genossenschaft un but économique par l'entraide.
+
+? Comment la GmbH et la société en commandite par actions (Kommanditaktiengesellschaft) sont-elles classées dans la systématique du cours ?
+* Sociétés mixtes (Mischgesellschaften)
+- Sociétés de personnes (Personengesellschaften)
+- Sociétés de capitaux pures (Kapitalgesellschaften)
+- Institutions (Einrichtungen) comme la fondation
+> Dans la systématique du handout du cours 3 (VL 3), la AG est une Kapitalgesellschaft, la GmbH et la Kommandit-AG sont des Mischgesellschaften.
+
+? Quelle affirmation sur la société en nom collectif (Kollektivgesellschaft) est correcte ?
+* Seules des personnes physiques peuvent être associées ; il n'y a pas de capital minimum
+- Elle exige un capital minimum de CHF 20'000
+- Les associés ne répondent que jusqu'à concurrence de leur apport
+- C'est une personne morale avec ses propres organes
+> Dans la Kollektivgesellschaft (contrat + registre du commerce), les associés, uniquement des personnes physiques, répondent de manière personnelle, illimitée et solidaire.
+
+? Qu'est-ce qu'une fondation (Stiftung) ?
+* Un patrimoine affecté à un but déterminé (institution, pas une société)
+- Une société de personnes à but idéal
+- Une corporation d'au moins 7 membres fondée sur l'entraide
+- Une société de capitaux sans capital minimum
+> La Stiftung est un gewidmetes Vermögen affecté à un but précis ; ce n'est pas une société.
+
+? Quel organe de la AG est l'organe de direction et de représentation ?
+= conseil d'administration | Verwaltungsrat | VR
+> L'assemblée générale (Generalversammlung) est l'organe suprême, le Verwaltungsrat dirige et représente, l'organe de révision (Revisionsstelle) vérifie les comptes annuels.
+
+? Quel organe de la AG est l'organe suprême (oberstes Organ) ?
+* Assemblée générale (Generalversammlung)
+- Conseil d'administration (Verwaltungsrat)
+- Direction (Geschäftsleitung)
+- Organe de révision (Revisionsstelle)
+> La Generalversammlung représente les propriétaires et élit le Verwaltungsrat et la Revisionsstelle ; la Geschäftsleitung gère l'opérationnel sur mandat du VR.
+
+? Quelle caractéristique s'applique à la société simple (Einfache Gesellschaft) ?
+* Contrat informel, pas d'inscription au registre du commerce, responsabilité solidaire et illimitée
+- Acte authentique, statuts et inscription obligatoire
+- Responsabilité limitée au patrimoine social
+- Capital minimum de CHF 20'000
+> Les associés de la Einfache Gesellschaft répondent de manière personnelle, illimitée et solidaire ; il n'y a pas de capital minimum.
+
+? Distinguez les sociétés de personnes (Personengesellschaften) et les corporations (Körperschaften) et donnez des exemples.
+~ personnalité juridique, organes, responsabilité des associés, AG et GmbH, Kollektivgesellschaft
+> Les sociétés de personnes (Einzelunternehmung, Einfache, Kollektiv- et Kommanditgesellschaft) n'ont pas de personnalité juridique propre : les titulaires des droits et obligations sont les associés. Les corporations (AG, GmbH, Genossenschaft, Verein) sont des personnes morales qui agissent par leurs organes.
+
+? Quels critères influencent le choix de la forme juridique (Wahl der Rechtsform) ?
+~ besoin en capital, responsabilité, collaboration des propriétaires, succession, impôts, anonymat
+> Le choix de la Rechtsform est une décision stratégique lors de la fondation : comptent le Kapitalbedarf, la Risikobereitschaft (Haftung avec le patrimoine privé), la collaboration des propriétaires, l'adaptation et la succession, les aspects fiscaux et successoraux, l'anonymat et les coûts de fondation.
+
+? Indiquez les avantages et les inconvénients de la société anonyme (AG).
+~ responsabilité limitée, levée de capitaux, continuité, constitution coûteuse, révision stricte, problème principal-agent
+> Avantages : limitation de la responsabilité, levée de capitaux facile au moyen d'actions, continuité lors du changement de propriétaires, anonymat. Inconvénients : capital élevé, fondation coûteuse, comptabilité et révision strictes et séparation entre propriété et direction (Prinzipal-Agent-Problem).
+
+## Chapitre 4: Marketing (Marketing)
+? Selon la définition de Meffert (1977), comment les objectifs de l'entreprise se réalisent-ils dans le marketing ?
+* Par une satisfaction durable des besoins des clients
+- Par la maximisation des ventes à court terme
+- Par la réduction des coûts de production
+- Par une communication unilatérale avec le marché
+> Marketing = planification, coordination et contrôle de toutes les activités orientées vers les marchés actuels et potentiels ; les objectifs se réalisent par une dauerhafte Befriedigung der Kundenbedürfnisse.
+
+? À quel groupe de critères de segmentation appartient le style de vie (Lebensstil) ?
+* Psychologique/psychographique (psychologisch)
+- Démographique (demografisch)
+- Comportemental (verhaltensbezogen)
+- Géographique (geografisch)
+> Les critères psychographiques comprennent le style de vie, les valeurs, l'attitude et la motivation.
+
+? À quel groupe de segmentation appartiennent la fidélité à la marque (Markentreue) et l'occasion d'achat (Kaufanlass) ?
+= comportemental | verhaltensbezogen | verhaltensbezogene Kriterien
+> Les critères verhaltensbezogen comprennent les habitudes générales (loisirs, alimentation) et les critères liés au produit (Markentreue, Kaufanlass, utilisation des médias).
+
+? Quel est l'ordre correct des grandeurs de marché ?
+* Capacité ≥ potentiel ≥ volume ≥ chiffre d'affaires propre (Kapazität ≥ Potenzial ≥ Volumen ≥ eigener Umsatz)
+- Potentiel ≥ capacité ≥ volume ≥ chiffre d'affaires propre
+- Volume ≥ potentiel ≥ capacité ≥ chiffre d'affaires propre
+- Capacité ≥ volume ≥ potentiel ≥ chiffre d'affaires propre
+> Marktkapazität = demande théorique maximale ; Marktpotenzial = demande réalistement atteignable ; Marktvolumen = ventes effectivement réalisées.
+
+? Comment s'appelle la demande maximale réalistement atteignable, compte tenu du besoin, du pouvoir d'achat et de la disposition à acheter ?
+= potentiel de marché | Marktpotenzial
+> À distinguer de la Marktkapazität (théorique) et du Marktvolumen (ventes effectives sur une période).
+
+? Une entreprise réalise un chiffre d'affaires de 56,3 Mio. sur un marché d'un volume de 125 Mio. Quelle est sa part de marché (Marktanteil) en pourcentage, arrondie ?
+= 45 | 45% | 45 %
+> Marktanteil = chiffre d'affaires propre / volume du marché = 56,3 / 125 ≈ 45 %.
+
+? Comment s'appelle l'étude de marché qui collecte de nouvelles données pour une question concrète (sondage, observation, expérience, test A/B) ?
+* Étude primaire (Primärmarktforschung / Field Research)
+- Étude secondaire (Sekundärmarktforschung / Desk Research)
+- Analyse SWOT (SWOT-Analyse)
+- Analyse de la concurrence (Konkurrenzanalyse)
+> La Sekundärmarktforschung (Desk Research) utilise en revanche des données déjà existantes comme des statistiques et des études antérieures.
+
+? Comment appelle-t-on l'étude de marché basée sur des données déjà existantes ?
+= étude secondaire | Sekundärmarktforschung | Desk Research
+> Exemples : statistiques, études antérieures, données de vente des détaillants.
+
+? Denner et Aldi fixent leurs prix en s'orientant sur les prix des concurrents. De quelle formation du prix s'agit-il ?
+* Orientée vers la concurrence (konkurrenzorientiert)
+- Orientée vers les coûts (kostenorientiert)
+- Orientée vers la demande (nachfrageorientiert)
+- Orientée vers l'utilité (nutzenorientiert)
+> Exemples du cours : kostenorientiert = pâtes Migros (coûts + supplément), nachfrageorientiert = coiffeur premium, nutzenorientiert = service vélo mobile.
+
+? Qu'indique la profondeur de l'assortiment (Sortimentstiefe) ?
+* Le nombre de variantes pour chaque type de produit
+- Le nombre de types de produits différents
+- La qualité moyenne des produits offerts
+- Le nombre de canaux de distribution utilisés
+> La Sortimentsbreite est le nombre de types de produits ; un assortiment plus profond atteint davantage de groupes d'acheteurs mais augmente les coûts et la complexité.
+
+? Quel élément du concept publicitaire (Werbekonzept) indique le groupe cible ?
+= sujet publicitaire | Werbesubjekt
+> Werbeobjekt = ce dont on fait la publicité ; Werbesubjekt = Zielgruppe.
+
+? Dans le concept publicitaire, la télévision (TV) est un exemple de…
+* Support publicitaire/canal (Werbeträger)
+- Moyen publicitaire/forme (Werbemittel)
+- Message publicitaire (Werbebotschaft)
+- Objet publicitaire (Werbeobjekt)
+> Les Werbemedien comprennent les Werbemittel (forme : spot, annonce) et les Werbeträger (canal : TV, réseaux sociaux).
+
+? Quel est l'objectif des relations publiques (Public Relations) selon la définition du cours ?
+* Entretenir systématiquement les relations avec les groupes d'intérêt et accroître la compréhension du public pour l'entreprise
+- Informer sur l'existence, les caractéristiques, la disponibilité et le prix des produits
+- Soutenir les ventes par des incitations à l'achat supplémentaires comme des rabais et des dégustations
+- Placer des produits de marque dans des films et sur les réseaux sociaux
+> Les PR transmettent des informations générales sur l'entreprise ; les autres options décrivent la Werbung, la Verkaufsförderung et le Product Placement.
+
+? Comparez le marketing transactionnel et le marketing relationnel (Transaktionales Marketing vs. Beziehungsmarketing).
+~ make a sale, create a customer, communication unilatérale, communication bilatérale, client anonyme, client connu
+> Dans le marketing transactionnel, la vente clôt la relation, le client est anonyme et la communication unilatérale (mass production). Dans le Beziehungsmarketing, la vente est le début de la relation, acheteur et vendeur sont interdépendants, la communication est bilatérale et le client est connu (mass customization).
+
+? Dans quelle phase du cycle de vie du produit (Produktlebenszyklus) le bénéfice atteint-il son maximum ?
+* Maturité (Reife)
+- Saturation (Sättigung)
+- Croissance (Wachstum)
+- Introduction (Einführung)
+> Le maximum du bénéfice se situe dans la Reife, celui du chiffre d'affaires dans la Sättigung ; le modèle n'a pas de validité générale.
+
+? Dans quelle phase du cycle de vie du produit le chiffre d'affaires atteint-il son maximum ?
+= saturation | Sättigung | Sättigungsphase
+> Phases : Einführung, Wachstum, Reife, Sättigung, Rückgang (Degeneration).
+
+? Énumérez les huit éléments du concept publicitaire (Werbekonzept).
+~ objet et sujet, objectifs, message, médias, période et lieu, budget
+> Werbeobjekt, Werbesubjekt, Werbeziele, Werbebotschaft, Werbemedien, Werbeperiode, Werbeort et Werbebudget (O-S-Z-B-M-P-O-B) ; à l'examen, chacun vaut 1 point avec un exemple lié au cas.
+
+? Expliquez la différence entre le sondage quantitatif et le sondage qualitatif (quantitative vs. qualitative Befragung).
+~ réponses prédéfinies, échantillon représentatif, réponses ouvertes, petit échantillon
+> Dans le sondage quantitatif, les questions et les réponses sont prédéfinies et l'échantillon est grand et représentatif ; dans le sondage qualitatif, les réponses sont ouvertes et l'échantillon petit et non représentatif. Le quantitatif mesure l'ampleur, le qualitatif aide à comprendre les motifs.
+
+## Chapitre 5: Organisation (Organisation)
+? Qu'exige le principe de congruence (Kongruenzprinzip) ?
+* Que la tâche, la compétence et la responsabilité coïncident
+- Que chaque poste reçoive des instructions d'une seule instance
+- Que la décision soit déléguée aux niveaux les plus bas
+- Que les postes d'état-major aient un pouvoir d'instruction
+> Dans le cas Alpenfrisch, le principe est violé : les responsables qualité avaient la tâche mais pas la compétence de bloquer les livraisons.
+
+? Quelle caractéristique distingue un poste d'état-major (Stabstelle) ?
+* Il conseille et prépare les décisions, mais n'a pas de pouvoir d'instruction envers les postes hiérarchiques
+- Il a un droit d'instruction technique sur toutes les divisions
+- C'est une instance ayant un pouvoir d'instruction sur les subordonnés
+- Il accomplit des tâches d'exécution dans la production
+> Les Stabstellen servent au conseil, au traitement de l'information et à la préparation des décisions, sans Weisungsbefugnis.
+
+? Quel type de droit d'instruction ont les services centraux (zentrale Dienste), p. ex. l'informatique ou la comptabilité ?
+= droit d'instruction technique | fachtechnisches Weisungsrecht
+> Les zentrale Dienste accomplissent pour toutes les unités des tâches spécialisées centralisables, contrairement aux Stabstellen, qui n'ont pas de pouvoir d'instruction.
+
+? Quel principe s'applique dans le système hiérarchique à ligne unique (Einliniensystem) ?
+* Unité de commandement (Einheit der Auftragserteilung)
+- Principe du chemin le plus court (Prinzip des kürzesten Weges)
+- Double subordination (Mehrfachunterstellung)
+- Délégation des décisions aux niveaux inférieurs
+> Dans le Mehrliniensystem, en revanche, un poste a plusieurs supérieurs et le principe du chemin le plus court s'applique.
+
+? Quel principe remplace l'unité de commandement dans le système à lignes multiples (Mehrliniensystem) ?
+= principe du chemin le plus court | Prinzip des kürzesten Weges
+> Le Mehrliniensystem prévoit plusieurs supérieurs (Mehrfachunterstellung), comme dans la Matrixorganisation.
+
+? Comment s'appelle le nombre de collaborateurs directement subordonnés à un supérieur ?
+= étendue du contrôle | span of control | Kontrollspanne | Leitungsspanne
+> Le nombre de niveaux hiérarchiques s'appelle en revanche Gliederungstiefe.
+
+? Quel effet a une grande étendue du contrôle (Kontrollspanne) ?
+* Une organisation plate avec peu de niveaux hiérarchiques
+- Une organisation avec de nombreux niveaux hiérarchiques
+- Un besoin accru de postes d'état-major sans effet sur les niveaux
+- Le passage automatique au système à lignes multiples
+> Grande Kontrollspanne = organisation plate ; petite Kontrollspanne = nombreux niveaux.
+
+? Quel outil organisationnel montre dans une matrice comment plusieurs postes collaborent à une tâche (qui décide, qui exécute, qui est informé) ?
+* Diagramme des fonctions (Funktionendiagramm)
+- Organigramme (Organigramm)
+- Description de poste (Stellenbeschreibung)
+- Diagramme à barres (Balkendiagramm)
+> L'Organigramm montre la structure à un moment donné, la Stellenbeschreibung un poste individuel, le Balkendiagramm les déroulements dans le temps (Ablauforganisation).
+
+? Lequel des éléments suivants est un inconvénient de l'organisation divisionnelle (Spartenorganisation) ?
+* Doublons fonctionnels et synergies non exploitées
+- Longues voies de communication et éloignement du marché
+- Décisions lentes dues à un excès de coordination horizontale entre fonctions
+- Faible motivation par manque de responsabilité sur le résultat
+> Autres inconvénients : divisions qui travaillent les unes contre les autres, grand besoin de cadres dirigeants, conflits sur les prix de transfert (Verrechnungspreise).
+
+? Les divisions d'Alpenfrisch sont responsables de leur propre bénéfice. De quelle forme de centre s'agit-il ?
+* Profit-Center
+- Cost-Center
+- Investment-Center
+- Finanzholding
+> Cost-Center = responsable uniquement des coûts ; Profit-Center = du bénéfice ; Investment-Center = également des investissements.
+
+? Manufacture d'épingles d'Adam Smith : 10 ouvriers seuls produisent 200 épingles par jour, avec division du travail 48'000. Quelle est la rente de coopération (Kooperationsrente) ?
+= 47800 | 47'800 | 47 800
+> 48'000 − 200 = 47'800 épingles ; la production est 240 fois plus élevée grâce à la division du travail (Arbeitsteilung).
+
+? Dans le problème du passager clandestin (Trittbrettfahrer-Problem, Calvin et Cathy), quelle est la stratégie dominante de l'égoïste rationnel ?
+* Ne pas travailler
+- Toujours travailler avec l'autre
+- Travailler seulement si l'autre travaille
+- Travailler seul pour obtenir CHF 40
+> Dans l'équilibre de Nash, la maximisation de l'utilité individuelle ne maximise pas nécessairement l'utilité collective (contraire de la « main invisible »).
+
+? Quelle est la différence entre la holding financière (Finanzholding) et la holding de management (Managementholding) ?
+* La Finanzholding administre seulement les participations ; la Managementholding assume la direction stratégique sans intervenir dans l'opérationnel
+- La Finanzholding dirige l'opérationnel ; la Managementholding gère seulement les participations
+- Les deux interviennent directement dans l'opérationnel des sociétés
+- La Managementholding ne possède pas de participations
+> Les slides définissent la holding uniquement au moyen de ces deux formes.
+
+? Le Groupe est organisé en « Global Markets, Asset Management, Postbank ». Quel critère de subdivision et quelle forme organisationnelle ? Citez trois avantages et trois inconvénients.
+~ principe de l'objet, organisation divisionnelle, proximité du marché, décisions rapides, doublons, synergies perdues
+> Il s'agit du principe de l'objet (Objektprinzip), donc d'une Spartenorganisation. Avantages : proximité du marché, flexibilité, décisions rapides ; inconvénients : doublons fonctionnels, synergies non exploitées, conflits sur les prix de transfert.
+
+? Distinguez l'organisation formelle et informelle (formale vs. informale Organisation).
+~ créée consciemment, documentée, relations vécues, remplacer, surmonter
+> L'organisation formelle est créée consciemment, documentée et contraignante ; l'organisation informelle est faite de relations et de processus vécus qui la complètent ou la remplacent. Si elle est supérieure, elle peut remplacer l'organisation formelle ; si elle est nuisible, elle doit être surmontée.
+
+? Quelles conséquences a la division du travail (Arbeitsteilung) ?
+~ spécialisation, productivité, dépendance, coordination, monotonie
+> La spécialisation et la productivité augmentent, mais aussi la dépendance, la vulnérabilité aux pannes, la complexité et le besoin de coordination, ainsi que la monotonie. Principe clé : plus la différenciation est forte, plus l'intégration (Führung) doit être efficace.
+
+## Chapitre 6: Management stratégique (Strategisches Management)
+? Appliquez les cinq forces de Porter (Five Forces) au marché des voitures diesel et tirez-en une conclusion.
+~ rivalité élevée, substituts très forts, fournisseurs faibles, nouveaux entrants élevés, clients forts, attractivité en baisse
+> Rivalité élevée (concurrence d'éviction), substituts très forts (voitures électriques), pouvoir des fournisseurs plutôt faible, menace de nouveaux entrants élevée (Tesla), pouvoir des clients élevé (marché saturé). Dans l'ensemble, l'attractivité du secteur diminue.
+
+? Selon Porter, qu'impliquent des forces concurrentielles très fortes dans un secteur ?
+* Intensité concurrentielle élevée et rentabilité du secteur faible
+- Intensité concurrentielle élevée et rentabilité élevée
+- Un secteur particulièrement attractif pour l'entrée
+- Une part de marché relative supérieure à 1
+> Les Five Forces servent à évaluer la rentabilité d'un secteur et à décider de l'entrée, du maintien ou de la sortie.
+
+? Quelle est la différence entre l'analyse de Porter et la matrice BCG ?
+* Porter évalue la rentabilité d'un secteur ; la BCG décide de l'allocation des ressources entre ses propres produits
+- Porter alloue les ressources entre les divisions ; la BCG évalue la rentabilité du secteur
+- Les deux évaluent uniquement les forces internes
+- Porter utilise la part de marché relative, la BCG les cinq forces
+> Question typique de la Nullserie I : Porter = Branche (entrée ou sortie), BCG = eigene Geschäftsfelder (Ressourcenallokation).
+
+? Dans la matrice SWOT, comment s'appelle la stratégie « utiliser les forces pour se défendre contre les menaces » ?
+* Stratégie ST (Absicherung)
+- Stratégie SO (Ausbau)
+- Stratégie WO (Aufholen)
+- Stratégie WT (Verteidigung/Rückzug)
+> Strengths/Weaknesses sont internes, Opportunities/Threats externes ; seul le croisement dans la matrice mène à des stratégies.
+
+? Selon VRIN (Barney 1991), une compétence clé ne crée un avantage durable que si elle est…
+* Précieuse, rare, difficile à imiter et non substituable
+- Visible, rentable, innovante et nouvelle
+- Précieuse, rentable, internationale et normée
+- Rare, bon marché, brevetée et flexible
+> VRIN = wertvoll, selten, schwer imitierbar, nicht substituierbar.
+
+? Dans quelle perspective de la Balanced Scorecard se rangent la rotation du personnel et les jours de formation ?
+= apprentissage et développement | Lernen und Entwicklung | Lern- und Entwicklungsperspektive
+> Les quatre perspectives de Kaplan/Norton : finances, clients, processus internes, apprentissage et développement.
+
+? Quel KPI appartient à la perspective des processus internes (interne Geschäftsprozesse) de la Balanced Scorecard ?
+* Temps de passage (Durchlaufzeit)
+- Taux de conversion (Konversionsrate)
+- Cashflow
+- Satisfaction des collaborateurs (Mitarbeiterzufriedenheit)
+> Processus internes : temps de passage, délais de livraison, taux d'erreurs, réclamations ; la conversion relève des clients, le cashflow des finances.
+
+? Comment s'appelle, selon Porter, la situation d'une entreprise qui ne choisit pas de stratégie concurrentielle claire ?
+= coincé au milieu | enlisé dans la voie médiane | stuck in the middle
+> Les stratégies de Porter sont la domination par les coûts, la différenciation et les stratégies de niche ; elles doivent être mises en œuvre de manière cohérente dans tous les domaines.
+
+? Selon la matrice d'Ansoff, vendre le même produit dans un nouveau pays est…
+* Développement du marché (Marktentwicklung)
+- Développement du produit (Produktentwicklung)
+- Pénétration du marché (Marktdurchdringung)
+- Diversification (Diversifikation)
+> Pour Ansoff, un marché est nouveau avec un nouveau groupe de clients, une nouvelle région ou un nouvel usage ; même produit dans un nouveau pays = Marktentwicklung.
+
+? Alpenfrisch achète ses propres champs d'avoine. De quelle stratégie d'Ansoff s'agit-il (forme précise) ?
+= diversification verticale | intégration en amont | vertikale Diversifikation | Rückwärtsintegration
+> C'est une diversification verticale vers le niveau en amont (Rückwärtsintegration) ; des magasins propres seraient une Vorwärtsintegration.
+
+? Un programme de fidélité visant à faire acheter davantage de « Verde » aux clients existants correspond à quelle stratégie d'Ansoff ?
+* Pénétration du marché (Marktdurchdringung)
+- Développement du marché (Marktentwicklung)
+- Développement du produit (Produktentwicklung)
+- Diversification horizontale (horizontale Diversifikation)
+> Marktdurchdringung = vendre davantage de produits existants aux clients existants, aux clients de la concurrence ou aux non-utilisateurs.
+
+? Gut Falkenhaus : le thé a une part de 42 %, le concurrent le plus fort de 35 %. Calculez la part de marché relative (relativer Marktanteil).
+= 1,2 | 1.2 | 1,20
+> 42 / 35 = 1,2 ; avec une croissance de 18 % (au-dessus de 10 %), le thé est une Star.
+
+? Alpenfrisch « Quellgold » : part de 6 %, concurrent le plus fort 24 %, croissance 11 %. Dans quelle catégorie BCG se range-t-il ?
+* Question Mark
+- Poor Dog
+- Star
+- Cash Cow
+> Part relative 6 / 24 = 0,25 (< 1) et croissance 11 % (> 10 %) = Question Mark : investir de manière sélective ou abandonner.
+
+? Quelle stratégie normative (Normstrategie) s'applique à une Cash Cow ?
+* Récolter les fruits (abschöpfen) et financer les Stars et les Question Marks
+- Investir fortement (Investitionsstrategie)
+- Désinvestir (desinvestieren)
+- Investir de manière sélective ou abandonner
+> Star = investir, Question Mark = sélectif, Poor Dog = désinvestir.
+
+? Gut Falkenhaus : le volume de marché du jus est de 125 Mio., la part propre de 45 %. Quel est le chiffre d'affaires propre en Mio. (une décimale) ?
+= 56,3 | 56.3 | 56,25
+> Chiffre d'affaires propre = volume de marché × part propre = 125 × 45 % = 56,3 Mio.
+
+? Quelle correspondance entre la BCG et le cycle de vie du produit est correcte ?
+* Star ≈ croissance (Wachstum)
+- Question Mark ≈ maturité (Reife)
+- Cash Cow ≈ introduction (Einführung)
+- Poor Dog ≈ croissance (Wachstum)
+> Question Mark ≈ Einführung, Star ≈ Wachstum, Cash Cow ≈ Reife/Sättigung, Poor Dog ≈ Rückgang.
+
+? Décrivez les quatre phases du processus de management stratégique.
+~ analyse interne/externe, formulation, mise en œuvre, évaluation et contrôle, vision/Leitbild
+> Le processus va de l'analyse de l'entreprise et de l'environnement à la formulation de la stratégie, à sa mise en œuvre et à l'évaluation et au contrôle stratégiques (comparaison Soll-Ist et corrections). Le point de départ est la vision et le Leitbild.
+
+? Quelle est la différence entre la matrice d'Ansoff et les stratégies concurrentielles de Porter ?
+~ où croître, comment gagner, entreprise entière, unité d'affaires
+> Ansoff demande où croître (entreprise entière, changement par rapport à aujourd'hui), Porter demande comment gagner (unité d'affaires, étendue des segments dans le secteur). Une stratégie de focalisation n'est pas une direction de croissance.
+
+## Chapitre 7: Vision, charte et culture d'entreprise (Vision, Leitbild, Unternehmenskultur)
+? Quelles sont les trois fonctions d'une vision d'entreprise (Vision) ?
+* Donner du sens, motiver, guider l'action (Sinnstiftung, Motivation, Handlungsanleitung)
+- Contrôler, sanctionner, récompenser (Kontrolle, Sanktion, Belohnung)
+- Planifier, organiser, contrôler (Planung, Organisation, Kontrolle)
+- Informer, persuader, rappeler (Information, Überzeugung, Erinnerung)
+> La vision est une idée directrice orientée vers l'avenir avec un objectif clairement décrit ; elle constitue la base du Leitbild.
+
+? Quelle est la principale différence entre la vision et le Leitbild ?
+* La vision est une idée directrice générale ; le Leitbild contient des principes de comportement concrets
+- La vision contient des règles concrètes ; le Leitbild est une image de l'avenir
+- La vision et le Leitbild sont synonymes
+- Le Leitbild est la base de la vision
+> À l'examen (2 points) : Vision = Leitidee (générale, image de l'avenir) ; Leitbild = konkrete Handlungsanweisungen.
+
+? Quelle catégorie de contenus du Leitbild exprime les valeurs envers les collaborateurs, les fournisseurs, les clients et la société ?
+* Contenus spécifiques aux destinataires (adressatenspezifische Inhalte)
+- Contenus de politique générale de l'entreprise (allgemeine geschäftspolitische Inhalte)
+- Contenus spécifiques aux tâches (aufgabenspezifische Inhalte)
+- Contenus stratégiques de portefeuille (Portfolio-Inhalte)
+> Les contenus généraux concernent le domaine d'activité et les objectifs suprêmes, les contenus spécifiques aux tâches les domaines fonctionnels (marketing, production, financement).
+
+? Comment s'appelle le modèle selon lequel seule la pointe de la culture (structures, symboles, comportements) est visible, tandis que les valeurs et les présupposés restent cachés ?
+= modèle de l'iceberg | Eisbergmodell
+> La partie invisible (valeurs, normes, présupposés de base) détermine le comportement effectif.
+
+? Le repas de Noël de l'entreprise (Weihnachtsessen) est un exemple de quelle caractéristique culturelle (Kulturmerkmal) ?
+= rituel | rituels | Ritual | Rituale
+> Autres Kulturmerkmale : valeurs, normes (Code of Conduct), histoires et mythes, règles de langage, symboles (logo, tenue vestimentaire).
+
+? Laquelle des propositions suivantes n'est PAS une dimension culturelle de Hofstede ?
+* Orientation client (Kundenorientierung)
+- Distance hiérarchique (Machtdistanz)
+- Individualisme vs collectivisme (Individualismus vs. Kollektivismus)
+- Contrôle de l'incertitude (Risikovermeidung)
+> Hofstede (1980) : Machtdistanz, Individualismus/Kollektivismus, Maskulinität/Femininität, Risikovermeidung, orientation à long terme vs à court terme.
+
+? Selon Deal/Kennedy, quel type de culture ont l'industrie pharmaceutique et la construction aéronautique (risque élevé, feedback lent) ?
+* Culture du risque (Risikokultur)
+- Culture macho (Machokultur)
+- Culture des procédures (Verfahrenskultur)
+- Culture travail et plaisir (Arbeits- und Spasskultur)
+> Macho = risque élevé, feedback rapide (publicité, mode) ; Verfahren = risque faible, feedback lent (administration).
+
+? Quel type de culture selon Deal/Kennedy caractérise l'administration publique et les autorités ?
+= culture des procédures | Verfahrenskultur
+> Risque faible et feedback lent ; orientation vers des règles et des processus corrects.
+
+? Lequel des éléments suivants est un effet négatif d'une culture d'entreprise forte ?
+* Aveuglement collectif de l'entreprise (kollektive Betriebsblindheit)
+- Communication sans frictions (reibungslose Kommunikation)
+- Faible besoin de contrôle (geringer Kontrollaufwand)
+- Décisions et mise en œuvre rapides
+> Effets négatifs : fermeture vers l'extérieur, blocage de nouvelles orientations, obstacles à la mise en œuvre ; les autres sont des effets positifs.
+
+? Comment s'appelle l'ensemble des normes, valeurs et mentalités qui caractérisent le comportement de tous les collaborateurs et l'image de l'entreprise ?
+= culture d'entreprise | Unternehmenskultur
+> Une culture de la performance sans culture de la responsabilité peut favoriser les scandales.
+
+? Quelle difficulté dans l'introduction de mesures éthiques est citée dans les supports du cours ?
+* Les collaborateurs et les dirigeants s'y opposent, ouvertement lors de l'introduction et de manière cachée au quotidien
+- Les autorités interdisent les codes de conduite
+- Les ONG refusent de participer aux conseils
+- Les clients n'acceptent pas des relations ouvertes
+> Dans la solution modèle (2 points), la résistance ouverte et cachée des collaborateurs et des dirigeants est la difficulté principale.
+
+? Quelle mesure organisationnelle est suggérée pour promouvoir la conscience éthique ou écologique ?
+* Un poste d'état-major éthique/environnement/compliance qui examine les projets d'investissement et la politique de l'entreprise
+- Augmenter les bonus liés au chiffre d'affaires
+- Supprimer la révision interne pour réduire la bureaucratie
+- Centraliser toutes les décisions auprès du CEO
+> Autres mesures : exigences éthiques dans les descriptions de poste, ONG au conseil d'administration ou dans un comité consultatif, communication ouverte, Code of Conduct, comité d'éthique.
+
+? Comment structurer la réponse d'examen « mesurer le comportement à l'aune du Leitbild » (Verhalten am Leitbild messen) ?
+~ illégal, éthiquement répréhensible, incompatible avec le Leitbild, citation littérale, confrontation au scandale
+> On affirme d'abord que le comportement n'est pas seulement illégal et éthiquement répréhensible, mais aussi incompatible avec son propre Leitbild. Ensuite, on cite littéralement les phrases du Leitbild et on les oppose au scandale, une phrase par affirmation.
+
+? Énumérez quatre mesures organisationnelles pour promouvoir la conscience éthique dans une entreprise.
+~ description de poste, état-major éthique, ONG au CA, communication ouverte, Code of Conduct
+> Par exemple : exiger des attitudes éthiques dans les descriptions de poste et les profils, créer un poste d'état-major éthique/compliance, faire siéger des ONG au conseil d'administration ou au comité consultatif, adopter une politique de communication ouverte. Compléments : Code of Conduct, comité d'éthique, formation, révision interne renforcée.
+
+? Évaluez la vision d'Alpenfrisch « Wir bringen die Natur der Alpen auf jeden Tisch » au regard des trois fonctions d'une vision.
+~ sens oui, motivation partielle, guide d'action faible, pas d'objectif clair, peu crédible
+> Elle donne du sens (nature des Alpes), ne motive qu'en partie parce qu'elle est émotionnelle mais sans exigence de performance, et guide peu l'action parce qu'il manque un objectif clairement décrit. Après le scandale, elle est en outre devenue peu crédible.
+
+## Chapitre 8: Gestion du personnel (Personalmanagement)
+? Quelles sont les quatre dimensions du besoin en personnel (Personalbedarf) ?
+* Quantitative, qualitative, temporelle, locale (quantitativ, qualitativ, zeitlich, örtlich)
+- Quantitative, qualitative, financière, légale
+- Interne, externe, temporaire, permanente
+- Monétaire, non monétaire, intrinsèque, extrinsèque
+> Combien ? Quelles qualifications ? Quand ? Où ?
+
+? Quelles sont les trois composantes du profil d'exigences (Anforderungsprofil) ?
+* Exigences du travail, conditions de travail, standards de performance (Arbeitsanforderungen, Arbeitsbedingungen, Leistungsstandards)
+- Capacité, volonté, potentiel (Leistungsfähigkeit, Leistungswille, Leistungspotenzial)
+- Formation, salaire, carrière (Ausbildung, Lohn, Karriere)
+- Planification, recrutement, affectation (Planung, Gewinnung, Einsatz)
+> L'Anforderungsprofil décrit le besoin qualitatif ; il est comparé au Fähigkeitsprofil des candidats.
+
+? Comment s'appelle la situation dans laquelle les capacités du candidat dépassent les exigences du poste (candidat surqualifié) ?
+= surcouverture | couverture excédentaire | Überdeckung
+> Avec l'Unterdeckung, le candidat est sous-qualifié (développement du personnel ou autre poste ?).
+
+? Quel est un avantage de l'Assessment Center ?
+* Observation directe de comportements du futur domaine d'activité par plusieurs observateurs
+- Coûts financiers très faibles
+- Durée de déroulement courte
+- Évaluation basée uniquement sur le dossier de candidature
+> Avantages : procédure systématique, relevé multiple de la même caractéristique, plusieurs observateurs, comparaison directe ; inconvénients : coûts et temps élevés.
+
+? Comment s'appelle la procédure complexe et standardisée qui sert à évaluer l'aptitude et le potentiel de développement des candidats ?
+= Assessment Center | AC
+> Définition à apprendre par cœur ; à l'examen, elle vaut 3 points avec les avantages et les inconvénients.
+
+? Que signifie l'enrichissement du travail (Job Enrichment) ?
+* Enrichir le travail avec des tâches de direction comme planifier, décider et contrôler (élargissement vertical)
+- Ajouter d'autres tâches d'exécution du même type (élargissement horizontal)
+- Changer de manière planifiée de poste de travail et de tâches
+- Confier à un groupe une mission complète à organiser de manière autonome
+> Les options erronées décrivent le Job Enlargement, la Job Rotation et les groupes de travail semi-autonomes.
+
+? Comment s'appelle le changement planifié de poste de travail et de tâches ?
+= rotation des postes | Job Rotation
+> C'est l'une des mesures d'humanisation du travail (Humanisierung der Arbeit), avec le Job Enlargement, le Job Enrichment et les groupes semi-autonomes.
+
+? Quelle erreur d'évaluation (Beurteilungsfehler) se produit lorsqu'une seule caractéristique occulte toutes les autres ?
+* Effet de halo (Halo-Effekt)
+- Effet Saint-Nicolas (Nikolaus-Effekt)
+- Tendance centrale (Tendenz zur Mitte)
+- Sympathie et préjugés (Sympathie und Vorurteile)
+> Remèdes : critères clairs, observations sur toute la période, formation des évaluateurs.
+
+? Comment s'appelle l'erreur d'évaluation par laquelle les événements survenus peu avant l'évaluation pèsent trop lourd ?
+= effet Saint-Nicolas | Nikolaus-Effekt
+> Pour l'éviter, il faut recueillir des observations sur toute la période d'évaluation.
+
+? Alpenfrisch 2026 : 532 départs, effectif de 3'900 en début d'année et de 3'700 en fin d'année. Calculez le taux de fluctuation (Fluktuationsrate) en %, avec une décimale.
+= 14,0 | 14.0 | 14 | 14%
+> 532 / ((3'900 + 3'700) / 2) = 532 / 3'800 = 14,0 % ; presque le double de 2025, en conséquence du scandale.
+
+? Alpenfrisch 2025 : 310 départs, effectif de 3'750 en début et de 3'900 en fin d'année. Quel est le taux de fluctuation ?
+* 8,1 %
+- 7,9 %
+- 8,3 %
+- 14,0 %
+> Fluktuationsrate = départs / effectif moyen × 100 % = 310 / 3'825 = 8,1 %.
+
+? Lequel des éléments suivants est un exemple de prestation accessoire (Fringe Benefit) ?
+* Voiture de service à usage privé (Dienstwagen zur privaten Nutzung)
+- Salaire de base mensuel (Grundlohn)
+- Possibilités de carrière (Karrieremöglichkeiten)
+- Bon climat de travail (Betriebsklima)
+> Les Fringe Benefits sont des prestations ayant une valeur monétaire qui enrichissent le bénéficiaire et constituent un salaire en nature ; la carrière et le climat sont des incitations non monétaires.
+
+? Quelle exigence d'équité salariale (Lohngerechtigkeit) tient compte de l'âge, de la prévoyance et des allocations pour enfants ?
+* Équité sociale (Sozialgerechtigkeit)
+- Équité selon les exigences (Anforderungsgerechtigkeit)
+- Équité selon le marché du personnel (Personalmarktgerechtigkeit)
+- Équité selon le comportement (Verhaltensgerechtigkeit)
+> Les autres exigences : Leistungs-, Verhaltens-, Anforderungs-, Personalmarkt- et Unternehmenserfolgsgerechtigkeit.
+
+? Citez trois incitations monétaires et trois non monétaires pour un dirigeant intègre.
+~ rémunération variable, prestations sociales, système de suggestions, formation continue, culture éthique, style de direction
+> Monétaires : rémunération variable liée à des objectifs à long terme et à un comportement éthique, prestations sociales, système de suggestions qui récompense aussi le respect des règles. Non monétaires : formation continue, culture de promotion crédible, culture d'entreprise fondée sur des valeurs éthiques, style de direction qui prend au sérieux les doutes éthiques.
+
+? Quels avantages et inconvénients présente la transparence salariale (Lohntransparenz) selon le cas Ergon ?
+~ équité, confiance, discrimination visible, envie, conflits, compétition de statut
+> Avantages : équité, confiance, moins de rumeurs, la discrimination salariale devient visible. Inconvénients : envie, conflits, pression sur la structure salariale. Pour le top management, la publication a conduit à une compétition de statut avec des salaires en hausse.
+
+? De quelle manière la réduction du personnel (Personalfreistellung) peut-elle se faire ?
+~ réduction du temps de travail, mutation, gel des embauches, fluctuation naturelle, licenciement
+> La Personalfreistellung réduit un excédent de personnel par des modifications du rapport de travail (réduction du temps de travail, mutation), la renonciation à de nouvelles embauches ou la cessation (fluctuation naturelle, départs volontaires, licenciement).
+
+## Chapitre 9: Direction orientée vers la création de valeur (Wertschöpfungsorientierte Führung)
+? Quel niveau d'action du management (Handlungsebene) répond à la question « Pourquoi ? » avec pour problème central le consensus et la légitimation ?
+* Normatif (normativ)
+- Stratégique (strategisch)
+- Opérationnel (operativ)
+- Fonctionnel (funktional)
+> Normatif = pourquoi (vision, Leitbild, culture) ; stratégique = quoi (avantages concurrentiels durables) ; opérationnel = comment (efficience, coûts).
+
+? Quel niveau d'action du management a pour question directrice « Comment ? » et pour problème central l'efficience et les coûts ?
+= opérationnel | niveau opérationnel | operativ | operative Ebene
+> Le niveau opérationnel utilise les ressources de manière optimale et gère l'activité quotidienne.
+
+? Quel est l'ordre correct du cycle de management (Managementkreislauf) ?
+* Planifier, décider, exécuter/piloter, contrôler
+- Décider, planifier, contrôler, exécuter
+- Contrôler, planifier, exécuter, décider
+- Planifier, exécuter, décider, contrôler
+> Planen → Entscheiden → Durchführen/Steuern → Kontrollieren (comparaison Soll-Ist), puis on recommence.
+
+? Quelle compétence d'un dirigeant est décrite par « voilà comment je suis » (réflexion, résistance au stress, autodiscipline) ?
+* Compétence personnelle (Selbstkompetenz)
+- Compétence technique (Sachkompetenz)
+- Compétence sociale (Sozialkompetenz)
+- Compétence méthodologique (Methodenkompetenz)
+> Sachkompetenz = « cela, je le sais et je sais le faire » ; Sozialkompetenz = « voilà comment je me comporte avec les autres ».
+
+? Dans le continuum du leadership de Tannenbaum/Schmidt, quel style suit directement le style autoritaire ?
+* Patriarcal (patriarchalisch)
+- Consultatif (konsultativ)
+- Participatif (partizipativ)
+- Délégatif (delegativ)
+> Ordre : autoritär, patriarchalisch, beratend, konsultativ, partizipativ, delegativ, demokratisch ; plus on va vers la droite, plus la marge de décision des collaborateurs est grande.
+
+? Quel style se trouve à l'extrême droite du continuum de Tannenbaum/Schmidt (marge de décision maximale des collaborateurs) ?
+= démocratique | demokratisch
+> Sur la slide (VL 10), le continuum va de autoritär à demokratisch : plus on va vers la droite, plus la marge de décision des collaborateurs est grande.
+
+? Quel style de direction correspond au CEO Imhof (« Je décide, les chefs de division exécutent ») ?
+* Autoritaire (autoritär)
+- Participatif (partizipativ)
+- Délégatif (delegativ)
+- Consultatif (konsultativ)
+> Il n'y a pas de participation aux décisions ; dans une crise aiguë, cela peut être défendable selon la situation, mais à long terme c'est risqué.
+
+? Quelle conception de l'homme selon McGregor considère les personnes comme paresseuses, motivées extrinsèquement et à contrôler ?
+* Théorie X
+- Théorie Y
+- Théorie des deux facteurs
+- Théorie Z
+> La Théorie X conduit à un style autoritaire et à un contrôle étroit ; la Théorie Y à un style coopératif, à la délégation et au Job Enrichment.
+
+? À quelle approche historique la Théorie X de McGregor est-elle associée ?
+= taylorisme | Taylorismus
+> La Théorie Y est en revanche associée à l'approche des relations humaines (Human-Relations-Ansatz).
+
+? Selon Herzberg, à quelle catégorie appartient le salaire (Gehalt) ?
+* Facteur d'hygiène (Hygienefaktor)
+- Facteur de motivation (Motivator)
+- Facteur intrinsèque (intrinsischer Faktor)
+- Facteur de contenu (Inhaltsfaktor)
+> Les facteurs d'hygiène (salaire, relations, style de direction, conditions de travail, sécurité de l'emploi) évitent seulement l'insatisfaction ; erreur typique : citer le salaire comme facteur de motivation.
+
+? Selon Herzberg, que provoque l'absence des facteurs de motivation (Motivatoren) ?
+* Seulement une « non-satisfaction » (Nicht-Zufriedenheit), pas nécessairement de l'insatisfaction
+- De l'insatisfaction (Unzufriedenheit)
+- Aucun effet sur la satisfaction
+- Une hausse garantie de la fluctuation
+> La présence des facteurs de motivation (succès, reconnaissance, contenus, responsabilité, carrière) génère de la satisfaction ; leur absence seulement de la Nicht-Zufriedenheit.
+
+? Comment s'appelle la technique de management dans laquelle les collaborateurs agissent de manière autonome et le supérieur n'intervient qu'en cas d'écarts ?
+= gestion par exception | Management by Exception
+> Avec le Management by Objectives (MbO), on dirige en revanche au moyen d'objectifs convenus et on évalue leur réalisation.
+
+? Comment le style de direction est-il évalué dans le cas EMS-Chemie (Martullo-Blocher) ?
+* Plutôt autoritaire/patriarcal avec une motivation extrinsèque, mais avec un grand succès financier
+- Délégatif avec une forte motivation intrinsèque
+- Démocratique avec absence de contrôles
+- Participatif avec des bonus distribués par le groupe
+> Conclusion : aucun style n'est supérieur en soi ; ce qui compte, c'est l'adaptation à la situation, aux collaborateurs et à la culture. Le cas Ergon (bonus) est participatif/délégatif.
+
+? Quels dangers comporte le style de direction situationnel (situativer Führungsstil) ?
+~ manque de constance, dépendance au jugement, grand effort, applicabilité limitée
+> Le style dépend des caractéristiques du supérieur, des collaborateurs, du problème et de la situation. Les dangers sont le manque de constance, la dépendance à l'évaluation de la situation par le supérieur, le grand effort requis et l'applicabilité limitée dans l'agitation du quotidien.
+
+? Évaluez avec Herzberg l'augmentation des bonus du CEO Imhof comme instrument de motivation.
+~ facteur d'hygiène, pas de motivation durable, facteurs de motivation, mauvaises incitations
+> Selon Herzberg, l'argent est un facteur d'hygiène : il évite l'insatisfaction mais ne motive pas de manière durable. Ce qui motiverait, ce sont la responsabilité, la reconnaissance et des contenus porteurs de sens ; de plus, un bonus lié uniquement au chiffre d'affaires crée précisément les mauvaises incitations qui ont favorisé le scandale.
+
+? Définissez la direction (Führung) et expliquez pourquoi elle est liée à la compétitivité.
+~ influence sur les objectifs, utilité client, prix justifié, qualité de direction
+> La Führung est l'influence orientée vers les objectifs exercée par le management sur les collaborateurs ; elle sert à générer l'utilité attendue par le client afin que le prix soit justifié. La compétitivité dépend directement de la qualité de la direction.
+
+## Chapitre 10: Gouvernance d'entreprise et rémunération du management (Corporate Governance und Managementvergütung)
+? Dans le problème principal-agent (Prinzipal-Agent-Problem), qui est le principal ?
+* Les propriétaires/actionnaires (Eigentümer)
+- Le management (Geschäftsleitung)
+- L'organe de révision (Revisionsstelle)
+- L'État (Staat)
+> Les propriétaires délèguent la direction et les pouvoirs de décision au management (agent) ; tous deux maximisent leur propre utilité et il existe une asymétrie d'information en faveur de l'agent.
+
+? À quel risque mènent les caractéristiques cachées (hidden characteristics) ?
+* Sélection adverse (adverse selection) : engager la mauvaise personne
+- Aléa moral (moral hazard) après la signature du contrat
+- Empire Building
+- Earnings Management
+> Les hidden characteristics existent déjà lors de la conclusion du contrat ; hidden action/information mène au moral hazard.
+
+? Comment s'appelle le risque que l'agent, après la conclusion du contrat, se comporte autrement que souhaité (hidden action) ?
+= aléa moral | risque moral | moral hazard | Moral Hazard
+> Dans le cas Alpenfrisch, la direction de division a exploité l'avantage informationnel (hidden action) pour augmenter le chiffre d'affaires, la marge et son propre bonus.
+
+? Comment s'appelle la croissance de l'entreprise poursuivie par les managers pour le pouvoir et le prestige plutôt que dans l'intérêt des propriétaires ?
+= construction d'empire | Empire Building
+> Autres objectifs propres aux managers : gestion du bénéfice au moyen de réserves latentes (stille Reserven) et manipulation des bénéfices (Earnings Management).
+
+? Lequel des éléments suivants n'est PAS l'un des objectifs de la Corporate Governance indiqués dans le cours ?
+* Maximiser le chiffre d'affaires à court terme
+- Surmonter le problème principal-agent ou en limiter les conséquences
+- Créer de la transparence
+- Optimiser les structures de contrôle du pouvoir
+> La Corporate Governance (Swiss Code) vise la transparence et un équilibre entre direction et contrôle au sommet, tout en préservant la capacité de décision et l'efficience.
+
+? Que doit contenir le rapport de rémunération (Vergütungsbericht, art. 734a CO) ?
+* La rémunération individuelle de chaque membre du conseil d'administration, la somme totale de la direction et la rémunération individuelle la plus élevée de la direction
+- Seulement la somme totale du conseil d'administration et de la direction ensemble
+- La rémunération individuelle de tous les collaborateurs
+- Seulement les bonus variables de la direction
+> Objectifs : informer les actionnaires et autolimitation par le contrôle social ; problème : compétition de statut.
+
+? Quel comité du conseil d'administration est responsable du choix des membres du conseil d'administration et de la direction ?
+* Comité de nomination (Nominationsausschuss)
+- Comité d'audit (Prüfungsausschuss)
+- Comité de rémunération (Vergütungsausschuss)
+- Comité d'éthique (Ethikausschuss)
+> Prüfungsausschuss = comptabilité et choix de l'organe de révision ; Vergütungsausschuss = éviter les mauvaises incitations et les rémunérations irrationnelles.
+
+? Quel comité du conseil d'administration est compétent pour la refonte du système de rémunération ?
+= comité de rémunération | comité des rémunérations | Vergütungsausschuss
+> Amélioration proposée : lier la rémunération variable à des objectifs à long terme (bénéfice sur trois ans) et à des objectifs de compliance et de qualité.
+
+? VW 2016 : rémunération du management 39,5 Mio., bénéfice 7'292 Mio. Quelle part du bénéfice représente la rémunération (en %, une décimale) ?
+= 0,5 | 0.5 | 0,5% | 0,54
+> 39,5 / 7'292 × 100 % ≈ 0,5 %, une part « modeste ».
+
+? Alpenfrisch 2025 : rémunération de la direction 9,8 Mio., bénéfice 86 Mio. Quelle est la part de la rémunération dans le bénéfice (en %, une décimale) ?
+= 11,4 | 11.4 | 11,4%
+> 9,8 / 86 × 100 % = 11,4 % ; par personne 9,8 / 7 = 1,4 Mio.
+
+? Deutsche Bank 2016 : prestations accessoires de 807'395 EUR pour 13 personnes. Quelle est la moyenne par personne ?
+* Environ 62'107 EUR
+- Environ 6'211 EUR
+- Environ 80'740 EUR
+- Environ 621'070 EUR
+> 807'395 / 13 ≈ 62'107 EUR ; calculer la moyenne par personne est l'une des étapes standard pour évaluer la rémunération.
+
+? Comment évalue-t-on la part rémunération/bénéfice lors d'une année de perte (comme Alpenfrisch 2026) ?
+* Elle n'est pas calculable parce qu'il y a destruction de valeur
+- Elle devient négative et indique une rémunération modeste
+- On utilise le chiffre d'affaires à la place du bénéfice
+- On la considère comme égale à zéro
+> En cas de perte, la part ne se calcule pas ; une rémunération plus élevée lors d'une année de perte indique qu'elle n'est pas orientée vers les résultats et donc une gouvernance insuffisante.
+
+? Quels sont les équivalents allemands du conseil d'administration (Verwaltungsrat) et de la direction (Geschäftsleitung) suisses ?
+* Aufsichtsrat et Vorstand
+- Vorstand et Aufsichtsrat
+- Hauptversammlung et Beirat
+- Prüfungsausschuss et Geschäftsführung
+> En Suisse, le VR réunit, selon la slide, direction et contrôle ; en Allemagne, le contrôle revient à l'Aufsichtsrat et la direction opérationnelle au Vorstand.
+
+? À partir de quel chiffre d'affaires les entreprises individuelles et les sociétés de personnes sont-elles soumises à l'obligation de tenir une comptabilité ordinaire (Buchführungspflicht) ?
+* CHF 500'000
+- CHF 100'000
+- CHF 250'000
+- CHF 40 Mio.
+> En dessous de ce seuil, une comptabilité simplifiée suffit ; les personnes morales sont toujours soumises à l'obligation.
+
+? Quelles contre-mesures existent contre le problème principal-agent ?
+~ rémunération liée aux résultats, participation, systèmes de reporting, contrôle bureaucratique, transparence
+> On aligne les intérêts au moyen d'une rémunération liée au succès et d'une participation, on introduit des systèmes d'information et de reporting, des contrôles bureaucratiques (règles, controlling) et davantage de transparence.
+
+? Évaluez la rémunération de la direction d'Alpenfrisch en 2025 et 2026 du point de vue de la Good Governance.
+~ part du bénéfice, moyenne par personne, hausse malgré la perte, non orientée résultats, gouvernance insuffisante
+> 2025 : 11,4 % du bénéfice, 1,4 Mio. par personne ; 2026 : part non calculable en raison de la perte de 54 Mio., mais 1,6 Mio. par personne (+14 %). La rémunération est liée au chiffre d'affaires à court terme et non au résultat ; la gouvernance est donc insuffisante.
+
+? Quels éléments doivent être rendus transparents selon le principe de transparence de la Corporate Governance ?
+~ statuts, actionnaires importants, comptabilité, structure de direction, conflits d'intérêts, rémunérations
+> La transparence, limitée par le secret des affaires, concerne la publication des statuts, des actionnaires importants, des comptes, de la structure de direction, des conflits d'intérêts des membres du conseil d'administration et des rémunérations du management.

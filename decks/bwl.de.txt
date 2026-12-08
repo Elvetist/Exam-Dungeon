@@ -1,0 +1,930 @@
+# Materia: BWL I
+## Kapitel 1: Grundbegriffe und Kundenorientierung
+? Welche Formel beschreibt den Bedarf korrekt?
+* Bedürfnis + Kaufkraft + Zeit
+- Bedürfnis + Nachfrage + Zeit
+- Bedürfnis + Angebot + Kaufkraft
+- Summe aller Bedürfnisse einer Volkswirtschaft in einem bestimmten Zeitraum
+> Der Bedarf ist ein Bedürfnis, das sich in einem objektiv feststellbaren wirtschaftlichen Tatbestand äussert: Die nötige Kaufkraft und Zeit sind vorhanden.
+
+? Wie wird die Nachfrage im Kurs definiert?
+* Gesamtwirtschaftlicher Bedarf an bestimmten Gütern und Dienstleistungen in einem bestimmten Zeitraum
+- Gefühl eines Mangels verbunden mit dem Wunsch, ihn zu beseitigen
+- Individuelles Bedürfnis, das durch Kaufkraft und Zeit gestützt wird
+- Theoretisch maximal absetzbare Menge auf einem Markt
+> Die Nachfrage ist der gesamtwirtschaftlich aggregierte Bedarf in einem Zeitraum, z. B. die jährliche Nachfrage nach Südseereisen in der Schweiz.
+
+? Welche Stufe der Maslowschen Bedürfnispyramide umfasst Anerkennung, Status und Prestige?
+* Wertschätzungsbedürfnisse (Ich-Bedürfnisse)
+- Soziale Bedürfnisse
+- Sicherheitsbedürfnisse
+- Selbstverwirklichung
+> Die vierte Stufe (Wertschätzung) umfasst Anerkennung, Status, Prestige und Leistung; die soziale Stufe betrifft Freundschaft und Zugehörigkeit.
+
+? Wie heisst die höchste Stufe der Maslowschen Bedürfnispyramide?
+= Selbstverwirklichung | Selbstverwirklichungsbedürfnisse | Selbstentfaltung
+> Auf der fünften Stufe finden sich Persönlichkeitsentfaltung, Autonomie und Kreativität; sie wird erst relevant, wenn die unteren Stufen weitgehend befriedigt sind.
+
+? Welche Variante des ökonomischen Prinzips sieht vor, ein gegebenes Ziel mit minimalem Mitteleinsatz zu erreichen?
+* Minimumprinzip
+- Maximumprinzip
+- Optimumprinzip
+- Effektivitätsprinzip
+> Minimumprinzip: Ziel gegeben, Mittel minimal; Maximumprinzip: Mittel gegeben, Ergebnis maximal; Optimumprinzip: bestes Verhältnis zwischen beiden.
+
+? Übung 1.08: Verkaufserlöse 108, Material 36, Miete 8, Abschreibungen 22. Wie hoch ist die Bruttowertschöpfung?
+* 64
+- 42
+- 86
+- 72
+> Bruttowertschöpfung = Produktionswert 108 − Vorleistungen (Material 36 + Miete 8) = 64.
+
+? Mit denselben Daten (Erlöse 108, Material 36, Miete 8, Abschreibungen 22): Wie hoch ist die Nettowertschöpfung?
+= 42
+> 64 − Abschreibungen 22 = 42; das ist der Teil, der höchstens konsumiert werden kann, ohne die Substanz anzugreifen.
+
+? Welcher der folgenden Posten ist KEINE Vorleistung bei der Berechnung der Wertschöpfung?
+* Löhne
+- Eingekauftes Material
+- Miete
+- Fremdleistungen
+> Löhne, Zinsen, Gewinn und Steuern sind keine Vorleistungen, sondern Teil der Wertschöpfung, die an die Faktoren Arbeit, Kapital und Staat verteilt wird.
+
+? Wie heisst der Mehrwert, der höchstens konsumiert werden kann, ohne die Substanz des Unternehmens zu gefährden?
+= Nettowertschöpfung | Netto-Wertschöpfung
+> Die Nettowertschöpfung erhält man, indem man die Abschreibungen von der Bruttowertschöpfung abzieht.
+
+? Zu welchen zwei Kategorien gehört gemäss der Kursübung die Primarschule?
+* Existenz- und Kollektivbedürfnis
+- Wahl- und Individualbedürfnis
+- Luxus- und Kollektivbedürfnis
+- Grund- und Individualbedürfnis
+> Die Logik der Übung verlangt zwei Kategorien pro Fall; private Spanischstunden hingegen sind Wahl- und Individualbedürfnis.
+
+? Wie heissen Bedürfnisse, die von der Gemeinschaft befriedigt werden, wie der Gotthardtunnel oder die öffentliche Schule?
+= Kollektivbedürfnisse | Kollektivbedürfnis | kollektive Bedürfnisse
+> Das Gegenteil sind die Individualbedürfnisse, die vom Einzelnen befriedigt werden (Playstation, Fitness, Ferienhaus).
+
+? Welche Gliederung der BWL folgt dem Lebenszyklus des Unternehmens (Gründung, Umsatz, Auflösung)?
+* Genetische Gliederung
+- Funktionelle Gliederung
+- Institutionelle Gliederung
+- Sektorielle Gliederung
+> Funktionell = Marketing, Beschaffung, Produktion, Finanzierung; institutionell = Industrie, Handel, Banken, Tourismus; genetisch = Lebenszyklus.
+
+? Welcher der folgenden ist ein betriebswirtschaftlicher, aber kein volkswirtschaftlicher Produktionsfaktor?
+* Dispositiver Faktor (Management)
+- Arbeit
+- Boden
+- Kapital
+> Aus betriebswirtschaftlicher Sicht sind die Faktoren Werkstoffe, Betriebsmittel, ausführende Arbeit und dispositiver Faktor; Arbeit, Boden und Kapital sind die Faktoren der VWL.
+
+? Unterscheide Existenz-, Grund- und Luxusbedürfnisse und erkläre, wovon die Abgrenzung abhängt.
+~ Selbsterhaltung, soziokulturelles Umfeld, Einkommen, Wohlstandsniveau, reiches/armes Land
+> Existenzbedürfnisse dienen der Selbsterhaltung, Grundbedürfnisse ergeben sich aus dem sozialen und kulturellen Umfeld und schliessen die Existenzbedürfnisse ein, Luxusbedürfnisse hängen von Einkommen und Schicht ab. Die Abgrenzung hängt vom Wohlstand ab: Was in einem reichen Land ein Grundbedürfnis ist (Auto, Bankkonto), ist in einem armen Land Luxus.
+
+? Warum schafft auch ein Unternehmen ohne Gewinn Wertschöpfung?
+~ Löhne, Zinsen, Steuern, volkswirtschaftlicher Nutzen, selbsttragend
+> Auch ohne Gewinn zahlt das Unternehmen Löhne, Zinsen und Steuern, die Teil der Wertschöpfung sind; es kann also volkswirtschaftlich nützlich sein. Langfristig muss es jedoch wirtschaftlich selbsttragend sein.
+
+? Beschreibe die Wertschöpfungskette und die drei Arten von Prozessen.
+~ Geschäftsprozesse, Unterstützungsprozesse, Managementprozesse, Kundennutzen
+> Der Kundennutzen wächst entlang der Funktionen von den Lieferanten bis zu den Kunden über die Geschäftsprozesse (Marketing, Innovation, Beschaffung, Produktion, Verkauf), unterstützt durch die Unterstützungsprozesse (Finanzen, Personal, IT) und gesteuert durch die Managementprozesse. Nur die Geschäftsprozesse stiften direkt Kundennutzen.
+
+## Kapitel 2: Unternehmung und Umwelt, St. Galler Management-Modell
+? Welches sind die vier Umweltsphären des St. Galler Management-Modells?
+* Gesellschaft, Natur, Technologie, Wirtschaft
+- Politik, Wirtschaft, Gesellschaft, Technologie
+- Gesellschaft, Natur, Recht, Wirtschaft
+- Kunden, Lieferanten, Staat, Konkurrenz
+> Die Umweltsphären des SGMM sind Gesellschaft, Natur, Technologie und Wirtschaft; Kunden und Lieferanten sind hingegen Anspruchsgruppen.
+
+? Welches sind die drei Ordnungsmomente des SGMM?
+* Strategie, Struktur, Kultur
+- Ressourcen, Normen und Werte, Anliegen und Interessen
+- Optimierung, Erneuerung, Kontrolle
+- Normative, strategische, operative Prozesse
+> Strategie = was wir tun, Struktur = wie wir uns organisieren, Kultur = woran wir uns orientieren; sie müssen aufeinander abgestimmt sein.
+
+? Welches Ordnungsmoment beantwortet die Frage «WORAN» (woran orientieren wir uns), mit gemeinsamen Normen, Werten und Denkhaltungen?
+= Kultur | Unternehmenskultur
+> Gemäss VL 2: Strategie = WAS, Struktur = WIE, Kultur = WORAN.
+
+? Welches sind die Interaktionsthemen des SGMM?
+* Ressourcen, Normen und Werte, Anliegen und Interessen
+- Strategie, Struktur, Kultur
+- Optimierung und Erneuerung
+- Gesellschaft, Natur, Technologie, Wirtschaft
+> Die Interaktionsthemen beschreiben, worüber der Austausch zwischen Unternehmen und Anspruchsgruppen stattfindet.
+
+? Worauf liegt der Fokus des strategischen Stakeholder-Konzepts?
+* Auf den Gruppen, die dem Unternehmen schaden können (Macht), mit dem Ziel Gewinn und Risikominimierung
+- Ausschliesslich auf den Eigenkapitalgebern
+- Auf allen Anspruchsgruppen mit legitimen Ansprüchen
+- Auf Staat und NGOs als einzigen relevanten Akteuren
+> Shareholder-Value-Ansatz: nur Aktionäre; strategisches Stakeholder-Konzept: Gruppen mit Macht; normativ-kritisches Konzept: alle legitimen Gruppen.
+
+? Wie heisst das Konzept des Stakeholder-Managements, das Gewinn und ethisch legitimes Verhalten gegenüber allen Gruppen mit berechtigten Ansprüchen anstrebt?
+= normativ-kritisches Konzept | normativ-kritisches Anspruchsgruppenkonzept | normativ-kritischer Ansatz
+> Es ist das Konzept, das einem auf alle Stakeholder ausgerichteten Leitbild entspricht, wie die Lösung der Fallstudie Alpenfrisch zeigt.
+
+? Welche Eigenschaft der Unternehmung als System bedeutet, dass langfristig die Erträge die Aufwände decken müssen?
+* Wirtschaftlich selbsttragend
+- Autonom
+- Zweckorientiert
+- Offen
+> Autonom = legt ihre Ziele selbst fest; zweckorientiert = stiftet durch Wertschöpfung Nutzen für andere Systeme; offen = ständiger Austausch mit der Umwelt.
+
+? Welches sind die zwei Entwicklungsmodi des SGMM?
+* Optimierung und Erneuerung
+- Wachstum und Konsolidierung
+- Effizienz und Effektivität
+- Zentralisation und Dezentralisation
+> Optimierung = kleine, kontinuierliche Verbesserungen; Erneuerung = grundlegender Wandel.
+
+? Wie heissen die Strategien zum Umgang mit Streitfragen (Issues) zwischen Unternehmen und Anspruchsgruppen?
+= Issue Management | Issue-Management | Issues Management
+> Ein Issue ist eine Streitfrage zwischen Unternehmen und Anspruchsgruppen; Issues können strategisch, ökonomisch, sozial oder ökologisch sein.
+
+? Welches Beispiel stellt eine konkurrierende Zielbeziehung dar?
+* Tiefe Preise für die Kunden gegenüber hohem Gewinn
+- Bessere Qualität und höhere Kundenzufriedenheit
+- Weniger Ausschuss und tiefere Materialkosten
+- Ein Ziel, das das andere nicht beeinflusst
+> Ziele können komplementär (fördern sich), konkurrierend (Konflikt, z. B. hohe Löhne vs. Gewinn) oder indifferent (neutral) sein.
+
+? Schreinerei: 24'000 Stöcke, 8 Mitarbeitende à 1'800 Stunden. Wie hoch ist die Arbeitsproduktivität?
+* 1,67 Stöcke pro Stunde
+- 12 Stöcke pro Stunde
+- 3'000 Stöcke pro Stunde
+- 1,47 Stöcke pro Stunde
+> Stunden = 8 × 1'800 = 14'400; Produktivität = 24'000 / 14'400 = 1,67 (Mengenverhältnis, Mass der Effizienz).
+
+? Schreinerei: 24'000 Stöcke à CHF 22, 14'400 Stunden à CHF 25/h. Berechne die Wirtschaftlichkeit der Arbeit, auf zwei Dezimalstellen gerundet.
+= 1,47 | 1.47
+> Ertrag 24'000 × 22 = 528'000; Aufwand 14'400 × 25 = 360'000; 528'000 / 360'000 = 1,47.
+
+? Was bedeutet eine Wirtschaftlichkeit von 1?
+* Ertrag und Aufwand sind gleich gross: Gewinn gleich null
+- Die Produktivität ist maximal
+- Das Unternehmen erreicht seine Ziele vollständig
+- Der mengenmässige Output entspricht dem mengenmässigen Input
+> Wirtschaftlichkeit = Ertrag / Aufwand (Wertverhältnis); bei einem Wert von 1 ist der Gewinn null.
+
+? Mit welcher Kennzahl wird die Effizienz («die Dinge richtig tun») gemessen?
+= Produktivität | Arbeitsproduktivität
+> Die Effizienz wird mit der Produktivität = Output / Input gemessen; die Effektivität mit der Wirtschaftlichkeit.
+
+? Beschreibe das an der Prüfung verlangte Standardschema der Umweltanalyse.
+~ Umweltsphäre, Stakeholder, Erwartung, Massnahme
+> Für jede der vier Sphären (Gesellschaft, Natur, Technologie, Wirtschaft) nennt man einen Stakeholder, seine Erwartung in der Krise und eine Massnahme des Stakeholdermanagements; jedes Element gibt 0,5 Punkte. Beispiel VW: Natur, Umweltorganisationen, grüne Antriebe, langfristige Entwicklungsziele.
+
+? Warum gewinnt die Umweltanalyse in einer Krisensituation an Bedeutung?
+~ vernetzte Stakeholder, Social Media, Skandalisierung, Globalisierung, weniger freie Güter
+> Die Anspruchsgruppen werden zahlreicher und vernetzen sich über Social Media, die Medien greifen Fehlverhalten sofort auf, die Globalisierung erhöht den Druck und macht die Leistung austauschbarer. Zudem gibt es immer weniger freie Güter.
+
+? Warum sind Produktivität und Wirtschaftlichkeit keine Synonyme?
+~ Mengenverhältnis, Wertverhältnis, sinkende Preise, steigende Kosten
+> Die Produktivität ist ein Mengenverhältnis (Output/Input), die Wirtschaftlichkeit ein Wertverhältnis (Ertrag/Aufwand). Steigt die Produktivität, sinken aber die Preise oder steigen die Kosten (Löhne, Material), kann der Gewinn trotzdem stagnieren.
+
+## Kapitel 3: Rechtsformen
+? Wie hoch ist das Mindestkapital einer GmbH?
+* CHF 20'000, voll einbezahlt
+- CHF 100'000
+- CHF 50'000
+- Kein Mindestkapital
+> Die GmbH verlangt ein voll einbezahltes Stammkapital von CHF 20'000; für Schulden haftet nur das Gesellschaftsvermögen. Die AG verlangt dagegen CHF 100'000.
+
+? Wie hoch ist das minimale Aktienkapital einer AG?
+= 100000 | 100'000 | CHF 100'000 | 100 000
+> Das minimale Aktienkapital der AG beträgt CHF 100'000, aufgeteilt in Aktien; für die Schulden haftet nur das Gesellschaftsvermögen.
+
+? Wie haftet in einer Kommanditgesellschaft der Kommanditär?
+* Nur bis zur Höhe der Kommanditsumme
+- Unbeschränkt mit dem Privatvermögen
+- Solidarisch und unbeschränkt zusammen mit dem Komplementär
+- Er haftet überhaupt nicht
+> Der Komplementär haftet unbeschränkt, der Kommanditär nur bis zur eingetragenen Kommanditsumme.
+
+? Welche der folgenden Formen besitzt eine eigene Rechtspersönlichkeit?
+* Genossenschaft
+- Kollektivgesellschaft
+- Einfache Gesellschaft
+- Einzelunternehmung
+> Juristische Personen / Körperschaften (AG, GmbH, Genossenschaft, Verein) handeln durch Organe; Personengesellschaften haben keine eigene Rechtspersönlichkeit.
+
+? Wie viele Personen sind mindestens nötig, um eine Genossenschaft zu gründen?
+= 7 | sieben
+> Die Genossenschaft verfolgt wirtschaftliche Zwecke in gemeinsamer Selbsthilfe und wird mit mindestens 7 Mitgliedern, Statuten und Eintrag ins Handelsregister gegründet.
+
+? Welche Rechtsform ist für einen idealen Zweck, z. B. Sport oder Kultur, vorgesehen?
+= Verein
+> Der Verein verfolgt einen idealen Zweck, die Genossenschaft einen wirtschaftlichen Zweck in Selbsthilfe.
+
+? Wie werden die GmbH und die Kommanditaktiengesellschaft in der Systematik des Kurses eingeordnet?
+* Mischgesellschaften
+- Personengesellschaften
+- Reine Kapitalgesellschaften
+- Einrichtungen wie die Stiftung
+> In der Systematik des Handouts VL 3 ist die AG eine Kapitalgesellschaft, GmbH und Kommandit-AG sind Mischgesellschaften.
+
+? Welche Aussage zur Kollektivgesellschaft ist korrekt?
+* Gesellschafter können nur natürliche Personen sein; es gibt kein Mindestkapital
+- Sie verlangt ein Mindestkapital von CHF 20'000
+- Die Gesellschafter haften nur bis zu ihrer Einlage
+- Sie ist eine juristische Person mit eigenen Organen
+> In der Kollektivgesellschaft (Vertrag + Handelsregister) haften die Gesellschafter, nur natürliche Personen, persönlich, unbeschränkt und solidarisch.
+
+? Was ist eine Stiftung?
+* Ein einem bestimmten Zweck gewidmetes Vermögen (Einrichtung, keine Gesellschaft)
+- Eine Personengesellschaft mit idealem Zweck
+- Eine Körperschaft mit mindestens 7 Mitgliedern in Selbsthilfe
+- Eine Kapitalgesellschaft ohne Mindestkapital
+> Die Stiftung ist ein gewidmetes Vermögen für einen bestimmten Zweck; sie ist keine Gesellschaft.
+
+? Welches Organ der AG ist das Leitungs- und Vertretungsorgan?
+= Verwaltungsrat | VR
+> Die Generalversammlung ist das oberste Organ, der Verwaltungsrat leitet und vertritt, die Revisionsstelle prüft die Jahresrechnung.
+
+? Welches Organ der AG ist das oberste Organ?
+* Generalversammlung
+- Verwaltungsrat
+- Geschäftsleitung
+- Revisionsstelle
+> Die Generalversammlung vertritt die Eigentümer und wählt Verwaltungsrat und Revisionsstelle; die Geschäftsleitung führt das operative Geschäft im Auftrag des VR.
+
+? Welches Merkmal gilt für die Einfache Gesellschaft?
+* Formloser Vertrag, kein Handelsregistereintrag, solidarische und unbeschränkte Haftung
+- Öffentliche Beurkundung, Statuten und obligatorischer Eintrag
+- Haftung auf das Gesellschaftsvermögen beschränkt
+- Mindestkapital von CHF 20'000
+> Die Gesellschafter der Einfachen Gesellschaft haften persönlich, unbeschränkt und solidarisch; es gibt kein Mindestkapital.
+
+? Unterscheide Personengesellschaften und Körperschaften und nenne Beispiele.
+~ Rechtspersönlichkeit, Organe, Haftung der Gesellschafter, AG und GmbH, Kollektivgesellschaft
+> Personengesellschaften (Einzelunternehmung, Einfache, Kollektiv- und Kommanditgesellschaft) haben keine eigene Rechtspersönlichkeit: Träger von Rechten und Pflichten sind die Gesellschafter. Körperschaften (AG, GmbH, Genossenschaft, Verein) sind juristische Personen, die durch Organe handeln.
+
+? Welche Kriterien beeinflussen die Wahl der Rechtsform?
+~ Kapitalbedarf, Haftung, Mitarbeit der Eigentümer, Nachfolge, Steuern, Anonymität
+> Die Wahl der Rechtsform ist ein strategischer Entscheid bei der Gründung: Es zählen Kapitalbedarf, Risikobereitschaft (Haftung mit Privatvermögen), Mitarbeit der Eigentümer, Anpassung und Nachfolge, steuerliche und erbrechtliche Aspekte, Anonymität und Gründungskosten.
+
+? Nenne Vor- und Nachteile der Aktiengesellschaft (AG).
+~ beschränkte Haftung, Kapitalbeschaffung, Kontinuität, aufwendige Gründung, strenge Revision, Prinzipal-Agent-Problem
+> Vorteile: Haftungsbeschränkung, einfache Kapitalbeschaffung über Aktien, Kontinuität bei Eigentümerwechsel, Anonymität. Nachteile: hohes Kapital, aufwendige Gründung, strenge Buchführung und Revision sowie Trennung von Eigentum und Leitung (Prinzipal-Agent-Problem).
+
+## Kapitel 4: Marketing
+? Wie werden gemäss der Definition von Meffert (1977) im Marketing die Unternehmensziele verwirklicht?
+* Durch eine dauerhafte Befriedigung der Kundenbedürfnisse
+- Durch die Maximierung der kurzfristigen Verkäufe
+- Durch die Senkung der Produktionskosten
+- Durch einseitige Kommunikation mit dem Markt
+> Marketing = Planung, Koordination und Kontrolle aller auf die aktuellen und potenziellen Märkte ausgerichteten Unternehmensaktivitäten; die Ziele werden durch eine dauerhafte Befriedigung der Kundenbedürfnisse verwirklicht.
+
+? Zu welcher Gruppe von Segmentierungskriterien gehört der Lebensstil?
+* Psychologisch/psychografisch
+- Demografisch
+- Verhaltensbezogen
+- Geografisch
+> Psychografische Kriterien umfassen Lebensstil, Werte, Einstellung und Motivation.
+
+? Zu welcher Segmentierungsgruppe gehören Markentreue und Kaufanlass?
+= verhaltensbezogen | verhaltensbezogene Kriterien | Kaufverhalten
+> Verhaltensbezogene Kriterien umfassen allgemeine Gewohnheiten (Freizeit, Ernährung) und produktbezogene Kriterien (Markentreue, Kaufanlass, Mediennutzung).
+
+? Welches ist die korrekte Reihenfolge der Marktgrössen?
+* Kapazität ≥ Potenzial ≥ Volumen ≥ eigener Umsatz
+- Potenzial ≥ Kapazität ≥ Volumen ≥ eigener Umsatz
+- Volumen ≥ Potenzial ≥ Kapazität ≥ eigener Umsatz
+- Kapazität ≥ Volumen ≥ Potenzial ≥ eigener Umsatz
+> Marktkapazität = theoretisch maximale Nachfrage; Marktpotenzial = realistisch erreichbare Nachfrage; Marktvolumen = tatsächlich realisierte Verkäufe.
+
+? Wie heisst die realistisch maximal erreichbare Nachfrage unter Berücksichtigung von Bedarf, Kaufkraft und Kaufbereitschaft?
+= Marktpotenzial | Marktpotential
+> Abzugrenzen von der Marktkapazität (theoretisch) und dem Marktvolumen (tatsächliche Verkäufe in einer Periode).
+
+? Ein Unternehmen hat einen Umsatz von 56,3 Mio. in einem Markt mit einem Volumen von 125 Mio. Wie hoch ist sein Marktanteil in Prozent, gerundet?
+= 45 | 45% | 45 %
+> Marktanteil = eigener Umsatz / Marktvolumen = 56,3 / 125 ≈ 45 %.
+
+? Wie heisst die Marktforschung, die für eine konkrete Fragestellung neue Daten erhebt (Befragung, Beobachtung, Experiment, A/B-Test)?
+* Primärmarktforschung (Field Research)
+- Sekundärmarktforschung (Desk Research)
+- SWOT-Analyse
+- Konkurrenzanalyse
+> Die Sekundärmarktforschung (Desk Research) nutzt hingegen bereits bestehende Daten wie Statistiken und frühere Studien.
+
+? Wie heisst die Marktforschung, die auf bereits bestehenden Daten beruht?
+= Sekundärmarktforschung | Desk Research | Sekundärforschung
+> Beispiele: Statistiken, frühere Studien, Verkaufsdaten der Detailhändler.
+
+? Denner und Aldi legen ihre Preise in Anlehnung an die Preise der Konkurrenz fest. Um welche Preisbildung handelt es sich?
+* Konkurrenzorientiert
+- Kostenorientiert
+- Nachfrageorientiert
+- Nutzenorientiert
+> Beispiele aus dem Kurs: kostenorientiert = Migros-Teigwaren (Kosten + Zuschlag), nachfrageorientiert = Premium-Coiffeur, nutzenorientiert = mobiler Veloservice.
+
+? Was gibt die Sortimentstiefe an?
+* Die Anzahl Varianten pro Produktart
+- Die Anzahl verschiedener Produktarten
+- Die durchschnittliche Qualität der angebotenen Produkte
+- Die Anzahl genutzter Vertriebskanäle
+> Die Sortimentsbreite ist die Anzahl Produktarten; ein tieferes Sortiment erreicht mehr Käufergruppen, erhöht aber Kosten und Komplexität.
+
+? Welches Element des Werbekonzepts bezeichnet die Zielgruppe?
+= Werbesubjekt | Werbesubjekte
+> Werbeobjekt = was beworben wird; Werbesubjekt = Zielgruppe.
+
+? Im Werbekonzept ist das Fernsehen (TV) ein Beispiel für…
+* Werbeträger
+- Werbemittel
+- Werbebotschaft
+- Werbeobjekt
+> Die Werbemedien umfassen Werbemittel (Form: Spot, Inserat) und Werbeträger (Kanal: TV, Social Media).
+
+? Was ist gemäss der Definition des Kurses das Ziel von Public Relations?
+* Die Beziehungen zu den Anspruchsgruppen systematisch pflegen und das Verständnis der Öffentlichkeit für das Unternehmen erhöhen
+- Über Existenz, Eigenschaften, Verfügbarkeit und Preis der Produkte informieren
+- Den Verkauf mit zusätzlichen Kaufanreizen wie Rabatten und Degustationen unterstützen
+- Markenprodukte in Filmen und Social Media platzieren
+> PR vermitteln allgemeine Informationen über das Unternehmen; die anderen Optionen beschreiben Werbung, Verkaufsförderung und Product Placement.
+
+? Vergleiche transaktionales Marketing und Beziehungsmarketing.
+~ make a sale, create a customer, einseitige Kommunikation, zweiseitige Kommunikation, anonymer Kunde, bekannter Kunde
+> Im transaktionalen Marketing beendet der Verkauf die Beziehung, der Kunde ist anonym und die Kommunikation einseitig (Mass Production). Im Beziehungsmarketing ist der Verkauf der Beginn der Beziehung, Käufer und Verkäufer sind voneinander abhängig, die Kommunikation ist zweiseitig und der Kunde ist bekannt (Mass Customization).
+
+? In welcher Phase des Produktlebenszyklus liegt das Gewinnmaximum?
+* Reife
+- Sättigung
+- Wachstum
+- Einführung
+> Das Gewinnmaximum liegt in der Reife, das Umsatzmaximum in der Sättigung; das Modell hat keine allgemeine Gültigkeit.
+
+? In welcher Phase des Produktlebenszyklus wird das Umsatzmaximum erreicht?
+= Sättigung | Sättigungsphase
+> Phasen: Einführung, Wachstum, Reife, Sättigung, Rückgang (Degeneration).
+
+? Nenne die acht Elemente des Werbekonzepts.
+~ Werbeobjekt und Werbesubjekt, Werbeziele, Werbebotschaft, Werbemedien, Werbeperiode und Werbeort, Werbebudget
+> Werbeobjekt, Werbesubjekt, Werbeziele, Werbebotschaft, Werbemedien, Werbeperiode, Werbeort und Werbebudget (O-S-Z-B-M-P-O-B); an der Prüfung gibt jedes Element 1 Punkt mit einem fallbezogenen Beispiel.
+
+? Erkläre den Unterschied zwischen quantitativer und qualitativer Befragung.
+~ vorgegebene Antworten, repräsentative Stichprobe, offene Antworten, kleine Stichprobe
+> Bei der quantitativen Befragung sind Fragen und Antworten vorgegeben und die Stichprobe ist gross und repräsentativ; bei der qualitativen sind die Antworten offen und die Stichprobe ist klein und nicht repräsentativ. Die quantitative misst das Ausmass, die qualitative hilft, die Gründe zu verstehen.
+
+## Kapitel 5: Organisation
+? Was verlangt das Kongruenzprinzip?
+* Dass Aufgabe, Kompetenz und Verantwortung übereinstimmen
+- Dass jede Stelle Weisungen von nur einer Instanz erhält
+- Dass Entscheidungen an die untersten Ebenen delegiert werden
+- Dass Stabsstellen Weisungsbefugnis haben
+> In der Fallstudie Alpenfrisch ist das Prinzip verletzt: Die Qualitätsverantwortlichen hatten die Aufgabe, aber nicht die Kompetenz, die Lieferungen zu stoppen.
+
+? Welches Merkmal zeichnet eine Stabsstelle aus?
+* Sie berät und bereitet Entscheidungen vor, hat aber keine Weisungsbefugnis gegenüber den Linienstellen
+- Sie hat ein fachtechnisches Weisungsrecht über alle Abteilungen
+- Sie ist eine Instanz mit Weisungsbefugnis gegenüber Unterstellten
+- Sie erledigt ausführende Aufgaben in der Produktion
+> Stabsstellen dienen der Beratung, Informationsverarbeitung und Entscheidungsvorbereitung ohne Weisungsbefugnis.
+
+? Welche Art von Weisungsrecht haben zentrale Dienste, z. B. IT oder Buchhaltung?
+= fachtechnisches Weisungsrecht | fachliches Weisungsrecht | Fachweisungsrecht
+> Zentrale Dienste erledigen zentralisierbare Fachaufgaben für alle Einheiten, im Unterschied zu den Stabsstellen ohne Weisungsbefugnis.
+
+? Welches Prinzip gilt im Einliniensystem?
+* Einheit der Auftragserteilung
+- Prinzip des kürzesten Weges
+- Mehrfachunterstellung
+- Delegation der Entscheidungen an tiefere Ebenen
+> Im Mehrliniensystem hingegen hat eine Stelle mehrere Vorgesetzte, und es gilt das Prinzip des kürzesten Weges.
+
+? Welches Prinzip ersetzt im Mehrliniensystem die Einheit der Auftragserteilung?
+= Prinzip des kürzesten Weges | kürzester Weg
+> Das Mehrliniensystem sieht mehrere Vorgesetzte vor (Mehrfachunterstellung), wie in der Matrixorganisation.
+
+? Wie heisst die Anzahl der einem Vorgesetzten direkt unterstellten Mitarbeitenden?
+= Kontrollspanne | Leitungsspanne | Span of Control | Führungsspanne
+> Die Anzahl Hierarchiestufen heisst hingegen Gliederungstiefe.
+
+? Welche Wirkung hat eine grosse Kontrollspanne?
+* Eine flache Organisation mit wenigen Hierarchiestufen
+- Eine Organisation mit vielen Hierarchiestufen
+- Ein grösserer Bedarf an Stabsstellen ohne Auswirkung auf die Stufen
+- Den automatischen Wechsel zum Mehrliniensystem
+> Grosse Kontrollspanne = flache Organisation; kleine Kontrollspanne = viele Stufen.
+
+? Welches Organisationsinstrument zeigt in einer Matrix, wie mehrere Stellen an einer Aufgabe zusammenwirken (wer entscheidet, wer ausführt, wer informiert wird)?
+* Funktionendiagramm
+- Organigramm
+- Stellenbeschreibung
+- Balkendiagramm
+> Das Organigramm zeigt die Struktur zu einem Zeitpunkt, die Stellenbeschreibung eine einzelne Stelle, das Balkendiagramm die zeitlichen Abläufe (Ablauforganisation).
+
+? Welcher der folgenden ist ein Nachteil der Spartenorganisation?
+* Funktionale Doppelspurigkeiten und ungenutzte Synergien
+- Lange Kommunikationswege und Marktferne
+- Langsame Entscheidungen wegen übermässiger horizontaler Koordination zwischen Funktionen
+- Geringe Motivation mangels Ergebnisverantwortung
+> Weitere Nachteile: Sparten, die gegeneinander arbeiten, grosser Bedarf an Führungskräften, Konflikte um Verrechnungspreise.
+
+? Die Sparten von Alpenfrisch sind für ihren eigenen Gewinn verantwortlich. Um welche Form von Center handelt es sich?
+* Profit-Center
+- Cost-Center
+- Investment-Center
+- Finanzholding
+> Cost-Center = nur für die Kosten verantwortlich; Profit-Center = für den Gewinn; Investment-Center = auch für die Investitionen.
+
+? Stecknadelfabrik von Adam Smith: 10 Arbeiter produzieren allein 200 Nadeln pro Tag, mit Arbeitsteilung 48'000. Wie hoch ist die Kooperationsrente?
+= 47800 | 47'800 | 47 800
+> 48'000 − 200 = 47'800 Nadeln; dank Arbeitsteilung ist die Produktion 240-mal grösser.
+
+? Was ist beim Trittbrettfahrer-Problem (Calvin und Cathy) die dominante Strategie des rationalen Egoisten?
+* Nicht arbeiten
+- Immer zusammen mit dem anderen arbeiten
+- Nur arbeiten, wenn der andere arbeitet
+- Allein arbeiten, um CHF 40 zu erhalten
+> Im Nash-Gleichgewicht maximiert die individuelle Nutzenmaximierung nicht zwingend den kollektiven Nutzen (Gegenteil der «unsichtbaren Hand»).
+
+? Was ist der Unterschied zwischen Finanzholding und Managementholding?
+* Die Finanzholding verwaltet nur die Beteiligungen; die Managementholding übernimmt die strategische Führung, ohne ins operative Geschäft einzugreifen
+- Die Finanzholding führt das operative Geschäft; die Managementholding verwaltet nur Beteiligungen
+- Beide greifen direkt ins operative Geschäft der Gesellschaften ein
+- Die Managementholding besitzt keine Beteiligungen
+> Die Folien definieren die Holding nur über diese beiden Formen.
+
+? Der Konzern ist in «Global Markets, Asset Management, Postbank» gegliedert. Welches Gliederungskriterium und welche Organisationsform? Nenne drei Vor- und drei Nachteile.
+~ Objektprinzip, Spartenorganisation, Marktnähe, schnelle Entscheidungen, Doppelspurigkeiten, verlorene Synergien
+> Es handelt sich um das Objektprinzip, also um eine Spartenorganisation. Vorteile: Marktnähe, Flexibilität, schnelle Entscheidungen; Nachteile: funktionale Doppelspurigkeiten, ungenutzte Synergien, Konflikte um Verrechnungspreise.
+
+? Unterscheide formale und informale Organisation.
+~ bewusst geschaffen, dokumentiert, gelebte Beziehungen, ersetzen, überwinden
+> Die formale Organisation ist bewusst geschaffen, dokumentiert und verbindlich; die informale besteht aus gelebten Beziehungen und Abläufen, die sie ergänzen oder ersetzen. Ist sie überlegen, kann sie die formale ersetzen; ist sie schädlich, muss sie überwunden werden.
+
+? Welche Folgen hat die Arbeitsteilung?
+~ Spezialisierung, Produktivität, Abhängigkeit, Koordination, Monotonie
+> Spezialisierung und Produktivität steigen, aber auch Abhängigkeit, Störanfälligkeit, Komplexität und Koordinationsbedarf sowie Monotonie. Kernprinzip: Je stärker die Differenzierung, desto wirksamer muss die Integration (Führung) sein.
+
+## Kapitel 6: Strategisches Management
+? Wende Porters Five Forces auf den Markt für Dieselautos an und ziehe ein Fazit.
+~ hohe Rivalität, sehr starke Substitute, schwache Lieferanten, viele neue Konkurrenten, starke Kunden, sinkende Attraktivität
+> Rivalität hoch (Verdrängungswettbewerb), Substitute sehr stark (Elektroautos), Verhandlungsmacht der Lieferanten eher gering, Bedrohung durch neue Konkurrenten hoch (Tesla), Verhandlungsmacht der Kunden hoch (gesättigter Markt). Insgesamt sinkt die Attraktivität der Branche.
+
+? Was bedeuten gemäss Porter sehr starke Wettbewerbskräfte in einer Branche?
+* Hohe Wettbewerbsintensität und tiefe Branchenrentabilität
+- Hohe Wettbewerbsintensität und hohe Rentabilität
+- Eine für den Eintritt besonders attraktive Branche
+- Einen relativen Marktanteil über 1
+> Die Five Forces dienen dazu, die Rentabilität einer Branche zu beurteilen und über Eintritt, Verbleib oder Austritt zu entscheiden.
+
+? Was ist der Unterschied zwischen der Porter-Analyse und der BCG-Matrix?
+* Porter beurteilt die Rentabilität einer Branche; die BCG entscheidet über die Ressourcenallokation zwischen den eigenen Produkten
+- Porter verteilt die Ressourcen auf die Sparten; die BCG beurteilt die Branchenrentabilität
+- Beide beurteilen nur die internen Stärken
+- Porter verwendet den relativen Marktanteil, die BCG die fünf Kräfte
+> Typische Frage der Nullserie I: Porter = Branche (Eintritt oder Austritt), BCG = eigene Geschäftsfelder (Ressourcenallokation).
+
+? Wie heisst in der SWOT-Matrix die Strategie «Stärken nutzen, um sich gegen Bedrohungen abzusichern»?
+* ST-Strategie (Absicherung)
+- SO-Strategie (Ausbau)
+- WO-Strategie (Aufholen)
+- WT-Strategie (Verteidigung/Rückzug)
+> Strengths/Weaknesses sind intern, Opportunities/Threats extern; erst die Kombination in der Matrix führt zu Strategien.
+
+? Gemäss VRIN (Barney 1991) schafft eine Kernkompetenz nur dann einen nachhaltigen Vorteil, wenn sie…
+* Wertvoll, selten, schwer imitierbar und nicht substituierbar ist
+- Sichtbar, rentabel, innovativ und neu ist
+- Wertvoll, rentabel, international und normiert ist
+- Selten, günstig, patentiert und flexibel ist
+> VRIN = wertvoll, selten, schwer imitierbar, nicht substituierbar.
+
+? In welche Perspektive der Balanced Scorecard gehören Personalfluktuation und Weiterbildungstage?
+= Lernen und Entwicklung | Lern- und Entwicklungsperspektive | Lernen und Wachstum | Potenzialperspektive
+> Die vier Perspektiven nach Kaplan/Norton: Finanzen, Kunden, interne Geschäftsprozesse, Lernen und Entwicklung.
+
+? Welche KPI gehört zur Perspektive der internen Geschäftsprozesse der Balanced Scorecard?
+* Durchlaufzeit
+- Konversionsrate
+- Cashflow
+- Mitarbeiterzufriedenheit
+> Interne Prozesse: Durchlaufzeit, Lieferzeiten, Fehlerquote, Reklamationen; die Konversion gehört zu den Kunden, der Cashflow zu den Finanzen.
+
+? Wie heisst gemäss Porter die Situation eines Unternehmens, das keine klare Wettbewerbsstrategie wählt?
+= stuck in the middle | zwischen den Stühlen
+> Porters Strategien sind Kostenführerschaft, Differenzierung und Nischenstrategien; sie müssen in allen Bereichen konsequent umgesetzt werden.
+
+? Gemäss der Ansoff-Matrix ist der Verkauf desselben Produkts in einem neuen Land…
+* Marktentwicklung
+- Produktentwicklung
+- Marktdurchdringung
+- Diversifikation
+> Für Ansoff ist ein Markt neu bei einer neuen Kundengruppe, einer neuen Region oder einer neuen Verwendung; dasselbe Produkt in einem neuen Land = Marktentwicklung.
+
+? Alpenfrisch kauft eigene Haferfelder. Um welche Ansoff-Strategie handelt es sich (genaue Form)?
+= vertikale Diversifikation | Rückwärtsintegration | vertikale Rückwärtsintegration
+> Es ist eine vertikale Diversifikation auf die vorgelagerte Stufe (Rückwärtsintegration); eigene Läden wären Vorwärtsintegration.
+
+? Ein Treueprogramm, damit bestehende Kunden mehr «Verde» kaufen, entspricht welcher Ansoff-Strategie?
+* Marktdurchdringung
+- Marktentwicklung
+- Produktentwicklung
+- Horizontale Diversifikation
+> Marktdurchdringung = mehr der bestehenden Produkte an bestehende Kunden, an Kunden der Konkurrenz oder an Nichtverwender verkaufen.
+
+? Gut Falkenhaus: Der Tee hat einen Marktanteil von 42 %, der stärkste Konkurrent 35 %. Berechne den relativen Marktanteil.
+= 1,2 | 1.2 | 1,20
+> 42 / 35 = 1,2; mit einem Wachstum von 18 % (über 10 %) ist der Tee ein Star.
+
+? Alpenfrisch «Quellgold»: Marktanteil 6 %, stärkster Konkurrent 24 %, Wachstum 11 %. In welche BCG-Kategorie fällt es?
+* Question Mark
+- Poor Dog
+- Star
+- Cash Cow
+> Relativer Marktanteil 6 / 24 = 0,25 (< 1) und Wachstum 11 % (> 10 %) = Question Mark: selektiv investieren oder aufgeben.
+
+? Welche Normstrategie gilt für eine Cash Cow?
+* Abschöpfen und Stars sowie Question Marks finanzieren
+- Stark investieren (Investitionsstrategie)
+- Desinvestieren
+- Selektiv investieren oder aufgeben
+> Star = investieren, Question Mark = selektiv, Poor Dog = desinvestieren.
+
+? Gut Falkenhaus: Das Marktvolumen für Saft beträgt 125 Mio., der eigene Marktanteil 45 %. Wie hoch ist der eigene Umsatz in Mio. (eine Dezimalstelle)?
+= 56,3 | 56.3 | 56,25
+> Eigener Umsatz = Marktvolumen × eigener Marktanteil = 125 × 45 % = 56,3 Mio.
+
+? Welche Zuordnung zwischen BCG und Produktlebenszyklus ist korrekt?
+* Star ≈ Wachstum
+- Question Mark ≈ Reife
+- Cash Cow ≈ Einführung
+- Poor Dog ≈ Wachstum
+> Question Mark ≈ Einführung, Star ≈ Wachstum, Cash Cow ≈ Reife/Sättigung, Poor Dog ≈ Rückgang.
+
+? Beschreibe die vier Phasen des strategischen Managementprozesses.
+~ interne/externe Analyse, Formulierung, Umsetzung, Bewertung und Kontrolle, Vision/Leitbild
+> Der Prozess führt von der Analyse von Unternehmen und Umwelt über die Formulierung der Strategie und ihre Umsetzung bis zur strategischen Bewertung und Kontrolle (Soll-Ist-Vergleich und Korrekturen). Ausgangspunkt sind Vision und Leitbild.
+
+? Was ist der Unterschied zwischen der Ansoff-Matrix und Porters Wettbewerbsstrategien?
+~ wo wachsen, wie gewinnen, Gesamtunternehmen, Geschäftseinheit
+> Ansoff fragt, wo man wachsen soll (Gesamtunternehmen, Veränderung gegenüber heute), Porter fragt, wie man gewinnt (Geschäftseinheit, Breite der Segmente in der Branche). Eine Fokusstrategie ist keine Wachstumsrichtung.
+
+## Kapitel 7: Vision, Leitbild, Unternehmenskultur
+? Welches sind die drei Funktionen einer Unternehmensvision?
+* Sinnstiftung, Motivation, Handlungsanleitung
+- Kontrolle, Sanktion, Belohnung
+- Planung, Organisation, Kontrolle
+- Information, Überzeugung, Erinnerung
+> Die Vision ist eine zukunftsgerichtete Leitidee mit einem klar beschriebenen Ziel und bildet die Grundlage für das Leitbild.
+
+? Was ist der Hauptunterschied zwischen Vision und Leitbild?
+* Die Vision ist eine allgemeine Leitidee; das Leitbild enthält konkrete Verhaltensgrundsätze
+- Die Vision enthält konkrete Regeln; das Leitbild ist ein Zukunftsbild
+- Vision und Leitbild sind Synonyme
+- Das Leitbild ist die Grundlage der Vision
+> An der Prüfung (2 Punkte): Vision = Leitidee (allgemein, Zukunftsbild); Leitbild = konkrete Handlungsanweisungen.
+
+? Welche Inhaltskategorie des Leitbilds drückt die Werte gegenüber Mitarbeitenden, Lieferanten, Kunden und Gesellschaft aus?
+* Adressatenspezifische Inhalte
+- Allgemeine geschäftspolitische Inhalte
+- Aufgabenspezifische Inhalte
+- Strategische Portfolio-Inhalte
+> Die allgemeinen Inhalte betreffen Tätigkeitsgebiet und oberste Ziele, die aufgabenspezifischen die Funktionsbereiche (Marketing, Produktion, Finanzierung).
+
+? Wie heisst das Modell, nach dem nur die Spitze der Kultur (Strukturen, Symbole, Verhaltensweisen) sichtbar ist, während Werte und Grundannahmen verborgen bleiben?
+= Eisbergmodell | Eisberg-Modell
+> Der unsichtbare Teil (Werte, Normen, Grundannahmen) bestimmt das tatsächliche Verhalten.
+
+? Das Weihnachtsessen des Unternehmens ist ein Beispiel für welches Kulturmerkmal?
+= Ritual | Rituale
+> Weitere Kulturmerkmale: Werte, Normen (Code of Conduct), Geschichten und Mythen, Sprachregelungen, Symbole (Logo, Kleidung).
+
+? Welche der folgenden ist KEINE Kulturdimension nach Hofstede?
+* Kundenorientierung
+- Machtdistanz
+- Individualismus vs. Kollektivismus
+- Risikovermeidung
+> Hofstede (1980): Machtdistanz, Individualismus/Kollektivismus, Maskulinität/Femininität, Risikovermeidung, lang- vs. kurzfristige Orientierung.
+
+? Welchen Kulturtyp haben gemäss Deal/Kennedy die Pharmaindustrie und der Flugzeugbau (hohes Risiko, langsames Feedback)?
+* Risikokultur
+- Machokultur
+- Verfahrenskultur
+- Arbeits- und Spasskultur
+> Macho = hohes Risiko, schnelles Feedback (Werbung, Mode); Verfahren = tiefes Risiko, langsames Feedback (Verwaltung).
+
+? Welcher Kulturtyp gemäss Deal/Kennedy prägt die öffentliche Verwaltung und Behörden?
+= Verfahrenskultur | Prozesskultur
+> Tiefes Risiko und langsames Feedback; Orientierung an Regeln und korrekten Abläufen.
+
+? Welche der folgenden ist eine negative Wirkung einer starken Unternehmenskultur?
+* Kollektive Betriebsblindheit
+- Reibungslose Kommunikation
+- Geringer Kontrollaufwand
+- Rasche Entscheidungen und Umsetzung
+> Negative Wirkungen: Abschottung nach aussen, Blockierung neuer Orientierungen, Implementierungsbarrieren; die anderen sind positive Wirkungen.
+
+? Wie heisst die Gesamtheit der Normen, Werte und Denkhaltungen, die das Verhalten aller Mitarbeitenden und das Erscheinungsbild des Unternehmens prägen?
+= Unternehmenskultur | Organisationskultur
+> Eine Leistungskultur ohne Verantwortungskultur kann Skandale begünstigen.
+
+? Welche Schwierigkeit bei der Einführung ethischer Massnahmen wird in den Kursunterlagen genannt?
+* Mitarbeitende und Führungskräfte widersetzen sich, offen bei der Einführung und verdeckt im Alltag
+- Die Behörden verbieten Verhaltenskodizes
+- NGOs weigern sich, in Gremien mitzuwirken
+- Die Kunden akzeptieren keine offene Berichterstattung
+> In der Musterlösung (2 Punkte) ist der offene und verdeckte Widerstand von Mitarbeitenden und Führungskräften die Hauptschwierigkeit.
+
+? Welche organisatorische Massnahme wird vorgeschlagen, um das ethische oder ökologische Bewusstsein zu fördern?
+* Eine Stabsstelle Ethik/Umwelt/Compliance, die Investitionsprojekte und Geschäftspolitik prüft
+- Die umsatzabhängigen Boni erhöhen
+- Die interne Revision abschaffen, um Bürokratie abzubauen
+- Alle Entscheidungen beim CEO zentralisieren
+> Weitere Massnahmen: ethische Anforderungen in den Stellenbeschreibungen, NGOs im VR oder in einem Beirat, offene Kommunikation, Code of Conduct, Ethikkomitee.
+
+? Wie ist die Prüfungsantwort «Verhalten am Leitbild messen» aufgebaut?
+~ illegal, ethisch verwerflich, unvereinbar mit Leitbild, wörtliches Zitat, Gegenüberstellung Skandal
+> Zuerst hält man fest, dass das Verhalten nicht nur illegal und ethisch verwerflich, sondern auch mit dem eigenen Leitbild unvereinbar ist. Dann zitiert man die Sätze des Leitbilds wörtlich und stellt sie dem Skandal gegenüber, ein Satz pro Aussage.
+
+? Nenne vier organisatorische Massnahmen zur Förderung des ethischen Bewusstseins in einem Unternehmen.
+~ Stellenbeschreibung, Stabsstelle Ethik, NGOs im VR, offene Kommunikation, Code of Conduct
+> Zum Beispiel: ethische Haltungen in Stellenbeschreibungen und Anforderungsprofilen verlangen, eine Stabsstelle Ethik/Compliance schaffen, NGOs in den VR oder in den Beirat aufnehmen, eine offene Kommunikationspolitik verfolgen. Ergänzungen: Code of Conduct, Ethikkomitee, Schulungen, stärkere interne Revision.
+
+? Beurteile die Vision von Alpenfrisch «Wir bringen die Natur der Alpen auf jeden Tisch» anhand der drei Funktionen einer Vision.
+~ Sinnstiftung ja, Motivation teilweise, schwache Handlungsanleitung, kein klares Ziel, wenig glaubwürdig
+> Sie stiftet Sinn (Natur der Alpen), motiviert nur teilweise, weil sie emotional ist, aber keinen Leistungsanspruch hat, und leitet das Handeln kaum an, weil ein klar beschriebenes Ziel fehlt. Nach dem Skandal ist sie zudem wenig glaubwürdig geworden.
+
+## Kapitel 8: Personalmanagement
+? Welches sind die vier Dimensionen des Personalbedarfs?
+* Quantitativ, qualitativ, zeitlich, örtlich
+- Quantitativ, qualitativ, finanziell, rechtlich
+- Intern, extern, befristet, unbefristet
+- Monetär, nicht monetär, intrinsisch, extrinsisch
+> Wie viele? Welche Qualifikationen? Wann? Wo?
+
+? Welches sind die drei Komponenten des Anforderungsprofils?
+* Arbeitsanforderungen, Arbeitsbedingungen, Leistungsstandards
+- Leistungsfähigkeit, Leistungswille, Leistungspotenzial
+- Ausbildung, Lohn, Karriere
+- Planung, Gewinnung, Einsatz
+> Das Anforderungsprofil beschreibt den qualitativen Bedarf; es wird mit dem Fähigkeitsprofil der Kandidierenden verglichen.
+
+? Wie heisst die Situation, in der die Fähigkeiten der Kandidierenden die Anforderungen der Stelle übersteigen (überqualifiziert)?
+= Überdeckung | Überqualifikation
+> Bei der Unterdeckung ist die kandidierende Person unterqualifiziert (Personalentwicklung oder andere Stelle?).
+
+? Welches ist ein Vorteil des Assessment Centers?
+* Direkte Beobachtung von Verhaltensweisen aus dem künftigen Tätigkeitsfeld durch mehrere Beobachter
+- Sehr geringe finanzielle Kosten
+- Kurze Durchführungsdauer
+- Beurteilung nur aufgrund der Bewerbungsunterlagen
+> Vorteile: systematisches Verfahren, Mehrfacherfassung desselben Merkmals, mehrere Beobachter, direkter Vergleich; Nachteile: hohe Kosten und hoher Zeitaufwand.
+
+? Wie heisst das komplexe, standardisierte Verfahren zur Beurteilung von Eignung und Entwicklungspotenzial der Kandidierenden?
+= Assessment Center | AC | Assessment-Center
+> Definition auswendig lernen; an der Prüfung gibt sie zusammen mit Vor- und Nachteilen 3 Punkte.
+
+? Was bedeutet Job Enrichment?
+* Die Arbeit mit Führungsaufgaben wie Planen, Entscheiden und Kontrollieren anreichern (vertikale Erweiterung)
+- Weitere ausführende Aufgaben gleicher Art hinzufügen (horizontale Erweiterung)
+- Arbeitsplatz und Aufgaben planmässig wechseln
+- Einer Gruppe einen ganzheitlichen Auftrag zur selbständigen Organisation übertragen
+> Die falschen Optionen beschreiben Job Enlargement, Job Rotation und teilautonome Arbeitsgruppen.
+
+? Wie heisst der planmässige Wechsel von Arbeitsplatz und Aufgaben?
+= Job Rotation | Arbeitsplatzwechsel | Job-Rotation
+> Sie ist eine der Massnahmen zur Humanisierung der Arbeit, zusammen mit Job Enlargement, Job Enrichment und teilautonomen Gruppen.
+
+? Welcher Beurteilungsfehler liegt vor, wenn ein einzelnes Merkmal alle anderen überstrahlt?
+* Halo-Effekt
+- Nikolaus-Effekt
+- Tendenz zur Mitte
+- Sympathie und Vorurteile
+> Gegenmittel: klare Kriterien, Beobachtungen über die ganze Periode, Schulung der Beurteilenden.
+
+? Wie heisst der Beurteilungsfehler, bei dem Ereignisse kurz vor der Beurteilung zu stark gewichtet werden?
+= Nikolaus-Effekt | Nikolauseffekt | Recency-Effekt
+> Um ihn zu vermeiden, müssen Beobachtungen über die ganze Beurteilungsperiode gesammelt werden.
+
+? Alpenfrisch 2026: 532 Austritte, Personalbestand zu Jahresbeginn 3'900 und zu Jahresende 3'700. Berechne die Fluktuationsrate in %, mit einer Dezimalstelle.
+= 14,0 | 14.0 | 14 | 14%
+> 532 / ((3'900 + 3'700) / 2) = 532 / 3'800 = 14,0 %; fast doppelt so hoch wie 2025, als Folge des Skandals.
+
+? Alpenfrisch 2025: 310 Austritte, Personalbestand 3'750 zu Jahresbeginn und 3'900 zu Jahresende. Wie hoch ist die Fluktuationsrate?
+* 8,1 %
+- 7,9 %
+- 8,3 %
+- 14,0 %
+> Fluktuationsrate = Austritte / durchschnittlicher Personalbestand × 100 % = 310 / 3'825 = 8,1 %.
+
+? Welches der folgenden ist ein Beispiel für eine Nebenleistung (Fringe Benefit)?
+* Dienstwagen zur privaten Nutzung
+- Monatlicher Grundlohn
+- Karrieremöglichkeiten
+- Gutes Betriebsklima
+> Fringe Benefits sind Leistungen mit Geldwert, die den Empfänger bereichern, und Naturallohn; Karriere und Klima sind nicht monetäre Anreize.
+
+? Welche Anforderung an die Lohngerechtigkeit berücksichtigt Alter, Vorsorge und Kinderzulagen?
+* Sozialgerechtigkeit
+- Anforderungsgerechtigkeit
+- Personalmarktgerechtigkeit
+- Verhaltensgerechtigkeit
+> Die anderen Anforderungen: Leistungs-, Verhaltens-, Anforderungs-, Personalmarkt- und Unternehmenserfolgsgerechtigkeit.
+
+? Nenne drei monetäre und drei nicht monetäre Anreize für eine integre Führungskraft.
+~ variable Vergütung, Sozialleistungen, Vorschlagswesen, Weiterbildung, ethische Kultur, Führungsstil
+> Monetär: variable Vergütung, gekoppelt an langfristige Ziele und ethisches Verhalten, Sozialleistungen, ein Vorschlagswesen, das auch die Einhaltung von Regeln belohnt. Nicht monetär: Weiterbildung, eine glaubwürdige Beförderungskultur, eine Unternehmenskultur mit ethischen Werten, ein Führungsstil, der ethische Bedenken ernst nimmt.
+
+? Welche Vor- und Nachteile hat die Lohntransparenz gemäss der Fallstudie Ergon?
+~ Fairness, Vertrauen, sichtbare Diskriminierung, Neid, Konflikte, Statuswettbewerb
+> Vorteile: Fairness, Vertrauen, weniger Gerüchte, Lohndiskriminierung wird sichtbar. Nachteile: Neid, Konflikte, Druck auf die Lohnstruktur. Beim Topmanagement führte die Veröffentlichung zu einem Statuswettbewerb mit steigenden Löhnen.
+
+? Auf welche Weise kann die Personalfreistellung erfolgen?
+~ Arbeitszeitreduktion, Versetzung, Einstellungsstopp, natürliche Fluktuation, Kündigung
+> Die Personalfreistellung baut einen Personalüberhang ab durch Änderung des Arbeitsverhältnisses (Arbeitszeitreduktion, Versetzung), Verzicht auf Neueinstellungen oder Beendigung (natürliche Fluktuation, freiwillige Abgänge, Kündigung).
+
+## Kapitel 9: Wertschöpfungsorientierte Führung
+? Welche Handlungsebene des Managements beantwortet die Frage «Warum?» mit dem Kernproblem von Konsens und Legitimation?
+* Normativ
+- Strategisch
+- Operativ
+- Funktional
+> Normativ = warum (Vision, Leitbild, Kultur); strategisch = was (nachhaltige Wettbewerbsvorteile); operativ = wie (Effizienz, Kosten).
+
+? Welche Handlungsebene des Managements hat die Leitfrage «Wie?» und als Kernproblem Effizienz und Kosten?
+= operativ | operative Ebene | operatives Management
+> Die operative Ebene setzt die Ressourcen optimal ein und steuert das Tagesgeschäft.
+
+? Welches ist die korrekte Reihenfolge des Managementkreislaufs?
+* Planen, Entscheiden, Durchführen/Steuern, Kontrollieren
+- Entscheiden, Planen, Kontrollieren, Durchführen
+- Kontrollieren, Planen, Durchführen, Entscheiden
+- Planen, Durchführen, Entscheiden, Kontrollieren
+> Planen → Entscheiden → Durchführen/Steuern → Kontrollieren (Soll-Ist-Vergleich), dann beginnt der Kreislauf von vorne.
+
+? Welche Kompetenz einer Führungskraft wird mit «so bin ich» beschrieben (Reflexion, Belastbarkeit, Selbstdisziplin)?
+* Selbstkompetenz
+- Sachkompetenz
+- Sozialkompetenz
+- Methodenkompetenz
+> Sachkompetenz = «das weiss und kann ich»; Sozialkompetenz = «so verhalte ich mich gegenüber anderen».
+
+? Welcher Stil folgt im Führungskontinuum von Tannenbaum/Schmidt direkt auf den autoritären?
+* Patriarchalisch
+- Konsultativ
+- Partizipativ
+- Delegativ
+> Reihenfolge: autoritär, patriarchalisch, beratend, konsultativ, partizipativ, delegativ, demokratisch; je weiter rechts, desto grösser der Entscheidungsspielraum der Mitarbeitenden.
+
+? Welcher Stil befindet sich am rechten Ende des Kontinuums von Tannenbaum/Schmidt (maximaler Entscheidungsspielraum der Mitarbeitenden)?
+= demokratisch | demokratischer Führungsstil
+> Auf der Folie (VL 10) reicht das Kontinuum von autoritär bis demokratisch: Je weiter rechts, desto grösser der Entscheidungsspielraum der Mitarbeitenden.
+
+? Welcher Führungsstil entspricht CEO Imhof («Ich entscheide, die Spartenleiter führen aus»)?
+* Autoritär
+- Partizipativ
+- Delegativ
+- Konsultativ
+> Es gibt keine Mitwirkung an Entscheidungen; in der akuten Krise kann das situativ vertretbar sein, langfristig ist es aber riskant.
+
+? Welches Menschenbild nach McGregor betrachtet Menschen als faul, extrinsisch motiviert und kontrollbedürftig?
+* Theorie X
+- Theorie Y
+- Zwei-Faktoren-Theorie
+- Theorie Z
+> Theorie X führt zu einem autoritären Stil und enger Kontrolle; Theorie Y zu einem kooperativen Stil, Delegation und Job Enrichment.
+
+? Mit welchem historischen Ansatz wird McGregors Theorie X in Verbindung gebracht?
+= Taylorismus | Scientific Management
+> Theorie Y wird hingegen mit dem Human-Relations-Ansatz in Verbindung gebracht.
+
+? Zu welcher Kategorie gehört gemäss Herzberg das Gehalt?
+* Hygienefaktor
+- Motivator
+- Intrinsischer Faktor
+- Inhaltsfaktor
+> Hygienefaktoren (Gehalt, Beziehungen, Führungsstil, Arbeitsbedingungen, Arbeitsplatzsicherheit) verhindern nur Unzufriedenheit; typischer Fehler: das Gehalt als Motivator nennen.
+
+? Was bewirkt gemäss Herzberg das Fehlen der Motivatoren?
+* Nur «Nicht-Zufriedenheit», nicht zwingend Unzufriedenheit
+- Unzufriedenheit
+- Keine Wirkung auf die Zufriedenheit
+- Eine garantierte Zunahme der Fluktuation
+> Das Vorhandensein der Motivatoren (Erfolg, Anerkennung, Arbeitsinhalte, Verantwortung, Aufstieg) erzeugt Zufriedenheit; ihr Fehlen nur Nicht-Zufriedenheit.
+
+? Wie heisst die Managementtechnik, bei der die Mitarbeitenden selbständig handeln und der Vorgesetzte nur bei Abweichungen eingreift?
+= Management by Exception | Führung nach dem Ausnahmeprinzip | MbE
+> Beim Management by Objectives (MbO) wird hingegen über vereinbarte Ziele geführt und deren Erreichung beurteilt.
+
+? Wie wird der Führungsstil in der Fallstudie EMS-Chemie (Martullo-Blocher) beurteilt?
+* Eher autoritär/patriarchalisch mit extrinsischer Motivation, aber mit grossem finanziellem Erfolg
+- Delegativ mit starker intrinsischer Motivation
+- Demokratisch ohne Kontrollen
+- Partizipativ mit von der Gruppe verteilten Boni
+> Fazit: Kein Stil ist an sich überlegen; entscheidend ist die Passung zu Situation, Mitarbeitenden und Kultur. Die Fallstudie Ergon (Boni) ist partizipativ/delegativ.
+
+? Welche Gefahren birgt der situative Führungsstil?
+~ fehlende Konstanz, Abhängigkeit vom Urteil, grosser Aufwand, begrenzte Umsetzbarkeit
+> Der Stil hängt von Merkmalen des Vorgesetzten, der Mitarbeitenden, des Problems und der Situation ab. Gefahren sind fehlende Konstanz, Abhängigkeit von der Situationsbeurteilung durch den Vorgesetzten, grosser Aufwand und begrenzte Umsetzbarkeit in der Hektik des Alltags.
+
+? Beurteile mit Herzberg die Erhöhung der Boni durch CEO Imhof als Motivationsinstrument.
+~ Hygienefaktor, keine dauerhafte Motivation, Motivatoren, Fehlanreize
+> Gemäss Herzberg ist Geld ein Hygienefaktor: Es verhindert Unzufriedenheit, motiviert aber nicht dauerhaft. Motivieren würden Verantwortung, Anerkennung und sinnvolle Arbeitsinhalte; zudem schafft ein nur an den Umsatz gekoppelter Bonus genau die Fehlanreize, die den Skandal begünstigt haben.
+
+? Definiere Führung und erkläre, warum sie mit der Wettbewerbsfähigkeit verknüpft ist.
+~ zielorientierte Einflussnahme, Kundennutzen, gerechtfertigter Preis, Führungsqualität
+> Führung ist die zielorientierte Einflussnahme des Managements auf die Mitarbeitenden; sie dient dazu, den vom Kunden erwarteten Nutzen zu erzeugen, damit der Preis gerechtfertigt ist. Die Wettbewerbsfähigkeit hängt direkt von der Qualität der Führung ab.
+
+## Kapitel 10: Corporate Governance und Managementvergütung
+? Wer ist beim Prinzipal-Agent-Problem der Prinzipal?
+* Die Eigentümer/Aktionäre
+- Das Management (Geschäftsleitung)
+- Die Revisionsstelle
+- Der Staat
+> Die Eigentümer delegieren Leitung und Entscheidungsbefugnisse an das Management (Agent); beide maximieren ihren eigenen Nutzen, und es besteht eine Informationsasymmetrie zugunsten des Agenten.
+
+? Zu welchem Risiko führen versteckte Eigenschaften (Hidden Characteristics)?
+* Adverse Selection: die falsche Person einstellen
+- Moral Hazard nach Vertragsabschluss
+- Empire Building
+- Earnings Management
+> Hidden Characteristics bestehen bereits bei Vertragsabschluss; Hidden Action/Information führt zu Moral Hazard.
+
+? Wie heisst das Risiko, dass sich der Agent nach Vertragsabschluss anders verhält als gewünscht (Hidden Action)?
+= Moral Hazard | moralisches Risiko | moralische Versuchung
+> In der Fallstudie Alpenfrisch nutzte die Spartenleitung ihren Informationsvorsprung (Hidden Action), um Umsatz, Marge und den eigenen Bonus zu steigern.
+
+? Wie heisst das von Managern aus Macht- und Prestigegründen statt im Interesse der Eigentümer verfolgte Unternehmenswachstum?
+= Empire Building | Imperiumsbildung
+> Weitere Eigenziele der Manager: Gewinnsteuerung über stille Reserven und Gewinnmanipulation (Earnings Management).
+
+? Welches ist KEINES der im Kurs genannten Ziele der Corporate Governance?
+* Den kurzfristigen Umsatz maximieren
+- Das Prinzipal-Agent-Problem überwinden oder seine Folgen begrenzen
+- Transparenz schaffen
+- Die Strukturen der Machtkontrolle optimieren
+> Die Corporate Governance (Swiss Code) zielt auf Transparenz und ein ausgewogenes Verhältnis von Führung und Kontrolle an der Unternehmensspitze, unter Wahrung von Entscheidungsfähigkeit und Effizienz.
+
+? Was muss der Vergütungsbericht (Art. 734a OR) enthalten?
+* Die individuelle Vergütung jedes VR-Mitglieds, die Gesamtsumme der Geschäftsleitung und die höchste Einzelvergütung der Geschäftsleitung
+- Nur die Gesamtsumme von VR und Geschäftsleitung zusammen
+- Die individuelle Vergütung aller Mitarbeitenden
+- Nur die variablen Boni der Geschäftsleitung
+> Ziele: Information der Aktionäre und Selbstbeschränkung durch soziale Kontrolle; Problem: Statuswettbewerb.
+
+? Welcher Ausschuss des VR ist für die Auswahl der Mitglieder von VR und Geschäftsleitung zuständig?
+* Nominationsausschuss
+- Prüfungsausschuss
+- Vergütungsausschuss
+- Ethikausschuss
+> Prüfungsausschuss = Rechnungslegung und Wahl der Revision; Vergütungsausschuss = Fehlanreize und irrationale Vergütungen vermeiden.
+
+? Welcher Ausschuss des VR ist für die Neugestaltung des Vergütungssystems zuständig?
+= Vergütungsausschuss | Compensation Committee | Entschädigungsausschuss
+> Vorgeschlagene Verbesserung: die variable Vergütung an langfristige Ziele (Gewinn über drei Jahre) sowie an Compliance- und Qualitätsziele koppeln.
+
+? VW 2016: Managementvergütung 39,5 Mio., Gewinn 7'292 Mio. Welchen Anteil am Gewinn macht die Vergütung aus (in %, eine Dezimalstelle)?
+= 0,5 | 0.5 | 0,5% | 0,54
+> 39,5 / 7'292 × 100 % ≈ 0,5 %, ein «bescheidener» Anteil.
+
+? Alpenfrisch 2025: Vergütung der Geschäftsleitung 9,8 Mio., Gewinn 86 Mio. Wie hoch ist der Anteil der Vergütung am Gewinn (in %, eine Dezimalstelle)?
+= 11,4 | 11.4 | 11,4%
+> 9,8 / 86 × 100 % = 11,4 %; pro Person 9,8 / 7 = 1,4 Mio.
+
+? Deutsche Bank 2016: Nebenleistungen von 807'395 EUR für 13 Personen. Wie hoch ist der Durchschnitt pro Person?
+* Rund 62'107 EUR
+- Rund 6'211 EUR
+- Rund 80'740 EUR
+- Rund 621'070 EUR
+> 807'395 / 13 ≈ 62'107 EUR; die Berechnung des Durchschnitts pro Person ist einer der Standardschritte zur Beurteilung der Vergütung.
+
+? Wie beurteilt man den Anteil Vergütung/Gewinn in einem Verlustjahr (wie Alpenfrisch 2026)?
+* Er ist nicht berechenbar, weil Wert vernichtet wird
+- Er wird negativ und zeigt eine bescheidene Vergütung an
+- Man verwendet den Umsatz anstelle des Gewinns
+- Er wird als null betrachtet
+> Bei einem Verlust wird der Anteil nicht berechnet; eine höhere Vergütung in einem Verlustjahr zeigt, dass sie nicht erfolgsorientiert ist, und damit eine ungenügende Governance.
+
+? Welches sind die deutschen Entsprechungen des schweizerischen Verwaltungsrats und der Geschäftsleitung?
+* Aufsichtsrat und Vorstand
+- Vorstand und Aufsichtsrat
+- Hauptversammlung und Beirat
+- Prüfungsausschuss und Geschäftsführung
+> In der Schweiz vereint der VR gemäss Folie Leitung und Kontrolle; in Deutschland obliegt die Kontrolle dem Aufsichtsrat und die operative Leitung dem Vorstand.
+
+? Ab welchem Umsatz unterliegen Einzelunternehmen und Personengesellschaften der Pflicht zur ordentlichen Buchführung (Buchführungspflicht)?
+* CHF 500'000
+- CHF 100'000
+- CHF 250'000
+- CHF 40 Mio.
+> Unter dieser Schwelle genügt eine vereinfachte Buchführung; juristische Personen sind immer buchführungspflichtig.
+
+? Welche Gegenmassnahmen gibt es gegen das Prinzipal-Agent-Problem?
+~ erfolgsabhängige Vergütung, Beteiligung, Reportingsysteme, bürokratische Kontrolle, Transparenz
+> Man gleicht die Interessen durch erfolgsabhängige Vergütung und Beteiligung an, führt Informations- und Reportingsysteme ein, bürokratische Kontrollen (Regeln, Controlling) und mehr Transparenz.
+
+? Beurteile die Vergütung der Geschäftsleitung von Alpenfrisch 2025 und 2026 aus Sicht der Good Governance.
+~ Anteil am Gewinn, Durchschnitt pro Person, Erhöhung trotz Verlust, nicht erfolgsorientiert, ungenügende Governance
+> 2025: 11,4 % des Gewinns, 1,4 Mio. pro Person; 2026: Anteil wegen des Verlusts von 54 Mio. nicht berechenbar, aber 1,6 Mio. pro Person (+14 %). Die Vergütung ist an den kurzfristigen Umsatz und nicht an das Ergebnis gekoppelt, die Governance ist also ungenügend.
+
+? Welche Elemente müssen gemäss dem Transparenzprinzip der Corporate Governance offengelegt werden?
+~ Statuten, bedeutende Aktionäre, Rechnungslegung, Führungsstruktur, Interessenkonflikte, Vergütungen
+> Die Transparenz, begrenzt durch das Geschäftsgeheimnis, betrifft die Offenlegung von Statuten, bedeutenden Aktionären, Rechnungslegung, Führungsstruktur, Interessenkonflikten der VR-Mitglieder und Vergütungen des Managements.

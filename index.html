@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aula Arena</title>
+<meta name="claude:search" content="Aula Arena è un gioco di studio in pixel art, in italiano, tedesco e francese: ogni materia d'esame è una campagna con la sua ambientazione, un castello, una nave o un dungeon, e ogni capitolo si gioca in una stanza diversa. Sconfiggi i mostri rispondendo a domande a risposta multipla, con una parola o aperte, poi affronti il boss del capitolo; scegli la classe dell'eroe (mago, cavaliere, paladino, barbaro, arciere, ladro) e la razza (umano, elfo, orco, draconico, nano) e con le monete compri cappelli e armi; il tempo per rispondere è regolabile. Ricorda un gioco arcade .io unito a flashcard e quiz a tempo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: arcade allegro, ma le domande si leggono con calma come su un foglio d'esame.
+   IDEA: un vecchio gioco d'avventura pixel: ogni materia è un luogo (castello, nave, dungeon), ogni capitolo una stanza con il suo boss.
+   PICTURE: l'arena pixelata vista dall'alto, la stanza cambia a ogni capitolo, torce, arredi, mostri che arrivano dai bordi.
+   COLOUR and TYPE: inchiostro notte #131a2b, prato #3f8f45, oro #ffcc3d e corallo #ff7a5c come accenti; Pixelify Sans per titoli, Atkinson Hyperlegible per le domande.
+   LAYOUT: titolo modesto, schermo di gioco a tutta larghezza (più alto su telefono), sotto il quaderno delle domande. */
+:root{color-scheme:dark;--bg:#131a2b;--panel:#1c2540;--line:#2e3a60;--ink:#eef5fb;--mute:#a3bad0;--gold:#ffcc3d;--coral:#ff7a5c;--red:#ff5d5d;--ok:#6fe0a8}
+:root[data-theme=light]{--bg:#dcebf2;--panel:#fbfdfe;--line:#b9d2df;--ink:#0d2033;--mute:#4b6378;color-scheme:light}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.px,.hud,button{font-variant-ligatures:none;font-feature-settings:"liga" 0}
+h1,h2,h3,.px{font-family:"Pixelify Sans",monospace;font-weight:700;line-height:1.05}
+h1{font-size:clamp(32px,5vw,48px);margin:0}
+h2{font-size:28px;margin:0 0 12px}
+.wrap{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,14px)}
+.top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;margin-bottom:16px}
+.top p{margin:0;color:var(--mute);max-width:60ch}
+.cab{background:#050d18;border:4px solid #000;border-radius:14px;padding:10px;box-shadow:0 0 0 4px var(--line),0 18px 40px #0006}
+.hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "Pixelify Sans",monospace;color:#fff;padding:2px 6px 8px}
+.hud b{color:var(--gold)}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#1d3a24;border-radius:6px;overflow:hidden}
+canvas#cv{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated;touch-action:none}
+@media(max-width:700px){.screen{aspect-ratio:auto;height:min(620px,86vh)}}
+.ov{position:absolute;inset:0;display:none;place-items:center;background:#04101ccc;padding:10px;overflow:auto}
+.ov.on{display:grid}
+.card{background:var(--panel);color:var(--ink);border:3px solid #000;box-shadow:6px 6px 0 #000;border-radius:8px;padding:clamp(14px,2.4vw,24px);width:min(680px,100%);max-height:100%;overflow:auto}
+.card h3{font-size:22px;margin:0 0 6px;color:var(--gold)}
+:root[data-theme=light] .card h3{color:#a35a00}
+.q{font-size:clamp(17px,2.2vw,20px);font-weight:700;margin:6px 0 14px}
+.choices{display:grid;gap:8px}
+button{font:700 16px "Pixelify Sans",monospace;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:6px;background:var(--gold);color:#1a1300;cursor:pointer;box-shadow:3px 3px 0 #000}
+button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #7fd4ff;outline-offset:2px}
+button.ghost{background:var(--panel);color:var(--ink)}
+button:disabled{opacity:.5;cursor:default}
+.choices button{background:var(--bg);color:var(--ink);text-align:left;font:400 16px "Atkinson Hyperlegible",sans-serif;display:flex;gap:10px}
+.choices button .k{font:700 16px "Pixelify Sans";color:var(--gold)}
+.choices button.good{background:#1d5a46;color:#fff}.choices button.bad{background:#6b2028;color:#fff}
+input,textarea,select{font:16px "Atkinson Hyperlegible",sans-serif;width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vertical}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.fb{margin-top:14px;padding:10px 12px;border-radius:6px;display:none}
+.fb.on{display:block}.fb.ok{background:#1d5a4640;border:2px solid var(--ok)}.fb.no{background:#6b202840;border:2px solid var(--red)}
+.mute{color:var(--mute);font-size:14px}
+.tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
+.camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
+.camp{display:block;text-align:left;background:var(--bg);color:var(--ink);padding:12px;font:400 15px "Atkinson Hyperlegible",sans-serif}
+.camp strong{display:block;font:700 19px "Pixelify Sans";margin-bottom:4px}
+.meter{height:8px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--coral)}
+.chs{display:grid;gap:8px;margin-top:10px}
+.ch{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;background:var(--bg);color:var(--ink);font:400 15px "Atkinson Hyperlegible",sans-serif;padding:8px 12px}
+.ch .n{font:700 22px "Pixelify Sans";color:var(--coral);text-align:center}
+.ch .st{font:700 16px "Pixelify Sans";color:var(--gold);white-space:nowrap}
+.look{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:560px){.look{grid-template-columns:minmax(0,1fr)}}
+#pv{width:150px;height:150px;image-rendering:pixelated;background:#3f8f45;border:3px solid #000;border-radius:6px;justify-self:center}
+.opt{margin-bottom:10px}.opt>span{display:block;font:700 15px "Pixelify Sans";margin-bottom:4px}
+.sw{display:flex;flex-wrap:wrap;gap:6px}
+.sw button{min-height:40px;min-width:40px;padding:4px 10px;font-size:14px;box-shadow:2px 2px 0 #000;background:var(--bg);color:var(--ink)}
+.sw button.sel{outline:3px solid var(--gold);outline-offset:1px}
+.sw button.col{width:40px;padding:0}
+.panel{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:clamp(16px,2.5vw,26px);margin-top:22px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.legend{display:grid;gap:4px;font-size:14px;margin:10px 0}.legend code{color:var(--gold);font-weight:700}
+:root[data-theme=light] .legend code{color:#a35a00}
+.miss{margin:8px 0 0;padding-left:18px;font-size:15px}.miss li{margin-bottom:6px}
+.tag{display:inline-block;font:700 13px "Pixelify Sans";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
+.langs{display:flex;gap:6px;flex:none}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
+label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{width:22px;height:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div><h1>Aula Arena</h1><p data-t="intro"></p></div>
+    <div class="langs" role="group" aria-label="Lingua / Sprache / Langue"><button class="ghost" data-lang="it">IT</button><button class="ghost" data-lang="de">DE</button><button class="ghost" data-lang="fr">FR</button></div>
+  </div>
+
+  <div class="cab">
+    <div class="hud"><span><span data-t="hHearts"></span> <b id="hHearts">♥♥♥</b></span><span><span data-t="hPoints"></span> <b id="hScore">0</b></span><span>Combo <b id="hCombo">x1</b></span><span id="hGoalW"><span data-t="hGoal"></span> <b id="hGoal">–</b></span><span><span data-t="hCoins"></span> <b id="hShells">0</b></span></div>
+    <div class="screen" id="screen">
+      <canvas id="cv" width="320" height="180"></canvas>
+
+      <div class="ov on" id="ovHome"><div class="card">
+        <h3 data-t="homeH"></h3>
+        <p class="mute" style="margin:0" data-t="homeP"></p>
+        <div class="camps" id="camps"></div>
+        <div class="row"><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
+      </div></div>
+
+      <div class="ov" id="ovMap"><div class="card">
+        <h3 id="mapTitle"></h3>
+        <p class="mute" id="mapInfo" style="margin:0"></p>
+        <div class="row" style="margin-top:8px"><button class="ghost" id="btnBack" data-t="back"></button><label class="tg"><span data-t="timer"></span> <select id="optTimer" style="width:auto;min-height:44px"></select></label></div>
+        <div class="chs" id="chs"></div>
+      </div></div>
+
+      <div class="ov" id="ovLook"><div class="card">
+        <h3 data-t="lookH"></h3>
+        <div class="look"><canvas id="pv" width="15" height="15"></canvas><div id="lookOpts"></div></div>
+        <p class="mute" id="lookMsg" style="margin:4px 0 0" data-t="lookMsg"></p>
+        <div class="row"><button id="btnLookDone" data-t="done"></button></div>
+      </div></div>
+
+      <div class="ov" id="ovQuiz"><div class="card" role="dialog" aria-live="polite">
+        <h3 id="qMon"></h3>
+        <div class="tbar" id="tbar" hidden><i id="tfill"></i></div>
+        <div class="q" id="qText"></div>
+        <div id="qBody"></div>
+        <div class="fb" id="qFb"></div>
+        <div class="row" id="qNext" hidden><button id="btnNext" data-t="next"></button></div>
+      </div></div>
+
+      <div class="ov" id="ovEnd"><div class="card">
+        <h3 id="endTitle"></h3>
+        <p id="endStats" style="margin:0"></p>
+        <div id="endMiss"></div>
+        <div class="row" id="endBtns"></div>
+      </div></div>
+    </div>
+  </div>
+
+  <div class="panel" id="deck">
+    <h2 data-t="deckH"></h2>
+    <p class="mute" style="margin:-4px 0 14px" data-t="deckP"></p>
+    <div class="grid2">
+      <div>
+        <h3 style="font-size:20px;margin:0 0 6px" data-t="genH"></h3>
+        <p class="mute" style="margin:0 0 8px" data-t="genP"></p>
+        <textarea id="notes" data-tp="notesPh" style="min-height:160px;font-family:'Atkinson Hyperlegible',sans-serif"></textarea>
+        <div class="row">
+          <input type="file" id="file" accept=".txt,.md,text/plain" style="flex:1 1 200px">
+          <select id="nQ" style="width:auto"><option value="15"></option><option value="30" selected></option><option value="50"></option></select>
+        </div>
+        <div class="row"><button id="btnGen" hidden data-t="genBtn"></button><button class="ghost" id="btnPrompt" data-t="promptBtn"></button></div>
+        <p class="mute" id="genMsg" style="margin:8px 0 0"></p>
+      </div>
+      <div>
+        <h3 style="font-size:20px;margin:0 0 6px" data-t="boxH"></h3>
+        <div class="legend" data-th="legend"></div>
+        <textarea id="deckTxt" spellcheck="false" placeholder="# Materia: …&#10;## …&#10;? …"></textarea>
+        <div class="row"><button id="btnSave" data-t="save"></button><button class="ghost" id="btnReset" data-t="reset"></button></div>
+        <p class="mute" id="deckMsg" style="margin:8px 0 0"></p>
+      </div>
+    </div>
+  </div>
+  <p class="mute" data-t="foot"></p>
+</div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+/* ---------- lingue ---------- */
+const LANGS=['it','de','fr'];
+let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.language||'it').slice(0,2);lang=LANGS.includes(n)?n:'it'}
+const LG={it:'italiano',de:'Deutsch',fr:'français'};
+const T={
+it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il suo boss. Muoviti con WASD, le frecce o il dito: i mostri che ti raggiungono ti interrogano.',
+ hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'Scegli la campagna (una per materia)',homeP:"Ogni materia è una campagna. Dentro trovi i capitoli, e alla fine di ognuno c'è un boss.",
+ btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:'Il tuo eroe',lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
+ deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
+ notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
+ foot:'Progressi, monete e mazzo restano salvati in questo browser. Le domande sbagliate tornano più spesso finché non le impari.',
+ legend:'<span><code>#</code> nome della materia &nbsp; <code>##</code> titolo del capitolo</span><span><code>?</code> domanda &nbsp; <code>*</code> risposta giusta &nbsp; <code>-</code> risposta sbagliata</span><span><code>=</code> risposta di una parola (alternative separate da |)</span><span><code>~</code> risposta aperta: concetti chiave separati da virgola</span><span><code>&gt;</code> spiegazione mostrata dopo la risposta · riga vuota tra le domande</span>',
+ bossAtk:(b,h)=>`${b} attacca! (${h} colpi per batterlo)`,mon:{mc:'Uno slime ti sfida!',short:'Un pipistrello ti sfida!',long:'Uno scheletro ti sfida!'},
+ phLong:'Scrivi la tua risposta… (Ctrl+Invio per inviare)',phShort:'Una parola o un termine',answer:'Rispondi',dunno:'Non lo so',checking:'Correggo…',
+ kw:(h,n,m)=>`Concetti trovati: ${h}/${n}${m.length?'. Mancavano: '+m.join(', '):''}.`,good:(p,s)=>`Giusto! +${p} punti, +${s} ${s>1?'monete':'moneta'}`,timeout:'Tempo scaduto!',wrong:'Sbagliato.',lostHeart:'Perdi un cuore.',rightAns:'Risposta giusta:',
+ review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',map:'Mappa',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
+ winStats:(s,r,a,c,m)=>`Punti ${s} · ${r}/${a} giuste (${c}%) · +${m} monete`,lost:'Sconfitto!',loseStats:(s,r,a,c)=>`Punti ${s} · ${r}/${a} giuste (${c}%). Ripassa queste e riprova.`,
+ myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
+ card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
+ qs:n=>n+' domande',defeated:'sconfitto',mixed:'Ripasso misto',mixedSub:'domande da tutti i capitoli',coins:n=>'Monete: '+n,cost:c=>c+' monete',
+ hat:'Cappello',weapon:'Arma',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',
+ saved:(c,q,n)=>`Salvato: ${c} capitoli, ${q} domande. La trovi tra le campagne come "${n}".`,noneValid:'Nessuna domanda valida trovata.',sure:'Sicuro? Tocca di nuovo',resetDone:'Progressi e stelle azzerati (monete e vestiti restano).',
+ loaded:f=>`Caricato "${f}".`,copied:'Prompt copiato: incollalo in una chat con Claude, poi copia il risultato nel mazzo e premi Salva.',copyFail:'Copia non riuscita: il prompt è nel riquadro, selezionalo e copialo.',notesHere:'(incolla qui i tuoi appunti)',
+ genShort:'Incolla almeno qualche paragrafo di appunti.',genReading:'Claude sta leggendo i tuoi appunti…',genWriting:n=>`Sto scrivendo le domande… (${n})`,genAdded:(n,c)=>`Aggiunte ${n} domande in ${c} capitoli. Controllale a destra, poi gioca la campagna.`,
+ genRate:'Troppe richieste: riprova tra un minuto.',genNA:'Generazione non disponibile qui: usa "Copia prompt per la chat".',genFail:m=>`Generazione non riuscita (${m}). Riprova o usa il prompt.`,noQ:'nessuna domanda riconosciuta',challenge:x=>x+' ti sfida!',monLegend:(a,b,c)=>`Mostri: ${a} (risposta multipla), ${b} (una parola), ${c} (risposta aperta).`,
+ cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
+ perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
+de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
+ hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Wähle die Kampagne (eine pro Fach)',homeP:'Jedes Fach ist eine Kampagne. Darin findest du die Kapitel, und am Ende jedes Kapitels wartet ein Boss.',
+ btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Dein Held',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
+ deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
+ notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
+ foot:'Fortschritt, Münzen und Fragenstapel bleiben in diesem Browser gespeichert. Falsch beantwortete Fragen kommen öfter, bis du sie kannst.',
+ legend:'<span><code>#</code> Name des Fachs &nbsp; <code>##</code> Kapiteltitel</span><span><code>?</code> Frage &nbsp; <code>*</code> richtige Antwort &nbsp; <code>-</code> falsche Antwort</span><span><code>=</code> Ein-Wort-Antwort (Alternativen mit | trennen)</span><span><code>~</code> offene Antwort: Schlüsselbegriffe mit Komma getrennt</span><span><code>&gt;</code> Erklärung nach der Antwort · Leerzeile zwischen den Fragen</span>',
+ bossAtk:(b,h)=>`${b} greift an! (${h} Treffer nötig)`,mon:{mc:'Ein Schleim fordert dich heraus!',short:'Eine Fledermaus fordert dich heraus!',long:'Ein Skelett fordert dich heraus!'},
+ phLong:'Schreibe deine Antwort… (Strg+Enter zum Senden)',phShort:'Ein Wort oder Fachbegriff',answer:'Antworten',dunno:'Weiss ich nicht',checking:'Wird korrigiert…',
+ kw:(h,n,m)=>`Gefundene Begriffe: ${h}/${n}${m.length?'. Es fehlten: '+m.join(', '):''}.`,good:(p,s)=>`Richtig! +${p} Punkte, +${s} ${s>1?'Münzen':'Münze'}`,timeout:'Zeit abgelaufen!',wrong:'Falsch.',lostHeart:'Du verlierst ein Herz.',rightAns:'Richtige Antwort:',
+ review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',map:'Karte',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
+ winStats:(s,r,a,c,m)=>`Punkte ${s} · ${r}/${a} richtig (${c}%) · +${m} Münzen`,lost:'Besiegt!',loseStats:(s,r,a,c)=>`Punkte ${s} · ${r}/${a} richtig (${c}%). Wiederhole diese Fragen und versuch es nochmal.`,
+ myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
+ card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
+ qs:n=>n+' Fragen',defeated:'besiegt',mixed:'Gemischte Wiederholung',mixedSub:'Fragen aus allen Kapiteln',coins:n=>'Münzen: '+n,cost:c=>c+' Münzen',
+ hat:'Hut',weapon:'Waffe',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',
+ saved:(c,q,n)=>`Gespeichert: ${c} Kapitel, ${q} Fragen. Du findest sie bei den Kampagnen als «${n}».`,noneValid:'Keine gültigen Fragen gefunden.',sure:'Sicher? Nochmal tippen',resetDone:'Fortschritt und Sterne zurückgesetzt (Münzen und Kleidung bleiben).',
+ loaded:f=>`«${f}» geladen.`,copied:'Prompt kopiert: Füge ihn in einen Chat mit Claude ein, kopiere das Ergebnis in den Stapel und klicke auf Speichern.',copyFail:'Kopieren fehlgeschlagen: Der Prompt steht im Feld, markiere und kopiere ihn.',notesHere:'(hier deine Notizen einfügen)',
+ genShort:'Füge mindestens ein paar Absätze Notizen ein.',genReading:'Claude liest deine Notizen…',genWriting:n=>`Fragen werden geschrieben… (${n})`,genAdded:(n,c)=>`${n} Fragen in ${c} Kapiteln hinzugefügt. Prüfe sie rechts und spiele dann die Kampagne.`,
+ genRate:'Zu viele Anfragen: Versuch es in einer Minute nochmal.',genNA:'Erstellen ist hier nicht verfügbar: Nutze «Prompt für den Chat kopieren».',genFail:m=>`Erstellen fehlgeschlagen (${m}). Versuch es nochmal oder nutze den Prompt.`,noQ:'keine Fragen erkannt',challenge:x=>x+' fordert dich heraus!',monLegend:(a,b,c)=>`Monster: ${a} (Multiple Choice), ${b} (ein Wort), ${c} (offene Antwort).`,
+ cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
+ perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
+fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
+ hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'Choisis la campagne (une par matière)',homeP:'Chaque matière est une campagne. Tu y trouves les chapitres, et un boss t’attend à la fin de chacun.',
+ btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'Ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
+ deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
+ notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
+ foot:'Progression, pièces et paquet restent enregistrés dans ce navigateur. Les questions ratées reviennent plus souvent jusqu’à ce que tu les saches.',
+ legend:'<span><code>#</code> nom de la matière &nbsp; <code>##</code> titre du chapitre</span><span><code>?</code> question &nbsp; <code>*</code> bonne réponse &nbsp; <code>-</code> mauvaise réponse</span><span><code>=</code> réponse en un mot (alternatives séparées par |)</span><span><code>~</code> réponse ouverte : concepts clés séparés par des virgules</span><span><code>&gt;</code> explication affichée après la réponse · ligne vide entre les questions</span>',
+ bossAtk:(b,h)=>`${b} attaque ! (${h} coups pour le battre)`,mon:{mc:'Un slime te défie !',short:'Une chauve-souris te défie !',long:'Un squelette te défie !'},
+ phLong:'Écris ta réponse… (Ctrl+Entrée pour envoyer)',phShort:'Un mot ou un terme',answer:'Répondre',dunno:'Je ne sais pas',checking:'Correction…',
+ kw:(h,n,m)=>`Concepts trouvés : ${h}/${n}${m.length?'. Il manquait : '+m.join(', '):''}.`,good:(p,s)=>`Juste ! +${p} points, +${s} ${s>1?'pièces':'pièce'}`,timeout:'Temps écoulé !',wrong:'Faux.',lostHeart:'Tu perds un cœur.',rightAns:'Bonne réponse :',
+ review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',map:'Carte',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
+ winStats:(s,r,a,c,m)=>`Points ${s} · ${r}/${a} justes (${c} %) · +${m} pièces`,lost:'Vaincu !',loseStats:(s,r,a,c)=>`Points ${s} · ${r}/${a} justes (${c} %). Révise celles-ci et réessaie.`,
+ myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
+ card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
+ qs:n=>n+' questions',defeated:'vaincu',mixed:'Révision mixte',mixedSub:'questions de tous les chapitres',coins:n=>'Pièces : '+n,cost:c=>c+' pièces',
+ hat:'Chapeau',weapon:'Arme',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',
+ saved:(c,q,n)=>`Enregistré : ${c} chapitres, ${q} questions. Tu la trouves dans les campagnes sous « ${n} ».`,noneValid:'Aucune question valide trouvée.',sure:'Sûr ? Touche encore',resetDone:'Progression et étoiles réinitialisées (pièces et tenues conservées).',
+ loaded:f=>`« ${f} » chargé.`,copied:'Prompt copié : colle-le dans un chat avec Claude, puis copie le résultat dans le paquet et clique sur Enregistrer.',copyFail:'Copie impossible : le prompt est dans le champ, sélectionne-le et copie-le.',notesHere:'(colle tes notes ici)',
+ genShort:'Colle au moins quelques paragraphes de notes.',genReading:'Claude lit tes notes…',genWriting:n=>`Écriture des questions… (${n})`,genAdded:(n,c)=>`${n} questions ajoutées en ${c} chapitres. Vérifie-les à droite, puis joue la campagne.`,
+ genRate:'Trop de demandes : réessaie dans une minute.',genNA:'Création indisponible ici : utilise « Copier le prompt pour le chat ».',genFail:m=>`Création échouée (${m}). Réessaie ou utilise le prompt.`,noQ:'aucune question reconnue',challenge:x=>x+' te défie !',monLegend:(a,b,c)=>`Monstres : ${a} (QCM), ${b} (un mot), ${c} (réponse ouverte).`,
+ cls:'Classe',race:'Peuple',scales:'Écailles',healed:'Le paladin récupère un cœur !',timer:'Temps de réponse',tOpts:['Pas de minuteur','Court','Normal','Long','Très long'],
+ perk:{mage:'Mage : +30 % de temps pour répondre.',knight:'Chevalier : commence avec 4 cœurs au lieu de 3.',paladin:'Paladin : toutes les 5 bonnes réponses d\u2019affilée, il récupère un cœur.',barb:'Barbare : +50 % de points.',archer:'Archer : se déplace plus vite et esquive mieux.',rogue:'Voleur : pièces doublées.'}}};
+const tr=k=>T[lang][k]??T.it[k];
+const NM={'Prato':['Wiese','Prairie'],'Foresta':['Wald','Forêt'],'Deserto':['Wüste','Désert'],'Rovine':['Ruinen','Ruines'],'Neve':['Schnee','Neige'],'Vulcano':['Vulkan','Volcan'],
+'Cortile':['Burghof','Cour du château'],'Sala del trono':['Thronsaal','Salle du trône'],'Biblioteca':['Bibliothek','Bibliothèque'],'Cucine':['Küche','Cuisines'],'Armeria':['Waffenkammer','Armurerie'],'Cappella':['Kapelle','Chapelle'],'Sala dei banchetti':['Bankettsaal','Salle des banquets'],'Bastioni di notte':['Burgmauern bei Nacht','Remparts de nuit'],'Prigioni':['Kerker','Cachots'],'Torre del mago':['Zauberturm','Tour du mage'],
+'Ponte principale':['Hauptdeck','Pont principal'],'Cabina del capitano':['Kapitänskajüte','Cabine du capitaine'],'Stiva':['Laderaum','Cale'],'Ponte dei cannoni':['Kanonendeck','Pont des canons'],'Cambusa':['Kombüse','Cambuse'],'Prua al tramonto':['Bug im Abendrot','Proue au couchant'],'Sala delle mappe':['Kartenraum','Salle des cartes'],'Albero maestro':['Hauptmast','Grand mât'],'Infermeria':['Krankenstation','Infirmerie'],'Ponte nella nebbia':['Deck im Nebel','Pont dans le brouillard'],'Santabarbara':['Pulverkammer','Sainte-barbe'],'Ponte nella tempesta':['Deck im Sturm','Pont dans la tempête'],'Ponte di notte':['Deck bei Nacht','Pont de nuit'],
+'Ingresso del dungeon':['Dungeon-Eingang','Entrée du donjon'],'Corridoio di pietra':['Steinkorridor','Couloir de pierre'],'Cripta':['Krypta','Crypte'],'Sala delle trappole':['Fallenraum','Salle des pièges'],'Caverna dei cristalli':['Kristallhöhle','Caverne de cristal'],'Fogne':['Kanalisation','Égouts'],'Biblioteca maledetta':['Verfluchte Bibliothek','Bibliothèque maudite'],'Grotta muschiata':['Moosgrotte','Grotte moussue'],'Prigione sotterranea':['Unterirdisches Gefängnis','Prison souterraine'],'Sala della lava':['Lavasaal','Salle de lave'],'Tesoreria':['Schatzkammer','Salle du trésor'],'Sala del trono oscuro':['Dunkler Thronsaal','Salle du trône obscur'],
+'Guardiano di Pietra':['Steinwächter','Gardien de pierre'],'Re Scheletro':['Skelettkönig','Roi squelette'],'Drago Rosso':['Roter Drache','Dragon rouge'],'Drago del Castello':['Burgdrache','Dragon du château'],'Capitano Fantasma':['Geisterkapitän','Capitaine fantôme'],'Serpente di Mare':['Seeschlange','Serpent de mer'],'Kraken del Ripasso':['Kraken der Wiederholung','Kraken de la révision'],'Golem delle Rovine':['Ruinengolem','Golem des ruines'],'Lich':['Lich','Liche'],'Drago degli Abissi':['Abgrunddrache','Dragon des abysses'],'Lich del Ripasso':['Lich der Wiederholung','Liche de la révision'],'Golem di Pietra':['Steingolem','Golem de pierre'],'Drago del Ripasso':['Drache der Wiederholung','Dragon de la révision'],
+'Castello':['Burg','Château'],'Nave':['Schiff','Navire'],'Dungeon':['Dungeon','Donjon'],
+'Nessuno':['Keiner','Aucun'],'Berretto':['Mütze','Casquette'],'Bandana':['Bandana','Bandana'],'Cappello da mago':['Zauberhut','Chapeau de mage'],'Elmo da cavaliere':['Ritterhelm','Heaume'],'Corona':['Krone','Couronne'],
+'Bacchetta':['Zauberstab','Baguette'],'Ascia':['Axt','Hache'],'Arco':['Bogen','Arc'],'Pugnale':['Dolch','Dague'],'Mazza':['Streitkolben','Masse d\u2019armes'],'Mago':['Magier','Mage'],'Cavaliere':['Ritter','Chevalier'],'Paladino':['Paladin','Paladin'],'Barbaro':['Barbar','Barbare'],'Arciere':['Bogenschütze','Archer'],'Ladro':['Dieb','Voleur'],'Umano':['Mensch','Humain'],'Elfo':['Elf','Elfe'],'Orco':['Ork','Orc'],'Draconico':['Drachenblut','Drakéide'],'Nano':['Zwerg','Nain'],'Spada':['Schwert','Épée'],'Arpione':['Harpune','Harpon'],'Tridente':['Dreizack','Trident']};
+const nm=x=>lang==='it'?x:((NM[x]||[])[lang==='de'?0:1]||x);
+const FMT={it:`Formato (una riga vuota tra le domande):
+# Materia: nome della materia      (solo la prima riga)
+## Capitolo 1: titolo del capitolo  (raggruppa le domande per capitolo/argomento)
+? testo della domanda
+* risposta corretta            (solo per risposta multipla, seguita da 3 righe "- risposta sbagliata")
+= risposta di una parola | sinonimo   (per domande a parola singola)
+~ concetto1, concetto2, concetto3     (per domande aperte: 3-6 concetti chiave)
+> spiegazione breve (1-2 frasi)`,
+de:`Format (Leerzeile zwischen den Fragen):
+# Materia: Name des Fachs           (nur erste Zeile, das Wort "Materia:" bleibt so)
+## Kapitel 1: Kapiteltitel          (Fragen nach Kapitel/Thema gruppieren)
+? Fragetext
+* richtige Antwort             (nur bei Multiple Choice, gefolgt von 3 Zeilen "- falsche Antwort")
+= Ein-Wort-Antwort | Synonym   (für Ein-Wort-Fragen)
+~ Begriff1, Begriff2, Begriff3 (für offene Fragen: 3-6 Schlüsselbegriffe)
+> kurze Erklärung (1-2 Sätze)`,
+fr:`Format (ligne vide entre les questions) :
+# Materia: nom de la matière        (première ligne seulement, le mot "Materia:" reste tel quel)
+## Chapitre 1: titre du chapitre    (regroupe les questions par chapitre/thème)
+? texte de la question
+* bonne réponse                (seulement pour les QCM, suivie de 3 lignes "- mauvaise réponse")
+= réponse en un mot | synonyme (pour les questions en un mot)
+~ concept1, concept2, concept3 (pour les questions ouvertes : 3-6 concepts clés)
+> brève explication (1-2 phrases)`};
+function genPrompt(n,notes){return({
+it:`Sei un tutor universitario. Dagli appunti qui sotto crea ${n} domande d'esame in italiano per ripassare, raggruppate per capitolo seguendo la struttura degli appunti: circa metà a risposta multipla (1 corretta, 3 sbagliate plausibili), un quarto con risposta di una sola parola o termine tecnico, un quarto aperte che richiedono di spiegare un concetto. Se gli appunti sono in un'altra lingua, metti tra parentesi il termine originale. Usa solo informazioni presenti negli appunti, copri tutti gli argomenti, evita domande banali.
+${FMT.it}
+Rispondi solo con le domande nel formato, nient'altro.
+
+APPUNTI:
+`,
+de:`Du bist Tutor an einer Universität. Erstelle aus den Notizen unten ${n} Prüfungsfragen auf Deutsch zum Wiederholen, nach Kapiteln gruppiert gemäss der Struktur der Notizen: etwa die Hälfte Multiple Choice (1 richtige, 3 plausible falsche Antworten), ein Viertel mit Ein-Wort-Antwort oder Fachbegriff, ein Viertel offene Fragen, die ein Konzept erklären lassen. Verwende nur Informationen aus den Notizen, decke alle Themen ab, vermeide triviale Fragen.
+${FMT.de}
+Antworte nur mit den Fragen im Format, sonst nichts.
+
+NOTIZEN:
+`,
+fr:`Tu es tuteur universitaire. À partir des notes ci-dessous, crée ${n} questions d'examen en français pour réviser, regroupées par chapitre selon la structure des notes : environ la moitié en QCM (1 bonne réponse, 3 mauvaises plausibles), un quart avec une réponse en un seul mot ou terme technique, un quart de questions ouvertes demandant d'expliquer un concept. Si les notes sont dans une autre langue, mets le terme original entre parenthèses. Utilise uniquement les informations des notes, couvre tous les sujets, évite les questions triviales.
+${FMT.fr}
+Réponds seulement avec les questions dans le format, rien d'autre.
+
+NOTES :
+`}[lang])+notes}
+function gradePrompt(q,v){return `You are a university professor grading an exam answer. The student may answer in ${LG[lang]} or in German. Question: "${q.q}". Expected key concepts: ${q.keys.join(', ')}. Model answer: "${q.exp}". Student answer: "${v}". Judge whether the answer is substantially correct: synonyms and paraphrases count, as long as the main concepts are there. Reply only with JSON {"ok":true|false,"feedback":"one or two direct sentences in ${LG[lang]} on what is right or what is missing"}.`}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
+  document.querySelectorAll('[data-th]').forEach(e=>e.innerHTML=tr(e.dataset.th));
+  document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));
+  document.querySelectorAll('#nQ option').forEach(o=>o.textContent=tr('nq')(o.value));
+  document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('sel',b.dataset.lang===lang);b.setAttribute('aria-pressed',b.dataset.lang===lang)})}
+
+
+/* ---------- parser con capitoli ---------- */
+function parse(txt,defName){
+  const res={name:defName||'Materia',chapters:[]};let ch=null,cur=null;
+  const getCh=()=>{if(!ch){ch={title:tr('deckH'),qs:[]};res.chapters.push(ch)}return ch};
+  const push=()=>{if(cur&&cur.q){cur.type=cur.correct&&cur.wrong.length?'mc':cur.ans.length?'short':cur.keys.length?'long':null;if(cur.type){cur.id=hash(cur.q);getCh().qs.push(cur)}}cur=null};
+  for(const raw of txt.split(/\r?\n/)){
+    const l=raw.trim();if(!l)continue;
+    if(l.startsWith('##')){push();ch={title:l.replace(/^##\s*/,'').trim(),qs:[]};res.chapters.push(ch);continue}
+    if(l[0]==='#'){push();const m=l.match(/^#\s*(?:materia\s*:\s*)?(.+)$/i);if(m)res.name=m[1].trim();continue}
+    const t=l[0],v=l.slice(1).trim();
+    if(t==='?'){push();cur={q:v,correct:'',wrong:[],ans:[],keys:[],exp:''};continue}
+    if(!cur)continue;
+    if(t==='*')cur.correct=v;
+    else if(t==='-')cur.wrong.push(v);
+    else if(t==='=')cur.ans=v.split('|').map(s=>s.trim()).filter(Boolean);
+    else if(t==='~')cur.keys=v.split(',').map(s=>s.trim()).filter(Boolean);
+    else if(t==='>')cur.exp=(cur.exp?cur.exp+' ':'')+v;
+    else cur.q+=' '+l;
+  }
+  push();res.chapters=res.chapters.filter(c=>c.qs.length);
+  res.chapters.forEach(c=>c.title=c.title.replace(/^(capitolo|kapitel|chapitre|chapter)\s*\d+\s*[:.–-]\s*/i,''));
+  return res}
+function hash(s){let h=5381;for(const c of s)h=(h*33^c.charCodeAt(0))>>>0;return h.toString(36)}
+const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/ß/g,'ss').replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim();
+function lev(a,b){const d=Array.from({length:a.length+1},(_,i)=>[i]);for(let j=1;j<=b.length;j++)d[0][j]=j;for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)d[i][j]=Math.min(d[i-1][j]+1,d[i][j-1]+1,d[i-1][j-1]+(a[i-1]===b[j-1]?0:1));return d[a.length][b.length]}
+
+/* ---------- stato salvato ---------- */
+const BUILTIN=[{id:'bwl',name:'BWL I'},{id:'eu',name:'Europäische Integration'},{id:'welt',name:'Weltpolitik seit 1945'}];
+const deckFile=id=>lang==='it'?`decks/${id}.txt`:`decks/${id}.${lang}.txt`;
+const CAMPS={};
+let stats=store.get('aa_stats',{});
+let prog=store.get('ab_prog',{});
+let wallet=store.get('ab_wallet',{shells:0,owned:['none','cap','wand']});
+let look=Object.assign({skin:0,hair:1,suit:0,acc:0,hat:'none',weapon:'wand',cls:'mage',race:'human'},store.get('ab_look',{}));
+let timerMul=store.get('ab_tmul',store.get('ab_timer',true)?1:0);
+const TMUL=[0,.6,1,1.6,2.5];
+let customTxt=store.get('aa_deck','');
+const saveAll=()=>{store.set('ab_prog',prog);store.set('ab_wallet',wallet);store.set('ab_look',look);store.set('aa_stats',stats)};
+
+/* ---------- sprite ---------- */
+const PAL={e:'#10131a',w:'#ffffff',Y:'#ffcc3d',W:'#7a5530',M:'#8a6a3c',G:'#cfd6e0',B:'#c9a14a',p:'#ff7ad9',c:'#9ff3ff',
+ u:'#5fd16a',U:'#3a9a48',v:'#6b4fa0',V:'#9c7ad6',r:'#ff5d5d',o:'#8a8f99',O:'#5d626b',d:'#d9485f',D:'#9e2d45',n:'#55657a',t:'#f4f4f4',k:'#c0507a',K:'#8a2f55'};
+const SPR={
+slime:['........','...uu...','..uuuu..','.uuuuuu.','.uwuuwu.','.ueuueu.','uuuuuuuu','.UUUUUU.'],
+bat:['v......v','vv....vv','vvv..vvv','vVvvvvVv','.vvrvrv.','..vvvv..','...vv...','........'],
+skel:['..tttt..','.tttttt.','.teetet.','..tttt..','...tt...','.tttttt.','t.tnnt.t','..t..t..','.tt..tt.'],
+golem:['....oooooooo....','...oooooooooo...','...oocoooocoo...','...oooooooooo...','....oOOOOOOo....','.oooooooooooooo.','oooooOooooOooooo','oo.oooooooooo.oo','oo.oOooooooOo.oo','OO.oooooooooo.OO','...ooo....ooo...','...OOO....OOO...'],
+dragon:['.D............D.','.DD..........DD.','..dddddddddddd..','.ddweddddddewdd.','.dddddddddddddd.','..dddYdYYdYddd..','...dddddddddd...','DD..dddddddd..DD','DDDdddddddddDDDD','.DDDddddddddDDD.','....dd....dd....','....DD....DD....'],
+lich:['....Y.YYY.Y.....','....YYYYYYY.....','....ttttttt.....','...ttrtttrtt....','...ttttttttt....','....tntntnt.....','.....ttttt......','..ttttttttttt...','.t..tnnnnnt..t..','.t..ttttttt..t..','....t.....t.....','...tt.....tt....'],
+coin:['.Y.','YwY','.Y.'],
+kraken:['.....kkkkkk.....','...kkkkkkkkkk...','..kkkkkkkkkkkk..','..kkwwkkkkwwkk..','..kkweKkkKewkk..','..kkkkkkkkkkkk..','...kkkkkkkkkk...','...KkKkKKkKkK...','..kk.kk..kk.kk..','.kk..k....k..kk.','.k..kk....kk..k.','kk..k......k..kk','k...kk....kk...k','....k......k....']};
+function mk(rows,pal){const c=document.createElement('canvas');c.width=Math.max(...rows.map(r=>r.length));c.height=rows.length;const x=c.getContext('2d');
+  rows.forEach((r,j)=>[...r].forEach((ch,i)=>{const col=pal[ch]||PAL[ch];if(col){x.fillStyle=col;x.fillRect(i,j,1,1)}}));return c}
+const IMG={};for(const n in SPR)IMG[n]=mk(SPR[n],{});
+
+/* sub personalizzabile */
+const SKIN=['#f2c79b','#d9a066','#a86b3c','#6b4226'],HAIR=['#2b1d12','#6b3e1f','#e0b84a','#d9572e','#e8e8e8','#3fa0ff'],
+SUIT=['#ff7a5c','#2f7fd6','#2fb37a','#8f5ad1','#ffcc3d','#30343c','#e85a9b','#e8eef4'],ACC=['#ffcc3d','#ff5d5d','#2f7fd6','#30343c','#ffffff','#2fb37a'];
+const HATS=[{id:'none',n:'Nessuno',c:0,r:[]},{id:'cap',n:'Berretto',c:0,r:['','...HHHH...','..HHHHHHHH']},{id:'band',n:'Bandana',c:10,r:['','...HHHH...','..HHHHHHH.','.........H']},
+ {id:'wiz',n:'Cappello da mago',c:20,r:['....HH....','...HHHH...','.HHHHHHHH.']},{id:'helm',n:'Elmo da cavaliere',c:35,r:['','...GGGG...','..GGGGGG..','.GG.GG.GG.','.G......G.','.G......G.']},
+ {id:'crown',n:'Corona',c:60,r:['..Y.YY.Y..','..YYYYYY..']}];
+const WEAPONS=[{id:'wand',n:'Bacchetta',c:0,col:'#ff7ad9',r:['.Y.Y.','..p..','.Y.Y.','..M..','..M..','..M..']},{id:'sword',n:'Spada',c:15,col:'#9ff3ff',r:['..c..','..c..','..c..','..c..','..c..','.YYY.','..M..']},
+ {id:'harp',n:'Arpione',c:25,col:'#e8eef4',r:['..G..','.GGG.','G.G.G','..M..','..M..','..M..','..M..','..M..']},{id:'tri',n:'Tridente',c:45,col:'#ffcc3d',r:['Y.Y.Y','YYYYY','..Y..','..M..','..M..','..M..','..M..','..M..','..M..']},
+ {id:'axe',n:'Ascia',c:20,col:'#ff7a5c',r:['GG...','GGM..','GGM..','..M..','..M..','..M..','..M..']},{id:'bow',n:'Arco',c:20,col:'#c8ff8a',r:['..W..','.W.w.','W..w.','W..w.','W..w.','.W.w.','..W..']},
+ {id:'dagger',n:'Pugnale',c:10,col:'#d0d0d8',r:['..c..','..c..','.YYY.','..M..']},{id:'mace',n:'Mazza',c:20,col:'#fff6a8',r:['.YYY.','YYYYY','.YYY.','..M..','..M..','..M..','..M..']}];
+const CLASSES=[
+ {id:'mage',n:'Mago',w:'wand',body:['...CCCC...','..CCCCCC..','.SCCAACCS.','..CCCCCC..','..CCCCCC..','.CCCCCCCC.']},
+ {id:'knight',n:'Cavaliere',w:'sword',body:['...GGGG...','..GCCCCG..','.GGCAACGG.','..GCCCCG..','..GG..GG..','..DD..DD..']},
+ {id:'paladin',n:'Paladino',w:'mace',body:['...GGGG...','..GCYYCG..','.GGYYYYGG.','..GCYYCG..','..GG..GG..','..YY..YY..']},
+ {id:'barb',n:'Barbaro',w:'axe',body:['...SSSS...','..SSWWSS..','.SSWAASSS.','..CCCCCC..','..SS..SS..','..DD..DD..']},
+ {id:'archer',n:'Arciere',w:'bow',body:['...CCCC...','..CCWCCC..','.SCCWACCS.','..CCCCWC..','..CC..CC..','..WW..WW..']},
+ {id:'rogue',n:'Ladro',w:'dagger',body:['...DDDD...','..DCCCCD..','.SDCAACDS.','..DCCCCD..','..DD..DD..','..DD..DD..']}];
+const RACES=[
+ {id:'human',n:'Umano',head:['...RRRR...','..RRRRRR..','..RSSSSR..','..SESSES..','..SSSSSS..'],skin:SKIN},
+ {id:'elf',n:'Elfo',head:['...RRRR...','..RRRRRR..','S.RSSSSR.S','.SSESSESS.','..SSSSSS..'],skin:['#f8dcc0','#f2c79b','#c9a07a','#b8c8d8']},
+ {id:'orc',n:'Orco',head:['...RRRR...','..RRRRRR..','..RSSSSR..','..SESSES..','.SSwSSwSS.'],skin:['#7fa65a','#5f8a48','#8aa06a','#4f6e3a']},
+ {id:'dragon',n:'Draconico',head:['..B....B..','..BSSSSB..','..SSSSSS..','..SYSSYSS.','..SSSSSSS.'],skin:['#c0503a','#3a70c0','#3a9a5a','#c9a14a']},
+ {id:'dwarf',n:'Nano',head:['...RRRR...','..RRRRRR..','..RSSSSR..','..SESSES..','..RSSSSR..'],skin:SKIN}];
+const clsOf=L=>CLASSES.find(c=>c.id===L.cls)||CLASSES[0],raceOf=L=>RACES.find(r=>r.id===L.race)||RACES[0];
+function shade(h,f){const n=parseInt(h.slice(1),16);const c=[n>>16,n>>8&255,n&255].map(v=>Math.max(0,Math.min(255,Math.round(v*f))));return'#'+c.map(v=>v.toString(16).padStart(2,'0')).join('')}
+function buildSub(L){
+  const RC=raceOf(L),CL=clsOf(L),BODY=['..........',...RC.head,...CL.body];
+  const rows=Array.from({length:14},(_,i)=>(BODY[i-2]||'..........').padEnd(15,'.').split(''));
+  if(RC.id==='dwarf'){for(let x=3;x<7;x++)rows[8][x]='R';rows[9][4]=rows[9][5]='R'}
+  if(CL.id==='rogue'){for(const x of [2,4,5,7])if(rows[6][x]==='S')rows[6][x]='D'}
+  const hat=HATS.find(h=>h.id===L.hat)||HATS[0];hat.r.forEach((r,i)=>[...r].forEach((ch,x)=>{if(ch!=='.')rows[i+2][x]=ch}));
+  const wp=WEAPONS.find(w=>w.id===L.weapon)||WEAPONS[0];const y0=11-wp.r.length;
+  wp.r.forEach((r,i)=>[...r].forEach((ch,x)=>{if(ch!=='.'&&y0+i>=0)rows[y0+i][x+8]=ch}));
+  const pal={S:RC.skin[L.skin]||RC.skin[0],R:HAIR[L.hair],C:SUIT[L.suit],D:shade(SUIT[L.suit],.6),A:ACC[L.acc],H:ACC[L.acc]};
+  return mk(rows.map(r=>r.join('')),pal)}
+IMG.sub=buildSub(look);
+
+/* ---------- arena ---------- */
+const cv=$('cv'),cx=cv.getContext('2d');cx.imageSmoothingEnabled=false;
+const W=320,H=180;
+const BIOMES=[
+ {n:'Prato',a:'#3f8f45',b:'#3a8540',sp:['#5fb35a','#2f6b34'],dec:['#ffcc3d','#ff8fb3','#ffffff'],edge:'#245a2c',tuft:'#57b04f',fx:'#fff6a8'},
+ {n:'Foresta',a:'#2b6633',b:'#285e2f',sp:['#3f8f45','#1c4422'],dec:['#c94f4f','#e8e4d4'],edge:'#163a1c',tuft:'#3f8f45',fx:'#c8ff8a'},
+ {n:'Deserto',a:'#d8b56a',b:'#d0ad62',sp:['#e8cc88','#b8944e'],dec:['#6ba35a','#a07a3c'],edge:'#a8844a',tuft:'#8aa85a',fx:'#fff0c0'},
+ {n:'Rovine',a:'#6f7480',b:'#6a6f7a',sp:['#8a8f99','#555a64'],dec:['#4f8f4a','#a3a8b2'],edge:'#3f434c',tuft:'#4f8f4a',fx:'#d8e4ff'},
+ {n:'Neve',a:'#dfe8f0',b:'#d6e0ea',sp:['#ffffff','#b8c8d8'],dec:['#7aa0c0','#2f6b4a'],edge:'#9fb4c8',tuft:'#9fc0d8',fx:'#ffffff'},
+ {n:'Vulcano',a:'#4a2a2a',b:'#452626',sp:['#6a3a32','#2e1a1a'],dec:['#ff6a3d','#ffcc3d'],edge:'#2a1414',tuft:'#ff6a3d',fx:'#ffb03d'}];
+let biome=BIOMES[0];
+function makeBg(depth){
+  biome=BIOMES[depth%BIOMES.length];const B=biome;
+  const c=document.createElement('canvas');c.width=W;c.height=H;const b=c.getContext('2d');
+  let seed=11+depth*7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  for(let y=0;y<H;y+=16)for(let x=0;x<W;x+=16){b.fillStyle=((x+y)/16)%2?B.a:B.b;b.fillRect(x,y,16,16)}
+  for(let i=0;i<280;i++){b.fillStyle=B.sp[i%2];b.fillRect(rnd()*W|0,rnd()*H|0,1,2)}
+  for(let i=0;i<30;i++){b.fillStyle=B.dec[i%B.dec.length];const x=rnd()*W|0,y=rnd()*H|0;b.fillRect(x,y,1,1);if(i%3==0)b.fillRect(x+1,y+1,2,2)}
+  b.fillStyle=B.edge;b.fillRect(0,0,W,6);b.fillRect(0,H-6,W,6);b.fillRect(0,0,6,H);b.fillRect(W-6,0,6,H);
+  for(let x=0;x<W;x+=10){b.fillRect(x,0,6,9);b.fillRect(x+4,H-9,6,9)}
+  for(let y=0;y<H;y+=10){b.fillRect(0,y,9,6);b.fillRect(W-9,y+4,9,6)}
+  return c}
+const weeds=Array.from({length:14},(_,i)=>({x:14+i*21+(i*13)%11,y:16+((i*53)%140),h:4+(i%3)*2}));
+let bg=makeBg(0);
+const bubbles=Array.from({length:16},()=>({x:Math.random()*W,y:Math.random()*H,s:4+Math.random()*8}));
+
+const MON={mc:{img:'slime',name:'Slime',pts:100},short:{img:'bat',name:'Pipistrello',pts:150},long:{img:'skel',name:'Scheletro',pts:250}};
+const BOSSES=[{img:'golem',name:'Golem di Pietra'},{img:'dragon',name:'Drago Rosso'},{img:'lich',name:'Re Scheletro'}];
+/* ---------- ambientazioni: castello, nave, dungeon ---------- */
+const F=(fl,a,b,l)=>[fl,a,b,l];
+const THEMES={
+castle:{label:'Castello',mixBoss:{img:'dragon',name:'Drago del Castello'},bosses:[{img:'golem',name:'Guardiano di Pietra'},{img:'lich',name:'Re Scheletro'},{img:'dragon',name:'Drago Rosso'}],mix:1,rooms:[
+ {n:'Cortile',floor:F('cobble','#8f897c','#857f73','#6a655c'),wall:['sky','#7fb8e8','#a8d4f5','#4f4b44'],deco:['grassedge','fountain','banners'],fx:'dust'},
+ {n:'Sala del trono',floor:F('stone','#6f6a75','#66616c','#45414b'),wall:['brick','#5a5560','#524d58','#36323b'],deco:['carpet','throne','banners','torches'],fx:'dust'},
+ {n:'Biblioteca',floor:F('wood','#8a5a34','#7f5230','#4a2e18'),wall:['brick','#5a4a40','#52443a','#36292a'],deco:['shelves','carpetH','candles'],fx:'dust'},
+ {n:'Cucine',floor:F('tile','#b06a48','#a26244','#6a3a28'),wall:['brick','#6a5a50','#625248','#3e322c'],deco:['hearth','pots','barrels','table'],fx:'embers'},
+ {n:'Armeria',floor:F('stone','#5f646c','#585d64','#3a3e44'),wall:['brick','#4f545c','#484d54','#2e3238'],deco:['racks','crates','torches'],fx:'dust'},
+ {n:'Cappella',floor:F('tile','#c9c2b4','#bdb6a8','#8a8478'),wall:['brick','#8a8478','#827c70','#5a554c'],deco:['stained','altar','carpet'],fx:'sparkle'},
+ {n:'Sala dei banchetti',floor:F('wood','#9a6a3c','#8e6036','#55361c'),wall:['brick','#6a5a50','#625248','#3e322c'],deco:['banners','table','torches'],fx:'dust'},
+ {n:'Bastioni di notte',floor:F('stone','#5a6070','#545a6a','#383d4a'),wall:['sky','#141c36','#22305a','#383d4a'],deco:['lanternsTop','banners','cannonsDeck'],fx:'dust',dark:.25},
+ {n:'Prigioni',floor:F('stone','#4a4a4e','#444448','#2c2c30'),wall:['brick','#3e3e44','#38383e','#222226'],deco:['cells','bones','torches'],fx:'drip',dark:.4},
+ {n:'Torre del mago',floor:F('stone','#5a4a72','#54446a','#362a4a'),wall:['brick','#4a3c60','#443658','#2a2040'],deco:['windows','carpet','crystals'],fx:'sparkle',dark:.15}]},
+ship:{label:'Nave',mixBoss:{img:'kraken',name:'Kraken del Ripasso'},bosses:[{img:'kraken',name:'Kraken'},{img:'lich',name:'Capitano Fantasma'},{img:'dragon',name:'Serpente di Mare'}],mix:11,rooms:[
+ {n:'Ponte principale',floor:F('wood','#a0703c','#966836','#5a3a1c'),wall:['sea','#2f7fd6','#8fd0ff'],deco:['mast','ropes','crates'],fx:'none'},
+ {n:'Cabina del capitano',floor:F('wood','#7a4a2a','#704426','#3e2412'),wall:['plank','#5a3820','#4e301a','#2e1a0c'],deco:['portholes','carpet','maptable','candles'],fx:'dust'},
+ {n:'Stiva',floor:F('wood','#5a3a20','#52341c','#2e1c0c'),wall:['plank','#432a16','#3b2412','#22140a'],deco:['barrels','crates','ropes','lanterns'],fx:'dust',dark:.35},
+ {n:'Ponte dei cannoni',floor:F('wood','#7a5230','#704a2a','#3e2814'),wall:['plank','#5a3820','#4e301a','#2e1a0c'],deco:['portholes','cannons','barrels'],fx:'dust',dark:.15},
+ {n:'Cambusa',floor:F('wood','#8a5a34','#7f5230','#4a2e18'),wall:['plank','#5a3820','#4e301a','#2e1a0c'],deco:['hearth','pots','barrels','table'],fx:'embers'},
+ {n:'Prua al tramonto',floor:F('wood','#a0703c','#966836','#5a3a1c'),wall:['sea','#c05a5a','#ffb070'],deco:['ropes','crates','cannonsDeck'],fx:'none',tint:['#ff8a3d',.12]},
+ {n:'Sala delle mappe',floor:F('wood','#7a4a2a','#704426','#3e2412'),wall:['plank','#5a3820','#4e301a','#2e1a0c'],deco:['shelves','maptable','carpetH'],fx:'dust'},
+ {n:'Albero maestro',floor:F('wood','#a0703c','#966836','#5a3a1c'),wall:['sea','#2f7fd6','#8fd0ff'],deco:['mast','ropes','barrels'],fx:'none'},
+ {n:'Infermeria',floor:F('wood','#8a6a4a','#806244','#4a3420'),wall:['plank','#6a4a30','#60422a','#3a2614'],deco:['hammocks','crates','candles'],fx:'dust'},
+ {n:'Ponte nella nebbia',floor:F('wood','#8a7a6a','#807060','#4a4038'),wall:['sea','#6a7a8a','#a0b0c0'],deco:['mast','barrels','lanterns'],fx:'fog',tint:['#c0c8d0',.15]},
+ {n:'Santabarbara',floor:F('wood','#4a3018','#422a14','#22140a'),wall:['plank','#3a2410','#321e0c','#1a0e06'],deco:['barrels','crates','lanterns'],fx:'dust',dark:.45},
+ {n:'Ponte nella tempesta',floor:F('wood','#6a5a4a','#605244','#3a3028'),wall:['sea','#1a3050','#5a7a9a'],deco:['mast','ropes','barrels'],fx:'rain',dark:.25},
+ {n:'Ponte di notte',floor:F('wood','#5a4a3a','#524234','#2e241a'),wall:['sea','#0e1a36','#3a5a8a'],deco:['mast','lanterns','cannonsDeck'],fx:'none',dark:.3}]},
+dungeon:{label:'Dungeon',mixBoss:{img:'lich',name:'Lich del Ripasso'},bosses:[{img:'golem',name:'Golem delle Rovine'},{img:'lich',name:'Lich'},{img:'dragon',name:'Drago degli Abissi'}],mix:11,rooms:[
+ {n:'Ingresso del dungeon',floor:F('stone','#5a5a60','#545459','#36363a'),wall:['brick','#48484e','#424248','#28282c'],deco:['torches','cobwebs','bones'],fx:'dust',dark:.25},
+ {n:'Corridoio di pietra',floor:F('stone','#4e5058','#484a52','#2e3036'),wall:['brick','#404248','#3a3c42','#24262a'],deco:['torches','banners','cobwebs'],fx:'drip',dark:.3},
+ {n:'Cripta',floor:F('tile','#4a4650','#44404a','#2a2830'),wall:['brick','#3a3640','#34303a','#201e24'],deco:['coffins','candles','cobwebs'],fx:'drip',dark:.4},
+ {n:'Sala delle trappole',floor:F('stone','#5a5248','#544c42','#36302a'),wall:['brick','#4a4238','#443c32','#2a241e'],deco:['spikes','torches'],fx:'dust',dark:.3},
+ {n:'Caverna dei cristalli',floor:F('dirt','#3a3050','#2e2640','#201a30'),wall:['rock','#2e2640','#3a3050','#1a1428'],deco:['crystals'],fx:'sparkle',dark:.3},
+ {n:'Fogne',floor:F('stone','#4a5a48','#445442','#2a362a'),wall:['brick','#3a4a3a','#344434','#1e2a1e'],deco:['water','moss','torches'],fx:'drip',dark:.35},
+ {n:'Biblioteca maledetta',floor:F('wood','#4a3428','#422e22','#241812'),wall:['brick','#3a3038','#342a32','#1e181c'],deco:['shelves','cobwebs','candles'],fx:'sparkle',dark:.4},
+ {n:'Grotta muschiata',floor:F('dirt','#3a4a30','#32422a','#1e2a18'),wall:['rock','#2a3a24','#344a2c','#18221a'],deco:['moss','mushrooms'],fx:'spores',dark:.3},
+ {n:'Prigione sotterranea',floor:F('stone','#444448','#3e3e42','#28282c'),wall:['brick','#38383e','#323238','#1e1e22'],deco:['cells','bones','torches'],fx:'drip',dark:.4},
+ {n:'Sala della lava',floor:F('stone','#4a3030','#422a2a','#2a1818'),wall:['rock','#3a2222','#4a2a2a','#1e1010'],deco:['lava'],fx:'embers',dark:.15},
+ {n:'Tesoreria',floor:F('tile','#6a5a3a','#625234','#3e3420'),wall:['brick','#544630','#4e402a','#2e2618'],deco:['gold','chests','torches'],fx:'sparkle',dark:.2},
+ {n:'Sala del trono oscuro',floor:F('stone','#3e3448','#382e42','#221c2a'),wall:['brick','#32283c','#2c2236','#1a141e'],deco:['carpet','throne','torches'],fx:'sparkle',dark:.45}]}};
+const CAMP_THEME={bwl:'castle',eu:'dungeon',welt:'ship'};
+let room={outdoor:true,top:10,torches:[],fx:'none',dark:0},vign=null;
+const motes=Array.from({length:26},()=>({x:Math.random()*W,y:Math.random()*H,s:.5+Math.random(),o:Math.random()*6}));
+function themeOf(id){return THEMES[CAMP_THEME[id]]||null}
+function roomOf(id,ch){const th=themeOf(id);if(!th)return{n:BIOMES[(ch<0?5:ch)%BIOMES.length].n};return th.rooms[ch<0?th.mix:ch%th.rooms.length]}
+function bossFor(id,ch){const th=themeOf(id);if(ch<0)return th?th.mixBoss:{img:'dragon',name:'Drago del Ripasso'};return(th?th.bosses:BOSSES)[ch%3]}
+/* ---------- mostri per ambientazione ---------- */
+const MONS={
+ slime:{n:{it:['Uno slime','Slime'],de:['Ein Schleim','Schleim'],fr:['Un slime','Slime']}},
+ bat:{n:{it:['Un pipistrello','Pipistrello'],de:['Eine Fledermaus','Fledermaus'],fr:['Une chauve-souris','Chauve-souris']}},
+ skel:{n:{it:['Uno scheletro','Scheletro'],de:['Ein Skelett','Skelett'],fr:['Un squelette','Squelette']}},
+ guard:{pal:{g:'#9aa0aa',f:'#f2c79b',e:'#10131a',r:'#a8323a',Y:'#ffcc3d',s:'#cfd6e0',b:'#3a2614'},rows:['..ggg..s','.ggggg.s','.gfefe.s','..fff..s','.rrrrrrs','r.rYrr.s','..rrr..s','.b...b..'],n:{it:['Una guardia','Guardia'],de:['Eine Wache','Wache'],fr:['Un garde','Garde']}},
+ crow:{pal:{k:'#2a2a38',K:'#44445a',e:'#ff5d5d',y:'#ffb43d'},rows:['........','..kkk...','.kkekk..','kkkkkyy.','.kKkkk..','kkKKkkk.','k.kkk.k.','..y.y...'],n:{it:['Un corvo','Corvo'],de:['Ein Rabe','Rabe'],fr:['Un corbeau','Corbeau']}},
+ armor:{pal:{G:'#b8bec8',g:'#6a707a',c:'#7fe8ff'},rows:['..GGGGGG..','.GGGGGGGG.','.GG.cc.GG.','..GGGGGG..','GGGgGGgGGG','G.GGGGGG.G','G.GgGGgG.G','..GGGGGG..','..GG..GG..','..gg..gg..'],n:{it:["Un'armatura animata",'Armatura animata'],de:['Eine lebende Rüstung','Lebende Rüstung'],fr:['Une armure animée','Armure animée']}},
+ crab:{pal:{x:'#ff6a3d',X:'#c4441f',e:'#10131a'},rows:['x......x','xx.ee.xx','.x.ee.x.','..xxxx..','.xxxxxx.','xXxxxxXx','.x.xx.x.','x.x..x.x'],n:{it:['Un granchio','Granchio'],de:['Eine Krabbe','Krabbe'],fr:['Un crabe','Crabe']}},
+ gull:{pal:{w:'#f4f4f4',g:'#9aa0aa',e:'#10131a',y:'#ffb43d'},rows:['........','..ww....','.wwew...','.wwwwyy.','wwwwww..','gwwwwwg.','..gww...','..y.y...'],n:{it:['Un gabbiano','Gabbiano'],de:['Eine Möwe','Möwe'],fr:['Une mouette','Mouette']}},
+ pirate:{pal:{k:'#20202a',w:'#f4f4f4',f:'#d9a066',e:'#10131a',r:'#a8323a',s:'#cfd6e0',b:'#3a2614'},rows:['..kkkk..','.kkwkkk.','kkkkkkkk','..ffff..','..fefk..','..ffff..','.rwrwrr.','f.wrwr.s','..bbbb.s','..b..b..'],n:{it:['Un pirata','Pirata'],de:['Ein Pirat','Pirat'],fr:['Un pirate','Pirate']}},
+ rat:{pal:{n:'#a09aa8',N:'#7a7480',e:'#ff5d5d',p:'#d8a0a8'},rows:['........','........','.....nn.','..nnnnen','.nnnnnnn','nnNNnnn.','p.n..n..','.p......'],n:{it:['Un ratto gigante','Ratto gigante'],de:['Eine Riesenratte','Riesenratte'],fr:['Un rat géant','Rat géant']}},
+ spider:{pal:{k:'#5a4870',K:'#8a6aa8',r:'#ff5d5d'},rows:['k......k','.k.kk.k.','..kKKk..','kkrkkrkk','..kKKk..','.k.kk.k.','k......k','........'],n:{it:['Un ragno','Ragno'],de:['Eine Spinne','Spinne'],fr:['Une araignée','Araignée']}},
+ ghost:{pal:{w:'#d8e4ff',W:'#a8b8e0',e:'#2a2a38',o:'#2a2a38'},rows:['..wwww..','.wwwwww.','wwewweww','wwwwwwww','wwwoowww','wwwwwwww','WwwwwwwW','W.wW.wW.'],n:{it:['Un fantasma','Fantasma'],de:['Ein Geist','Geist'],fr:['Un fantôme','Fantôme']}}};
+for(const k in MONS)if(MONS[k].rows)IMG[k]=mk(MONS[k].rows,MONS[k].pal);
+const DEF_MON={mc:'slime',short:'bat',long:'skel'};
+const THEME_MON={castle:{mc:'guard',short:'crow',long:'armor'},ship:{mc:'crab',short:'gull',long:'pirate'},dungeon:{mc:'rat',short:'spider',long:'ghost'}};
+let monSet=DEF_MON;
+const monName=(id,i)=>(MONS[id].n[lang]||MONS[id].n.it)[i];
+function scene(id,ch){const th=themeOf(id);monSet=THEME_MON[CAMP_THEME[id]]||DEF_MON;
+  if(!th){bg=makeBg(ch<0?5:Math.max(0,ch));room={outdoor:true,top:10,torches:[],fx:'none',dark:0};vign=null;return}
+  bg=makeRoom(roomOf(id,ch))}
+function makeVign(d){const c=document.createElement('canvas');c.width=W;c.height=H;const b=c.getContext('2d');const g=b.createRadialGradient(W/2,H/2,50,W/2,H/2,210);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${d})`);b.fillStyle=g;b.fillRect(0,0,W,H);return c}
+function makeRoom(r){
+  const c=document.createElement('canvas');c.width=W;c.height=H;const b=c.getContext('2d');
+  let seed=[...r.n].reduce((a,ch)=>a*31+ch.charCodeAt(0)|0,7)>>>0||7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  const R=(col,x,y,w,h)=>{b.fillStyle=col;b.fillRect(Math.round(x),Math.round(y),Math.round(w),Math.round(h))};
+  room={n:r.n,fx:r.fx||'dust',dark:r.dark||0,torches:[],top:26,sea:r.wall[0]==='sea'};vign=room.dark?makeVign(room.dark):null;
+  const [ft,fa,fb,fl]=r.floor;R(fl,0,0,W,H);
+  if(ft==='stone'){for(let y=0,row=0;y<H;y+=8,row++)for(let x=-(row%2)*8;x<W;x+=16){R(rnd()<.5?fa:fb,x+1,y+1,15,7);R(shade(fa,1.1),x+1,y+1,15,1);if(rnd()<.12)R(fl,x+4+rnd()*8,y+4,3,1)}}
+  else if(ft==='wood'){for(let y=0;y<H;y+=6){let x=-(rnd()*40|0);while(x<W){const len=30+rnd()*40|0;R(rnd()<.5?fa:fb,x+1,y,len-1,5);R(shade(fa,1.12),x+1,y,len-1,1);R(fl,x+3,y+2,1,1);R(fl,x+len-3,y+2,1,1);x+=len}}}
+  else if(ft==='tile'){for(let y=0;y<H;y+=12)for(let x=0;x<W;x+=12){R(((x+y)/12)%2?fa:fb,x,y,11,11);R(shade(fa,1.1),x,y,11,1)}}
+  else if(ft==='cobble'){for(let i=0;i<650;i++){const x=rnd()*W,y=rnd()*H,w=6+rnd()*4|0;R(rnd()<.5?fa:fb,x,y,w,w-1);R(shade(fa,1.15),x,y,w-1,1)}}
+  else{R(fa,0,0,W,H);for(let i=0;i<600;i++)R(rnd()<.5?fb:fl,rnd()*W,rnd()*H,2,1)}
+  const [wt,wa,wb,wl]=r.wall;
+  if(wt==='sea'){room.top=24;
+    for(const y0 of [0,H-18]){R(wa,0,y0,W,18);for(let i=0;i<50;i++)R(wb,rnd()*W,y0+2+rnd()*14,3+rnd()*4,1)}
+    for(const [y,by] of [[17,11],[H-20,H-17]]){for(let x=3;x<W;x+=9)R('#4a2e16',x,by,2,6);R('#6a4422',0,y,W,3);R('#9a6a34',0,y,W,1)}}
+  else if(wt==='sky'){R(wa,0,0,W,16);R(wb,0,10,W,6);if(r.dark)for(let i=0;i<30;i++)R('#ffffff',rnd()*W,rnd()*12,1,1);
+    R('#6a6a72',0,16,W,10);for(let x=0;x<W;x+=8)R('#55555c',x,16,1,10);for(let x=0;x<W;x+=20){R('#6a6a72',x,8,10,8);R('#7c7c84',x,8,10,1)}R('#3a3a40',0,25,W,2)}
+  else if(wt==='rock'){R(wl,0,0,W,30);for(let x=0;x<W;x+=4){const h=18+rnd()*9|0;R(wa,x,0,4,h);if(rnd()<.4)R(wb,x,h-6,4,3)}for(let i=0;i<40;i++)R(wb,rnd()*W,rnd()*18,3,2)}
+  else if(wt==='plank'){for(let x=0;x<W;x+=8){R(rnd()<.5?wa:wb,x,0,7,24);R(wl,x+7,0,1,24);R(wl,x+3,4,1,1);R(wl,x+3,19,1,1)}R(shade(wa,.7),0,22,W,3)}
+  else{R(wl,0,0,W,26);for(let y=0,row=0;y<24;y+=6,row++)for(let x=-(row%2)*6;x<W;x+=12)R(rnd()<.5?wa:wb,x+1,y+1,11,5);R(shade(wa,.7),0,23,W,3)}
+  if(!room.sea&&wt!=='sky'){b.globalAlpha=.3;R('#000',0,26,W,4);b.globalAlpha=1}
+  if(!room.sea){R(wl,0,0,5,H);R(wl,W-5,0,5,H);R(wl,0,H-5,W,5);R(shade(wl,1.4),5,26,1,H-31);R(shade(wl,1.4),W-6,26,1,H-31)}
+  const top=room.top;
+  const torch=(x,y,small)=>room.torches.push({x,y,small});
+  const line=(x0,y0,x1,y1,col)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0));for(let i=0;i<=n;i++)R(col,x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,1,1)};
+  const barrel=(x,y)=>{R('#7a4a24',x,y,10,12);R('#9a6a34',x+1,y,8,2);R('#3a3a40',x,y+3,10,1);R('#3a3a40',x,y+9,10,1);R('#5a3418',x+8,y+2,2,10)};
+  const crate=(x,y)=>{R('#9a7040',x,y,12,12);R('#6a4820',x,y,12,1);R('#6a4820',x,y+11,12,1);R('#6a4820',x,y,1,12);R('#6a4820',x+11,y,1,12);line(x+1,y+1,x+10,y+10,'#6a4820');line(x+10,y+1,x+1,y+10,'#6a4820')};
+  const D={
+   torches(){for(const x of [40,120,200,280]){R('#3a2614',x-1,10,3,7);R('#6a6a70',x-2,16,5,1);torch(x,8)}},
+   lanterns(){for(const x of [60,160,260]){R('#2a2a30',x-3,6,6,9);R('#ffcc3d',x-2,8,4,5);torch(x,8,1)}},
+   lanternsTop(){for(const x of [50,160,270]){R('#3a2614',x-1,12,2,10);torch(x,10)}},
+   banners(){for(const x of [80,240]){const col=rnd()<.5?'#a8323a':'#2f4aa8';R('#ffcc3d',x-7,1,14,1);R(col,x-5,2,10,15);R(col,x-5,17,4,3);R(col,x+1,17,4,3);R('#ffcc3d',x-1,6,2,5);R('#ffcc3d',x-2,8,4,1)}},
+   windows(){for(const x of [70,160,250]){R('#2a2a30',x-6,2,12,19);R('#8fc8f0',x-5,4,10,16);R('#b8e0ff',x-5,4,4,6);R('#2a2a30',x-1,4,1,16);R('#2a2a30',x-5,11,10,1)}},
+   stained(){const cols=['#c0303a','#2f7fd6','#ffcc3d','#2fb37a','#8f5ad1'];for(const x of [70,160,250]){R('#2a2a30',x-7,1,14,21);for(let j=0;j<4;j++)for(let i=0;i<3;i++)R(cols[(i+j+x)%5],x-6+i*4,2+j*5,3,4)}},
+   shelves(){for(let x=10;x<W-40;x+=48){R('#4a2e18',x,1,40,23);for(const sy of [3,10,17]){let bx=x+2;while(bx<x+37){const w=2+rnd()*2|0,h=5+rnd()*2|0;R(['#a8323a','#2f4aa8','#2fb37a','#c9a14a','#6b4fa0','#e8e4d4'][rnd()*6|0],bx,sy+6-h,w,h);bx+=w}R('#2e1a0c',x+1,sy+6,38,1)}}},
+   carpet(){R('#8a2030',W/2-18,top,36,H-top);R('#ffcc3d',W/2-16,top,1,H-top);R('#ffcc3d',W/2+15,top,1,H-top);for(let y=top+6;y<H;y+=12)R('#c9a14a',W/2-2,y,4,4)},
+   carpetH(){const y=H/2+18;R('#2a4a8a',24,y,W-48,22);R('#ffcc3d',26,y+2,W-52,1);R('#ffcc3d',26,y+19,W-52,1);for(let x=40;x<W-40;x+=16)R('#c9a14a',x,y+9,4,4)},
+   throne(){R('#6a6a72',W/2-24,top-2,48,9);R('#8a8a92',W/2-24,top-2,48,1);R('#c9a14a',W/2-10,top-20,20,24);R('#ffcc3d',W/2-10,top-20,20,2);R('#a8323a',W/2-7,top-16,14,16);R('#ffcc3d',W/2-12,top-24,2,4);R('#ffcc3d',W/2+10,top-24,2,4)},
+   table(){const x=W/2-60,y=top+16;R('#3a2410',x+4,y+16,4,6);R('#3a2410',x+112,y+16,4,6);R('#6a4020',x,y,120,18);R('#8a5a30',x,y,120,2);for(let i=0;i<6;i++){R('#e8e4d4',x+8+i*19,y+6,8,6);R('#c9a14a',x+10+i*19,y+7,4,3)}},
+   barrels(){for(const [x,y] of [[12,top+6],[24,top+10],[W-26,H-30],[W-38,H-26],[14,H-28]])barrel(x,y)},
+   crates(){for(const [x,y] of [[W-32,top+6],[W-46,top+6],[W-38,top+18],[22,H-30]])crate(x,y)},
+   racks(){for(const x of [80,160,240]){R('#5a3a20',x-16,4,32,3);for(let i=0;i<4;i++){R('#cfd6e0',x-12+i*8,6,2,14);R('#ffcc3d',x-13+i*8,17,4,1)}}for(const x of [40,280]){R('#a8323a',x-6,6,12,14);R('#ffcc3d',x-1,8,2,10);R('#ffcc3d',x-5,12,10,2)}},
+   altar(){R('#e8e4d4',W/2-20,top-8,40,12);R('#8a2030',W/2-8,top-8,16,12);R('#ffcc3d',W/2-1,top-6,2,7);R('#ffcc3d',W/2-3,top-4,6,2);for(const x of [W/2-16,W/2+14]){R('#f4f0d8',x,top-14,2,6);torch(x+1,top-15,1)}},
+   candles(){for(let i=0;i<5;i++){const x=20+rnd()*(W-40),y=top+10+rnd()*(H-top-30);R('#f4f0d8',x,y,2,4);R('#00000040',x-1,y+4,4,1);torch(x+1,y-1,1)}},
+   hearth(){R(wl,40,0,44,26);R('#1a1210',46,6,32,20);R('#5a3a20',50,21,24,3);R('#7a4a24',52,19,20,2);room.torches.push({x:62,y:16,big:1})},
+   pots(){for(const x of [96,112]){R('#3a3a40',x,top-2,12,9);R('#55555c',x,top-2,12,1);R('#2a2a30',x+12,top+1,3,1)}},
+   cells(){for(const x of [80,160,240]){R('#141418',x-16,3,32,21);for(let i=0;i<8;i++)R('#8a8f99',x-15+i*4,3,1,21);R('#8a8f99',x-16,3,32,1);R('#8a8f99',x-16,12,32,1)}},
+   bones(){for(let i=0;i<9;i++){const x=12+rnd()*(W-24),y=top+6+rnd()*(H-top-16);R('#e8e4d4',x,y,5,1);R('#e8e4d4',x-1,y-1,1,3);R('#e8e4d4',x+5,y-1,1,3)}R('#e8e4d4',W-30,H-20,6,5);R('#141418',W-29,H-18,1,1);R('#141418',W-27,H-18,1,1)},
+   cobwebs(){for(const [x0,dir] of [[5,1],[W-6,-1]]){for(let k=4;k<=16;k+=4)for(let i=0;i<=k;i++)R('#c8c8d0',x0+dir*i,top+k-i,1,1);line(x0,top,x0+dir*16,top+16,'#c8c8d0')}},
+   coffins(){for(const [x,y] of [[60,top+40],[110,top+90],[250,top+40]]){R('#3a2410',x,y,14,24);R('#6a4020',x+1,y+1,12,22);R('#ffcc3d',x+6,y+5,2,10);R('#ffcc3d',x+3,y+8,8,2)}},
+   spikes(){for(let p=0;p<5;p++){const x=30+rnd()*(W-80),y=top+16+rnd()*(H-top-50);R('#2a2a30',x,y,24,16);for(let j=0;j<4;j++)for(let i=0;i<6;i++){R('#cfd6e0',x+1+i*4,y+1+j*4,1,1);R('#8a8f99',x+i*4,y+2+j*4,3,1)}}},
+   crystals(){for(let k=0;k<10;k++){const edge=k%2,x=edge?(k<5?10+rnd()*30:W-40+rnd()*30):20+rnd()*(W-40),y=edge?top+20+rnd()*(H-top-40):top+6,col=rnd()<.5?'#7fe8ff':'#c88bff';for(let i=0;i<3;i++){const h=6+rnd()*10|0;R(shade(col,.7),x+i*3,y+16-h,3,h);R(col,x+i*3,y+16-h,1,h);R('#ffffff',x+i*3,y+16-h,1,1)}}},
+   water(){const y=H/2+16;R(fl,0,y-2,W,20);R('#1e4a5a',0,y,W,16);for(let i=0;i<50;i++)R('#4a9aa0',rnd()*W,y+1+rnd()*14,4,1);R('#5a6a58',W/2-16,y-2,32,20);for(let x=W/2-16;x<W/2+16;x+=6)R('#445442',x,y-2,1,20)},
+   moss(){for(let i=0;i<60;i++){b.globalAlpha=.7;R(rnd()<.5?'#4f8f4a':'#3a7a3a',rnd()*W,rnd()*H,3+rnd()*5,2)}b.globalAlpha=1},
+   mushrooms(){for(let i=0;i<12;i++){const x=12+rnd()*(W-24),y=top+8+rnd()*(H-top-20),col=rnd()<.5?'#c94f4f':'#e8a040';R('#e8e4d4',x+1,y,2,3);R(col,x-1,y-2,6,2);R('#ffffff',x,y-2,1,1)}},
+   lava(){for(let r2=0;r2<7;r2++){let x=rnd()*W,y=top+rnd()*(H-top);for(let i=0;i<40;i++){R('#ff6a3d',x,y,2,2);if(i%3==0)R('#ffcc3d',x,y,1,1);x+=rnd()*4-1.5;y+=rnd()*3-1.5}}R('#ff6a3d',W-60,H-26,50,18);R('#ffcc3d',W-52,H-22,30,8);R('#c4441f',W-60,H-26,50,2)},
+   gold(){for(const [cx2,cy] of [[30,H-24],[W-34,H-24],[34,top+16],[W-36,top+16]])for(let i=0;i<60;i++)R(rnd()<.5?'#ffcc3d':'#d09a20',cx2+(rnd()-.5)*24*(1-i/80),cy+(rnd()-.5)*10,2,1)},
+   chests(){for(const x of [W/2-50,W/2+36]){const y=top+4;R('#7a4a24',x,y,16,11);R('#9a6a34',x,y,16,3);R('#ffcc3d',x,y+4,16,1);R('#ffcc3d',x+7,y+5,2,3)}},
+   grassedge(){for(let i=0;i<70;i++){const sd=rnd()*4|0,x=sd<2?(sd?rnd()*14:W-14+rnd()*14):rnd()*W,y=sd>=2?(sd==2?H-12+rnd()*12:top+rnd()*6):top+rnd()*(H-top);R(rnd()<.5?'#4a8a40':'#3a7a34',x,y,3,2)}for(let i=0;i<10;i++)R(['#ffcc3d','#ff8fb3','#fff'][i%3],rnd()*W,H-8+rnd()*6,1,1)},
+   fountain(){const x=W/2-80,y=H/2+16;R('#6a6a72',x-24,y-12,48,26);R('#8a8a92',x-24,y-12,48,2);R('#2f7fd6',x-21,y-9,42,20);for(let i=0;i<10;i++)R('#8fd0ff',x-19+rnd()*38,y-7+rnd()*16,3,1);R('#cfd6e0',x-3,y-20,6,14);R('#8fd0ff',x-1,y-24,2,6)},
+   mast(){const x=W/2+70,y=H/2-6;for(const [ex,ey] of [[20,top],[W-20,top],[20,H-22],[W-20,H-22]])line(x,y,ex,ey,'#c8a868');R('#3a2410',x-8,y-7,16,15);R('#6a4422',x-7,y-8,14,15);R('#8a5a30',x-7,y-8,14,2);R('#3a2410',x-9,y+2,18,2)},
+   ropes(){for(const [x,y] of [[40,H-38],[W-60,top+10],[W-70,H-40]]){R('#c8a868',x,y,12,9);R('#a08048',x+2,y+2,8,5);R('#c8a868',x+4,y+3,4,3);R('#a08048',x+5,y+4,2,1)}},
+   maptable(){const x=W/2+80,y=H/2-10;R('#3a2410',x-26,y+12,4,6);R('#3a2410',x+22,y+12,4,6);R('#6a4020',x-28,y-16,56,30);R('#e8d8a8',x-24,y-13,48,24);for(let i=0;i<14;i++)R('#a89868',x-22+rnd()*44,y-11+rnd()*20,3,1);R('#c0303a',x+6,y-2,1,1);R('#c0303a',x+8,y-2,1,1);R('#c0303a',x+7,y-1,1,1);R('#c0303a',x+6,y,1,1);R('#c0303a',x+8,y,1,1)},
+   portholes(){for(const x of [50,130,210,290]){R('#c9a14a',x-6,5,12,12);R('#c9a14a',x-5,4,10,14);R('#2f7fd6',x-4,7,8,8);R('#8fd0ff',x-3,8,3,2)}},
+   cannons(){for(const x of [50,130,210,290]){R('#5a3a20',x-7,top+2,14,6);R('#2a2a30',x-3,top-4,6,14);R('#3a3a40',x-2,top-4,2,14);R('#3a2410',x-8,top+6,3,4);R('#3a2410',x+5,top+6,3,4)}},
+   cannonsDeck(){for(const x of [80,240])for(const yy of [top+2,H-34]){R('#5a3a20',x-7,yy+4,14,6);R('#2a2a30',x-3,yy-2+(yy>H/2?8:0),6,10)}},
+   hammocks(){for(const x of [60,160,260]){R('#8a6a3c',x-17,6,2,6);R('#8a6a3c',x+15,6,2,6);R('#c8b890',x-15,10,30,3);R('#c8b890',x-12,13,24,3);R('#a89868',x-10,15,20,2)}}};
+  for(const d of r.deco)if(D[d])D[d]();
+  if(r.tint){b.globalAlpha=r.tint[1];R(r.tint[0],0,0,W,H);b.globalAlpha=1}
+  return c}
+function drawAmbient(t){
+  if(room.outdoor){
+    for(const w of weeds)for(let i=0;i<w.h;i+=2){cx.fillStyle=biome.tuft;cx.fillRect(Math.round(w.x+Math.sin(t*2+w.x)*(i*.25)),w.y-i,1,2);cx.fillRect(Math.round(w.x+3+Math.sin(t*2+w.x+1)*(i*.25)),w.y-i+1,1,2)}
+    for(const b of bubbles){const snow=biome.n==='Neve';b.y+=(snow?1:-1)*b.s*.016;if(b.y<-4)b.y=H;if(b.y>H+4)b.y=-2;cx.globalAlpha=.4+.4*Math.sin(t*3+b.s);cx.fillStyle=biome.fx;cx.fillRect(Math.round(b.x+Math.sin(t+b.s)*4),Math.round(b.y),1,1);cx.globalAlpha=1}
+    return}
+  if(room.sea){cx.fillStyle='#ffffff30';for(let i=0;i<6;i++){const x=((t*12+i*60)%(W+20))-10;cx.fillRect(Math.round(x),4+(i%3)*4,6,1);cx.fillRect(Math.round(W-x),H-12+(i%3)*3,6,1)}}
+  for(const f of room.torches){const fl=Math.sin(t*14+f.x)*.5+.5,s=f.big?2:f.small?.6:1;
+    cx.globalAlpha=.13+fl*.05;cx.fillStyle='#ffb03d';cx.beginPath();cx.arc(f.x,f.y,(f.big?26:f.small?9:16)+fl*2,0,7);cx.fill();cx.globalAlpha=1;
+    cx.fillStyle='#ff6a3d';cx.fillRect(Math.round(f.x-2*s),Math.round(f.y-3*s),Math.ceil(4*s),Math.ceil(4*s));
+    cx.fillStyle='#ffcc3d';cx.fillRect(Math.round(f.x-1*s),Math.round(f.y-(4+fl)*s),Math.ceil(2*s),Math.ceil(3*s));
+    cx.fillStyle='#fff6c0';cx.fillRect(Math.round(f.x),Math.round(f.y-2*s),1,1)}}
+function drawFx(t){
+  if(room.outdoor)return;const fx=room.fx;
+  if(fx==='fog'){cx.fillStyle='#e0e8f0';for(let i=0;i<6;i++){cx.globalAlpha=.08;cx.fillRect(Math.round(((t*6+i*70)%(W+120))-120),30+i*24,120,14)}cx.globalAlpha=1}
+  else if(fx!=='none')for(const m of motes){
+    if(fx==='rain'){m.y+=5*m.s;m.x-=2*m.s;if(m.y>H){m.y=-6;m.x=Math.random()*W+40}cx.fillStyle='#a8c8e8aa';cx.fillRect(Math.round(m.x),Math.round(m.y),1,4);continue}
+    if(fx==='drip'){m.y+=1.6*m.s;if(m.y>H){m.y=room.top;m.x=Math.random()*W}if(m.o<2.5)continue;cx.fillStyle='#8fc8f0aa';cx.fillRect(Math.round(m.x),Math.round(m.y),1,2);continue}
+    const up=fx==='embers'||fx==='spores';m.y+=(up?-.35:.08)*m.s;m.x+=Math.sin(t+m.o)*.15;if(m.y<room.top)m.y=H;if(m.y>H)m.y=room.top;
+    cx.globalAlpha=fx==='sparkle'?Math.max(0,Math.sin(t*3+m.o)):.35+.25*Math.sin(t*2+m.o);
+    cx.fillStyle={embers:'#ffb03d',sparkle:m.o<3?'#c8a8ff':'#9ff3ff',spores:'#c8ff8a'}[fx]||'#ffffff';cx.fillRect(Math.round(m.x),Math.round(m.y),1,1);cx.globalAlpha=1}
+  if(vign)cx.drawImage(vign,0,0)}
+
+let S=null,camp=null;
+
+function newRun(campId,chIdx){
+  camp=CAMPS[campId];const mixed=chIdx<0;
+  const qs=mixed?camp.chapters.flatMap(c=>c.qs):camp.chapters[chIdx].qs;
+  const boss=bossFor(campId,chIdx);
+  S={state:'play',campId,ch:chIdx,qs,goal:Math.min(mixed?12:8,Math.max(3,qs.length-4)),bossHp:mixed?6:Math.min(4,Math.max(2,qs.length-8)),bossDef:boss,
+     p:{x:W/2,y:H/2},target:null,mons:[],pearls:[],parts:[],shots:[],boss:null,hearts:look.cls==='knight'?4:3,streak:0,score:0,combo:1,kills:0,spawnT:1,pearlT:2,t:0,recent:[],answered:0,right:0,miss:[],shells:0};
+  scene(campId,chIdx);S.p.y=Math.max(S.p.y,room.top+20);hud();show(null)}
+function hud(){
+  $('hHearts').textContent=S?'♥'.repeat(Math.max(0,S.hearts))||'–':'♥♥♥';$('hScore').textContent=S?S.score:0;$('hCombo').textContent='x'+(S?S.combo:1);
+  $('hGoal').textContent=!S?'–':S.boss?`Boss ${S.boss.hp}/${S.bossHp}`:`${S.kills}/${S.goal}`;$('hShells').textContent=wallet.shells}
+
+function pickQ(pref){
+  let pool=S.qs.filter(q=>!S.recent.includes(q.id));if(!pool.length)pool=S.qs;
+  if(pref){const p=pool.filter(q=>q.type!=='mc');if(p.length&&Math.random()<.7)pool=p}
+  const w=pool.map(q=>{const s=stats[q.id]||{r:0,w:0};return Math.max(.3,1+3*s.w-s.r)});
+  let r=Math.random()*w.reduce((a,b)=>a+b,0);let q=pool[0];for(let i=0;i<pool.length;i++){r-=w[i];if(r<=0){q=pool[i];break}}
+  S.recent.push(q.id);if(S.recent.length>Math.min(6,S.qs.length-1))S.recent.shift();return q}
+function edge(){const side=Math.random()*4|0;return side<2?{x:Math.random()*W,y:side?H+10:-10}:{x:side==2?-10:W+10,y:Math.random()*H}}
+function spawn(){const q=pickQ();S.mons.push({...edge(),q,ph:Math.random()*6})}
+
+const keys={};
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;keys[e.key.toLowerCase()]=1;if(S&&S.state==='play'&&e.key.startsWith('Arrow'))e.preventDefault()});
+addEventListener('keyup',e=>{keys[e.key.toLowerCase()]=0});
+function toGame(e){const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*W,y:(e.clientY-r.top)/r.height*H}}
+let drag=false;
+cv.addEventListener('pointerdown',e=>{drag=true;if(S)S.target=toGame(e)});
+cv.addEventListener('pointermove',e=>{if(drag&&S)S.target=toGame(e)});
+addEventListener('pointerup',()=>{drag=false});
+function burst(x,y,col,n){for(let i=0;i<(n||14);i++){const a=Math.random()*6.28,s=20+Math.random()*50;S.parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:.7,c:col})}}
+
+let last=performance.now();
+function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(S&&S.state==='play')update(dt);
+  if(S&&S.state==='quiz')tick(dt);
+  draw(now/1000);requestAnimationFrame(loop)}
+const SPD=()=>look.cls==='archer'?96:72;
+function update(dt){
+  S.t+=dt;const p=S.p;
+  let dx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.q||keys.arrowleft?1:0),dy=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.z||keys.arrowup?1:0);
+  if(dx||dy)S.target=null;
+  if(S.target){const tx=S.target.x-p.x,ty=S.target.y-p.y,d=Math.hypot(tx,ty);if(d>2){dx=tx/d;dy=ty/d}else S.target=null}
+  const m=Math.hypot(dx,dy)||1;p.x=Math.max(10,Math.min(W-10,p.x+dx/m*SPD()*dt));p.y=Math.max(room.top+6,Math.min(H-(room.sea?24:16),p.y+dy/m*SPD()*dt));
+  if(!S.boss&&S.kills<S.goal){S.spawnT-=dt;if(S.spawnT<=0&&S.mons.length<Math.min(4,1+S.goal-S.kills)){spawn();S.spawnT=Math.max(1.6,3.6-S.kills*.2)}}
+  if(!S.boss&&S.kills>=S.goal&&!S.mons.length&&!S.shots.length){S.boss={x:W/2,y:-20,hp:S.bossHp,ph:0,hit:0};hud()}
+  S.pearlT-=dt;if(S.pearlT<=0&&S.pearls.length<5){S.pearls.push({x:16+Math.random()*(W-32),y:room.top+10+Math.random()*(H-room.top-40)});S.pearlT=1.8}
+  for(const g of S.pearls.slice())if(Math.hypot(g.x-p.x,g.y-p.y)<9){S.pearls.splice(S.pearls.indexOf(g),1);S.score+=10;burst(g.x,g.y,'#e8eef4',8);hud()}
+  for(const s of S.shots){const tx=s.to.x-s.x,ty=s.to.y-s.y,d=Math.hypot(tx,ty);const st=240*dt;
+    S.parts.push({x:s.x,y:s.y,vx:0,vy:0,l:.25,c:s.col});
+    if(d<=st){s.done=true;hitTarget(s)}else{s.x+=tx/d*st;s.y+=ty/d*st}}
+  S.shots=S.shots.filter(s=>!s.done);
+  const sp=15+S.kills*.8;
+  for(const mo of S.mons){if(mo.hit)continue;const tx=p.x-mo.x,ty=p.y-mo.y,d=Math.hypot(tx,ty)||1;mo.x+=tx/d*sp*dt;mo.y+=ty/d*sp*dt;mo.ph+=dt*5;if(d<11){ask(mo);return}}
+  const B=S.boss;if(B&&B.hp>0){B.ph+=dt;B.hit=Math.max(0,B.hit-dt);const tx=p.x-B.x,ty=p.y-B.y,d=Math.hypot(tx,ty)||1;if(!B.hit){B.x+=tx/d*11*dt;B.y+=ty/d*11*dt;if(d<22){ask(B,true);return}}}
+  for(const pt of S.parts){pt.x+=pt.vx*dt;pt.y+=pt.vy*dt;pt.l-=dt}S.parts=S.parts.filter(pt=>pt.l>0)}
+function hitTarget(s){
+  const t=s.to;
+  if(t===S.boss){t.hp--;t.hit=1.2;burst(t.x,t.y,'#ff7a5c',24);const d=Math.hypot(t.x-S.p.x,t.y-S.p.y)||1;t.x+=(t.x-S.p.x)/d*50;t.y=Math.max(20,t.y+(t.y-S.p.y)/d*50);hud();if(t.hp<=0)setTimeout(win,500)}
+  else{burst(t.x,t.y,'#ffffff');S.mons.splice(S.mons.indexOf(t),1)}}
+function spr(im,x,y,sc,bob,flip){const w=im.width*sc,h=im.height*sc;
+  cx.fillStyle='#0003';cx.fillRect(Math.round(x-w/2+3),Math.round(y+h/2-1),w-6,2);
+  cx.save();cx.translate(Math.round(x),Math.round(y-h/2+(bob||0)));if(flip)cx.scale(-1,1);cx.drawImage(im,Math.round(-w/2),0,w,h);cx.restore()}
+function draw(t){
+  cx.drawImage(bg,0,0);drawAmbient(t);
+  if(!S||S.state==='menu'){spr(IMG.sub,W/2,H/2+4,2,Math.sin(t*2)*2);spr(IMG[monSet.mc],W/2-70,H/2+20,2,-Math.abs(Math.sin(t*3))*3);spr(IMG[monSet.short],W/2+70,H/2-24,2,Math.sin(t*6)*3,true);spr(IMG[monSet.long],W/2+46,H/2+30,2,0,true);drawFx(t);return}
+  for(const g of S.pearls)cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6);
+  const items=S.mons.map(m=>({y:m.y,f:()=>spr(IMG[monSet[m.q.type]],m.x,m.y,2,Math.sin(m.ph)*2,m.x>S.p.x)}));
+  if(S.boss&&S.boss.hp>0){const B=S.boss;items.push({y:B.y,f:()=>{if(B.hit&&(t*20|0)%2)return;spr(IMG[S.bossDef.img],B.x,B.y,3,Math.sin(B.ph*2)*2,B.x>S.p.x);
+    const w=40;cx.fillStyle='#000';cx.fillRect(Math.round(B.x-w/2)-1,Math.round(B.y-30),w+2,5);cx.fillStyle='#ff5d5d';cx.fillRect(Math.round(B.x-w/2),Math.round(B.y-29),Math.round(w*B.hp/S.bossHp),3)}})}
+  items.push({y:S.p.y,f:()=>spr(IMG.sub,S.p.x,S.p.y,2,S.state==='play'?Math.sin(t*6):0)});
+  items.sort((a,b)=>a.y-b.y).forEach(i=>i.f());
+  drawFx(t);
+  for(const pt of S.parts){cx.fillStyle=pt.c;cx.fillRect(Math.round(pt.x),Math.round(pt.y),2,2)}
+  for(const s of S.shots){cx.fillStyle=s.col;cx.fillRect(Math.round(s.x)-2,Math.round(s.y)-2,4,4)}
+  if(S.boss&&S.boss.y<30&&S.boss.hp>0){cx.fillStyle='#000a';cx.fillRect(0,H/2-12,W,22);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.textAlign='center';cx.fillText('BOSS: '+nm(S.bossDef.name),W/2,H/2+3)}
+  if(S.target){cx.strokeStyle='#ffcc3d88';cx.strokeRect(Math.round(S.target.x)-2,Math.round(S.target.y)-2,4,4)}}
+requestAnimationFrame(loop);
+
+/* ---------- quiz ---------- */
+let cur=null,isBoss=false,answered=false,tLeft=0,tMax=0;
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
+function ask(target,boss){
+  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
+  $('qMon').textContent=boss?tr('bossAtk')(nm(S.bossDef.name),target.hp):tr('challenge')(monName(monSet[q.type],0));
+  $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
+  tMax=tLeft=timerMul?Math.round(({mc:25,short:35,long:100}[q.type]+(boss?10:0))*timerMul*(look.cls==='mage'?1.3:1)):0;$('tbar').hidden=!timerMul;$('tfill').style.width='100%';
+  const body=$('qBody');
+  if(q.type==='mc'){
+    const opts=shuffle([q.correct,...q.wrong]);
+    body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
+    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(answered)return;const ok=b.dataset.o===q.correct;
+      body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');resolve(ok)});
+    body.querySelector('button').focus();
+  }else{
+    const long=q.type==='long';
+    body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
+    const a=$('ans');a.focus();
+    a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();check()}});
+    $('btnAns').onclick=check;$('btnSkip').onclick=()=>{if(!answered)resolve(false)};
+  }
+  show('ovQuiz')}
+function tick(dt){if(!tMax||answered)return;tLeft-=dt;const f=Math.max(0,tLeft/tMax);const el=$('tfill');el.style.width=(f*100)+'%';el.style.background=f<.25?'var(--red)':f<.5?'var(--gold)':'var(--ok)';
+  if(tLeft<=0){const q=cur.q;if(q.type==='mc')$('qBody').querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});resolve(false,'@timeout')}}
+async function check(){
+  if(answered)return;const q=cur.q,v=$('ans').value.trim();if(!v)return;
+  if(q.type==='short'){const n=norm(v);resolve(q.ans.some(a=>{const m=norm(a);return n===m||(m.length>4&&lev(n,m)<=(m.length>9?2:1))}));return}
+  answered='checking';$('btnAns').disabled=true;$('btnAns').textContent=tr('checking');
+  const kw=keyCheck(v,q.keys);let ok=kw.ok,note=tr('kw')(kw.hit.length,q.keys.length,kw.miss);
+  if(sample){try{
+    const r=await sample.json(gradePrompt(q,v),{modelTier:'quick'});
+    if(r&&typeof r.ok==='boolean'){ok=r.ok;note=String(r.feedback||note)}}catch(e){}}
+  answered=false;resolve(ok,note)}
+function keyCheck(v,keys){const n=norm(v);const hit=[],miss=[];
+  for(const k of keys){const words=norm(k).split(' ').filter(w=>w.length>2);const ok=words.length&&words.every(w=>n.includes(w.slice(0,Math.max(4,w.length-2))));(ok?hit:miss).push(k)}
+  return{ok:hit.length>=Math.ceil(keys.length/2),hit,miss}}
+function resolve(ok,note){
+  if(answered===true)return;answered=true;const q=cur.q;const s=stats[q.id]||{r:0,w:0};ok?s.r++:s.w++;stats[q.id]=s;
+  S.answered++;let html='';
+  if(ok){S.right++;const pts=Math.round((isBoss?300:MON[q.type].pts)*S.combo*(look.cls==='barb'?1.5:1));S.score+=pts;S.combo=Math.min(5,S.combo+1);const sh=(S.combo>3?2:1)*(look.cls==='rogue'?2:1);S.shells+=sh;wallet.shells+=sh;S.streak++;
+    html=`<strong>${esc(tr('good')(pts,sh))}</strong>`;if(look.cls==='paladin'&&S.streak%5===0&&S.hearts<3){S.hearts++;html+=`<br>${esc(tr('healed'))}`}}
+  else{S.hearts--;S.combo=1;S.streak=0;const right=q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):q.keys.join(', ');
+    html=`<strong>${esc(note==='@timeout'?tr('timeout'):tr('wrong'))} ${esc(tr('lostHeart'))}</strong><br>${esc(tr('rightAns'))} ${esc(right)}`;S.miss.push(q)}
+  if(note&&note!=='@timeout')html+=`<br><span class="mute">${esc(note)}</span>`;
+  if(q.exp)html+=`<br>${esc(q.exp)}`;
+  const fb=$('qFb');fb.innerHTML=html;fb.className='fb on '+(ok?'ok':'no');cur.ok=ok;
+  const b=$('btnAns');if(b)b.disabled=true;const sk=$('btnSkip');if(sk)sk.disabled=true;
+  $('qNext').hidden=false;$('btnNext').focus();saveAll();hud()}
+function next(){
+  const {t,ok}=cur;cur=null;
+  if(ok&&isBoss){const d=Math.hypot(t.x-S.p.x,t.y-S.p.y)||1;t.x+=(t.x-S.p.x)/d*45;t.y=Math.max(20,t.y+(t.y-S.p.y)/d*45);t.hit=1.5}
+  if(ok){S.kills+=isBoss?0:1;if(!isBoss)t.hit=1;S.shots.push({x:S.p.x,y:S.p.y-6,to:t,col:(WEAPONS.find(w=>w.id===look.weapon)||WEAPONS[0]).col})}
+  else if(isBoss){const d=Math.hypot(t.x-S.p.x,t.y-S.p.y)||1;t.x+=(t.x-S.p.x)/d*60;t.y=Math.max(20,t.y+(t.y-S.p.y)/d*60);t.hit=1}
+  else{burst(t.x,t.y,'#ff5d5d');S.mons.splice(S.mons.indexOf(t),1)}
+  for(const m of S.mons){if(m===t)continue;const d=Math.hypot(m.x-S.p.x,m.y-S.p.y)||1;if(d<45){m.x+=(m.x-S.p.x)/d*45;m.y+=(m.y-S.p.y)/d*45}}
+  if(S.hearts<=0)return lose();
+  S.state='play';hud();show(null)}
+$('btnNext').onclick=next;
+addEventListener('keydown',e=>{
+  if(!S||S.state!=='quiz')return;
+  if(answered===true&&e.key==='Enter'){e.preventDefault();next();return}
+  if(!answered&&cur&&cur.q.type==='mc'&&/^[1-9]$/.test(e.key)){const b=$('qBody').querySelectorAll('button')[e.key-1];if(b)b.click()}});
+function missList(){const uniq=[...new Map(S.miss.map(q=>[q.id,q])).values()];
+  return uniq.length?'<p style="margin:12px 0 0"><strong>'+esc(tr('review'))+'</strong></p><ul class="miss">'+uniq.map(q=>`<li>${esc(q.q)}<br><span class="mute">${esc(q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):(q.exp||q.keys.join(', ')))}</span></li>`).join('')+'</ul>':''}
+function endScreen(title,stats,btns){S.state='over';$('endTitle').textContent=title;$('endStats').textContent=stats;$('endMiss').innerHTML=missList();
+  $('endBtns').innerHTML='';btns.forEach(([l,f,g])=>{const b=document.createElement('button');b.textContent=l;if(g)b.className='ghost';b.onclick=f;$('endBtns').append(b)});show('ovEnd');$('endBtns').firstChild.focus()}
+function win(){
+  if(S.state==='over')return;const stars=Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
+  const P=prog[S.campId]=prog[S.campId]||{};const k=S.ch<0?'mix':S.ch;const old=P[k]||{stars:0,best:0};P[k]={stars:Math.max(old.stars,stars),best:Math.max(old.best,S.score),boss:true};saveAll();
+  const acc=Math.round(S.right/S.answered*100);const nextCh=S.ch>=0&&S.ch+1<camp.chapters.length?S.ch+1:null;const cid=S.campId,ch=S.ch;
+  const btns=[];if(nextCh!=null)btns.push([tr('nextCh'),()=>newRun(cid,nextCh)]);btns.push([tr('replay'),()=>newRun(cid,ch),nextCh!=null],[tr('map'),()=>openMap(cid),true]);
+  endScreen(`${tr('beaten')(nm(S.bossDef.name))} ${'★'.repeat(stars)}${'☆'.repeat(3-stars)}`,tr('winStats')(S.score,S.right,S.answered,acc,S.shells),btns);hud()}
+function lose(){const cid=S.campId,ch=S.ch;const acc=S.answered?Math.round(S.right/S.answered*100):0;
+  endScreen(tr('lost'),tr('loseStats')(S.score,S.right,S.answered,acc),[[tr('retry'),()=>newRun(cid,ch)],[tr('map'),()=>openMap(cid),true]])}
+
+/* ---------- menu ---------- */
+function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd'].forEach(o=>$(o).classList.toggle('on',o===id))}
+function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
+function renderHome(){
+  S=null;hud();scene('custom',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
+  $('camps').innerHTML=list.map(id=>{const c=CAMPS[id];
+    if(id==='custom'&&!c)return `<button class="camp ghost" data-c="custom"><strong>${esc(tr('myCamp'))}</strong><span class="mute">${esc(tr('myCampSub'))}</span></button>`;
+    if(!c)return `<button class="camp ghost" disabled><strong>${esc((BUILTIN.find(b=>b.id===id)||{}).name)}</strong><span class="mute">${esc((BUILTIN.find(b=>b.id===id)||{}).failed?tr('unavail'):tr('loading'))}</span></button>`;
+    const n=c.chapters.length,d=campDone(id),q=c.chapters.reduce((a,ch)=>a+ch.qs.length,0);
+    const th=themeOf(id);return `<button class="camp ghost" data-c="${id}"><strong>${esc(c.name)}</strong>${th?esc(nm(th.label))+' · ':''}${tr('card')(n,q,d)}<span class="meter"><i style="width:${n?d/n*100:0}%"></i></span></button>`}).join('');
+  $('camps').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const id=b.dataset.c;if(id==='custom'&&!CAMPS.custom){$('deck').scrollIntoView({behavior:'smooth'});return}openMap(id)});
+  show('ovHome')}
+const starHtml=n=>'★'.repeat(n)+`<span style="opacity:.25">${'★'.repeat(3-n)}</span>`;
+function openMap(id){
+  S=null;hud();camp=CAMPS[id];const P=prog[id]||{};scene(id,0);
+  $('mapTitle').textContent=camp.name;$('mapInfo').textContent=tr('mapInfo')(campDone(id),camp.chapters.length)+' '+tr('monLegend')(monName(monSet.mc,1),monName(monSet.short,1),monName(monSet.long,1));
+  const rows=camp.chapters.map((c,i)=>{const p=P[i];const st=starHtml(p?p.stars:0);
+    return `<button class="ch ghost" data-i="${i}"><span class="n">${i+1}</span><span><strong>${esc(c.title)}</strong><br><span class="mute">${esc(nm(roomOf(id,i).n))} · ${esc(tr('qs')(c.qs.length))} · Boss: ${esc(nm(bossFor(id,i).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${st}</span></button>`});
+  if(camp.chapters.length>1){const p=P.mix;rows.push(`<button class="ch ghost" data-i="-1"><span class="n">∞</span><span><strong>${esc(tr('mixed'))}</strong><br><span class="mute">${esc(nm(roomOf(id,-1).n))} · ${esc(tr('mixedSub'))} · Boss: ${esc(nm(bossFor(id,-1).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${starHtml(p?p.stars:0)}</span></button>`)}
+  $('chs').innerHTML=rows.join('');
+  $('chs').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>newRun(id,+b.dataset.i));
+  $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');show('ovMap')}
+$('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
+$('btnBack').onclick=renderHome;
+$('btnGoDeck').onclick=()=>$('deck').scrollIntoView({behavior:'smooth'});
+
+/* ---------- guardaroba ---------- */
+function renderLook(){
+  const pv=$('pv').getContext('2d');pv.imageSmoothingEnabled=false;pv.clearRect(0,0,15,15);pv.drawImage(IMG.sub,0,0);
+  const cols=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map((c,i)=>`<button class="col${look[k]===i?' sel':''}" data-k="${k}" data-v="${i}" style="background:${c}" aria-label="${label} ${i+1}"></button>`).join('')}</div></div>`;
+  const items=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map(it=>{const own=wallet.owned.includes(it.id);return `<button class="${look[k]===it.id?'sel':''}" data-k="${k}" data-v="${it.id}" data-c="${it.c}">${esc(nm(it.n))}${own?'':' · '+esc(tr('cost')(it.c))}</button>`}).join('')}</div></div>`;
+  const pick=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map(it=>`<button class="${look[k]===it.id?'sel':''}" data-k="${k}" data-v="${it.id}">${esc(nm(it.n))}</button>`).join('')}</div></div>`;
+  $('lookOpts').innerHTML=`<p class="px" style="margin:0 0 8px;color:var(--gold)">${esc(tr('coins')(wallet.shells))}</p>`+pick('cls',CLASSES,tr('cls'))+`<p class="mute" style="margin:-4px 0 10px">${esc(tr('perk')[look.cls])}</p>`+pick('race',RACES,tr('race'))+items('hat',HATS,tr('hat'))+items('weapon',WEAPONS,tr('weapon'))+cols('suit',SUIT,tr('suit'))+cols('acc',ACC,tr('acc'))+cols('hair',HAIR,tr('hair'))+cols('skin',raceOf(look).skin,look.race==='dragon'?tr('scales'):tr('skin'));
+  $('lookOpts').querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.k,v=b.dataset.v;
+    if(k==='hat'||k==='weapon'){if(!wallet.owned.includes(v)){const c=+b.dataset.c;if(wallet.shells<c){$('lookMsg').textContent=tr('need')(c,wallet.shells);return}wallet.shells-=c;wallet.owned.push(v);$('lookMsg').textContent=tr('bought')}look[k]=v}
+    else if(k==='cls'){look.cls=v;const w=clsOf(look).w;if(!wallet.owned.includes(w))wallet.owned.push(w);look.weapon=w;$('lookMsg').textContent=tr('perk')[v]}
+    else if(k==='race')look.race=v;
+    else look[k]=+v;
+    IMG.sub=buildSub(look);saveAll();hud();renderLook()})}
+$('btnLook').onclick=()=>{$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
+$('btnLookDone').onclick=renderHome;
+
+/* ---------- caricamento campagne ---------- */
+function loadCustom(){const c=parse(customTxt,tr('myCamp'));if(c.chapters.length){if(c.name==='Materia')c.name=tr('myCamp');CAMPS.custom=c}else delete CAMPS.custom}
+applyLang();loadCustom();renderHome();
+const deckCache={};
+function loadBuiltins(){const l=lang;BUILTIN.forEach(b=>{delete CAMPS[b.id];b.failed=0;const key=l+b.id;
+  const done=t=>{if(l!==lang)return;deckCache[key]=t;const c=parse(t,b.name);if(c.chapters.length)CAMPS[b.id]=c;if(!S&&$('ovHome').classList.contains('on'))renderHome()};
+  if(deckCache[key]){done(deckCache[key]);return}
+  fetch(deckFile(b.id)).then(r=>{if(!r.ok)throw 0;return r.text()}).then(done).catch(()=>{if(l!==lang)return;b.failed=1;if(!S&&$('ovHome').classList.contains('on'))renderHome()})})}
+loadBuiltins();
+document.querySelectorAll('[data-lang]').forEach(btn=>btn.onclick=()=>{if(btn.dataset.lang===lang)return;lang=btn.dataset.lang;store.set('ab_lang',lang);applyLang();loadCustom();S=null;loadBuiltins();renderHome()});
+
+/* ---------- mazzo personale ---------- */
+$('deckTxt').value=customTxt;
+function saveDeck(txt,msg){customTxt=txt;store.set('aa_deck',txt);$('deckTxt').value=txt;loadCustom();const c=CAMPS.custom;
+  $('deckMsg').textContent=msg||(c?tr('saved')(c.chapters.length,c.chapters.reduce((a,x)=>a+x.qs.length,0),c.name):tr('noneValid'));
+  if(!S&&$('ovHome').classList.contains('on'))renderHome()}
+$('btnSave').onclick=()=>saveDeck($('deckTxt').value);
+let resetArm=false;
+$('btnReset').onclick=()=>{if(!resetArm){resetArm=true;$('btnReset').textContent=tr('sure');setTimeout(()=>{resetArm=false;$('btnReset').textContent=tr('reset')},3000);return}
+  stats={};prog={};resetArm=false;saveAll();$('btnReset').textContent=tr('reset');$('deckMsg').textContent=tr('resetDone');if(!S)renderHome()};
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;$('notes').value=await f.text();$('genMsg').textContent=tr('loaded')(f.name)};
+
+$('btnPrompt').onclick=async()=>{const t=genPrompt($('nQ').value,$('notes').value.trim()||tr('notesHere'));
+  try{await navigator.clipboard.writeText(t);$('genMsg').textContent=tr('copied')}
+  catch(e){$('notes').value=t;$('genMsg').textContent=tr('copyFail')}};
+let sample=null;
+(async()=>{try{if(window.claude&&claude.use){sample=await claude.use('sample');if(sample)$('btnGen').hidden=false}}catch(e){}})();
+$('btnGen').onclick=async()=>{
+  const notes=$('notes').value.trim();if(notes.length<80){$('genMsg').textContent=tr('genShort');return}
+  const b=$('btnGen');b.disabled=true;$('genMsg').textContent=tr('genReading');
+  try{const r=await sample(genPrompt($('nQ').value,notes.slice(0,60000)),{modelTier:'default',onText:({text})=>{$('genMsg').textContent=tr('genWriting')((text.match(/^\?/gm)||[]).length)}});
+    const added=parse(r.text);const n=added.chapters.reduce((a,c)=>a+c.qs.length,0);
+    if(!n)throw{message:tr('noQ')};
+    saveDeck((customTxt.trim()+'\n\n'+r.text.trim()).trim(),tr('genAdded')(n,added.chapters.length))}
+  catch(e){$('genMsg').textContent=e.code==='rate_limited'?tr('genRate'):e.code==='not_granted'?tr('genNA'):tr('genFail')(e.message||'error')}
+  b.disabled=false};
+}
+</script>
+</body>
+</html>

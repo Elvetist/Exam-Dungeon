@@ -1,0 +1,928 @@
+# Materia: Europäische Integration
+## Capitolo 1: Breve storia dell'integrazione europea (Geschichte der europäischen Integration)
+? Quale obiettivo politico centrale perseguiva la Dichiarazione Schuman (Schuman-Erklärung) del 9 maggio 1950?
+* Rendere una guerra tra Francia e Germania «materialmente impossibile» mettendo carbone e acciaio sotto un'Alta Autorità comune
+- Creare subito una federazione politica europea con un parlamento eletto direttamente
+- Istituire un'unione doganale per tutti i prodotti industriali dell'Europa occidentale
+- Creare una comunità di difesa europea con un esercito comune
+> Schuman puntava a eliminare l'antagonismo franco-tedesco con una «solidarietà di fatto» (Solidarität der Tat) nel settore di carbone e acciaio, come prima tappa verso una federazione europea.
+
+? Quali Stati erano i sei fondatori della CECA (EGKS, Montanunion)?
+* Belgio, Francia, Germania, Italia, Lussemburgo, Paesi Bassi
+- Belgio, Francia, Germania, Italia, Regno Unito, Paesi Bassi
+- Francia, Germania, Italia, Spagna, Belgio, Lussemburgo
+- Francia, Germania, Italia, Danimarca, Paesi Bassi, Belgio
+> I sei Stati fondatori della Comunità europea del carbone e dell'acciaio (1950/51, Trattato di Parigi) erano B, F, D, I, L e NL; il Regno Unito aderì solo nel 1973.
+
+? Che cosa istituirono i Trattati di Roma (Römische Verträge) del 1957?
+* La CEE (EWG) e l'Euratom, con unione doganale e mercato comune basato sulle quattro libertà
+- L'Unione europea con tre pilastri e l'Unione economica e monetaria
+- Il Consiglio d'Europa (Europarat) e la CEDU
+- Lo spazio Schengen e l'abolizione dei controlli alle frontiere interne
+> I Trattati di Roma crearono la Comunità economica europea e l'Euratom: unione doganale, mercato comune (merci, servizi, persone, capitali), politica agricola comune, politica commerciale e diritto della concorrenza.
+
+? Quale novità NON fu introdotta dal Trattato di Maastricht (1992)?
+* La Carta dei diritti fondamentali con lo stesso rango dei trattati
+- La struttura a tre pilastri (CE, PESC, polizia e giustizia)
+- L'Unione economica e monetaria (Wirtschafts- und Währungsunion)
+- La cittadinanza dell'Unione (Unionsbürgerschaft) e la procedura di codecisione
+> La Carta dei diritti fondamentali (Grundrechtecharta) divenne vincolante solo con Lisbona (2009); Maastricht creò l'UE con tre pilastri, l'UEM, la cittadinanza UE e la codecisione.
+
+? Quale affermazione sul Trattato di Lisbona (in vigore 2009) è corretta?
+* Ha abolito la struttura a pilastri, rafforzato il Parlamento e esteso la maggioranza qualificata nel Consiglio
+- Ha introdotto per la prima volta l'elezione diretta del Parlamento europeo
+- È stato il trattato costituzionale respinto nel 2005
+- Ha creato il mercato interno con l'Atto unico europeo
+> Lisbona fu una «riforma di compromesso» dopo il fallimento del Trattato costituzionale (2005): Carta dei diritti, abolizione dei pilastri, ulteriore parlamentarizzazione e più QMV.
+
+? Quale organizzazione è spesso confusa con l'UE ma NON è un organo dell'UE?
+* Il Consiglio d'Europa (Europarat), fondato nel 1949
+- Il Consiglio europeo (Europäischer Rat)
+- Il Consiglio dell'UE (Rat der EU)
+- La Corte di giustizia dell'UE (EuGH)
+> Il Consiglio d'Europa è un'organizzazione per democrazia e diritti umani; non è un organo UE ed è una classica domanda trabocchetto.
+
+? Quali sono le tre dimensioni dell'integrazione presentate nel corso?
+* Verticale (profondità), settoriale (ampiezza), orizzontale (estensione territoriale)
+- Economica, politica, culturale
+- Legislativa, esecutiva, giudiziaria
+- Sovranazionale, intergovernativa, transnazionale
+> L'integrazione verticale misura quanto centralmente si decide, quella settoriale quanti ambiti politici sono coperti, quella orizzontale quanti Stati partecipano.
+
+? In quale anno fu firmato il Trattato di Roma (Römische Verträge)?
+= 1957
+> Nel 1957 furono istituite la CEE e l'Euratom.
+
+? In quale anno si tenne la prima elezione diretta del Parlamento europeo (erste Direktwahl des EP)?
+= 1979
+> Dal 1979 il Parlamento europeo è eletto direttamente ogni cinque anni.
+
+? Quale atto del 1986 lanciò il programma del mercato interno (Binnenmarktprogramm)?
+= Atto unico europeo | Atto Unico | Einheitliche Europäische Akte | EEA
+> L'Atto unico europeo (1986) avviò il programma per il mercato interno.
+
+? Come si chiamano i criteri di adesione del 1993 (democrazia, economia di mercato, acquis)?
+= Criteri di Copenaghen | Copenaghen | Kopenhagener Kriterien
+> I criteri di Copenaghen richiedono democrazia e diritti umani, un'economia di mercato funzionante e l'adozione dell'Acquis communautaire.
+
+? Quale politico francese disse «L'Europe se fera dans les crises»?
+= Jean Monnet | Monnet
+> Monnet, primo presidente dell'Alta Autorità, sosteneva che l'Europa sarebbe stata la somma delle soluzioni date alle crisi.
+
+? Spiega come Ernst Haas (1958) definisce l'integrazione.
+~ trasferimento lealtà, aspettative, attività politiche, nuovo centro, istituzioni sovranazionali
+> Per Haas gli attori politici spostano le loro lealtà, aspettative e attività politiche verso un nuovo centro, le cui istituzioni rivendicano competenze sugli Stati nazionali.
+
+? Descrivi la logica di fondo dell'integrazione europea nella sua fase iniziale e come si è sviluppata in seguito.
+~ progetto di pace, integrazione economica, carbone e acciaio, approfondimento, allargamento, policrisi
+> L'integrazione nacque come progetto di pace attraverso l'economia (carbone e acciaio) e si sviluppò in profondità, ampiezza ed estensione territoriale; dal 2008 è segnata da una policrisi (euro, migrazione, Brexit, Covid, Ucraina).
+
+? Perché il Consiglio dei ministri (Ministerrat) fu creato accanto all'Alta Autorità della CECA, e cosa mostra questo sul carattere dell'integrazione?
+~ pressione NL e D, contrappeso intergovernativo, Alta Autorità sovranazionale, tensione permanente
+> Il Consiglio nacque su pressione di Paesi Bassi e Germania come contrappeso intergovernativo all'Alta Autorità sovranazionale; fin dall'inizio l'integrazione combina logica sovranazionale e intergovernativa.
+
+## Capitolo 2: L'UE come sistema politico (Die EU als politisches System)
+? Quale istituzione detiene il diritto di iniziativa legislativa (Initiativrecht) nell'UE?
+* La Commissione europea
+- Il Consiglio europeo
+- Il Parlamento europeo
+- La presidenza di turno del Consiglio dell'UE
+> Solo la Commissione propone leggi (agenda-setter); il Consiglio europeo non adotta atti legislativi.
+
+? Come funziona la maggioranza qualificata (qualifizierte Mehrheit, QMV) nel Consiglio dell'UE?
+* Almeno il 55% degli Stati membri (15 su 27) che rappresentino almeno il 65% della popolazione UE
+- La maggioranza semplice degli Stati membri, indipendentemente dalla popolazione
+- Almeno due terzi degli Stati che rappresentino almeno il 50% della popolazione
+- Almeno il 65% degli Stati membri che rappresentino il 55% della popolazione
+> La QMV è una doppia maggioranza che combina uguaglianza degli Stati e uguaglianza dei cittadini; non è una maggioranza semplice.
+
+? Quale compito spetta al Consiglio europeo (Europäischer Rat)?
+* Fissare i grandi orientamenti politici e proporre il presidente della Commissione, senza legiferare
+- Adottare la legislazione insieme al Parlamento a maggioranza qualificata
+- Controllare l'applicazione del diritto UE come «custode dei trattati»
+- Rappresentare gli interessi funzionali dei cittadini europei
+> Il Consiglio europeo (capi di Stato e di governo) dà le linee guida, propone il presidente della Commissione e l'Alto rappresentante e decide di regola per consenso, ma non fa diritto.
+
+? Nella tabella della «separazione dei poteri» dell'UE, quale organo è l'esecutivo intergovernativo?
+* Il Consiglio europeo
+- La Commissione europea
+- Il Consiglio dell'UE
+- Il Parlamento europeo
+> L'esecutivo sovranazionale è la Commissione, quello intergovernativo il Consiglio europeo; il Consiglio dell'UE è il legislativo intergovernativo.
+
+? Che cosa caratterizza il metodo comunitario (Gemeinschaftsmethode)?
+* La Commissione propone, Parlamento e Consiglio (a QMV) decidono su un piano di parità
+- Il Consiglio europeo decide all'unanimità e il Parlamento viene solo consultato
+- Il Parlamento propone e la Commissione decide a maggioranza
+- Gli Stati membri negoziano trattati fuori dal quadro UE
+> Il metodo comunitario corrisponde alla procedura legislativa ordinaria; il metodo intergovernativo (es. PESC) prevede unanimità e un Parlamento debole.
+
+? Quale affermazione sulla presidenza di turno del Consiglio (Ratspräsidentschaft) è corretta?
+* Organizza e guida le sessioni del Consiglio e cerca compromessi, ma non ha diritto di iniziativa
+- Può condurre autonomamente la politica estera dell'UE
+- Dura due anni e mezzo ed è eletta dal Parlamento
+- Presiede anche il Consiglio Affari esteri
+> La presidenza ruota ogni sei mesi, organizza i lavori e rappresenta il Consiglio verso le altre istituzioni; il Consiglio Affari esteri è presieduto dall'Alto rappresentante.
+
+? Quale di questi NON è un argomento del deficit democratico (Demokratiedefizit) presentato nel corso?
+* Il Parlamento europeo non viene eletto direttamente
+- Responsabilità poco chiare dovute all'intreccio dei poteri
+- Legittimazione solo indiretta di Consiglio e Commissione
+- Mancanza di un «demos» e di una sfera pubblica europea integrata
+> Il PE è eletto direttamente dal 1979; il deficit riguarda la sua legittimazione imperfetta e i poteri limitati, non l'assenza di elezioni.
+
+? Quale istituzione è chiamata «custode dei trattati» (Hüterin der Verträge)?
+= Commissione europea | Commissione | Kommission | Europäische Kommission
+> La Commissione sorveglia l'applicazione del diritto UE e avvia le procedure d'infrazione (art. 17 TUE).
+
+? Come si chiama l'organo dei capi di Stato e di governo, istituzionalizzato con l'Atto unico e organo UE da Lisbona?
+= Consiglio europeo | Europäischer Rat
+> Il Consiglio europeo si riunisce almeno quattro volte l'anno e ha un presidente con mandato di 2,5 anni.
+
+? Come si chiama in tedesco la procedura in cui Commissione propone e PE e Consiglio decidono alla pari?
+= ordentliches Gesetzgebungsverfahren | procedura legislativa ordinaria | Mitentscheidungsverfahren | codecisione
+> È la procedura standard del metodo comunitario, introdotta a Maastricht come codecisione.
+
+? In quale città ha sede il Parlamento europeo secondo il materiale del corso?
+= Strasburgo | Strassburg | Strasbourg
+> Il PE ha sede a Strasburgo ed è un parlamento di commissioni organizzato per gruppi politici (Fraktionen).
+
+? Spiega perché nell'UE si parla di «intreccio dei poteri» (Gewaltenverschränkung) invece che di separazione dei poteri.
+~ organi sovranazionali, organi intergovernativi, legislativo condiviso, Commissione iniziativa, responsabilità poco chiare
+> L'UE combina organi sovranazionali (Commissione, PE, Corte) e intergovernativi (Consiglio, Consiglio europeo) che condividono le funzioni: ad esempio la legislazione spetta a PE e Consiglio su proposta della Commissione. Ciò rende le responsabilità poco chiare.
+
+? Confronta l'iniziativa dei cittadini europei (Europäische Bürgerinitiative) con l'iniziativa popolare svizzera (Volksinitiative).
+~ un milione di firme, un quarto degli Stati, non vincolante, votazione popolare, modifica costituzionale
+> L'ICE richiede 1 milione di firme da almeno un quarto degli Stati ed è solo un invito non vincolante alla Commissione; l'iniziativa svizzera con 100'000 firme porta a una votazione popolare e, se accolta, modifica la Costituzione.
+
+? Quali tre elementi distinguono le procedure decisionali dell'UE?
+~ iniziativa esclusiva Commissione, approvazione PE, QMV o unanimità
+> Le procedure si distinguono per (1) l'iniziativa esclusiva della Commissione, (2) la necessità dell'approvazione del PE e (3) il voto in Consiglio a maggioranza qualificata o all'unanimità.
+
+## Capitolo 3: L'UE come comunità di diritto (Die EU als Rechtsgemeinschaft)
+? Quale atto di diritto derivato (Sekundärrecht) si applica direttamente in tutti gli Stati membri senza recepimento?
+* Il regolamento (Verordnung)
+- La direttiva (Richtlinie)
+- La raccomandazione (Empfehlung)
+- Il parere (Stellungnahme)
+> Il regolamento è generale e pienamente vincolante; la direttiva vincola solo negli obiettivi e va recepita entro un termine.
+
+? Quale principio stabilì la sentenza Van Gend en Loos (1963)?
+* L'effetto diretto (Direktwirkung): anche i singoli sono soggetti del diritto UE e possono invocarlo
+- Il primato (Vorrang) del diritto UE sul diritto nazionale
+- Il mutuo riconoscimento dei prodotti (gegenseitige Anerkennung)
+- Il controllo ultra vires da parte delle corti costituzionali nazionali
+> Van Gend en Loos definì il diritto comunitario come «nuovo ordinamento giuridico» con effetto diretto; il primato venne con Costa v ENEL (1964).
+
+? Quale affermazione sull'effetto diretto delle direttive è corretta?
+* Le direttive hanno effetto diretto solo verticale, cioè verso lo Stato
+- Le direttive hanno effetto diretto verticale e orizzontale come i regolamenti
+- Le direttive non hanno mai effetto diretto
+- Le direttive hanno effetto diretto solo tra privati
+> I regolamenti agiscono verticalmente e orizzontalmente, le direttive solo verticalmente (nei confronti dello Stato).
+
+? Quale procedura davanti alla Corte di giustizia costituisce la maggior parte dei casi?
+* Il rinvio pregiudiziale (Vorabentscheidungsverfahren, art. 267 TFUE)
+- La procedura d'infrazione (Vertragsverletzungsverfahren, art. 258 TFUE)
+- Il ricorso di annullamento (Nichtigkeitsklage, art. 263 TFUE)
+- Il ricorso in carenza (Untätigkeitsklage, art. 265 TFUE)
+> Nel rinvio pregiudiziale i giudici nazionali sottopongono questioni di interpretazione; la sentenza vincola ma deve essere applicata dal giudice nazionale.
+
+? Secondo l'approccio PCP (Börzel 2021), quale Stato tende ad attuare peggio il diritto UE?
+* Uno Stato potente, con scarsa capacità amministrativa e fortemente politicizzato
+- Uno Stato piccolo, con un'amministrazione efficiente e che considera l'UE legittima
+- Uno Stato potente, con amministrazione efficiente e poco politicizzato
+- Uno Stato piccolo, con scarsa capacità ma che considera l'UE legittima
+> Power, Capacity, Politicization: gli Stati potenti plasmano meglio la politica UE ma la attuano peggio; capacità e legittimità percepita migliorano l'attuazione.
+
+? Secondo la risposta propria del riassunto (non dalle slide), perché l'art. 7 TUE (sospensione dei diritti di voto) è definito una «spada spuntata» (stumpfes Schwert)?
+* Perché l'accertamento di una violazione grave richiede l'unanimità nel Consiglio europeo e Ungheria e Polonia si proteggevano a vicenda
+- Perché la decisione spetta alla Corte di giustizia, che non ha competenza sui valori
+- Perché può essere attivato solo dal Parlamento europeo a maggioranza semplice
+- Perché prevede solo multe simboliche senza effetti sui fondi
+> Il requisito dell'unanimità blocca l'art. 7 (risposta propria del riassunto); il meccanismo dello Stato di diritto taglia invece i fondi UE con voto a QMV del Consiglio.
+
+? Secondo Kelemen (2020), quale fattore NON spiega perché il democratic backsliding è possibile nell'UE?
+* Il diritto di veto della Commissione sulle elezioni nazionali
+- La politicizzazione parziale: le famiglie partitiche proteggono i loro membri
+- I fondi UE che sostengono la crescita economica
+- La libera circolazione, che permette agli oppositori di emigrare
+> Kelemen cita politicizzazione parziale (es. Fidesz nel PPE), denaro UE e libera circolazione (exit e rimesse).
+
+? Quale sentenza del 1964 stabilì il primato (Anwendungsvorrang) del diritto UE?
+= Costa v ENEL | Costa contro ENEL | Costa/ENEL | Costa
+> Il diritto UE prevale sul diritto nazionale, distinguendosi dal diritto internazionale classico.
+
+? Quale principio è legato alla sentenza Cassis de Dijon (1979)?
+= mutuo riconoscimento | reciproco riconoscimento | gegenseitige Anerkennung
+> Un prodotto venduto legalmente in uno Stato membro può essere venduto ovunque: integrazione negativa che crea pressione per regole comuni.
+
+? Come si chiama la tesi di Kelemen e Pavone (2023) secondo cui la Commissione applica il diritto con moderazione?
+= tolleranza sovranazionale | supranationale Nachsicht | supranational forbearance | indulgenza sovranazionale
+> La Commissione privilegia il dialogo politico per non mettere a rischio il proprio diritto d'iniziativa, dato che i governi vogliono meno integrazione.
+
+? Come si chiama il trattato che risale al Trattato CEE del 1957 e disciplina le competenze dell'UE?
+= TFUE | AEUV | Trattato sul funzionamento dell'Unione europea | Vertrag über die Arbeitsweise der EU
+> Il TUE (da Maastricht) regola organi e valori; il TFUE regola competenze e compiti.
+
+? Che cosa si intende per «costituzionalizzazione» (Konstitutionalisierung) del diritto UE e quali sono i suoi limiti?
+~ effetto diretto, primato, quasi-federazione, dipendenza dagli Stati, controllo ultra vires
+> Con effetto diretto e primato la Corte ha reso il diritto UE simile a quello di una federazione; tuttavia l'applicazione dipende dagli Stati e corti come il BVerfG tedesco si riservano un controllo ultra vires, mentre la Corte costituzionale polacca ha contestato il primato.
+
+? Spiega il fenomeno del democratic backsliding e gli strumenti dell'UE per contrastarlo.
+~ smantellamento graduale, procedura d'infrazione, articolo 7, meccanismo Stato di diritto, taglio fondi
+> Il backsliding è lo smantellamento graduale delle norme democratiche da parte di governi eletti (Ungheria, Polonia 2015-2023). L'UE dispone della procedura d'infrazione, dell'art. 7 TUE (bloccato dall'unanimità) e del meccanismo di condizionalità che taglia i fondi a QMV.
+
+? Distingui diritto primario e diritto derivato e indica i tipi di atti del diritto derivato.
+~ TUE e TFUE, Carta dei diritti, regolamento, direttiva, decisione, raccomandazione
+> Il diritto primario (TUE, TFUE, Carta dei diritti) ha carattere costituzionale; il diritto derivato comprende regolamenti (diretti), direttive (da recepire), decisioni (caso singolo) e raccomandazioni e pareri (non vincolanti).
+
+## Capitolo 4: L'UE come sistema di integrazione differenziata (Differenzierte Integration)
+? Che cosa si intende per differenziazione verticale (vertikale Differenzierung)?
+* Il diverso grado di centralizzazione delle decisioni a seconda dell'ambito politico
+- Il fatto che non tutti gli Stati partecipino a tutte le politiche
+- La differenza tra diritto primario e diritto derivato
+- La gerarchia tra Corte di giustizia e corti nazionali
+> La differenziazione verticale riguarda la competenza UE che varia per settore (es. difesa 1,5 contro politica monetaria 5,0 sulla scala 0-5).
+
+? Quale esempio illustra la differenziazione orizzontale (horizontale Differenzierung)?
+* UE, eurozona, spazio Schengen e SEE hanno estensioni territoriali diverse
+- La politica monetaria è più centralizzata della difesa
+- Il Consiglio vota a QMV in alcuni settori e all'unanimità in altri
+- I regolamenti si applicano direttamente, le direttive no
+> La differenziazione orizzontale significa che l'estensione territoriale varia per ambito politico; partecipano anche non membri come la Svizzera.
+
+? Quale caratteristica appartiene all'integrazione differenziata costituzionale (konstitutionelle DI)?
+* Motivata da sovranità e identità, tipica delle modifiche dei trattati, per lo più permanente
+- Motivata da efficienza e capacità, tipica degli allargamenti, per lo più temporanea
+- Motivata da efficienza, legata all'approfondimento, per lo più temporanea
+- Motivata da identità, legata agli allargamenti, per lo più temporanea
+> La DI costituzionale (sovereignty) serve all'approfondimento (deepening), es. gli opt-out di DK e UK dall'UEM a Maastricht; quella strumentale (capacity) serve all'allargamento (widening).
+
+? Quale evento è l'esempio tipico di integrazione differenziata strumentale (instrumentelle DI)?
+* L'allargamento «big bang» 2004/07 con periodi transitori
+- Gli opt-out di Danimarca e Regno Unito dall'UEM a Maastricht
+- Il referendum sulla Brexit del 2016
+- L'opt-out della Polonia dalla Carta dei diritti fondamentali
+> La DI strumentale nasce da differenze di capacità ed efficienza durante gli allargamenti ed è per lo più temporanea (Übergangsfristen).
+
+? Perché la Svizzera NON è considerata una federazione asimmetrica?
+* Perché la Costituzione federale attribuisce a tutti i cantoni le stesse competenze
+- Perché non ha cantoni con lingue diverse
+- Perché le competenze sono tutte centralizzate a livello federale
+- Perché i cantoni non partecipano alla revisione costituzionale
+> Una federazione è asimmetrica se competenze o diritti sono distribuiti in modo ineguale tra gli enti (Scozia, Québec, Catalogna, Alto Adige); in Svizzera tutti i cantoni hanno le stesse competenze.
+
+? Secondo Hooghe e Marks (2023), che cosa caratterizza la «holding-together differentiation»?
+* Tiene unite comunità divise, è duratura e rischia un feedback autorinforzante
+- Serve a guadagnare scala nei beni collettivi ed è per lo più temporanea
+- Si applica solo ai nuovi Stati membri durante i periodi transitori
+- È decisa dalla Corte di giustizia per proteggere il mercato interno
+> La holding-together differentiation è permanente e uno status speciale può rafforzare il separatismo (tesi: Brexit); la coming-together differentiation è spesso temporanea («Europa a due velocità»).
+
+? Quale funzione svolge la DI orizzontale secondo il corso?
+* È il meccanismo centrale di compensazione tra allargamento e approfondimento
+- Serve esclusivamente a escludere gli Stati che violano lo Stato di diritto
+- Sostituisce il voto a maggioranza qualificata nel Consiglio
+- Garantisce che tutti gli Stati applichino tutte le politiche allo stesso ritmo
+> Con forte eterogeneità politica, economica e sociale, la DI orizzontale permette di conciliare widening e deepening.
+
+? Chi definì nel 1996 la DI come «the general mode of integration strategies which try to reconcile heterogeneity»?
+= Stubb | Alexander Stubb
+> La definizione di Stubb (1996) sottolinea che la differenziazione serve a gestire l'eterogeneità nell'UE.
+
+? Come si chiama in inglese l'approfondimento dell'integrazione, a cui serve la DI costituzionale?
+= deepening | approfondimento | Vertiefung
+> La DI costituzionale serve al deepening, quella strumentale al widening (allargamento).
+
+? Quale autore guida il volume (2022) che descrive l'UE come «sistema di integrazione differenziata» insieme a Rittberger e Schimmelfennig?
+= Leuffen | Dirk Leuffen
+> Leuffen, Rittberger e Schimmelfennig (2022) descrivono l'UE come «one Europe» con centralizzazione ed estensione territoriale che variano per funzione.
+
+? Quali sono le tre dimensioni dei sistemi politici secondo Leuffen et al. e come si collegano alla DI?
+~ centralizzazione, ampiezza funzionale, estensione territoriale, verticale, orizzontale
+> Centralizzazione, ampiezza funzionale ed estensione territoriale descrivono un sistema politico; la DI verticale riguarda la centralizzazione variabile per settore, la DI orizzontale l'estensione territoriale variabile.
+
+? Discuti vantaggi e svantaggi dell'integrazione differenziata.
+~ progresso nonostante veti, gestione eterogeneità, complessità, meno trasparenza, Europa à la carte
+> La DI permette di avanzare nonostante veti ed eterogeneità e mantiene gli Stati nel sistema; però aumenta complessità e opacità, rischia il «Rosinenpicken» (Europa à la carte) e crea disuguaglianze tra centro e periferia. (Risposta propria del riassunto, non dalle slide.)
+
+? Confronta la DI nell'UE con il federalismo svizzero.
+~ federalismo asimmetrico, DI orizzontale, DI verticale, cantoni uguali, competenze variabili
+> La DI orizzontale assomiglia a un federalismo asimmetrico perché non tutti gli Stati partecipano a tutte le politiche, mentre la DI verticale corrisponde a competenze centrali variabili per settore. La Svizzera invece è simmetrica: tutti i cantoni hanno le stesse competenze.
+
+## Capitolo 5: Teorie dell'integrazione (Integrationstheorien)
+? Quale tipo di spillover descrive la logica «mercato interno → moneta comune»?
+* Spillover funzionale
+- Spillover politico
+- Spillover istituzionale
+- Spillover geografico
+> Lo spillover funzionale nasce dalla logica materiale: l'integrazione di un settore crea esternalità che richiedono integrazione in un altro.
+
+? Secondo il neofunzionalismo, chi sono gli attori centrali dell'integrazione?
+* Commissione, Corte di giustizia e gruppi transnazionali
+- I governi nazionali e i potenti gruppi d'interesse interni
+- L'opinione pubblica e i partiti politici
+- Il Consiglio europeo e le corti costituzionali nazionali
+> Il neofunzionalismo (Haas 1958) sottolinea gli attori sovranazionali e transnazionali; il LI punta sui governi, il postfunzionalismo su opinione pubblica e partiti.
+
+? Quale fase NON fa parte del modello a tre stadi del liberalismo intergovernativo (Moravcsik)?
+* Trasferimento delle lealtà dei cittadini verso il centro sovranazionale
+- Formazione delle preferenze nazionali
+- Negoziati intergovernativi basati sull'interdipendenza asimmetrica
+- Scelta istituzionale per garantire impegni credibili (credible commitments)
+> Il trasferimento di lealtà è un concetto neofunzionalista (Haas); il LI prevede preferenze, negoziati e scelta istituzionale.
+
+? Perché il liberalismo intergovernativo si chiama «liberale»?
+* Perché le preferenze nazionali nascono dagli interessi economici di potenti gruppi interni
+- Perché sostiene politicamente il libero mercato europeo
+- Perché considera i cittadini come attori principali dell'integrazione
+- Perché si oppone al realismo negando il ruolo dei governi
+> Non esiste un interesse nazionale unitario: varia per settore in base agli interessi di gruppi potenti (es. associazioni); il contrario è l'intergovernativismo realista (Hoffmann 1966).
+
+? Quale critica viene rivolta al liberalismo intergovernativo?
+* Spiega solo la «high politics» e sottovaluta gli attori sovranazionali e le dinamiche nel tempo
+- Non riesce a spiegare la stagnazione della «Eurosclerosi»
+- Sopravvaluta il ruolo dell'identità e della politicizzazione
+- Ignora completamente il ruolo dei governi nazionali
+> Il LI è debole sul policy-making quotidiano, sulle core state powers e sul lock-in (Pierson 1996), ma resta una «baseline theory».
+
+? Che cosa prevede il postfunzionalismo in caso di alta politicizzazione?
+* Stagnazione o integrazione differenziata
+- Sempre più integrazione grazie allo spillover
+- Integrazione sul minimo comune denominatore
+- Uscita automatica degli Stati euroscettici
+> Per Hooghe e Marks l'identità e la politicizzazione generano un feedback negativo che frena l'integrazione.
+
+? Secondo la sintesi di Leuffen et al. (2022), che cosa succede con bassa politicizzazione?
+* L'integrazione è stabilizzata da applicazione sovranazionale, QMV e veto del PE e portata avanti dagli spillover
+- L'integrazione si blocca perché i governi perdono interesse
+- Si produce soprattutto integrazione differenziata per ragioni identitarie
+- Le decisioni passano esclusivamente al Consiglio europeo all'unanimità
+> Interdipendenza e convergenza delle preferenze guidano l'integrazione; solo con alta politicizzazione si arriva a stagnazione o differenziazione.
+
+? Quale autore pubblicò «The Uniting of Europe» (1958), opera fondante del neofunzionalismo?
+= Ernst Haas | Haas
+> Haas descrive l'integrazione come processo di piccoli passi che crea un nuovo sistema politico.
+
+? Quale autore ha sviluppato il liberalismo intergovernativo («The Choice for Europe», 1998)?
+= Andrew Moravcsik | Moravcsik
+> Per Moravcsik l'integrazione è una serie di scelte razionali dei governi nazionali.
+
+? Come si chiama il passaggio, descritto da Hooghe e Marks, dal consenso tacito al dissenso che vincola i governi?
+= constraining dissensus | dissenso vincolante | dissenso costrittivo
+> Dal «permissive consensus» si è passati al «constraining dissensus»: parte della popolazione vede l'integrazione come minaccia all'identità.
+
+? Come si chiama la fase di stagnazione degli anni '60-'70 che mise in crisi il neofunzionalismo?
+= Eurosclerosi | Eurosklerose | Eurosclerosis
+> Veto francese all'adesione UK, politica della sedia vuota (1965), compromesso di Lussemburgo (1966) e fallimento del piano Werner.
+
+? Spiega il «community-scale dilemma» del postfunzionalismo.
+~ beni pubblici, efficienza su larga scala, comunità piccole, identità, politicizzazione
+> I beni pubblici si forniscono in modo efficiente su larga scala, ma le persone si sentono legate a piccole comunità; quando l'integrazione diventa visibile, l'identità viene mobilitata e frena l'integrazione.
+
+? Applica le tre teorie dell'integrazione al rapporto tra Svizzera e UE.
+~ spillover, oltre 120 accordi, FlaM, pagamento compensativo, identità nazionale, no al SEE
+> NF: l'interdipendenza crea pressione per sempre più accordi (oltre 120). LI: la Svizzera negozia settorialmente secondo gli interessi di export e sindacati (FlaM); l'UE ha più potere (ghigliottina, contributo di coesione come side-payment). PF: democrazia diretta e identità nazionale politicizzano l'Europa (no al SEE 1992, UDC) e portano a differenziazione invece che adesione. (Risposta propria del riassunto, non dalle slide.)
+
+? Confronta neofunzionalismo, liberalismo intergovernativo e postfunzionalismo per attori, dinamica e risultato atteso.
+~ attori sovranazionali, governi nazionali, opinione pubblica, feedback positivo, minimo comune denominatore, stagnazione
+> NF: attori sovranazionali, feedback positivo, sempre più integrazione. LI: governi, nessuna dinamica autonoma, integrazione al minimo comune denominatore. PF: opinione pubblica e partiti, feedback negativo, stagnazione o differenziazione.
+
+## Capitolo 6: Il futuro dell'UE: crisi, partiti e opinione pubblica (Krisen, Parteien, öffentliche Meinung)
+? Che cosa afferma la tesi del «Failing Forward» (Jones, Kelemen e Meunier 2016)?
+* Istituzioni incomplete causano crisi, a cui si risponde con nuovi passi d'integrazione di nuovo incompleti
+- Le crisi portano sempre alla disintegrazione dell'UE
+- Ogni crisi viene risolta con una riforma completa dei trattati
+- L'UE fallisce perché gli Stati escono dopo ogni crisi
+> La tesi combina LI (minimo comune denominatore nei momenti critici) e NF (spillover negativi creano pressione), es. unione monetaria senza unione fiscale.
+
+? Secondo Schimmelfennig (2024), quale crisi è un esempio di «Polity Attack»?
+* La Brexit
+- La crisi dell'euro
+- La pandemia di Covid
+- La crisi migratoria del 2015
+> I Polity Attacks colpiscono identità, valori e principi costituzionali dell'UE e portano a una chiusura verso gli avversari (Russia, Brexit, Stato di diritto); i Polity Failures (euro, Covid, migrazione) portano a costruzione di capacità.
+
+? Come viene classificata la crisi Covid nel corso?
+* Esogena e simmetrica
+- Endogena e asimmetrica
+- Esogena e asimmetrica
+- Endogena e simmetrica
+> La Covid venne dall'esterno e colpì tutti in modo simile, fu meno politicizzata; la crisi dell'euro fu asimmetrica (endogena secondo la risposta più plausibile, ma il materiale la segna come incerta).
+
+? Quale strumento NON faceva parte della risposta alla crisi Covid?
+* La garanzia comune dei depositi bancari
+- NextGenerationEU, finanziato con debito comune
+- SURE per il lavoro ridotto (Kurzarbeit)
+- Il programma PEPP della BCE
+> La garanzia comune dei depositi manca ancora nell'unione bancaria nata dalla crisi dell'euro.
+
+? Che cosa distingue l'euroscetticismo «morbido» (weicher Euroskeptizismus) da quello «duro»?
+* Critica singole istituzioni o politiche ma sostiene l'adesione
+- Rifiuta l'UE per principio e chiede l'uscita
+- Riguarda solo i partiti di sinistra radicale
+- Si limita alla critica della politica monetaria della BCE
+> L'euroscetticismo duro chiede l'uscita (Brexit); quello morbido critica politiche specifiche (spesso critica di sinistra all'UE «neoliberale»).
+
+? Che cosa descrive la relazione a «U rovesciata» nell'euroscetticismo?
+* I partiti di centro sono i più europeisti, quelli agli estremi (sinistra e destra radicale) i più euroscettici
+- Il sostegno all'UE cresce in modo lineare da sinistra a destra
+- I partiti agli estremi sono i più europeisti
+- Il sostegno all'UE dipende soprattutto dalla dimensione economica
+> Il sostegno all'UE dipende più dalla dimensione culturale (liberale-autoritaria) che da quella economica.
+
+? Quale principio difese l'UE27 nei negoziati sulla Brexit?
+* L'indivisibilità delle quattro libertà: niente «Rosinenpicken»
+- La possibilità di accesso al mercato interno senza libera circolazione
+- L'adesione del Regno Unito al SEE come compromesso
+- Il mantenimento del Regno Unito nell'unione doganale
+> L'UE27 rimase compatta; l'accordo commerciale dal 2021 prevede libero scambio senza libera circolazione, e la Brexit ebbe un effetto deterrente invece che di contagio.
+
+? Quale articolo del TUE disciplina l'uscita di uno Stato membro, usato per la Brexit?
+= 50 | articolo 50 | Art. 50 EUV
+> Il Regno Unito uscì il 31.1.2020 sulla base dell'art. 50 TUE dopo il referendum del 2016.
+
+? Come si chiama il fondo di ripresa da 750 miliardi di euro, finanziato con debito, creato dopo la Covid?
+= NextGenerationEU | NextGenEU | NGEU | Next Generation EU
+> NGEU destinava i fondi soprattutto al Sud e all'Est.
+
+? Quale accordo del 2024 ha riformato asilo e migrazione con procedure di frontiera e «solidarietà flessibile»?
+= Patto sulla migrazione e l'asilo | Migrationspakt | Pact on Migration and Asylum | Patto migrazione
+> Prevede procedure alle frontiere esterne, chiavi di ripartizione e solidarietà flessibile (accoglienza, denaro o altri contributi).
+
+? Quali tre conflitti di fondo (Ferrera, Kriesi e Schelkle 2024) hanno innescato le crisi dal 2008?
+~ sovranità, solidarietà, identità
+> Conflitti su chi decide (sovranità), chi riceve cosa (solidarietà) e chi siamo (identità); l'UE è sopravvissuta grazie alla «forza paradossale di un centro debole».
+
+? Spiega perché la crisi migratoria del 2015 è considerata asimmetrica e come l'UE ha risposto.
+~ Stati frontiere esterne, Dublino primo ingresso, nessuna ridistribuzione, rafforzamento Frontex, Patto 2024
+> Gli Stati alle frontiere esterne erano più colpiti perché Dublino assegna la competenza allo Stato di primo ingresso senza ridistribuzione e le agenzie erano deboli. L'UE ha potenziato Frontex e adottato il Patto 2024 con procedure di frontiera e solidarietà flessibile.
+
+? Confronta la risposta alla crisi dell'euro con quella alla crisi Covid.
+~ intergovernativa, ESM, unione bancaria, apprendimento, debito comune, NextGenerationEU
+> La crisi dell'euro ebbe una risposta intergovernativa con ESM, BCE, Fiscal Compact e unione bancaria incompleta, mentre il federalismo fiscale fu respinto dal Nord. Con la Covid, imparando dall'euro, l'UE introdusse strumenti finanziati con debito comune come SURE e NextGenerationEU.
+
+## Capitolo 7: Breve storia delle relazioni Svizzera-UE (Geschichte des Verhältnisses Schweiz-EU)
+? Che cosa prevede la clausola ghigliottina (Guillotine-Klausel) dei Bilaterali I?
+* Se la Svizzera disdice uno dei sette accordi, decadono tutti
+- La Corte di giustizia può annullare gli accordi in caso di violazione
+- Ogni accordo decade automaticamente dopo dieci anni
+- L'UE può sospendere qualsiasi accordo in caso di referendum negativo
+> La ghigliottina lega giuridicamente i sette accordi, impedendo alla Svizzera di separarne singoli accordi; esiste anche una «mini-ghigliottina» tra Schengen e Dublino.
+
+? Quale affermazione sull'accordo di libero scambio (Freihandelsabkommen) del 1972 è corretta?
+* Non ha creato un'unione doganale: la Svizzera mantiene controlli doganali e può concludere propri accordi
+- Ha integrato la Svizzera nell'unione doganale della CEE
+- Comprendeva la libera circolazione delle persone
+- Prevedeva il recepimento dinamico del diritto CEE
+> L'ALS è la base del commercio di merci (prodotti industriali senza dazi) ma è un classico trattato internazionale senza unione doganale.
+
+? Quale di questi accordi NON faceva parte dei Bilaterali I?
+* Schengen/Dublino
+- Libera circolazione delle persone
+- Trasporti terrestri e aerei
+- Ostacoli tecnici al commercio
+> I sette accordi dei Bilaterali I comprendevano libera circolazione, trasporti terrestri e aerei, agricoltura, ricerca, ostacoli tecnici e appalti pubblici; Schengen/Dublino arrivò con i Bilaterali II.
+
+? Nei Bilaterali II (2004/05) che cosa voleva ottenere la Svizzera e che cosa voleva l'UE?
+* La Svizzera voleva Schengen/Dublino, l'UE la fiscalità del risparmio e la lotta contro la frode doganale
+- La Svizzera voleva l'accordo sull'elettricità, l'UE la libera circolazione
+- La Svizzera voleva l'adesione al SEE, l'UE un accordo quadro
+- La Svizzera voleva Horizon, l'UE il contributo di coesione vincolante
+> I Bilaterali II comprendevano nove dossier; come contropartita la Svizzera versò il «miliardo di coesione».
+
+? Quale tema NON era tra i punti controversi dell'accordo istituzionale (InstA)?
+* L'adesione all'euro
+- La direttiva sulla cittadinanza UE (Unionsbürgerrichtlinie)
+- Le misure di accompagnamento (FlaM)
+- Il ruolo della Corte di giustizia UE
+> I punti controversi erano direttiva cittadinanza, FlaM, aiuti di Stato e ruolo della CGUE (più la clausola di denuncia); il Consiglio federale interruppe i negoziati nel 2021.
+
+? Quale alternativa alla via bilaterale offre il pieno accesso al mercato interno ma con recepimento del diritto senza voce in capitolo?
+* L'adesione al SEE (EWR)
+- Un accordo di libero scambio globale come quello del Regno Unito
+- Il recepimento autonomo (autonomer Nachvollzug)
+- Il mantenimento dello status quo senza aggiornamenti
+> Il SEE dà il pieno mercato interno senza codecisione; un ALS globale dà meno accesso e niente libera circolazione; non fare nulla porta all'erosione degli accordi.
+
+? Come cambia la risoluzione delle controversie nei Bilaterali III rispetto alla posizione della Corte UE?
+* Decide un tribunale arbitrale paritetico; la CGUE interviene solo se il diritto UE è direttamente toccato e la sua interpretazione è necessaria e rilevante
+- La CGUE decide in modo vincolante su tutte le controversie bilaterali
+- Le controversie sono decise dal Tribunale federale svizzero
+- Non esiste alcun meccanismo di risoluzione delle controversie
+> Nessun ruolo della CGUE nell'interpretazione del diritto bilaterale; il caso concreto viene deciso dal tribunale arbitrale.
+
+? In quale anno il popolo svizzero respinse lo Spazio economico europeo (EWR-Nein)?
+= 1992
+> Il 6.12.1992 il SEE fu respinto con il 49,7% di sì e la maggioranza dei cantoni contraria (7:16).
+
+? Come si chiamano le misure del 2004 per proteggere i salari svizzeri?
+= misure di accompagnamento | FlaM | flankierende Massnahmen
+> Le FlaM furono il «prezzo» per il consenso dei sindacati alla libera circolazione.
+
+? Quale organizzazione di libero scambio dei «sette esterni» fu fondata nel 1960 con la Svizzera?
+= AELS | EFTA | Associazione europea di libero scambio
+> L'EFTA comprendeva DK, N, A, P, S, UK e CH.
+
+? Quale organo svizzero interruppe unilateralmente i negoziati sull'InstA nel 2021?
+= Consiglio federale | Bundesrat
+> Il Consiglio federale interruppe i negoziati il 26 maggio 2021.
+
+? Descrivi l'interdipendenza tra Svizzera e UE e la tensione che ne deriva.
+~ principale partner commerciale, regioni di confine, integrazione economica, integrazione politica controversa, via bilaterale
+> L'UE è il principale partner commerciale della Svizzera e la Svizzera il quarto dell'UE; le regioni di confine sono snodi dell'integrazione. L'integrazione economica è stretta ma quella politica è molto contestata, perciò dal 1992 la Svizzera segue la via bilaterale.
+
+? Secondo Wasserfallen (2023), perché l'UE è diventata meno aperta al modello selettivo svizzero?
+~ allargamento a Est, intero acquis, Brexit, integrità mercato interno
+> I nuovi membri dell'Est hanno dovuto adottare tutto l'acquis e capiscono poco il modello selettivo svizzero; la Brexit ha irrigidito la posizione UE sull'integrità del mercato interno.
+
+? Spiega le principali differenze tra Bilaterali III e accordo quadro istituzionale.
+~ approccio a pacchetto, protocolli, nessuna super-ghigliottina, recepimento dinamico, misure di compensazione
+> I Bilaterali III sono un pacchetto più ampio con nuovi accordi; le regole istituzionali sono in protocolli nei singoli accordi senza super-ghigliottina. Il recepimento è dinamico e non automatico e le misure di compensazione sono limitate e proporzionate.
+
+## Capitolo 8: Mercato interno e commercio estero (Binnenmarkt und Aussenhandel)
+? Che cosa si intende per integrazione negativa (negative Integration)?
+* L'abbattimento delle barriere, ad esempio tramite il mutuo riconoscimento di Cassis de Dijon
+- L'armonizzazione delle regole a livello europeo
+- L'esclusione degli Stati che violano il diritto UE
+- La riduzione delle competenze dell'UE a favore degli Stati
+> L'integrazione positiva crea invece regole comuni e armonizzazione.
+
+? Che cosa descrive il «Brussels Effect» (Anu Bradford)?
+* L'UE esporta le sue regole nel mondo solo attraverso il mercato
+- L'UE impone le sue regole tramite trattati internazionali vincolanti
+- Le imprese lasciano l'UE per sfuggire alla regolamentazione
+- La burocrazia di Bruxelles rallenta la crescita delle imprese
+> Le imprese applicano il diritto UE a livello globale perché regole uniformi costano meno (de facto) e altri Stati lo adottano (de jure), es. il GDPR (DSGVO).
+
+? Quale NON è un presupposto del Brussels Effect?
+* L'appartenenza di tutti i partner commerciali all'OMC
+- Un mercato grande e ricco
+- La volontà politica di standard elevati
+- Autorità capaci di far rispettare le regole
+> Bradford indica mercato, volontà politica e capacità istituzionale.
+
+? Come si conclude un accordo commerciale nella politica commerciale comune dell'UE?
+* Il Consiglio approva a QMV (unanimità in alcuni settori) e il PE a maggioranza semplice
+- Il Consiglio europeo decide all'unanimità senza il PE
+- La Commissione conclude l'accordo da sola senza approvazione
+- Ogni accordo richiede sempre la ratifica di tutti i parlamenti nazionali
+> Solo gli accordi misti (es. CETA con protezione degli investimenti) richiedono anche la ratifica nazionale; la politica commerciale è competenza esclusiva UE.
+
+? Quale affermazione sul principio Cassis de Dijon nel rapporto Svizzera-UE è corretta?
+* La Svizzera lo applica unilateralmente dal 2010, l'UE non lo applica alla Svizzera
+- Si applica reciprocamente in base all'accordo di libero scambio del 1972
+- È stato introdotto con i Bilaterali I nel 2002
+- Non viene applicato né dalla Svizzera né dall'UE
+> La Svizzera lo applica con la LOTC (THG) dal 2010 in modo unilaterale.
+
+? Che cosa disciplina l'accordo sul reciproco riconoscimento (MRA, ostacoli tecnici al commercio)?
+* Il riconoscimento reciproco delle valutazioni di conformità per circa 2/3 del commercio di beni industriali
+- L'abolizione dei dazi su tutti i prodotti agricoli
+- Il riconoscimento dei titoli professionali
+- La libera circolazione dei capitali
+> L'MRA va aggiornato a ogni nuovo diritto UE; i dispositivi medici non sono più aggiornati dal 2021.
+
+? Secondo Meunier e Nicolaidis (2006), da dove deriva il potere commerciale dell'UE?
+* Dalla grandezza del mercato interno e dal parlare «con una sola voce»
+- Dal suo esercito comune e dalla PESC
+- Dall'euro come valuta di riserva mondiale
+- Dall'adesione di ogni Stato membro all'OMC
+> Potere strutturale (mercato) più potere negoziale istituzionale; limiti: preferenze eterogenee e politicizzazione (CETA, TTIP).
+
+? Come si chiama la politica svizzera, dal 1992, di adeguamento volontario del proprio diritto al diritto UE?
+= recepimento autonomo | adeguamento autonomo | autonomer Nachvollzug
+> La Svizzera adatta il proprio diritto senza obbligo e senza voce in capitolo.
+
+? Quale articolo del TFUE definisce il mercato interno come spazio senza frontiere interne?
+= 26 | articolo 26 | Art. 26 AEUV
+> Art. 26 TFUE: libera circolazione di merci, persone, servizi e capitali.
+
+? Quale accordo del 2009 tra Svizzera e UE semplifica i controlli doganali e crea uno spazio comune di sicurezza doganale?
+= accordo doganale | Zollabkommen | accordo sulle dogane
+> Il nuovo diritto UE in materia va recepito tempestivamente.
+
+? Come si chiama la distinzione tra politiche che creano il mercato e politiche che lo correggono?
+= market-making vs market-correcting | market-making | market-correcting
+> Il mercato interno è soprattutto market-making, con ri-regolazione invece che deregolazione.
+
+? Confronta il mercato interno UE con le relazioni commerciali Svizzera-UE.
+~ quattro libertà, bilateralismo internazionale, commercio di merci, nessuna unione doganale, accesso parziale
+> Il mercato interno è il nucleo sovranazionale dell'UE con quattro libertà e unione doganale. La Svizzera partecipa solo con trattati internazionali, soprattutto per le merci, con adozione puntuale delle regole e senza unione doganale.
+
+? Discuti vantaggi e svantaggi del bilateralismo commerciale svizzero.
+~ sovranità, accordi propri, protezione agricola, accesso incompleto, incertezza giuridica, dipendenza
+> Vantaggi: sovranità, politica commerciale e accordi propri, protezione agricola, nessun contributo al bilancio UE. Svantaggi: accesso incompleto (controlli, servizi, finanza), incertezza giuridica per mancati aggiornamenti, recepimento senza voce e dipendenza asimmetrica. (Risposta propria del riassunto, non dalle slide.)
+
+? Spiega come l'accesso svizzero al mercato finanziario e la libera circolazione dei capitali funzionano senza accordo specifico.
+~ nessun accordo, capitali di fatto liberi, decisioni di equivalenza, equivalenza borsistica
+> Non c'è un accordo sui capitali, ma la circolazione è di fatto libera perché l'UE vieta restrizioni anche verso Stati terzi. L'accesso ai mercati finanziari dipende da decisioni di equivalenza UE, come mostrò la disputa sull'equivalenza borsistica del 2019.
+
+## Capitolo 9: Libera circolazione delle persone e migrazione (Personenfreizügigkeit und Migration)
+? Secondo la direttiva sulla cittadinanza UE (Unionsbürgerrichtlinie 2004/38/CE), quando nasce il diritto di soggiorno permanente?
+* Dopo 5 anni di soggiorno
+- Dopo 3 mesi di soggiorno
+- Dopo 10 anni di soggiorno
+- Solo con l'acquisizione della cittadinanza nazionale
+> Fino a 3 mesi il soggiorno è libero, oltre servono lavoro, studio o mezzi propri con assicurazione malattia, dopo 5 anni nasce il diritto permanente.
+
+? Che cosa stabilì la Corte di giustizia nella sentenza Dano (2014)?
+* Le persone economicamente inattive a lungo non hanno diritto all'assistenza sociale non contributiva
+- La cittadinanza UE garantisce parità di trattamento indipendentemente dallo status economico
+- La libera circolazione vale anche per i cittadini di Stati terzi
+- Gli Stati non possono mai espellere cittadini UE
+> Dopo una fase espansiva (Martinez Sala, Grzelczyk) la giurisprudenza divenne restrittiva (Dano, Alimanovic, García-Nieto), probabilmente per la critica pubblica.
+
+? Quale limitazione vale nell'accordo sulla libera circolazione Svizzera-UE (FZA)?
+* La prestazione di servizi è limitata a 90 giorni all'anno
+- I cittadini UE non possono lavorare in Svizzera senza permesso speciale
+- La libera circolazione vale solo per i lavoratori qualificati
+- La direttiva sulla cittadinanza UE si applica integralmente
+> Inoltre la libertà di stabilimento vale solo per persone fisiche e la direttiva cittadinanza non si applica.
+
+? Secondo il sistema Dublino, quale Stato è di regola competente per una domanda d'asilo?
+* Lo Stato di primo ingresso
+- Lo Stato scelto dal richiedente
+- Lo Stato con la quota più bassa di rifugiati
+- Lo Stato più vicino al Paese d'origine
+> In alternativa lo Stato che ha rilasciato il visto o quello dei parenti stretti; il problema è il carico diseguale sugli Stati alle frontiere esterne.
+
+? Perché la Svizzera trae vantaggio da Dublino?
+* Come Paese interno (Binnenland), circondato da Stati Dublino, è raramente Stato di primo ingresso
+- Perché riceve fondi UE per ogni richiedente
+- Perché non è vincolata dalla regola del primo ingresso
+- Perché può respingere tutte le domande al confine
+> Senza Dublino si temeva di diventare un «Asylreserveland».
+
+? Che cosa prevede la clausola di salvaguardia (Schutzklausel) dei Bilaterali III?
+* La Svizzera può attivarla unilateralmente in caso di forte immigrazione; se il tribunale arbitrale la approva, le contromisure restano limitate all'FZA
+- La Svizzera può introdurre contingenti permanenti senza procedure
+- L'UE decide da sola quando la Svizzera può limitare l'immigrazione
+- La clausola sospende automaticamente tutti gli accordi bilaterali
+> Se il tribunale arbitrale non la approva, l'UE può adottare contromisure in tutti gli accordi bilaterali.
+
+? Come sono cambiate le FlaM con i Bilaterali III?
+* Leggermente indebolite: cauzione solo per imprese sospette, regola degli 8 giorni ridotta a 4 giorni lavorativi
+- Completamente abolite
+- Fortemente rafforzate con un salario minimo nazionale
+- Rimaste identiche senza alcuna modifica
+> Il limite di 90 giorni resta; vale una «clausola di non regresso» per la protezione salariale.
+
+? Quale agenzia UE, creata nel 2004, sostiene gli Stati nel controllo delle frontiere esterne di Schengen?
+= Frontex
+> Frontex sostiene il controllo delle frontiere esterne, i rimpatri e il salvataggio in mare, con crescente «securitizzazione».
+
+? In quale anno il popolo svizzero approvò l'associazione a Schengen/Dublino (54,6% di sì)?
+= 2005
+> L'associazione entrò in vigore nel 2008; l'UDC era contraria, PS e Verdi favorevoli.
+
+? Come si chiama in tedesco il sistema europeo comune di asilo, che non si applica alla Svizzera?
+= GEAS | Gemeinsames Europäisches Asylsystem | CEAS | sistema europeo comune di asilo
+> Il GEAS comprende direttive su procedure, accoglienza e protezione.
+
+? Con quale trattato la cittadinanza dell'Unione (art. 20 TFUE) fu introdotta?
+= Maastricht | Trattato di Maastricht
+> La cittadinanza UE si aggiunge a quella nazionale: libera circolazione, voto alle europee e comunali, protezione consolare.
+
+? Perché in Svizzera la libera circolazione è vista in modo critico, nonostante effetti economici positivi?
+~ costi locali visibili, benefici diffusi, identità nazionale, politicizzazione UDC, democrazia diretta
+> I benefici sono diffusi mentre i costi sono locali e visibili (traffico, affitti, concorrenza nelle regioni di confine). I fattori culturali e identitari pesano più di quelli economici e l'UDC politicizza il tema con la democrazia diretta (risposta propria del materiale).
+
+? Spiega l'evoluzione politica della libera circolazione in Svizzera dal SEE ai Bilaterali I.
+~ paura dumping salariale, sconfitta 1992, clausola valvola, FlaM, coalizione pro-bilaterali
+> Nel 1992 lo scetticismo di destra e sinistra (dumping salariale) contribuì al no al SEE. Con i Bilaterali I si introdussero clausola valvola, transizione graduale e FlaM, creando una coalizione pragmatica pro-bilaterali con Consiglio federale, PS, PPD, PLR e parti sociali.
+
+? Spiega come funziona l'associazione svizzera a Schengen/Dublino e il recepimento dinamico.
+~ mini-ghigliottina, termine due anni, oltre 360 sviluppi, referendum, fine accordo
+> Schengen e Dublino sono legati da una mini-ghigliottina; la Svizzera recepisce gli sviluppi entro 2 anni (oltre 360 dal 2004) con possibilità di referendum (es. direttiva armi 2019). Oggi un rifiuto senza intesa entro 90 giorni porta alla fine dell'accordo; con i Bilaterali III sono invece previste misure di compensazione proporzionate.
+
+## Capitolo 10: Bilancio, coesione, solidarietà (Haushalt, Kohäsion, Solidarität)
+? Come viene adottato il quadro finanziario pluriennale (Mehrjähriger Finanzrahmen, MFR)?
+* La Commissione propone, il Consiglio decide all'unanimità, il PE approva a maggioranza semplice
+- Il Consiglio decide a QMV con il PE in codecisione
+- Il Consiglio europeo decide da solo a maggioranza
+- Il PE decide da solo su proposta della Commissione
+> È una procedura legislativa speciale (art. 312 TFUE); i veri negoziati avvengono nel Consiglio europeo, mentre i bilanci annuali seguono la procedura ordinaria.
+
+? Qual è la principale fonte di entrate del bilancio UE?
+* I contributi basati sul reddito nazionale lordo (RNL) degli Stati membri
+- Le risorse IVA
+- I dazi doganali (risorse proprie tradizionali)
+- La tassa sulla plastica
+> I contributi RNL sono la parte maggiore; esistono sconti per cinque contribuenti netti (DK, D, NL, A, S).
+
+? Quanto è grande approssimativamente il bilancio UE rispetto al PIL dell'UE?
+* Circa l'1% del PIL
+- Circa l'11% del PIL
+- Circa il 5% del PIL
+- Circa il 25% del PIL
+> Il bilancio UE è piccolo (circa 1%), mentre ad esempio il bilancio tedesco corrisponde a circa l'11%.
+
+? Che cosa descrive Freudlsperger (2025) con il concetto di «Reinsurance Polity»?
+* L'UE come riassicurazione degli Stati in crisi transnazionali, con riserve permanenti come rescEU, Frontex e HERA
+- L'UE come Stato federale che assicura direttamente i cittadini
+- L'UE come mercato unico delle assicurazioni
+- Il trasferimento delle pensioni nazionali all'UE
+> Gli Stati restano primi assicuratori dei cittadini; il sostegno UE si rivolge agli Stati e va oltre la polity regolativa senza diventare Stato federale.
+
+? Quale affermazione sul «miliardo di coesione» svizzero (Kohäsionsmilliarde) è corretta?
+* È una misura autonoma svizzera, con progetti concordati bilateralmente, non parte della politica di coesione UE
+- È un contributo versato direttamente nel bilancio UE
+- È stato deciso dal Consiglio dell'UE a maggioranza qualificata
+- Viene gestito dalla Commissione europea come i fondi strutturali
+> Il primo contributo (2007-2017) fu approvato con referendum nel 2006; anche dopo i Bilaterali III il denaro non va all'UE.
+
+? Che cosa accadde alla partecipazione svizzera a Horizon Europe dopo l'interruzione dell'InstA nel 2021?
+* La Svizzera fu esclusa da Horizon Europe
+- La Svizzera ottenne la piena partecipazione
+- La Svizzera fu esclusa da Erasmus+ ma non da Horizon
+- Nulla cambiò perché l'accordo di ricerca è sotto la ghigliottina
+> L'accordo di ricerca non è sotto la ghigliottina; con i Bilaterali III è prevista la piena partecipazione a Horizon ed Erasmus+.
+
+? Secondo la risposta propria del riassunto (non dalle slide), quale teoria spiega meglio il contributo di coesione più alto e vincolante dopo i Bilaterali III?
+* Il liberalismo intergovernativo: side-payment in un negoziato con interdipendenza asimmetrica
+- Il postfunzionalismo, che prevede maggiore disponibilità a pagare
+- Il neofunzionalismo, che spiega bene la logica negoziale
+- Il federalismo fiscale europeo
+> L'economia d'esportazione vuole accesso sicuro al mercato, l'UE ha più potere e il vincolo crea un credible commitment (risposta propria); il PF prevederebbe resistenza.
+
+? Quale fondo è il più grande della politica di coesione UE?
+= FESR | EFRE | Fondo europeo di sviluppo regionale
+> Il FESR cofinanzia progetti in base al livello di sviluppo delle regioni.
+
+? Per quanti anni vale un quadro finanziario pluriennale?
+= 7 | sette
+> L'attuale QFP copre il periodo 2021-2027.
+
+? Quale articolo del TFUE definisce la coesione economica, sociale e territoriale?
+= 174 | articolo 174 | Art. 174 AEUV
+> L'obiettivo è ridurre le disparità tra regioni: solidarietà territoriale.
+
+? Come si chiama il meccanismo del 2020 che permette di tagliare fondi UE per violazioni dello Stato di diritto?
+= meccanismo dello Stato di diritto | Rechtsstaatsmechanismus | condizionalità | Konditionalitätsverordnung
+> Decide il Consiglio a QMV; è una delle novità del QFP 2021-2027.
+
+? Descrivi le novità del QFP 2021-2027.
+~ NextGenEU, debito comune, meccanismo Stato di diritto, Brexit Adjustment Reserve, revisione Ucraina
+> Il QFP 2021-2027 include NextGenEU (debito i cui interessi gravano sui bilanci futuri), il meccanismo dello Stato di diritto, la Brexit Adjustment Reserve e una prima revisione nel 2024 per l'Ucraina.
+
+? Spiega lo sviluppo del contributo svizzero di coesione dal primo contributo ai Bilaterali III.
+~ legge aiuto all'Est, clausola di non discriminazione, sblocco 2021, contributo vincolante, versamento diretto
+> Il primo contributo (2007-2017) si basava sulla legge sull'aiuto all'Est. Il secondo fu bloccato da una clausola di non discriminazione e sbloccato nel 2021. Con i Bilaterali III diventa vincolante (2030-2036, 350 milioni CHF all'anno), sempre versato direttamente nei progetti.
+
+? I sussidi UE aumentano il sostegno all'UE? Argomenta.
+~ legame non automatico, Ungheria, Polonia, fondi e backsliding
+> Un legame esiste ma non è automatico (risposta propria): Ungheria e Polonia hanno ricevuto molti fondi UE, che secondo Kelemen hanno persino stabilizzato governi in backsliding.
+
+## Capitolo 11: Il dibattito politico interno in Svizzera (Innenpolitischer Diskurs in der Schweiz)
+? Secondo Good e Wasserfallen (2026), quali fattori spiegano l'euroscetticismo svizzero in modo particolarmente forte?
+* Identità nazionale e posizionamento a destra
+- Reddito e istruzione
+- Costi e benefici economici individuali
+- Esperienza diretta con i lavoratori frontalieri
+> In Svizzera i fattori utilitaristici non contano; il Paese assomiglia al Regno Unito, non a Norvegia e Islanda.
+
+? Che cosa significa che l'UE è un «Wedge Issue» (Keilthema)?
+* Il tema divide gli elettori dei partiti tradizionali, che quindi sfumano la loro posizione mentre gli sfidanti lo politicizzano
+- Il tema unisce tutti i partiti in una posizione comune
+- Il tema interessa solo i partiti di sinistra
+- Il tema viene deciso esclusivamente dal governo
+> In Svizzera l'UDC politicizza e ne trae vantaggio, il PPD/Centro soffre, il PS si salva con le FlaM.
+
+? Che cosa mostra Lauener e Bernhard (2026) sull'«Elite-Citizen Gap» in Svizzera?
+* I politici sono più europeisti e più polarizzati dei loro elettori; l'élite UDC è più contraria dei suoi elettori
+- Gli elettori sono più europeisti dei politici in tutti i partiti
+- Non ci sono differenze tra élite ed elettori
+- Gli elettori sono più polarizzati dei politici
+> Secondo gli autori la polarizzazione delle élite è il vero motore.
+
+? Secondo il benchmarking (De Vries), perché in Svizzera il sostegno all'UE è più basso?
+* Perché la fiducia nel proprio sistema politico (benchmark interno) è alta
+- Perché i benefici economici dell'UE sono nulli
+- Perché la Svizzera non ha mai osservato l'esperienza di altri Stati
+- Perché l'UE ha vietato i referendum svizzeri
+> Il sostegno dipende dal confronto tra status quo e migliore alternativa; il benchmark esterno è ad esempio la Brexit.
+
+? Quale elemento NON fa parte della definizione di politicizzazione usata nel corso?
+* La diminuzione del numero di attori coinvolti
+- La crescente salienza
+- La polarizzazione
+- Il coinvolgimento di più attori
+> Politicizzazione = salienza + polarizzazione + più attori; richiede strutture di opportunità come imprenditori politici, crisi, campagne e referendum.
+
+? Che cosa si intende per «alleanze empie» (unheilige Allianzen), ad esempio sul voto Frontex?
+* Destra e sinistra respingono insieme un progetto europeo per motivi diversi (sovranità contro protezione salariale e diritti)
+- Partiti di centro e governo si alleano contro le ONG
+- L'UE si allea con i cantoni contro la Confederazione
+- I sindacati si alleano con le associazioni padronali per l'adesione
+> Le maggioranze per la via bilaterale sono quindi fragili e richiedono compromessi come le FlaM.
+
+? Quale spiegazione del sostegno all'UE è «utilitaristica»?
+* Un calcolo costi-benefici, egotropico o sociotropico
+- L'identità nazionale esclusiva
+- L'ideologia sulla dimensione culturale
+- La fiducia nelle élite politiche
+> Reddito e istruzione più alti si associano a più sostegno; le spiegazioni politico-culturali puntano su identità e ideologia.
+
+? Quale partito svizzero politicizza in modo più forte il tema europeo e ne trae vantaggio?
+= UDC | SVP | Unione democratica di centro | Schweizerische Volkspartei
+> L'UDC si schierò contro il SEE e vinse elezioni, ma nelle votazioni UE ebbe raramente successo (eccetto l'iniziativa contro l'immigrazione di massa).
+
+? Come si chiama la strategia con cui i partiti tradizionali sfumano la loro posizione su un tema divisivo?
+= position blurring | sfumatura della posizione | offuscamento della posizione
+> I partiti tradizionali tengono il tema basso per non dividere il loro elettorato.
+
+? Come si chiama il meccanismo per cui gli elettori seguono le indicazioni del proprio partito?
+= cueing | cue di partito | Partei-Cues
+> Poca attenzione al tema dà grande influenza alle élite.
+
+? Spiega i due tipi di benchmarking secondo De Vries e applicali alla Svizzera.
+~ status quo, migliore alternativa, benchmark interno, fiducia sistema, benchmark esterno, Brexit
+> Il sostegno all'UE dipende dal confronto tra status quo e migliore alternativa. Internamente, l'alta fiducia nel sistema svizzero riduce il sostegno; esternamente, la Brexit ha mostrato i limiti del Rosinenpicken e gli elettori svizzeri ne hanno tratto lezione (Malet e Walter 2024).
+
+? Perché le relazioni bilaterali sono un «trade-off» per gli elettori svizzeri?
+~ vantaggi economici, immigrazione, protezione salariale, cross-pressure, framing
+> La cooperazione porta vantaggi economici ma richiede compromessi su immigrazione e salari, creando cross-pressure. Gli indecisi sono il target della mobilitazione, dove contano cue di partito e framing.
+
+? Come favorisce la democrazia diretta la politicizzazione del tema europeo in Svizzera?
+~ referendum, struttura di opportunità, imprenditori politici, UDC, maggioranze fragili
+> I referendum offrono strutture di opportunità agli imprenditori politici come l'UDC, che mobilitano identità e sovranità; le maggioranze per la via bilaterale restano fragili e richiedono compromessi come le FlaM.
+
+## Capitolo 12: Il futuro delle relazioni Svizzera-UE: Bilaterali III (Bilaterale III)
+? Che cosa significa recepimento dinamico del diritto (dynamische Rechtsübernahme) nei Bilaterali III?
+* La Svizzera adotta attivamente ogni aggiornamento nella procedura legislativa ordinaria, referendum compreso
+- Il nuovo diritto UE si applica automaticamente in Svizzera
+- La Svizzera adotta il diritto UE solo su base volontaria senza obblighi
+- La CGUE decide quali norme la Svizzera deve adottare
+> Il recepimento è dinamico ma non automatico; in caso di rifiuto si apre la procedura arbitrale ed eventualmente misure di compensazione limitate.
+
+? Come si compone il tribunale arbitrale previsto dai Bilaterali III?
+* Tre giudici: uno svizzero, uno UE e un presidente scelto di comune accordo
+- Cinque giudici della Corte di giustizia UE
+- Tre giudici nominati dalla Commissione europea
+- Un giudice unico del Tribunale federale svizzero
+> Prima c'è il dialogo nel comitato misto; senza accordo decide il tribunale arbitrale.
+
+? Quale affermazione sulle misure di compensazione (Ausgleichsmassnahmen) è corretta?
+* Devono essere proporzionate, legate al caso e possibili solo se una sentenza arbitrale non viene rispettata
+- Sono sanzioni punitive applicabili in tutti gli accordi
+- Possono consistere in semplici multe
+- Possono essere adottate dall'UE in qualsiasi momento senza procedura
+> Non sono sanzioni ma ristabiliscono l'equilibrio contrattuale; non sono ammesse contromisure in altri accordi, il che segna la fine del «tit for tat» (Horizon, equivalenza borsistica).
+
+? A quale accordo NON si applica il recepimento dinamico del diritto?
+* La parte agricola dell'accordo sull'agricoltura
+- L'accordo sulla libera circolazione delle persone
+- Il nuovo accordo sull'elettricità
+- L'accordo sulla sicurezza alimentare
+> Il recepimento dinamico vale per gli accordi sul mercato interno (libera circolazione, trasporti aerei e terrestri, MRA, elettricità, sicurezza alimentare, sanità parziale), non per la parte agricola.
+
+? Che cosa significa «decision-shaping» per la Svizzera?
+* Partecipazione ai comitati e gruppi di esperti della Commissione, senza diritto di voto e non nel Consiglio o nel PE
+- Diritto di voto nel Consiglio dell'UE sulle questioni del mercato interno
+- Seggio osservatore nel Parlamento europeo
+- Diritto di veto sul nuovo diritto UE rilevante per la Svizzera
+> Un esempio di successo è l'eccezione nella direttiva armi che permette di tenere a casa l'arma d'ordinanza.
+
+? Quale referendum richiede la maggioranza di popolo e cantoni (doppia maggioranza)?
+* Il referendum obbligatorio
+- Il referendum facoltativo
+- L'iniziativa popolare cantonale
+- Il referendum consultivo
+> Il referendum obbligatorio (art. 140 Cost.) vale ad esempio per l'adesione a comunità sovranazionali; il facoltativo richiede 50'000 firme e solo la maggioranza popolare. Per il pacchetto il Consiglio federale propone il facoltativo.
+
+? Quale affermazione sul nuovo accordo sanitario (Gesundheitsabkommen) è corretta?
+* Non è un accordo sul mercato interno, ma la Svizzera accetta comunque il recepimento dinamico
+- È un accordo sul mercato interno con piena partecipazione al mercato farmaceutico
+- Non prevede alcun recepimento del diritto UE
+- È sottoposto alla super-ghigliottina
+> L'accordo prevede la partecipazione al sistema di allerta precoce, all'Health Security Committee e all'ECDC.
+
+? Come si chiama il modello di interpretazione in cui Svizzera e UE sorvegliano ciascuno sul proprio territorio?
+= modello a due pilastri | Zwei-Pfeiler-Modell | due pilastri
+> Non c'è sorveglianza sovranazionale; la CGUE interpreta concetti di diritto UE solo su richiesta del tribunale arbitrale.
+
+? Quale accordo dei Bilaterali III la Svizzera desiderava già dal 2008?
+= accordo sull'elettricità | Stromabkommen | accordo elettrico
+> Prevede la partecipazione al mercato elettrico UE; il nodo era la liberalizzazione del mercato elettrico.
+
+? In quale anno è prevista la votazione popolare sui Bilaterali III?
+= 2028
+> Il Consiglio federale ha trasmesso il pacchetto al Parlamento nel marzo 2026.
+
+? Come si chiama il comitato in cui avviene il primo dialogo in caso di controversia?
+= comitato misto | Gemischter Ausschuss
+> Solo se il dialogo fallisce si passa al tribunale arbitrale.
+
+? Discuti vantaggi e svantaggi della via bilaterale rispetto all'adesione all'UE.
+~ accesso mercato, sovranità, democrazia diretta, nessun diritto di voto, dipendenza, complessità
+> Vantaggi: accesso al mercato interno in settori chiave, sovranità e referendum su ogni recepimento, niente euro, eccezioni come protezione salariale e clausola di salvaguardia. Svantaggi: recepimento senza voto (solo decision-shaping), dipendenza dalla buona volontà UE, reticolo complesso e pagamenti senza voce in capitolo. (Risposta propria del riassunto, non dalle slide.)
+
+? Valuta l'affermazione dell'UDC secondo cui i Bilaterali III significano la «fine della Svizzera come la conosciamo».
+~ recepimento non automatico, referendum possibili, CGUE non decide, compensazioni limitate, perdita reale ma limitata
+> Il recepimento è dinamico ma non automatico, i referendum restano possibili, la CGUE non decide la controversia e le misure di compensazione sono limitate. La perdita di sovranità è reale (pressione e nessuna codecisione) ma limitata. (Risposta propria del riassunto, non dalle slide.)
+
+? Quali sarebbero le conseguenze di un rifiuto dei Bilaterali III?
+~ erosione accordi, nessun aggiornamento, niente accordo elettrico, incertezza ricerca, tit for tat
+> Gli accordi esistenti sul mercato interno si eroderebbero senza aggiornamenti; non ci sarebbero gli accordi su elettricità e sanità, ci sarebbe incertezza sui programmi di ricerca e continuerebbero le contromisure politiche «tit for tat». (Risposta propria del riassunto, non dalle slide.)
