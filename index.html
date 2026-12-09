@@ -68,6 +68,9 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .fb.on{display:block}.fb.ok{background:#2f5a2440;border:2px solid var(--ok)}.fb.no{background:#6b201840;border:2px solid var(--red)}
 .mute{color:var(--mute);font-size:14px}
 .tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
+#ovHome{place-items:start center}
+.modes{margin-top:6px}.modes button{flex:1 1 150px}
+.sech{margin:18px 0 0;padding-top:12px;border-top:2px dashed var(--line);font:700 17px "Pixelify Sans",monospace;color:var(--gold)}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
 .camp{display:block;position:relative;z-index:0;isolation:isolate;text-align:left;background:none;color:var(--parchInk);padding:16px 12px 12px;font:400 15px "Atkinson Hyperlegible",sans-serif;border:0;box-shadow:none}
 .camp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,#f4e6c6,var(--parch) 55%,#dcc59a);border:2px solid #6a4524;border-radius:3px 6px 4px 7px;box-shadow:3px 4px 0 #0009;transform:rotate(-.8deg);transition:transform .15s;pointer-events:none}
@@ -126,8 +129,9 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <h3 data-t="homeH"></h3>
         <p class="mute" style="margin:0" data-t="homeP"></p>
         <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span data-lbt="nameL" style="white-space:nowrap"></span> <input id="pName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto"></label></div>
+        <div class="row modes"><button class="ghost" id="btnDuel" data-dt="btn" hidden></button><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
+        <h4 class="sech" data-t="campH"></h4>
         <div class="camps" id="camps"></div>
-        <div class="row"><button class="ghost" id="btnDuel" data-dt="btn" hidden></button><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
       </div></div>
 
       <div class="ov" id="ovMap"><div class="card">
@@ -212,7 +216,7 @@ let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.
 const LG={it:'italiano',de:'Deutsch',fr:'français'};
 const T={
 it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il suo boss. Muoviti con WASD, le frecce o il dito: i mostri che ti raggiungono ti interrogano.',
- hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
+ hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',campH:'📜 Campagne',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
  btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:"L'armeria: prepara il tuo eroe",lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
  deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
  notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
@@ -234,7 +238,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',musOn:'Musica attiva (clic per spegnere)',musOff:'Musica spenta (clic per accendere)',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
- hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
+ hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',campH:'📜 Kampagnen',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
  btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Die Waffenkammer: Rüste deinen Helden aus',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
  deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
  notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
@@ -256,7 +260,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',musOn:'Musik an (klicken zum Ausschalten)',musOff:'Musik aus (klicken zum Einschalten)',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
- hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
+ hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',campH:'📜 Campagnes',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
  btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'L’armurerie : équipe ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
  deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
  notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
@@ -1493,10 +1497,12 @@ function draw(t){cx.setTransform(2,0,0,2,0,0);cx.imageSmoothingEnabled=false;
 requestAnimationFrame(loop);
 
 /* ---------- quiz ---------- */
-let cur=null,isBoss=false,answered=false,tLeft=0,tMax=0;
+let cur=null,isBoss=false,answered=false,tLeft=0,tMax=0,quizT=0;
+// un tocco che arriva appena compare la domanda (il dito era ancora sullo schermo per muoversi) non deve scegliere una risposta
+const qReady=()=>performance.now()-quizT>450;
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 function ask(target,boss){
-  $('qDhp').hidden=true;  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
+  $('qDhp').hidden=true;quizT=performance.now();  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
   $('qMon').textContent=boss?tr('bossAtk')(nm(S.bossDef.name),target.hp):tr('challenge')(monName(monSet[q.type],0));
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
   tMax=tLeft=timerMul?Math.round(({mc:25,short:35,long:100}[q.type]+(boss?10:0))*timerMul*(look.cls==='mage'?1.3:1)):0;$('tbar').hidden=!timerMul;$('tfill').style.width='100%';
@@ -1504,7 +1510,7 @@ function ask(target,boss){
   if(q.type==='mc'){
     const opts=shuffle([q.correct,...q.wrong]);
     body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
-    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(answered)return;const ok=b.dataset.o===q.correct;
+    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(answered||!qReady())return;const ok=b.dataset.o===q.correct;
       body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');resolve(ok)});
     body.querySelector('button').focus();
   }else{
@@ -1512,7 +1518,7 @@ function ask(target,boss){
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
     const a=$('ans');a.focus();
     a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();check()}});
-    $('btnAns').onclick=check;$('btnSkip').onclick=()=>{if(!answered)resolve(false)};
+    $('btnAns').onclick=check;$('btnSkip').onclick=()=>{if(!answered&&qReady())resolve(false)};
   }
   show('ovQuiz')}
 function tick(dt){if(!tMax||answered)return;tLeft-=dt;const f=Math.max(0,tLeft/tMax);const el=$('tfill');el.style.width=(f*100)+'%';el.style.background=f<.25?'var(--red)':f<.5?'var(--gold)':'var(--ok)';
@@ -1678,20 +1684,20 @@ function dStatus(text){dPeek(true);dBox().innerHTML=`<p style="margin:0"><strong
 function dAsk(){if(!D||!D.game)return;const g=D.game;if(g.over)return;
   if(g.hp[DUEL_ID]<=0){D.phase='dead';D.banner='';dStatus(dt('out'));return}
   if(g.qi>=g.n){D.phase='wait';D.banner='';if(!g.done[DUEL_ID])dSend({t:'done',gid:g.gid});if(D&&D.game===g&&!g.over)dStatus(dt('doneWait'));return}
-  const q=g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};
+  const q=g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};quizT=performance.now();
   $('qMon').textContent=dt('qHead')(g.qi+1,g.n);dHud();
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
   tMax=tLeft=DUEL.time[q.type]||30;$('tbar').hidden=false;$('tfill').style.width='100%';
   const body=$('qBody');
   if(q.type==='mc'){const opts=shuffle([q.correct,...(q.wrong||[])]);
     body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
-    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(!D||!D.cur||D.cur.answered)return;const ok=b.dataset.o===q.correct;
+    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(!D||!D.cur||D.cur.answered||!qReady())return;const ok=b.dataset.o===q.correct;
       body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');dResolve(ok)});
     body.querySelector('button').focus()}
   else{const long=q.type==='long';
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
     const a=$('ans');a.focus();a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();dCheck()}});
-    $('btnAns').onclick=dCheck;$('btnSkip').onclick=()=>dResolve(false)}
+    $('btnAns').onclick=dCheck;$('btnSkip').onclick=()=>{if(qReady())dResolve(false)}}
   show('ovQuiz')}
 function dCheck(){if(!D||!D.cur||D.cur.answered)return;const q=D.cur.q,v=$('ans').value.trim();if(!v)return;
   if(q.type==='short'){dResolve((q.ans||[]).some(a=>fuzzyEq(v,a)));return}
@@ -1773,11 +1779,14 @@ function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast
 /* ---------- menu ---------- */
 function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB','ovDuel'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
-let homeShiftT=0,homeLay='',scrollT=0;
+let homeShiftT=0,homeLay='',modeShiftT=0,modeLay='',scrollT=0;
 addEventListener('scroll',()=>{scrollT=performance.now()},{capture:true,passive:true});
-function watchHome(){if(!$('ovHome').classList.contains('on')){homeLay='';return}const k=$('btnLook').offsetTop+','+$('btnLook').offsetLeft+','+$('camps').offsetHeight;if(k!==homeLay){if(homeLay)homeShiftT=performance.now();homeLay=k}}
+function watchHome(){if(!$('ovHome').classList.contains('on')){homeLay=modeLay='';return}const n=performance.now();
+  const m=[...document.querySelectorAll('#ovHome .modes button')].map(b=>b.hidden?'-':b.offsetTop+':'+b.offsetLeft+':'+b.offsetWidth).join(',');if(m!==modeLay){if(modeLay)modeShiftT=n;modeLay=m}
+  const k=$('camps').offsetTop+','+$('camps').offsetHeight+','+$('camps').offsetWidth;if(k!==homeLay){if(homeLay)homeShiftT=n;homeLay=k}}
 // un clic che arriva mentre il menu si sposta (caricamento) o mentre la pagina scorre ancora per inerzia (touchpad, rotella) viene ignorato
-function homeSettled(){watchHome();const n=performance.now();return n-homeShiftT>450&&n-scrollT>220}
+// i pulsanti delle modalità (sopra le campagne) controllano solo il proprio spostamento
+function homeSettled(kind){watchHome();const n=performance.now();return n-(kind==='mode'?modeShiftT:homeShiftT)>450&&n-scrollT>220}
 function renderHome(){if(D)leaveRoom();dPeek(false);dHudMode(false);music.play('lounge');
   S=null;hud();scene('tavern',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
   $('camps').innerHTML=list.map(id=>{const c=CAMPS[id];
@@ -1804,8 +1813,8 @@ $('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)ope
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;
-$('btnDuel').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled())openDuel()};
-$('btnGoDeck').onclick=()=>homeSettled()&&$('deck').scrollIntoView({behavior:'smooth'});
+$('btnDuel').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled('mode'))openDuel()};
+$('btnGoDeck').onclick=()=>homeSettled('mode')&&$('deck').scrollIntoView({behavior:'smooth'});
 
 /* ---------- guardaroba ---------- */
 function renderLook(){
@@ -1822,7 +1831,7 @@ function renderLook(){
     else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;
     else look[k]=+v;
     IMG.sub=buildHero(look);saveAll();hud();renderLook()})}
-$('btnLook').onclick=()=>{if(!homeSettled())return;scene('armory',0);$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
+$('btnLook').onclick=()=>{if(!homeSettled('mode'))return;scene('armory',0);$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
 $('btnLookDone').onclick=renderHome;
 {const b=$('btnMusic');const upd=()=>{b.classList.toggle('off',!music.on);b.title=tr(music.on?'musOn':'musOff')};b.onclick=e=>{e.stopPropagation();music.unlock();music.toggle();upd();b.blur()};upd()}
 
