@@ -1,4 +1,4 @@
-# Exam Dungeon
+# Dungeons & Exams
 
 Gioco di studio in pixel art per gli esami semestrali (HS 2026): BWL I, Weltpolitik seit 1945, Europäische Integration.
 Disponibile in italiano, tedesco e francese.

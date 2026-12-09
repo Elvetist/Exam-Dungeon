@@ -3,20 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aula Arena</title>
-<meta name="claude:search" content="Aula Arena è un gioco di studio in pixel art, in italiano, tedesco e francese: ogni materia d'esame è una campagna con la sua ambientazione, un castello, una nave o un dungeon, e ogni capitolo si gioca in una stanza diversa. Sconfiggi i mostri rispondendo a domande a risposta multipla, con una parola o aperte, poi affronti il boss del capitolo; scegli la classe dell'eroe (mago, cavaliere, paladino, barbaro, arciere, ladro) e la razza (umano, elfo, orco, draconico, nano) e con le monete compri cappelli e armi; il tempo per rispondere è regolabile. Ricorda un gioco arcade .io unito a flashcard e quiz a tempo.">
+<title>Dungeons &amp; Exams</title>
+<meta name="claude:search" content="Dungeons &amp; Exams è un gioco di studio in pixel art, in italiano, tedesco e francese: ogni materia d'esame è una campagna con la sua ambientazione, un castello, una nave o un dungeon, e ogni capitolo si gioca in una stanza diversa. Sconfiggi i mostri rispondendo a domande a risposta multipla, con una parola o aperte, poi affronti il boss del capitolo; scegli la classe dell'eroe (mago, cavaliere, paladino, barbaro, arciere, ladro) e la razza (umano, elfo, orco, draconico, nano) e con le monete compri cappelli e armi; il tempo per rispondere è regolabile. Ricorda un gioco arcade .io unito a flashcard e quiz a tempo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: arcade allegro, ma le domande si leggono con calma come su un foglio d'esame.
    IDEA: un vecchio gioco d'avventura pixel: ogni materia è un luogo (castello, nave, dungeon), ogni capitolo una stanza con il suo boss.
    PICTURE: l'arena pixelata vista dall'alto, la stanza cambia a ogni capitolo, torce, arredi, mostri che arrivano dai bordi.
-   COLOUR and TYPE: inchiostro notte #131a2b, prato #3f8f45, oro #ffcc3d e corallo #ff7a5c come accenti; Pixelify Sans per titoli, Atkinson Hyperlegible per le domande.
+   COLOUR and TYPE: taverna: legno scuro #1b120b, travi #4a2f1a, pergamena #ecdcb8, ottone #ffc547 e brace #ff8a4c; Pixelify Sans per titoli, Atkinson Hyperlegible per le domande.
    LAYOUT: titolo modesto, schermo di gioco a tutta larghezza (più alto su telefono), sotto il quaderno delle domande. */
-:root{color-scheme:dark;--bg:#131a2b;--panel:#1c2540;--line:#2e3a60;--ink:#eef5fb;--mute:#a3bad0;--gold:#ffcc3d;--coral:#ff7a5c;--red:#ff5d5d;--ok:#6fe0a8}
-:root[data-theme=light]{--bg:#dcebf2;--panel:#fbfdfe;--line:#b9d2df;--ink:#0d2033;--mute:#4b6378;color-scheme:light}
+:root{color-scheme:dark;--bg:#1b120b;--panel:#2c1d12;--line:#5c3f27;--ink:#f6ead6;--mute:#cdb393;--gold:#ffc547;--coral:#ff8a4c;--red:#ff6b5b;--ok:#8fe0a0;
+ --plank:#2e1d10;--plank2:#28190d;--seam:#140b05;--beam:#4a2f1a;--parch:#ecdcb8;--parchInk:#2a1a0c;--parchMute:#6a5238;--focus:#ffd88a}
+:root[data-theme=light]{--bg:#efe1c4;--panel:#fbf3e2;--line:#c9a878;--ink:#2a1a0c;--mute:#6a5238;--plank:#e2c497;--plank2:#d9b98a;--seam:#b08655;--beam:#6a4524;--focus:#a35a00;color-scheme:light}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;color:var(--ink);font:16px/1.55 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip;background-color:var(--bg);
+ background-image:radial-gradient(ellipse 60% 420px at 50% 0,#ff9a3c26,transparent 70%),radial-gradient(circle 260px at 4% 110px,#ff8a3c1f,transparent),radial-gradient(circle 260px at 96% 110px,#ff8a3c1f,transparent),
+  repeating-linear-gradient(0deg,#ffffff06 0 1px,transparent 1px 9px),
+  repeating-linear-gradient(90deg,var(--seam) 0 3px,var(--plank) 3px 70px,var(--plank2) 70px 140px)}
+/* travi del soffitto */
+body::before{content:"";display:block;height:34px;background:radial-gradient(circle at 50% 50%,#c9a060 0 2px,#2a1a0c 2.5px 3.5px,transparent 4px) 0 0/90px 34px,linear-gradient(#6a4526,var(--beam) 45%,#2a190c);border-bottom:4px solid #0d0703;box-shadow:0 8px 16px #0009}
+.torch{display:inline-block;position:relative;width:12px;height:30px;margin:0 14px;vertical-align:-2px;flex:none}
+.torch::before{content:"";position:absolute;left:3px;bottom:0;width:6px;height:16px;background:linear-gradient(90deg,#3a2210,#7a4a24 40%,#3a2210);border:2px solid #120a05;border-top-width:3px;border-top-color:#8a8f99}
+.torch::after{content:"";position:absolute;left:0;bottom:16px;width:12px;height:16px;background:radial-gradient(ellipse at 50% 80%,#fff6c0 0 18%,#ffc547 30%,#ff8a3c 58%,#c4441f 78%,transparent 80%);border-radius:50% 50% 45% 45%/60% 60% 40% 40%;box-shadow:0 0 18px 8px #ff9a3c55;transform-origin:50% 100%;animation:flick .45s infinite alternate}
+@keyframes flick{0%{transform:scale(1,1) translateX(0)}50%{transform:scale(.9,1.12) translateX(.5px)}100%{transform:scale(1.06,.94) translateX(-.5px)}}
+@media(prefers-reduced-motion:reduce){.torch::after{animation:none}}
 h1,h2,h3,.px,.hud,button{font-variant-ligatures:none;font-feature-settings:"liga" 0}
 h1,h2,h3,.px{font-family:"Pixelify Sans",monospace;font-weight:700;line-height:1.05}
 h1{font-size:clamp(32px,5vw,48px);margin:0}
@@ -24,37 +35,47 @@ h2{font-size:28px;margin:0 0 12px}
 .wrap{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,14px)}
 .top{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;margin-bottom:16px}
 .top p{margin:0;color:var(--mute);max-width:60ch}
-.cab{background:#050d18;border:4px solid #000;border-radius:14px;padding:10px;box-shadow:0 0 0 4px var(--line),0 18px 40px #0006}
+h1{display:flex;align-items:end;color:var(--gold);text-shadow:3px 3px 0 #000,0 0 18px #ff9a3c66}.top h1 .torch:first-child{margin-left:0}
+:root[data-theme=light] h1{color:#7a3f10;text-shadow:2px 2px 0 #e9c58a}
+.cab{background:linear-gradient(#3a2414,#24150b);border:4px solid #0d0703;border-radius:10px;padding:10px;box-shadow:0 0 0 4px #7a4f2a,0 0 0 8px #0d0703,0 18px 40px #000a;position:relative}
+.cab::before,.cab::after{content:"";position:absolute;top:-6px;width:14px;height:14px;background:radial-gradient(circle at 35% 35%,#f0d590,#a87a30 60%,#5a3a10);border:2px solid #0d0703;border-radius:50%}.cab::before{left:-6px}.cab::after{right:-6px}
 .mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "Pixelify Sans",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}
 .hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "Pixelify Sans",monospace;color:#fff;padding:2px 6px 8px}
 .hud b{color:var(--gold)}
-.screen{position:relative;aspect-ratio:16/9;width:100%;background:#1d3a24;border-radius:6px;overflow:hidden}
+.screen{position:relative;aspect-ratio:16/9;width:100%;background:#2a1a0e;border-radius:6px;overflow:hidden}
 canvas#cv{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated;touch-action:none}
 @media(max-width:700px){.screen{aspect-ratio:auto;height:min(620px,86vh)}}
-.ov{position:absolute;inset:0;display:none;place-items:center;background:#04101ccc;padding:10px;overflow:auto}
+.ov{position:absolute;inset:0;display:none;place-items:center;background:#140a04c4;padding:10px;overflow:auto}
+#ovHome,#ovLook{background:radial-gradient(ellipse at 50% 50%,#140a04b0 40%,#140a0430 85%)}
 .ov.on{display:grid}
-.card{background:var(--panel);color:var(--ink);border:3px solid #000;box-shadow:6px 6px 0 #000;border-radius:8px;padding:clamp(14px,2.4vw,24px);width:min(680px,100%);max-height:100%;overflow:auto}
+.card{background:repeating-linear-gradient(90deg,#ffffff05 0 2px,transparent 2px 46px),repeating-linear-gradient(0deg,#00000014 0 1px,transparent 1px 6px),var(--panel);color:var(--ink);border:3px solid #0d0703;box-shadow:inset 0 0 0 2px #7a4f2a,inset 0 0 24px #0008,6px 6px 0 #000;border-radius:8px;padding:clamp(14px,2.4vw,24px);width:min(680px,100%);max-height:100%;overflow:auto}
 .card h3{font-size:22px;margin:0 0 6px;color:var(--gold)}
 :root[data-theme=light] .card h3{color:#a35a00}
 .q{font-size:clamp(17px,2.2vw,20px);font-weight:700;margin:6px 0 14px}
 .choices{display:grid;gap:8px}
 button{font:700 16px "Pixelify Sans",monospace;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:6px;background:var(--gold);color:#1a1300;cursor:pointer;box-shadow:3px 3px 0 #000}
 button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
-button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #7fd4ff;outline-offset:2px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 button.ghost{background:var(--panel);color:var(--ink)}
 button:disabled{opacity:.5;cursor:default}
 .choices button{background:var(--bg);color:var(--ink);text-align:left;font:400 16px "Atkinson Hyperlegible",sans-serif;display:flex;gap:10px}
 .choices button .k{font:700 16px "Pixelify Sans";color:var(--gold)}
-.choices button.good{background:#1d5a46;color:#fff}.choices button.bad{background:#6b2028;color:#fff}
+.choices button.good{background:#2f5a24;color:#fff}.choices button.bad{background:#6b2018;color:#fff}
 input,textarea,select{font:16px "Atkinson Hyperlegible",sans-serif;width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vertical}
 .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
 .fb{margin-top:14px;padding:10px 12px;border-radius:6px;display:none}
-.fb.on{display:block}.fb.ok{background:#1d5a4640;border:2px solid var(--ok)}.fb.no{background:#6b202840;border:2px solid var(--red)}
+.fb.on{display:block}.fb.ok{background:#2f5a2440;border:2px solid var(--ok)}.fb.no{background:#6b201840;border:2px solid var(--red)}
 .mute{color:var(--mute);font-size:14px}
 .tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
-.camp{display:block;text-align:left;background:var(--bg);color:var(--ink);padding:12px;font:400 15px "Atkinson Hyperlegible",sans-serif}
+.camp{display:block;position:relative;z-index:0;isolation:isolate;text-align:left;background:none;color:var(--parchInk);padding:16px 12px 12px;font:400 15px "Atkinson Hyperlegible",sans-serif;border:0;box-shadow:none}
+.camp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,#f4e6c6,var(--parch) 55%,#dcc59a);border:2px solid #6a4524;border-radius:3px 6px 4px 7px;box-shadow:3px 4px 0 #0009;transform:rotate(-.8deg);transition:transform .15s;pointer-events:none}
+.camp:nth-child(even)::after{transform:rotate(.9deg)}.camp:hover::after{transform:none}
+.camp.ghost,.camp:active{background:none;color:var(--parchInk);transform:none;box-shadow:none}
+.camp::before{content:"";position:absolute;top:4px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff9a8a,#c0303a 55%,#5a1010);box-shadow:1px 2px 0 #0007;pointer-events:none}
+.camp .mute{color:var(--parchMute)}.camp .meter{background:#c9ae80}
+@media(prefers-reduced-motion:reduce){.camp::after,.camp:nth-child(even)::after{transform:none}}
 .camp strong{display:block;font:700 19px "Pixelify Sans";margin-bottom:4px}
 .meter{height:8px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--coral)}
 .chs{display:grid;gap:8px;margin-top:10px}
@@ -63,13 +84,13 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .ch .st{font:700 16px "Pixelify Sans";color:var(--gold);white-space:nowrap}
 .look{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:560px){.look{grid-template-columns:minmax(0,1fr)}}
-#pv{width:108px;height:186px;image-rendering:pixelated;background:#3f8f45;border:3px solid #000;border-radius:6px;justify-self:center}
+#pv{width:108px;height:186px;image-rendering:pixelated;background:radial-gradient(ellipse 60% 14% at 50% 92%,#0006,transparent),repeating-linear-gradient(0deg,#5a3a20 0 10px,#4e321a 10px 11px),#5a3a20;border:3px solid #0d0703;box-shadow:inset 0 0 0 2px #7a4f2a,inset 0 0 16px #000a;border-radius:6px;justify-self:center}
 .opt{margin-bottom:10px}.opt>span{display:block;font:700 15px "Pixelify Sans";margin-bottom:4px}
 .sw{display:flex;flex-wrap:wrap;gap:6px}
 .sw button{min-height:40px;min-width:40px;padding:4px 10px;font-size:14px;box-shadow:2px 2px 0 #000;background:var(--bg);color:var(--ink)}
 .sw button.sel{outline:3px solid var(--gold);outline-offset:1px}
 .sw button.col{width:40px;padding:0}
-.panel{background:var(--panel);border:2px solid var(--line);border-radius:10px;padding:clamp(16px,2.5vw,26px);margin-top:22px}
+.panel{background:repeating-linear-gradient(90deg,#ffffff05 0 2px,transparent 2px 46px),var(--panel);border:3px solid #0d0703;box-shadow:inset 0 0 0 2px #7a4f2a,0 10px 24px #0008;border-radius:8px;padding:clamp(16px,2.5vw,26px);margin-top:22px}
 .grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px}
 @media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .legend{display:grid;gap:4px;font-size:14px;margin:10px 0}.legend code{color:var(--gold);font-weight:700}
@@ -88,7 +109,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
 <body>
 <div class="wrap">
   <div class="top">
-    <div><h1>Aula Arena</h1><p data-t="intro"></p></div>
+    <div><h1><span class="torch" aria-hidden="true"></span>Dungeons &amp; Exams<span class="torch" aria-hidden="true"></span></h1><p data-t="intro"></p></div>
     <div class="langs" role="group" aria-label="Lingua / Sprache / Langue"><button class="ghost" data-lang="it">IT</button><button class="ghost" data-lang="de">DE</button><button class="ghost" data-lang="fr">FR</button></div>
   </div>
 
@@ -184,8 +205,8 @@ let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.
 const LG={it:'italiano',de:'Deutsch',fr:'français'};
 const T={
 it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il suo boss. Muoviti con WASD, le frecce o il dito: i mostri che ti raggiungono ti interrogano.',
- hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'Scegli la campagna (una per materia)',homeP:"Ogni materia è una campagna. Dentro trovi i capitoli, e alla fine di ognuno c'è un boss.",
- btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:'Il tuo eroe',lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
+ hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
+ btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:"L'armeria: prepara il tuo eroe",lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
  deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
  notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
  foot:'Progressi, monete e mazzo restano salvati in questo browser. Le domande sbagliate tornano più spesso finché non le impari.',
@@ -206,8 +227,8 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',musOn:'Musica attiva (clic per spegnere)',musOff:'Musica spenta (clic per accendere)',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
- hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Wähle die Kampagne (eine pro Fach)',homeP:'Jedes Fach ist eine Kampagne. Darin findest du die Kapitel, und am Ende jedes Kapitels wartet ein Boss.',
- btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Dein Held',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
+ hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
+ btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Die Waffenkammer: Rüste deinen Helden aus',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
  deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
  notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
  foot:'Fortschritt, Münzen und Fragenstapel bleiben in diesem Browser gespeichert. Falsch beantwortete Fragen kommen öfter, bis du sie kannst.',
@@ -228,8 +249,8 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',musOn:'Musik an (klicken zum Ausschalten)',musOff:'Musik aus (klicken zum Einschalten)',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
- hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'Choisis la campagne (une par matière)',homeP:'Chaque matière est une campagne. Tu y trouves les chapitres, et un boss t’attend à la fin de chacun.',
- btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'Ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
+ hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
+ btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'L’armurerie : équipe ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
  deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
  notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
  foot:'Progression, pièces et paquet restent enregistrés dans ce navigateur. Les questions ratées reviennent plus souvent jusqu’à ce que tu les saches.',
@@ -1191,6 +1212,8 @@ dungeon:{label:'Dungeon',mixBoss:{img:'lich',name:'Lich del Ripasso'},bosses:[{i
  {n:'Tesoreria',floor:F('tile','#6a5a3a','#625234','#3e3420'),wall:['brick','#544630','#4e402a','#2e2618'],deco:['gold','chests','torches'],fx:'sparkle',dark:.2},
  {n:'Sala del trono oscuro',floor:F('stone','#3e3448','#382e42','#221c2a'),wall:['brick','#32283c','#2c2236','#1a141e'],deco:['carpet','throne','torches'],fx:'sparkle',dark:.45}]}};
 const CAMP_THEME={bwl:'castle',eu:'dungeon',welt:'ship'};
+const ARMORY={n:'Armeria',floor:F('wood','#6a4426','#624022','#36200e'),wall:['logs','#6e4424','#60391c','#2a180a'],deco:['shieldwall','tavtorches','armrug','armorstands','spearracks','weapbarrels','anvil','armchest'],fx:'dust',dark:.25,tint:['#ff9a3c',.05]};
+const TAVERN={n:'Taverna',floor:F('wood','#7a4c2a','#704626','#3e2412'),wall:['logs','#7a4a26','#6a3e1e','#2e1a0c'],deco:['tavwall','fireplace','barshelf','board','tavtorches','rug','tavtables','kegs','bar'],fx:'embers',dark:.22,tint:['#ff9a3c',.06]};
 let room={outdoor:true,top:10,torches:[],fx:'none',dark:0},vign=null;
 const motes=Array.from({length:26},()=>({x:Math.random()*W,y:Math.random()*H,s:.5+Math.random(),o:Math.random()*6}));
 function themeOf(id){return THEMES[CAMP_THEME[id]]||null}
@@ -1217,7 +1240,7 @@ const DEF_MON={mc:'slime',short:'bat',long:'skel'};
 const THEME_MON={castle:{mc:'guard',short:'crow',long:'armor'},ship:{mc:'crab',short:'gull',long:'pirate'},dungeon:{mc:'rat',short:'spider',long:'ghost'}};
 let monSet=DEF_MON;
 const monName=(id,i)=>(MONS[id].n[lang]||MONS[id].n.it)[i];
-function scene(id,ch){const th=themeOf(id);monSet=THEME_MON[CAMP_THEME[id]]||DEF_MON;
+function scene(id,ch){if(id==='tavern'||id==='armory'){monSet=DEF_MON;bg=makeRoom(id==='armory'?ARMORY:TAVERN);room.tavern=1;return}const th=themeOf(id);monSet=THEME_MON[CAMP_THEME[id]]||DEF_MON;
   if(!th){bg=makeBg(ch<0?5:Math.max(0,ch));room={outdoor:true,top:10,torches:[],fx:'none',dark:0};vign=null;return}
   bg=makeRoom(roomOf(id,ch))}
 function makeVign(d){const c=document.createElement('canvas');c.width=W;c.height=H;const b=c.getContext('2d');const g=b.createRadialGradient(W/2,H/2,50,W/2,H/2,210);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${d})`);b.fillStyle=g;b.fillRect(0,0,W,H);return c}
@@ -1239,10 +1262,12 @@ function makeRoom(r){
   else if(wt==='sky'){R(wa,0,0,W,16);R(wb,0,10,W,6);if(r.dark)for(let i=0;i<30;i++)R('#ffffff',rnd()*W,rnd()*12,1,1);
     R('#6a6a72',0,16,W,10);for(let x=0;x<W;x+=8)R('#55555c',x,16,1,10);for(let x=0;x<W;x+=20){R('#6a6a72',x,8,10,8);R('#7c7c84',x,8,10,1)}R('#3a3a40',0,25,W,2)}
   else if(wt==='rock'){R(wl,0,0,W,30);for(let x=0;x<W;x+=4){const h=18+rnd()*9|0;R(wa,x,0,4,h);if(rnd()<.4)R(wb,x,h-6,4,3)}for(let i=0;i<40;i++)R(wb,rnd()*W,rnd()*18,3,2)}
+  else if(wt==='logs'){room.top=46;R(wl,0,0,W,46);for(let y=4,i=0;y<40;y+=7,i++){R(i%2?wa:wb,0,y,W,6);R(shade(wa,1.18),0,y,W,1);R(wl,0,y+6,W,1);for(let k=0;k<9;k++){const x=rnd()*W|0;R(wl,x,y+2,3,2);R(shade(wa,.8),x-1,y+2,1,2)}}
+    R('#2a190c',0,0,W,4);R('#5a3a1e',0,0,W,1);for(let x=0;x<W;x+=64){R('#3a2412',x,0,8,46);R('#5a3a1e',x,0,1,46);R('#1e1208',x+7,0,1,46)}R('#2a190c',0,40,W,6);R('#4a2e16',0,40,W,1)}
   else if(wt==='plank'){for(let x=0;x<W;x+=8){R(rnd()<.5?wa:wb,x,0,7,24);R(wl,x+7,0,1,24);R(wl,x+3,4,1,1);R(wl,x+3,19,1,1)}R(shade(wa,.7),0,22,W,3)}
   else{R(wl,0,0,W,26);for(let y=0,row=0;y<24;y+=6,row++)for(let x=-(row%2)*6;x<W;x+=12)R(rnd()<.5?wa:wb,x+1,y+1,11,5);R(shade(wa,.7),0,23,W,3)}
-  if(!room.sea&&wt!=='sky'){b.globalAlpha=.3;R('#000',0,26,W,4);b.globalAlpha=1}
-  if(!room.sea){R(wl,0,0,5,H);R(wl,W-5,0,5,H);R(wl,0,H-5,W,5);R(shade(wl,1.4),5,26,1,H-31);R(shade(wl,1.4),W-6,26,1,H-31)}
+  if(!room.sea&&wt!=='sky'){b.globalAlpha=.3;R('#000',0,room.top,W,4);b.globalAlpha=1}
+  if(!room.sea){R(wl,0,0,5,H);R(wl,W-5,0,5,H);R(wl,0,H-5,W,5);R(shade(wl,1.4),5,room.top,1,H-room.top-5);R(shade(wl,1.4),W-6,room.top,1,H-room.top-5)}
   const top=room.top;
   const torch=(x,y,small)=>room.torches.push({x,y,small});
   const line=(x0,y0,x1,y1,col)=>{const n=Math.max(Math.abs(x1-x0),Math.abs(y1-y0));for(let i=0;i<=n;i++)R(col,x0+(x1-x0)*i/n,y0+(y1-y0)*i/n,1,1)};
@@ -1287,6 +1312,39 @@ function makeRoom(r){
    portholes(){for(const x of [50,130,210,290]){R('#c9a14a',x-6,5,12,12);R('#c9a14a',x-5,4,10,14);R('#2f7fd6',x-4,7,8,8);R('#8fd0ff',x-3,8,3,2)}},
    cannons(){for(const x of [50,130,210,290]){R('#5a3a20',x-7,top+2,14,6);R('#2a2a30',x-3,top-4,6,14);R('#3a3a40',x-2,top-4,2,14);R('#3a2410',x-8,top+6,3,4);R('#3a2410',x+5,top+6,3,4)}},
    cannonsDeck(){for(const x of [80,240])for(const yy of [top+2,H-34]){R('#5a3a20',x-7,yy+4,14,6);R('#2a2a30',x-3,yy-2+(yy>H/2?8:0),6,10)}},
+   tavwall(){for(const x of [100,220]){R('#2e1a0c',x-1,6,2,8);R('#c9a060',x-6,13,12,2)}for(const [x,c] of [[96,'#8a8f99'],[104,'#c9a060'],[216,'#a8323a'],[224,'#8a8f99']]){R('#e8e4d4',x-2,15,4,1);R(c,x-2,16,4,5);R('#00000040',x-2,20,4,1)}},
+   fireplace(){const x=10,w=52;R('#4a4448',x,2,w,44);for(let y=4;y<44;y+=6)for(let i=0;i<w;i+=10){const o=(y/6%2)*5;R(rnd()<.5?'#6a6468':'#5a5458',x+i+o-5<x?x:x+i+o-5,y,9,5)}R('#2a2426',x,0,w,4);R('#8a8488',x,0,w,1);
+     R('#120c0a',x+10,18,w-20,28);R('#1e1412',x+12,20,w-24,26);R('#3a2214',x+14,40,w-28,3);R('#5a3418',x+16,38,w-32,2);R('#2a2426',x+8,16,w-16,3);room.torches.push({x:x+w/2,y:36,big:1});
+     R('#3a3a40',x+w/2-6,28,12,8);R('#55555c',x+w/2-6,28,12,1);R('#2a2a30',x+w/2-1,20,2,8)},
+   barshelf(){const x=W-96;R('#3a2412',x,6,86,34);for(const y of [14,26,38]){R('#6a4224',x,y,86,3);R('#8a5a30',x,y,86,1)}
+     for(const y of [14,26]){let bx=x+4;while(bx<x+80){const h=6+rnd()*4|0,c=['#2f7a3a','#7a2a2a','#c9a14a','#3a5a8a','#e8e4d4'][rnd()*5|0];R(c,bx,y-h,3,h);R(shade(c,1.4),bx,y-h,1,h-1);R('#2a1a0c',bx+1,y-h-2,1,2);bx+=5+(rnd()*3|0)}}
+     for(let i=0;i<7;i++){const mx=x+6+i*11;R('#c9a060',mx,32,6,6);R('#f4f0d8',mx,31,6,2);R('#8a6030',mx+6,33,2,3)}},
+   board(){const x=W/2-34,y=8;R('#2e1a0c',x-2,y-2,72,34);R('#8a5a30',x,y,68,30);R('#9a6a3a',x,y,68,1);
+     for(const [px,py,c] of [[4,3,'#ecdcb8'],[25,5,'#f4e6c6'],[46,2,'#e4d0a4'],[14,17,'#f4e6c6'],[38,16,'#ecdcb8']]){R('#0005',x+px+1,y+py+1,16,11);R(c,x+px,y+py,16,11);R('#c0303a',x+px+7,y+py,2,2);for(let l=0;l<3;l++)R('#8a6a48',x+px+2,y+py+4+l*2,10-(l==2?4:0),1)}},
+   tavtorches(){for(const x of [76,W-110])torch(x,22);for(const x of [76,W-110]){R('#3a2614',x-1,24,3,7);R('#6a6a70',x-2,30,5,1)}},
+   rug(){const x=W/2-60,y=top+40,w=120,h=70;R('#5a1a1a',x,y,w,h);R('#8a2a24',x+3,y+3,w-6,h-6);R('#c9a14a',x+6,y+6,w-12,1);R('#c9a14a',x+6,y+h-7,w-12,1);R('#c9a14a',x+6,y+6,1,h-12);R('#c9a14a',x+w-7,y+6,1,h-12);
+     for(let i=0;i<w;i+=4){R('#c9a14a',x+i,y-2,1,2);R('#c9a14a',x+i,y+h,1,2)}for(let k=0;k<5;k++)R('#c9a14a',x+w/2-2+(k-2)*12,y+h/2-2,4,4)},
+   tavtables(){const tb=(x,y)=>{R('#00000040',x-11,y+8,24,4);for(const [sx,sy] of [[-17,0],[15,0],[-2,-12],[-2,12]]){R('#3a2410',sx+x,sy+y,6,5);R('#6a4020',sx+x,sy+y,6,1)}
+       R('#3a2410',x-11,y-6,22,14);R('#7a4a26',x-10,y-7,20,13);R('#9a6234',x-10,y-7,20,1);R('#c9a060',x-6,y-4,4,5);R('#f4f0d8',x-6,y-5,4,1);R('#c9a060',x+3,y-1,4,5);R('#f4f0d8',x+3,y-2,4,1);R('#e8e4d4',x-2,y+1,3,2);torch(x+9,y-6,1)};
+     tb(24,top+48);tb(26,H-30);tb(W-30,top+62);tb(W-26,H-26)},
+   kegs(){for(const [x,y] of [[8,top+14],[8,top+27],[19,top+20]])barrel(x,y);for(const [x,y] of [[W-18,H-58],[W-30,H-58]])barrel(x,y)},
+   bar(){const x=W-96,y=top+4;R('#00000050',x,y+12,90,4);R('#3a2410',x,y,90,14);R('#7a4a26',x,y,90,6);R('#9a6234',x,y,90,1);R('#5a3418',x,y+6,90,8);for(let i=6;i<90;i+=12)R('#3a2410',x+i,y+6,1,8);
+     for(const mx of [x+10,x+36,x+64]){R('#c9a060',mx,y-3,4,5);R('#f4f0d8',mx,y-4,4,1)}R('#3a3a40',x+50,y-5,8,7);R('#c9a14a',x+52,y-6,4,1)},
+   shieldwall(){const sh=(x,y,c,c2,round)=>{if(round){const cy=y+7;for(let dy=-8;dy<=8;dy++){const w=Math.floor(Math.sqrt(72-dy*dy));R('#1e1208',x-w-1,cy+dy,2*w+2,1)}for(let dy=-7;dy<=7;dy++){const w=Math.floor(Math.sqrt(56-dy*dy));R(dy<0?c:shade(c,.8),x-w,cy+dy,2*w,1);R(c2,x-w,cy+dy,1,1);R(c2,x+w-1,cy+dy,1,1)}
+         R(c2,x-7,cy,14,1);R(c2,x,cy-7,1,14);R('#1e1208',x-2,cy-2,5,5);R('#c9a060',x-1,cy-1,3,3);R('#f0d590',x-1,cy-1,1,1);R('#ffffff40',x-4,cy-5,3,1)}
+       else{R('#1e1208',x-8,y-1,16,13);R('#1e1208',x-6,y+12,12,3);R('#1e1208',x-3,y+15,6,2);R(c,x-7,y,14,12);R(c,x-5,y+12,10,2);R(c,x-2,y+14,4,2);R(c2,x-1,y,2,15);R(c2,x-7,y+5,14,2);R('#ffffff40',x-7,y,14,1)}};
+     const sw=(x0,y0,dx)=>{for(let i=0;i<22;i++)R(i<16?'#cfd6e0':'#6a4224',x0+dx*i,y0+i,1,1);R('#ffcc3d',x0+dx*15-2,y0+15,5,1)};
+     for(const [x,c,c2,rd] of [[86,'#a8323a','#ffcc3d',0],[132,'#2f4aa8','#c9a060',1],[188,'#2f7a3a','#ffcc3d',0],[236,'#7a3a1a','#cfd6e0',1]]){sw(x-11,7,1);sw(x+11,7,-1);sh(x,9,c,c2,rd)}},
+   armrug(){const x=W/2-56,y=top+44,w=112,h=64;R('#1e3a5a',x,y,w,h);R('#2a4a72',x+3,y+3,w-6,h-6);R('#c9a14a',x+6,y+6,w-12,1);R('#c9a14a',x+6,y+h-7,w-12,1);R('#c9a14a',x+6,y+6,1,h-12);R('#c9a14a',x+w-7,y+6,1,h-12)},
+   armorstands(){const st=(x,y)=>{R('#00000050',x-9,y+30,18,3);R('#3a2410',x-1,y+16,2,15);R('#3a2410',x-7,y+29,14,2);
+       R('#1e1e24',x-6,y-1,12,11);R('#8a8f99',x-5,y,10,9);R('#cfd6e0',x-5,y,10,2);R('#1e1e24',x-4,y+4,8,1);R('#a8323a',x-1,y-4,2,4);
+       R('#1e1e24',x-9,y+9,18,12);R('#8a8f99',x-8,y+10,16,10);R('#cfd6e0',x-8,y+10,16,1);R('#cfd6e0',x-8,y+10,1,9);R('#5a5f69',x-1,y+11,2,9);R('#ffcc3d',x-3,y+14,6,1);
+       R('#8a8f99',x-11,y+11,3,7);R('#8a8f99',x+8,y+11,3,7);R('#5a5f69',x-6,y+20,12,4)};st(22,top+6);st(W-22,top+64)},
+   spearracks(){const rk=(x,y)=>{R('#00000050',x-16,y+32,32,3);R('#2a180a',x-15,y-16,30,49);R('#3a2412',x-14,y-15,28,47);R('#3a2410',x-14,y,28,3);R('#3a2410',x-14,y+30,28,3);R('#5a3418',x-14,y,28,1);
+       for(let i=0;i<5;i++){const sx=x-11+i*5;R('#6a4224',sx,y-10,1,42);if(i%2==0){R('#cfd6e0',sx-1,y-15,3,5);R('#ffffff',sx,y-15,1,2)}else{R('#8a8f99',sx-3,y-12,4,5);R('#cfd6e0',sx-3,y-12,1,5)}}};rk(W-22,top+18);rk(26,top+70)},
+   weapbarrels(){for(const [x,y] of [[10,H-20],[W-44,H-22]]){barrel(x,y);for(const [dx,h,c] of [[2,9,'#cfd6e0'],[5,12,'#6a4224'],[7,8,'#8a8f99']]){R(c,x+dx,y-h,1,h);R('#ffcc3d',x+dx-1,y-3,3,1)}R('#8a8f99',x+4,y-14,3,3)}},
+   anvil(){const x=W/2-104,y=H-26;R('#00000050',x-8,y+9,20,3);R('#3a2410',x-6,y+4,16,6);R('#2a2a30',x-8,y-3,18,4);R('#4a4a52',x-8,y-3,18,1);R('#2a2a30',x-11,y-3,4,2);R('#2a2a30',x-2,y+1,6,4);R('#6a4224',x+4,y-8,1,6);R('#55555c',x+2,y-10,5,3)},
+   armchest(){const x=W-34,y=H-30;R('#00000050',x-1,y+12,22,3);R('#5a3418',x,y,20,13);R('#7a4a24',x,y,20,4);R('#c9a14a',x,y+4,20,1);R('#c9a14a',x+9,y+5,2,3);R('#c9a14a',x+2,y,1,13);R('#c9a14a',x+17,y,1,13);for(let i=0;i<8;i++)R(rnd()<.5?'#ffcc3d':'#d09a20',x+3+rnd()*14,y-2+rnd()*2,2,1)},
    hammocks(){for(const x of [60,160,260]){R('#8a6a3c',x-17,6,2,6);R('#8a6a3c',x+15,6,2,6);R('#c8b890',x-15,10,30,3);R('#c8b890',x-12,13,24,3);R('#a89868',x-10,15,20,2)}}};
   for(const d of r.deco)if(D[d])D[d]();
   if(r.tint){b.globalAlpha=r.tint[1];R(r.tint[0],0,0,W,H);b.globalAlpha=1}
@@ -1349,7 +1407,7 @@ let last=performance.now();
 function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   if(S&&S.state==='play')update(dt);
   if(S&&S.state==='quiz')tick(dt);
-  draw(now/1000);requestAnimationFrame(loop)}
+  draw(now/1000);watchHome();requestAnimationFrame(loop)}
 const SPD=()=>look.cls==='archer'?96:72;
 function update(dt){
   S.t+=dt;const p=S.p;
@@ -1378,7 +1436,7 @@ function spr(im,x,y,sc,bob,flip){const w=im.width*sc,h=im.height*sc;
   cx.save();cx.translate(Math.round(x),Math.round(y-h/2+(bob||0)));if(flip)cx.scale(-1,1);cx.drawImage(im,Math.round(-w/2),0,w,h);cx.restore()}
 function draw(t){cx.setTransform(2,0,0,2,0,0);cx.imageSmoothingEnabled=false;
   cx.drawImage(bg,0,0);drawAmbient(t);
-  if(!S||S.state==='menu'){spr(IMG.sub,W/2,H/2+4,2,Math.sin(t*2)*2);spr(IMG[monSet.mc],W/2-70,H/2+20,2,-Math.abs(Math.sin(t*3))*3);spr(IMG[monSet.short],W/2+70,H/2-24,2,Math.sin(t*6)*3,true);spr(IMG[monSet.long],W/2+46,H/2+30,2,0,true);drawFx(t);return}
+  if(!S||S.state==='menu'){if(room.tavern){spr(IMG.sub,W/2,H/2+14,2,Math.sin(t*2)*2);drawFx(t);return}spr(IMG.sub,W/2,H/2+4,2,Math.sin(t*2)*2);spr(IMG[monSet.mc],W/2-70,H/2+20,2,-Math.abs(Math.sin(t*3))*3);spr(IMG[monSet.short],W/2+70,H/2-24,2,Math.sin(t*6)*3,true);spr(IMG[monSet.long],W/2+46,H/2+30,2,0,true);drawFx(t);return}
   for(const g of S.pearls)cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6);
   const items=S.mons.map(m=>({y:m.y,f:()=>spr(IMG[monSet[m.q.type]],m.x,m.y,1.5,Math.sin(m.ph)*2,m.x>S.p.x)}));
   if(S.boss&&S.boss.hp>0){const B=S.boss;items.push({y:B.y,f:()=>{if(B.hit&&(t*20|0)%2)return;spr(IMG[S.bossDef.img],B.x,B.y,2,Math.sin(B.ph*2)*2,B.x>S.p.x);
@@ -1474,14 +1532,17 @@ function lose(){music.play('lose');const cid=S.campId,ch=S.ch;const acc=S.answer
 /* ---------- menu ---------- */
 function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
+let homeShiftT=0,homeLay='';
+function watchHome(){if(!$('ovHome').classList.contains('on')){homeLay='';return}const k=$('btnLook').offsetTop+','+$('btnLook').offsetLeft+','+$('camps').offsetHeight;if(k!==homeLay){if(homeLay)homeShiftT=performance.now();homeLay=k}}
+function homeSettled(){watchHome();return performance.now()-homeShiftT>450}
 function renderHome(){music.play('lounge');
-  S=null;hud();scene('custom',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
+  S=null;hud();scene('tavern',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
   $('camps').innerHTML=list.map(id=>{const c=CAMPS[id];
     if(id==='custom'&&!c)return `<button class="camp ghost" data-c="custom"><strong>${esc(tr('myCamp'))}</strong><span class="mute">${esc(tr('myCampSub'))}</span></button>`;
-    if(!c)return `<button class="camp ghost" disabled><strong>${esc((BUILTIN.find(b=>b.id===id)||{}).name)}</strong><span class="mute">${esc((BUILTIN.find(b=>b.id===id)||{}).failed?tr('unavail'):tr('loading'))}</span></button>`;
+    if(!c)return `<button class="camp ghost" disabled><strong>${esc((BUILTIN.find(b=>b.id===id)||{}).name)}</strong><span class="mute">${esc((BUILTIN.find(b=>b.id===id)||{}).failed?tr('unavail'):tr('loading'))}</span><span class="meter"><i style="width:0"></i></span></button>`;
     const n=c.chapters.length,d=campDone(id),q=c.chapters.reduce((a,ch)=>a+ch.qs.length,0);
     const th=themeOf(id);return `<button class="camp ghost" data-c="${id}"><strong>${esc(c.name)}</strong>${th?esc(nm(th.label))+' · ':''}${tr('card')(n,q,d)}<span class="meter"><i style="width:${n?d/n*100:0}%"></i></span></button>`}).join('');
-  $('camps').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const id=b.dataset.c;if(id==='custom'&&!CAMPS.custom){$('deck').scrollIntoView({behavior:'smooth'});return}openMap(id)});
+  $('camps').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{if(!homeSettled())return;const id=b.dataset.c;if(id==='custom'&&!CAMPS.custom){$('deck').scrollIntoView({behavior:'smooth'});return}openMap(id)});
   show('ovHome')}
 const starHtml=n=>'★'.repeat(n)+`<span style="opacity:.25">${'★'.repeat(3-n)}</span>`;
 function openMap(id){music.play('lounge');
@@ -1500,7 +1561,7 @@ $('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)ope
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;
-$('btnGoDeck').onclick=()=>$('deck').scrollIntoView({behavior:'smooth'});
+$('btnGoDeck').onclick=()=>homeSettled()&&$('deck').scrollIntoView({behavior:'smooth'});
 
 /* ---------- guardaroba ---------- */
 function renderLook(){
@@ -1517,7 +1578,7 @@ function renderLook(){
     else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;
     else look[k]=+v;
     IMG.sub=buildHero(look);saveAll();hud();renderLook()})}
-$('btnLook').onclick=()=>{$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
+$('btnLook').onclick=()=>{if(!homeSettled())return;scene('armory',0);$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
 $('btnLookDone').onclick=renderHome;
 {const b=$('btnMusic');const upd=()=>{b.classList.toggle('off',!music.on);b.title=tr(music.on?'musOn':'musOff')};b.onclick=e=>{e.stopPropagation();music.unlock();music.toggle();upd();b.blur()};upd()}
 
