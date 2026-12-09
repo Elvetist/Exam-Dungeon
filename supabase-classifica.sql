@@ -32,8 +32,11 @@ create policy "aggiungi punteggio" on public.scores
 
 grant select, insert on public.scores to anon, authenticated;
 
--- Classifica generale della campagna: somma del miglior punteggio di ogni giocatore in ogni capitolo
--- (i "capitoli misti" non contano, per non sommare due volte le stesse domande).
+-- 1) due colonne nuove: partita in allenamento sì/no, e quanti errori
+alter table public.scores add column if not exists easy boolean not null default false;
+alter table public.scores add column if not exists errs smallint not null default 0 check (errs between 0 and 1000);
+
+-- 2) la classifica generale "normale" ignora le partite di allenamento
 create or replace function public.campaign_board(p_camp text)
 returns table(name text, total bigint, chapters bigint, bosses bigint, stars bigint)
 language sql stable
@@ -45,7 +48,7 @@ as $$
            coalesce(max(s.stars) filter (where s.won), 0) as st, max(s.created_at) as last,
            (array_agg(s.name order by s.created_at desc))[1] as n
     from public.scores s
-    where s.camp = p_camp and s.ch >= 0
+    where s.camp = p_camp and s.ch >= 0 and not s.easy
     group by 1, 2
   ) t
   group by t.k
@@ -53,4 +56,24 @@ as $$
   limit 200;
 $$;
 
+-- 3) classifica generale dell'allenamento: più capitoli completati, poi meno errori in totale
+create or replace function public.training_board(p_camp text)
+returns table(name text, chapters bigint, errs bigint)
+language sql stable
+set search_path = public
+as $$
+  select (array_agg(t.n order by t.last desc))[1], count(*), sum(t.e)
+  from (
+    select lower(s.name) as k, s.ch, min(s.errs) as e, max(s.created_at) as last,
+           (array_agg(s.name order by s.created_at desc))[1] as n
+    from public.scores s
+    where s.camp = p_camp and s.ch >= 0 and s.easy and s.won
+    group by 1, 2
+  ) t
+  group by t.k
+  order by 2 desc, 3 asc, max(t.last) asc
+  limit 200;
+$$;
+
 grant execute on function public.campaign_board(text) to anon, authenticated;
+grant execute on function public.training_board(text) to anon, authenticated;

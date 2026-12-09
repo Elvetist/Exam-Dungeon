@@ -121,7 +121,8 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
 
       <div class="ov" id="ovLB"><div class="card">
         <h3 id="lbTitle"></h3>
-        <div class="row" style="margin-top:4px"><button class="ghost" id="btnLBBack" data-lbt="back"></button><select id="lbCh" style="width:auto;flex:1;min-height:44px"></select></div>
+        <div class="row" style="margin-top:4px"><button class="ghost" id="btnLBBack" data-lbt="back"></button><span class="sw" role="group"><button id="lbModeN"></button><button id="lbModeT"></button></span><select id="lbCh" style="width:auto;flex:1 1 220px;min-height:44px"></select></div>
+        <p class="mute" id="lbInfo" style="margin:8px 0 0;font-size:14px"></p>
         <p class="mute" id="lbMsg" style="margin:8px 0 0"></p>
         <ol class="lb" id="lbList"></ol>
       </div></div>
@@ -252,58 +253,73 @@ const tr=k=>T[lang][k]??T.it[k];
 /* ---------- classifica online (Supabase) ---------- */
 const LB={url:'https://kovtejazgoymfeunvixk.supabase.co',key:'sb_publishable_wk9OZlWLoYlkQDTI4yv6Kg_WTw3LzRh'};// URL del progetto e chiave pubblica "anon"/"publishable": entrambi pubblici per design, la sicurezza la fanno le regole RLS
 const LBT={
-it:{campAll:'🏆 Tutta la campagna',campSub:(c,n,b)=>`${c}/${n} capitoli · ${b} boss`,nameL:'Nome giocatore',namePh:'Il tuo nome (per la classifica)',lbBtn:'🏆 Classifica',back:'← Indietro',title:c=>'Classifica · '+c,mixed:'Capitoli misti',ch:(i,t)=>`Cap. ${i} · ${t}`,
- loading:'Carico la classifica…',empty:'Ancora nessun punteggio qui: sii il primo!',err:'Classifica non raggiungibile (sei offline?).',sent:r=>`Punteggio salvato in classifica: sei ${r}°!`,sentNR:'Punteggio salvato in classifica.',
- askName:'Scrivi un nome per entrare in classifica:',save:'Salva',noEasy:'In modalità allenamento il punteggio non entra in classifica.',you:'tu',acc:(r,a)=>`${r}/${a} giuste`,show:'🏆 Vedi classifica',sending:'Invio…',beatMe:'Il tuo record personale qui resta più alto.'},
-de:{campAll:'🏆 Ganze Kampagne',campSub:(c,n,b)=>`${c}/${n} Kapitel · ${b} Bosse`,nameL:'Spielername',namePh:'Dein Name (für die Rangliste)',lbBtn:'🏆 Rangliste',back:'← Zurück',title:c=>'Rangliste · '+c,mixed:'Gemischte Kapitel',ch:(i,t)=>`Kap. ${i} · ${t}`,
- loading:'Lade Rangliste…',empty:'Noch keine Punkte hier: sei die oder der Erste!',err:'Rangliste nicht erreichbar (offline?).',sent:r=>`Punkte in der Rangliste gespeichert: Platz ${r}!`,sentNR:'Punkte in der Rangliste gespeichert.',
- askName:'Gib einen Namen ein, um in die Rangliste zu kommen:',save:'Speichern',noEasy:'Im Trainingsmodus zählen die Punkte nicht für die Rangliste.',you:'du',acc:(r,a)=>`${r}/${a} richtig`,show:'🏆 Rangliste ansehen',sending:'Sende…',beatMe:'Dein persönlicher Rekord hier bleibt höher.'},
-fr:{campAll:'🏆 Campagne entière',campSub:(c,n,b)=>`${c}/${n} chapitres · ${b} boss`,nameL:'Nom du joueur',namePh:'Ton nom (pour le classement)',lbBtn:'🏆 Classement',back:'← Retour',title:c=>'Classement · '+c,mixed:'Chapitres mélangés',ch:(i,t)=>`Chap. ${i} · ${t}`,
- loading:'Chargement du classement…',empty:'Encore aucun score ici : sois le premier !',err:'Classement inaccessible (hors ligne ?).',sent:r=>`Score enregistré : tu es ${r}${r===1?'er':'e'} !`,sentNR:'Score enregistré au classement.',
- askName:'Écris un nom pour entrer au classement :',save:'Enregistrer',noEasy:'En mode entraînement, le score ne compte pas pour le classement.',you:'toi',acc:(r,a)=>`${r}/${a} justes`,show:'🏆 Voir le classement',sending:'Envoi…',beatMe:'Ton record personnel ici reste plus haut.'}};
+it:{campAll:'🏆 Tutta la campagna',campSub:(c,n,b)=>`${c}/${n} capitoli · ${b} boss`,campSubT:(c,n)=>`${c}/${n} capitoli completati`,nameL:'Nome giocatore',namePh:'Il tuo nome (per la classifica)',lbBtn:'🏆 Classifica',back:'← Indietro',title:c=>'Classifica · '+c,mixed:'Capitoli misti',ch:(i,t)=>`Cap. ${i} · ${t}`,
+ modeN:'Normale',modeT:'Allenamento',infoN:'Punti: chi ne fa di più vince.',infoT:'Allenamento: vince chi sbaglia meno domande prima di battere il boss.',infoTC:'Allenamento: vince chi completa più capitoli, poi chi sbaglia meno in totale.',
+ loading:'Carico la classifica…',empty:'Ancora nessun punteggio qui: sii il primo!',err:'Classifica non raggiungibile (sei offline?).',sent:r=>`Punteggio salvato in classifica: sei ${r}°!`,sentNR:'Punteggio salvato in classifica.',sentT:r=>`Allenamento salvato in classifica: sei ${r}°!`,
+ askName:'Scrivi un nome per entrare in classifica:',save:'Salva',noEasyLost:'In allenamento entra in classifica solo chi batte il boss.',you:'tu',acc:(r,a)=>`${r}/${a} giuste`,errs:n=>n===1?'1 errore':`${n} errori`,show:'🏆 Vedi classifica',sending:'Invio…',beatMe:'Il tuo record personale qui resta migliore.'},
+de:{campAll:'🏆 Ganze Kampagne',campSub:(c,n,b)=>`${c}/${n} Kapitel · ${b} Bosse`,campSubT:(c,n)=>`${c}/${n} Kapitel geschafft`,nameL:'Spielername',namePh:'Dein Name (für die Rangliste)',lbBtn:'🏆 Rangliste',back:'← Zurück',title:c=>'Rangliste · '+c,mixed:'Gemischte Kapitel',ch:(i,t)=>`Kap. ${i} · ${t}`,
+ modeN:'Normal',modeT:'Training',infoN:'Punkte: Wer am meisten hat, gewinnt.',infoT:'Training: Es gewinnt, wer bis zum Sieg über den Boss am wenigsten Fehler macht.',infoTC:'Training: Es gewinnt, wer am meisten Kapitel schafft, dann wer insgesamt am wenigsten Fehler macht.',
+ loading:'Lade Rangliste…',empty:'Noch keine Punkte hier: sei die oder der Erste!',err:'Rangliste nicht erreichbar (offline?).',sent:r=>`Punkte in der Rangliste gespeichert: Platz ${r}!`,sentNR:'Punkte in der Rangliste gespeichert.',sentT:r=>`Training in der Rangliste gespeichert: Platz ${r}!`,
+ askName:'Gib einen Namen ein, um in die Rangliste zu kommen:',save:'Speichern',noEasyLost:'Im Training kommt nur in die Rangliste, wer den Boss besiegt.',you:'du',acc:(r,a)=>`${r}/${a} richtig`,errs:n=>n===1?'1 Fehler':`${n} Fehler`,show:'🏆 Rangliste ansehen',sending:'Sende…',beatMe:'Dein persönlicher Rekord hier bleibt besser.'},
+fr:{campAll:'🏆 Campagne entière',campSub:(c,n,b)=>`${c}/${n} chapitres · ${b} boss`,campSubT:(c,n)=>`${c}/${n} chapitres terminés`,nameL:'Nom du joueur',namePh:'Ton nom (pour le classement)',lbBtn:'🏆 Classement',back:'← Retour',title:c=>'Classement · '+c,mixed:'Chapitres mélangés',ch:(i,t)=>`Chap. ${i} · ${t}`,
+ modeN:'Normal',modeT:'Entraînement',infoN:'Points : celui qui en a le plus gagne.',infoT:'Entraînement : gagne celui qui fait le moins d’erreurs avant de battre le boss.',infoTC:'Entraînement : gagne celui qui termine le plus de chapitres, puis celui qui fait le moins d’erreurs au total.',
+ loading:'Chargement du classement…',empty:'Encore aucun score ici : sois le premier !',err:'Classement inaccessible (hors ligne ?).',sent:r=>`Score enregistré : tu es ${r}${r===1?'er':'e'} !`,sentNR:'Score enregistré au classement.',sentT:r=>`Entraînement enregistré : tu es ${r}${r===1?'er':'e'} !`,
+ askName:'Écris un nom pour entrer au classement :',save:'Enregistrer',noEasyLost:'En entraînement, seul celui qui bat le boss entre au classement.',you:'toi',acc:(r,a)=>`${r}/${a} justes`,errs:n=>n<=1?n+' erreur':`${n} erreurs`,show:'🏆 Voir le classement',sending:'Envoi…',beatMe:'Ton record personnel ici reste meilleur.'}};
 const lt=k=>LBT[lang][k]??LBT.it[k];
 const LB_CAMPS=['bwl','eu','welt'];
 let pName=store.get('ab_name','');
 const cleanName=v=>String(v||'').replace(/[\u0000-\u001f<>]/g,'').replace(/\s+/g,' ').trim().slice(0,16);
 function lbOn(){return !!(LB.url&&LB.key)}
 function lbHeaders(extra){const h={apikey:LB.key,'Content-Type':'application/json',...extra};if(LB.key.startsWith('eyJ'))h.Authorization='Bearer '+LB.key;return h}
-async function lbFetch(campId,ch){
-  const u=`${LB.url}/rest/v1/scores?select=name,score,stars,correct,answered,cls,won&camp=eq.${campId}&ch=eq.${ch}&order=score.desc,created_at.asc&limit=300`;
-  const r=await fetch(u,{headers:lbHeaders()});if(!r.ok)throw new Error('lb '+r.status);
-  const seen=new Set(),out=[];for(const e of await r.json()){const k=e.name.toLowerCase();if(seen.has(k))continue;seen.add(k);out.push(e)}return out}
-async function lbCampaign(campId){
-  try{const r=await fetch(`${LB.url}/rest/v1/rpc/campaign_board`,{method:'POST',headers:lbHeaders(),body:JSON.stringify({p_camp:campId})});
-    if(r.ok)return (await r.json()).map(e=>({name:e.name,score:+e.total,chapters:+e.chapters,bosses:+e.bosses,stars:+e.stars}))}catch(e){}
+async function lbGet(q){let r=await fetch(`${LB.url}/rest/v1/scores?${q}`,{headers:lbHeaders()});
+  if(!r.ok&&q.includes('&easy=is.false')){r=await fetch(`${LB.url}/rest/v1/scores?${q.replace('&easy=is.false','')}`,{headers:lbHeaders()})}// database senza la colonna "easy"
+  if(!r.ok)throw new Error('lb '+r.status);return r.json()}
+const dedupe=list=>{const seen=new Set();return list.filter(e=>{const k=e.name.toLowerCase();if(seen.has(k))return false;seen.add(k);return true})};
+async function lbFetch(campId,ch,tm){
+  return dedupe(await lbGet(tm?`select=name,score,correct,answered,errs&camp=eq.${campId}&ch=eq.${ch}&easy=is.true&won=is.true&order=errs.asc,created_at.asc&limit=300`
+    :`select=name,score,stars,correct,answered,cls,won&camp=eq.${campId}&ch=eq.${ch}&easy=is.false&order=score.desc,created_at.asc&limit=300`))}
+async function lbCampaign(campId,tm){
+  try{const r=await fetch(`${LB.url}/rest/v1/rpc/${tm?'training_board':'campaign_board'}`,{method:'POST',headers:lbHeaders(),body:JSON.stringify({p_camp:campId})});
+    if(r.ok)return (await r.json()).map(e=>tm?{name:e.name,chapters:+e.chapters,errs:+e.errs}:{name:e.name,score:+e.total,chapters:+e.chapters,bosses:+e.bosses,stars:+e.stars})}catch(e){}
   // ripiego se la funzione SQL non c'è: calcolo dal browser
-  const r=await fetch(`${LB.url}/rest/v1/scores?select=name,ch,score,won,stars,created_at&camp=eq.${campId}&ch=gte.0&order=created_at.desc&limit=1000`,{headers:lbHeaders()});if(!r.ok)throw new Error('lb '+r.status);
-  const P=new Map();for(const e of await r.json()){const k=e.name.toLowerCase();let p=P.get(k);if(!p)P.set(k,p={name:e.name,ch:{}});const c=p.ch[e.ch]||(p.ch[e.ch]={b:0,w:false,s:0});c.b=Math.max(c.b,e.score);if(e.won){c.w=true;c.s=Math.max(c.s,e.stars)}}
-  return [...P.values()].map(p=>{const v=Object.values(p.ch);return {name:p.name,score:v.reduce((a,c)=>a+c.b,0),chapters:v.length,bosses:v.filter(c=>c.w).length,stars:v.reduce((a,c)=>a+c.s,0)}}).sort((a,b)=>b.score-a.score)}
+  const rows=await lbGet(tm?`select=name,ch,errs,created_at&camp=eq.${campId}&ch=gte.0&easy=is.true&won=is.true&order=created_at.desc&limit=1000`
+    :`select=name,ch,score,won,stars,created_at&camp=eq.${campId}&ch=gte.0&easy=is.false&order=created_at.desc&limit=1000`);
+  const P=new Map();for(const e of rows){const k=e.name.toLowerCase();let p=P.get(k);if(!p)P.set(k,p={name:e.name,ch:{}});const c=p.ch[e.ch]||(p.ch[e.ch]={b:0,w:false,s:0,e:1e9});c.b=Math.max(c.b,e.score||0);c.e=Math.min(c.e,e.errs??1e9);if(e.won){c.w=true;c.s=Math.max(c.s,e.stars||0)}}
+  const out=[...P.values()].map(p=>{const v=Object.values(p.ch);return tm?{name:p.name,chapters:v.length,errs:v.reduce((a,c)=>a+c.e,0)}:{name:p.name,score:v.reduce((a,c)=>a+c.b,0),chapters:v.length,bosses:v.filter(c=>c.w).length,stars:v.reduce((a,c)=>a+c.s,0)}});
+  return tm?out.sort((a,b)=>b.chapters-a.chapters||a.errs-b.errs):out.sort((a,b)=>b.score-a.score)}
 async function lbSend(row){const r=await fetch(`${LB.url}/rest/v1/scores`,{method:'POST',headers:lbHeaders({Prefer:'return=minimal'}),body:JSON.stringify(row)});if(!r.ok)throw new Error('lb '+r.status)}
-function lbRows(list,me,max){const mi=me?list.findIndex(e=>e.name.toLowerCase()===me.toLowerCase()):-1;
-  const li=(e,i)=>`<li class="${i===mi?'me':''}"><span class="r">${i<3?['🥇','🥈','🥉'][i]:i+1}</span><span class="nm"><strong>${esc(e.name)}</strong>${i===mi?' ('+esc(lt('you'))+')':''} <span class="mute">· ${e.chapters!=null?esc(lt('campSub')(e.chapters,lbNch,e.bosses))+(e.stars?' · ★'+e.stars:''):esc(lt('acc')(e.correct,e.answered))+(e.won?' · '+'★'.repeat(e.stars):'')}</span></span><span class="p">${e.score}</span></li>`;
+function lbRows(list,me,max,tm){const mi=me?list.findIndex(e=>e.name.toLowerCase()===me.toLowerCase()):-1;
+  const sub=e=>e.chapters!=null?(tm?lt('campSubT')(e.chapters,lbNch):lt('campSub')(e.chapters,lbNch,e.bosses)+(e.stars?' · ★'+e.stars:''))
+    :lt('acc')(e.correct,e.answered)+(tm?'':e.won?' · '+'★'.repeat(e.stars):'');
+  const li=(e,i)=>`<li class="${i===mi?'me':''}"><span class="r">${i<3?['🥇','🥈','🥉'][i]:i+1}</span><span class="nm"><strong>${esc(e.name)}</strong>${i===mi?' ('+esc(lt('you'))+')':''} <span class="mute">· ${esc(sub(e))}</span></span><span class="p">${tm?esc(lt('errs')(e.errs)):e.score}</span></li>`;
   let h=list.slice(0,max).map(li).join('');if(mi>=max)h+=`<li style="justify-content:center;display:block;text-align:center;border:0;background:none">…</li>`+li(list[mi],mi);return h}
-let lbBackTo=null,lbNch=0;
-function openLB(campId,ch,back){if(!lbOn())return;lbBackTo=back;const c=CAMPS[campId];if(!c)return;
+let lbBackTo=null,lbNch=0,lbTm=false,lbCur=null;
+function openLB(campId,ch,back,tm){if(!lbOn())return;lbBackTo=back;lbTm=!!tm;const c=CAMPS[campId];if(!c)return;
   $('lbTitle').textContent=lt('title')(c.name);
   lbNch=c.chapters.length;const opts=[`<option value="all">${esc(lt('campAll'))}</option>`].concat(c.chapters.map((x,i)=>`<option value="${i}">${esc(lt('ch')(i+1,x.title))}</option>`));if(c.chapters.length>1)opts.push(`<option value="-1">${esc(lt('mixed'))}</option>`);
-  $('lbCh').innerHTML=opts.join('');$('lbCh').value=String(ch);$('lbCh').onchange=()=>{const v=$('lbCh').value;loadLB(campId,v==='all'?'all':+v)};
+  $('lbCh').innerHTML=opts.join('');$('lbCh').value=String(ch);const reload=()=>{const v=$('lbCh').value;loadLB(campId,v==='all'?'all':+v)};$('lbCh').onchange=reload;
+  $('lbModeN').onclick=()=>{lbTm=false;reload()};$('lbModeT').onclick=()=>{lbTm=true;reload()};
   show('ovLB');loadLB(campId,ch)}
 let lbReq=0;
-async function loadLB(campId,ch){const my=++lbReq;$('lbMsg').textContent=lt('loading');$('lbList').innerHTML='';
-  try{const list=ch==='all'?await lbCampaign(campId):await lbFetch(campId,ch);if(my!==lbReq)return;$('lbMsg').textContent=list.length?'':lt('empty');$('lbList').innerHTML=lbRows(list,pName,20)}
+async function loadLB(campId,ch){const my=++lbReq,tm=lbTm;$('lbMsg').textContent=lt('loading');$('lbList').innerHTML='';
+  $('lbModeN').textContent=lt('modeN');$('lbModeT').textContent=lt('modeT');$('lbModeN').classList.toggle('sel',!tm);$('lbModeT').classList.toggle('sel',tm);
+  $('lbModeN').setAttribute('aria-pressed',String(!tm));$('lbModeT').setAttribute('aria-pressed',String(tm));
+  $('lbInfo').textContent=tm?(ch==='all'?lt('infoTC'):lt('infoT')):lt('infoN');
+  try{const list=ch==='all'?await lbCampaign(campId,tm):await lbFetch(campId,ch,tm);if(my!==lbReq)return;$('lbMsg').textContent=list.length?'':lt('empty');$('lbList').innerHTML=lbRows(list,pName,20,tm)}
   catch(e){if(my===lbReq)$('lbMsg').textContent=lt('err')}}
 function lbAfterRun(){const box=$('endLB');box.innerHTML='';
   if(!lbOn()||!S||!LB_CAMPS.includes(S.campId)||!S.answered)return;
-  if(S.easy){box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('noEasy'))}</p>`;return}
-  const row={camp:S.campId,ch:S.ch,score:S.score,stars:S.hearts>0?Math.min(3,S.hearts):0,correct:S.right,answered:S.answered,cls:look.cls,won:S.hearts>0};
+  const tm=!!S.easy;if(tm&&!S.won){box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('noEasyLost'))}</p>`;return}
+  const row=tm?{camp:S.campId,ch:S.ch,score:S.score,stars:0,correct:S.right,answered:S.answered,cls:look.cls,won:true,easy:true,errs:S.errs}
+    :{camp:S.campId,ch:S.ch,score:S.score,stars:S.hearts>0?Math.min(3,S.hearts):0,correct:S.right,answered:S.answered,cls:look.cls,won:S.hearts>0};
   const campId=S.campId,ch=S.ch;
   const showBtn=`<button class="ghost" id="btnEndLB">${esc(lt('show'))}</button>`;
   const go=async name=>{box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('sending'))}</p>`;
     try{await lbSend({...row,name});let msg=lt('sentNR');
-      try{const list=await lbFetch(campId,ch);const i=list.findIndex(e=>e.name.toLowerCase()===name.toLowerCase());if(i>=0){msg=lt('sent')(i+1);if(list[i].score>row.score)msg+=' '+lt('beatMe')}}catch(e){}
+      try{const list=await lbFetch(campId,ch,tm);const i=list.findIndex(e=>e.name.toLowerCase()===name.toLowerCase());if(i>=0){msg=lt(tm?'sentT':'sent')(i+1);if(tm?list[i].errs<row.errs:list[i].score>row.score)msg+=' '+lt('beatMe')}}catch(e){}
       box.innerHTML=`<p style="margin:0"><strong>${esc(msg)}</strong></p><div class="row">${showBtn}</div>`}
     catch(e){box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('err'))}</p>`}
-    const b=$('btnEndLB');if(b)b.onclick=()=>openLB(campId,ch,'ovEnd')};
+    const b=$('btnEndLB');if(b)b.onclick=()=>openLB(campId,ch,'ovEnd',tm)};
   if(pName){go(pName);return}
   box.innerHTML=`<p style="margin:0">${esc(lt('askName'))}</p><div class="row"><input id="endName" maxlength="16" placeholder="${esc(lt('namePh'))}"><button id="btnEndName">${esc(lt('save'))}</button></div>`;
   const send=()=>{const n=cleanName($('endName').value);if(!n){$('endName').focus();return}pName=n;store.set('ab_name',n);$('pName').value=n;go(n)};
@@ -1447,7 +1463,7 @@ function missList(){const uniq=[...new Map(S.miss.map(q=>[q.id,q])).values()];
 function endScreen(title,stats,btns){S.state='over';$('endTitle').textContent=title;$('endStats').textContent=stats;$('endMiss').innerHTML=missList();lbAfterRun();
   $('endBtns').innerHTML='';btns.forEach(([l,f,g])=>{const b=document.createElement('button');b.textContent=l;if(g)b.className='ghost';b.onclick=f;$('endBtns').append(b)});show('ovEnd');$('endBtns').firstChild.focus()}
 function win(){if(S.state!=='over')music.play('win');
-  if(S.state==='over')return;const stars=S.easy?Math.max(1,Math.min(3,(look.cls==='knight'?4:3)-S.errs)):Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
+  if(S.state==='over')return;S.won=true;const stars=S.easy?Math.max(1,Math.min(3,(look.cls==='knight'?4:3)-S.errs)):Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
   const P=prog[S.campId]=prog[S.campId]||{};const k=S.ch<0?'mix':S.ch;const old=P[k]||{stars:0,best:0};P[k]={stars:Math.max(old.stars,stars),best:Math.max(old.best,S.score),boss:true};saveAll();
   const acc=Math.round(S.right/S.answered*100);const nextCh=S.ch>=0&&S.ch+1<camp.chapters.length?S.ch+1:null;const cid=S.campId,ch=S.ch;
   const btns=[];if(nextCh!=null)btns.push([tr('nextCh'),()=>newRun(cid,nextCh)]);btns.push([tr('replay'),()=>newRun(cid,ch),nextCh!=null],[tr('map'),()=>openMap(cid),true]);
@@ -1474,7 +1490,7 @@ function openMap(id){music.play('lounge');
   const rows=camp.chapters.map((c,i)=>{const p=P[i];const st=starHtml(p?p.stars:0);
     return `<button class="ch ghost" data-i="${i}"><span class="n">${i+1}</span><span><strong>${esc(c.title)}</strong><br><span class="mute">${esc(nm(roomOf(id,i).n))} · ${esc(tr('qs')(c.qs.length))} · Boss: ${esc(nm(bossFor(id,i).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${st}</span></button>`});
   if(camp.chapters.length>1){const p=P.mix;rows.push(`<button class="ch ghost" data-i="-1"><span class="n">∞</span><span><strong>${esc(tr('mixed'))}</strong><br><span class="mute">${esc(nm(roomOf(id,-1).n))} · ${esc(tr('mixedSub'))} · Boss: ${esc(nm(bossFor(id,-1).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${starHtml(p?p.stars:0)}</span></button>`)}
-  $('btnLB').hidden=!(lbOn()&&LB_CAMPS.includes(id));$('btnLB').onclick=()=>openLB(id,'all','ovMap');
+  $('btnLB').hidden=!(lbOn()&&LB_CAMPS.includes(id));$('btnLB').onclick=()=>openLB(id,'all','ovMap',easy);
   $('chs').innerHTML=rows.join('');
   $('chs').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>newRun(id,+b.dataset.i));
   $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');
