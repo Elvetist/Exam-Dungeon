@@ -247,3 +247,13 @@ Object.assign(NM,{
  'Pista al tramonto':['Piste bei Sonnenuntergang','Piste au coucher du soleil'],'Centrale radar':['Radarstation','Station radar'],'Elisuperficie':['Helikopterlandeplatz','Hélisurface'],'Deposito carburante':['Treibstofflager','Dépôt de carburant'],
  'Pista nella nebbia':['Piste im Nebel','Piste dans le brouillard'],'Rifugio antiaereo':['Luftschutzraum','Abri antiaérien'],'Pista nella tempesta':['Piste im Sturm','Piste dans la tempête'],'Pista di notte':['Piste bei Nacht','Piste de nuit'],
  'Sagoma da tiro':['Zielscheibe','Cible'],'Drone':['Drohne','Drone'],'Soldato rosso':['Roter Soldat','Soldat rouge']});
+
+/* ---- piastrine di riconoscimento (dogtag) da raccogliere nei livelli ---- */
+IMG.tag=(()=>{const R=['...c.c...','..c...c..','...c.c...','.ooooooo.','oSSShSSso','oSwSSSSso','oSwkkkSso','oSSSSSSso','oSkkkkSso','oSSSSSSso','ossssssso','.ooooooo.'],
+  P={o:'#23262b',S:'#cfd4da',s:'#8f969e',w:'#ffffff',k:'#7a818a',h:'#23262b',c:'#b7bdc4'},c=document.createElement('canvas');c.width=9;c.height=R.length;const g=c.getContext('2d');
+  R.forEach((r,y)=>[...r].forEach((k,x)=>{if(P[k]){g.fillStyle=P[k];g.fillRect(x,y,1,1)}}));return c})();
+function milTag(g,t){const x=Math.round(g.x),y=Math.round(g.y+Math.sin(t*3+g.x)),k=.5+.5*Math.sin(t*5+g.x);
+  const r=cx.createRadialGradient(x,y,1,x,y,12);r.addColorStop(0,`rgba(255,212,80,${.5+.35*k})`);r.addColorStop(.6,`rgba(255,200,60,${.18+.15*k})`);r.addColorStop(1,'rgba(255,200,60,0)');
+  cx.fillStyle=r;cx.beginPath();cx.arc(x,y,12,0,7);cx.fill();
+  cx.drawImage(IMG.tag,x-4,y-6);
+  if(k>.6){cx.globalAlpha=Math.min(1,(k-.6)*3);cx.drawImage(IMG.coin,x+2,y-9,5,5);cx.globalAlpha=1}}

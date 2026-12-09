@@ -37,7 +37,9 @@ rep("channel('dex-'+code", "channel('mil-'+code")
 # aspetto della pagina
 rep('</style>', open(os.path.join(here, 'mil.css'), encoding='utf-8').read() + '</style>')
 # titolo
-rep('Dungeons &amp; Exams', 'Bunker &amp; Exams', 3)
+rep('Dungeons &amp; Exams', 'Armee &amp; Exams', 3)
+# nei livelli si raccolgono piastrine di riconoscimento al posto delle stelline
+rep("cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6)", "milTag(g,t)")
 
 # motore sprite: le macchie mimetiche si ombreggiano come un'unica stoffa
 rep("/* ===== HD sprite engine", "const CAMO_G={T:'C',X:'C',J:'C'};const camoG=c=>CAMO_G[c]||c;\n/* ===== HD sprite engine")
