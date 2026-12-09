@@ -95,6 +95,10 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 @media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .legend{display:grid;gap:4px;font-size:14px;margin:10px 0}.legend code{color:var(--gold);font-weight:700}
 :root[data-theme=light] .legend code{color:#a35a00}
+.dhp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.dhp span{font:700 15px "Pixelify Sans";background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:2px 8px}.dhp .me{border-color:var(--gold);color:var(--gold)}.dhp .ko{opacity:.45;text-decoration:line-through}
+.dcode{font:700 44px "Pixelify Sans";letter-spacing:10px;color:var(--gold);text-align:center;margin:4px 0;user-select:all}
+.ov.peek{background:transparent;align-items:end}
+.hud.duel>span{visibility:hidden}
 .miss{margin:8px 0 0;padding-left:18px;font-size:15px}.miss li{margin-bottom:6px}
 .tag{display:inline-block;font:700 13px "Pixelify Sans";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
 .langs{display:flex;gap:6px;flex:none}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
@@ -123,7 +127,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <p class="mute" style="margin:0" data-t="homeP"></p>
         <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span data-lbt="nameL" style="white-space:nowrap"></span> <input id="pName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto"></label></div>
         <div class="camps" id="camps"></div>
-        <div class="row"><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
+        <div class="row"><button class="ghost" id="btnDuel" data-dt="btn" hidden></button><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
       </div></div>
 
       <div class="ov" id="ovMap"><div class="card">
@@ -150,12 +154,15 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
 
       <div class="ov" id="ovQuiz"><div class="card" role="dialog" aria-live="polite">
         <h3 id="qMon"></h3>
+        <div class="dhp" id="qDhp" hidden></div>
         <div class="tbar" id="tbar" hidden><i id="tfill"></i></div>
         <div class="q" id="qText"></div>
         <div id="qBody"></div>
         <div class="fb" id="qFb"></div>
         <div class="row" id="qNext" hidden><button id="btnNext" data-t="next"></button></div>
       </div></div>
+
+      <div class="ov" id="ovDuel"><div class="card" id="duelBox"></div></div>
 
       <div class="ov" id="ovEnd"><div class="card">
         <h3 id="endTitle"></h3>
@@ -287,6 +294,39 @@ fr:{campAll:'🏆 Campagne entière',campSub:(c,n,b)=>`${c}/${n} chapitres · ${
  loading:'Chargement du classement…',empty:'Encore aucun score ici : sois le premier !',err:'Classement inaccessible (hors ligne ?).',sent:r=>`Score enregistré : tu es ${r}${r===1?'er':'e'} !`,sentNR:'Score enregistré au classement.',sentT:r=>`Entraînement enregistré : tu es ${r}${r===1?'er':'e'} !`,
  askName:'Écris un nom pour entrer au classement :',save:'Enregistrer',noEasyLost:'En entraînement, seul celui qui bat le boss entre au classement.',you:'toi',acc:(r,a)=>`${r}/${a} justes`,errs:n=>n<=1?n+' erreur':`${n} erreurs`,show:'🏆 Voir le classement',sending:'Envoi…',beatMe:'Ton record personnel ici reste meilleur.'}};
 const lt=k=>LBT[lang][k]??LBT.it[k];
+const DT={
+it:{btn:'⚔ Duello',h:'⚔ Duello',p:'Sfida da 1 a 3 amici: tutti ricevono le stesse domande e ogni risposta giusta colpisce un avversario. In 2 è un 1 contro 1, in 3 o 4 tutti contro tutti.',
+ name:'Il tuo nome',course:'Corso',chapter:'Capitolo',mixed:'Capitoli misti',create:'Crea una stanza',or:'Oppure entra con il codice di un amico:',codePh:'CODICE',join:'Entra',back:'← Indietro',
+ connecting:'Mi collego alla stanza…',noConn:'Non riesco a collegarmi al server del duello. Controlla la connessione e riprova.',full:'Questa stanza è piena (massimo 4 giocatori).',needName:'Scrivi prima il tuo nome.',badCode:'Il codice ha 5 lettere.',
+ room:c=>'Stanza '+c,share:'Dai questo codice ai tuoi amici: lo scrivono in «Duello» e premono «Entra».',players:n=>`Giocatori (${n}/4)`,host:'crea la partita',you:'tu',
+ start:'⚔ Inizia il duello',need2:'Serve almeno un altro giocatore.',waitHost:n=>`Aspetta che ${n} inizi la partita…`,leave:'Esci dalla stanza',mode2:'1 contro 1',modeF:'Tutti contro tutti',
+ inGame:'C’è una partita in corso: entrerai nella prossima.',
+ rules:hp=>`Ognuno ha ${hp} ♥. In 1 contro 1 una risposta giusta toglie all’avversario 2 ♥ (scelta multipla), 3 (risposta breve) o 4 (risposta aperta). In tutti contro tutti colpisce tutti gli avversari insieme: 1, 2 o 3 ♥ ciascuno. Risposta sbagliata o tempo scaduto: perdi 1 ♥. Vince l’ultimo in piedi o, alla fine delle domande, chi ha più ♥.`,hitAll:d=>`Giusto! Colpisci tutti gli avversari: −${d} ♥ ciascuno`,
+ qHead:(i,n)=>`⚔ Domanda ${i} di ${n}`,hit:(d,n)=>`Giusto! Colpisci ${n}: −${d} ♥`,hitNone:'Giusto!',self:'Sbagliato: perdi 1 ♥.',timeout:'Tempo scaduto: perdi 1 ♥.',right:'Risposta giusta:',
+ out:'Sei stato sconfitto! Guarda come finisce il duello…',doneWait:'Hai risposto a tutte le domande. Aspetto gli altri…',
+ win:'Hai vinto il duello! 🏆',place:p=>`Duello finito: sei arrivato ${p}°`,row:(hp,r,n)=>`♥ ${hp} · ${r}/${n} giuste`,ko:'sconfitto',left:'uscito',again:'Torna alla stanza',exit:'Esci',go:'Il duello comincia!',alone:'Gli altri sono usciti: hai vinto a tavolino.',review:'Da ripassare:'},
+de:{btn:'⚔ Duell',h:'⚔ Duell',p:'Fordere 1 bis 3 Freundinnen oder Freunde heraus: Alle bekommen dieselben Fragen, jede richtige Antwort trifft eine Gegnerin oder einen Gegner. Zu zweit ist es ein 1 gegen 1, zu dritt oder viert jeder gegen jeden.',
+ name:'Dein Name',course:'Kurs',chapter:'Kapitel',mixed:'Gemischte Kapitel',create:'Raum erstellen',or:'Oder mit dem Code einer Freundin oder eines Freundes beitreten:',codePh:'CODE',join:'Beitreten',back:'← Zurück',
+ connecting:'Verbinde mit dem Raum…',noConn:'Keine Verbindung zum Duell-Server. Prüfe die Verbindung und versuche es noch einmal.',full:'Dieser Raum ist voll (höchstens 4 Spieler).',needName:'Gib zuerst deinen Namen ein.',badCode:'Der Code hat 5 Buchstaben.',
+ room:c=>'Raum '+c,share:'Gib diesen Code deinen Freunden: Sie tippen ihn unter «Duell» ein und drücken «Beitreten».',players:n=>`Spieler (${n}/4)`,host:'erstellt das Spiel',you:'du',
+ start:'⚔ Duell starten',need2:'Es braucht mindestens eine weitere Person.',waitHost:n=>`Warte, bis ${n} das Spiel startet…`,leave:'Raum verlassen',mode2:'1 gegen 1',modeF:'Jeder gegen jeden',
+ inGame:'Gerade läuft ein Spiel: Du bist beim nächsten dabei.',
+ rules:hp=>`Alle haben ${hp} ♥. Im 1 gegen 1 kostet eine richtige Antwort die Gegenseite 2 ♥ (Multiple Choice), 3 (Kurzantwort) oder 4 (offene Antwort). Bei jeder gegen jeden triffst du alle Gegner zugleich: je 1, 2 oder 3 ♥. Falsche Antwort oder Zeit abgelaufen: Du verlierst 1 ♥. Es gewinnt, wer als Letzte oder Letzter steht oder am Ende der Fragen die meisten ♥ hat.`,hitAll:d=>`Richtig! Du triffst alle Gegner: je −${d} ♥`,
+ qHead:(i,n)=>`⚔ Frage ${i} von ${n}`,hit:(d,n)=>`Richtig! Du triffst ${n}: −${d} ♥`,hitNone:'Richtig!',self:'Falsch: Du verlierst 1 ♥.',timeout:'Zeit abgelaufen: Du verlierst 1 ♥.',right:'Richtige Antwort:',
+ out:'Du bist besiegt! Schau zu, wie das Duell ausgeht…',doneWait:'Du hast alle Fragen beantwortet. Warte auf die anderen…',
+ win:'Du hast das Duell gewonnen! 🏆',place:p=>`Duell vorbei: Du bist auf Platz ${p}`,row:(hp,r,n)=>`♥ ${hp} · ${r}/${n} richtig`,ko:'besiegt',left:'gegangen',again:'Zurück in den Raum',exit:'Verlassen',go:'Das Duell beginnt!',alone:'Die anderen sind gegangen: Du gewinnst kampflos.',review:'Zum Wiederholen:'},
+fr:{btn:'⚔ Duel',h:'⚔ Duel',p:'Défie 1 à 3 amis : tout le monde reçoit les mêmes questions et chaque bonne réponse frappe un adversaire. À 2 c’est un 1 contre 1, à 3 ou 4 chacun pour soi.',
+ name:'Ton nom',course:'Cours',chapter:'Chapitre',mixed:'Chapitres mélangés',create:'Créer une salle',or:'Ou rejoins avec le code d’un ami :',codePh:'CODE',join:'Rejoindre',back:'← Retour',
+ connecting:'Connexion à la salle…',noConn:'Impossible de joindre le serveur du duel. Vérifie la connexion et réessaie.',full:'Cette salle est pleine (4 joueurs au maximum).',needName:'Écris d’abord ton nom.',badCode:'Le code a 5 lettres.',
+ room:c=>'Salle '+c,share:'Donne ce code à tes amis : ils le tapent dans « Duel » et appuient sur « Rejoindre ».',players:n=>`Joueurs (${n}/4)`,host:'crée la partie',you:'toi',
+ start:'⚔ Lancer le duel',need2:'Il faut au moins un autre joueur.',waitHost:n=>`Attends que ${n} lance la partie…`,leave:'Quitter la salle',mode2:'1 contre 1',modeF:'Chacun pour soi',
+ inGame:'Une partie est en cours : tu joueras à la suivante.',
+ rules:hp=>`Chacun a ${hp} ♥. En 1 contre 1, une bonne réponse enlève à l’adversaire 2 ♥ (choix multiple), 3 (réponse courte) ou 4 (réponse ouverte). En chacun pour soi, elle frappe tous les adversaires à la fois : 1, 2 ou 3 ♥ chacun. Mauvaise réponse ou temps écoulé : tu perds 1 ♥. Gagne le dernier debout ou, à la fin des questions, celui qui a le plus de ♥.`,hitAll:d=>`Juste ! Tu frappes tous les adversaires : −${d} ♥ chacun`,
+ qHead:(i,n)=>`⚔ Question ${i} sur ${n}`,hit:(d,n)=>`Juste ! Tu frappes ${n} : −${d} ♥`,hitNone:'Juste !',self:'Faux : tu perds 1 ♥.',timeout:'Temps écoulé : tu perds 1 ♥.',right:'Bonne réponse :',
+ out:'Tu es vaincu ! Regarde comment finit le duel…',doneWait:'Tu as répondu à toutes les questions. J’attends les autres…',
+ win:'Tu as gagné le duel ! 🏆',place:p=>`Duel terminé : tu es ${p}${p===1?'er':'e'}`,row:(hp,r,n)=>`♥ ${hp} · ${r}/${n} justes`,ko:'vaincu',left:'parti',again:'Retour à la salle',exit:'Quitter',go:'Le duel commence !',alone:'Les autres sont partis : tu gagnes par forfait.',review:'À revoir :'}};
+const dt=k=>DT[lang][k]??DT.it[k];
+
 const LB_CAMPS=['bwl','eu','welt'];
 let pName=store.get('ab_name','');
 const cleanName=v=>String(v||'').replace(/[\u0000-\u001f<>]/g,'').replace(/\s+/g,' ').trim().slice(0,16);
@@ -408,7 +448,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
   document.querySelectorAll('[data-th]').forEach(e=>e.innerHTML=tr(e.dataset.th));
   document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));
-  document.querySelectorAll('[data-lbt]').forEach(e=>e.textContent=lt(e.dataset.lbt));$('pName').placeholder=lt('namePh');
+  document.querySelectorAll('[data-lbt]').forEach(e=>e.textContent=lt(e.dataset.lbt));document.querySelectorAll('[data-dt]').forEach(e=>e.textContent=dt(e.dataset.dt));$('pName').placeholder=lt('namePh');
   document.querySelectorAll('#nQ option').forEach(o=>o.textContent=tr('nq')(o.value));
   document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('sel',b.dataset.lang===lang);b.setAttribute('aria-pressed',b.dataset.lang===lang)})}
 
@@ -1407,6 +1447,7 @@ let last=performance.now();
 function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   if(S&&S.state==='play')update(dt);
   if(S&&S.state==='quiz')tick(dt);
+  if(D&&D.phase==='quiz')dTick(dt);
   draw(now/1000);watchHome();requestAnimationFrame(loop)}
 const SPD=()=>look.cls==='archer'?96:72;
 function update(dt){
@@ -1436,6 +1477,7 @@ function spr(im,x,y,sc,bob,flip){const w=im.width*sc,h=im.height*sc;
   cx.save();cx.translate(Math.round(x),Math.round(y-h/2+(bob||0)));if(flip)cx.scale(-1,1);cx.drawImage(im,Math.round(-w/2),0,w,h);cx.restore()}
 function draw(t){cx.setTransform(2,0,0,2,0,0);cx.imageSmoothingEnabled=false;
   cx.drawImage(bg,0,0);drawAmbient(t);
+  if(D&&D.game){drawDuel(t);return}
   if(!S||S.state==='menu'){if(room.tavern){spr(IMG.sub,W/2,H/2+14,2,Math.sin(t*2)*2);drawFx(t);return}spr(IMG.sub,W/2,H/2+4,2,Math.sin(t*2)*2);spr(IMG[monSet.mc],W/2-70,H/2+20,2,-Math.abs(Math.sin(t*3))*3);spr(IMG[monSet.short],W/2+70,H/2-24,2,Math.sin(t*6)*3,true);spr(IMG[monSet.long],W/2+46,H/2+30,2,0,true);drawFx(t);return}
   for(const g of S.pearls)cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6);
   const items=S.mons.map(m=>({y:m.y,f:()=>spr(IMG[monSet[m.q.type]],m.x,m.y,1.5,Math.sin(m.ph)*2,m.x>S.p.x)}));
@@ -1454,7 +1496,7 @@ requestAnimationFrame(loop);
 let cur=null,isBoss=false,answered=false,tLeft=0,tMax=0;
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 function ask(target,boss){
-  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
+  $('qDhp').hidden=true;  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
   $('qMon').textContent=boss?tr('bossAtk')(nm(S.bossDef.name),target.hp):tr('challenge')(monName(monSet[q.type],0));
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
   tMax=tLeft=timerMul?Math.round(({mc:25,short:35,long:100}[q.type]+(boss?10:0))*timerMul*(look.cls==='mage'?1.3:1)):0;$('tbar').hidden=!timerMul;$('tfill').style.width='100%';
@@ -1511,9 +1553,9 @@ function next(){
   for(const m of S.mons){if(m===t)continue;const d=Math.hypot(m.x-S.p.x,m.y-S.p.y)||1;if(d<45){m.x+=(m.x-S.p.x)/d*45;m.y+=(m.y-S.p.y)/d*45}}
   if(S.hearts<=0)return lose();
   S.state='play';hud();show(null)}
-$('btnNext').onclick=next;
+$('btnNext').onclick=()=>{if(D&&D.game)dNext();else next()};
 addEventListener('keydown',e=>{
-  if(!S||S.state!=='quiz')return;
+  if(!S||S.state!=='quiz'||D)return;
   if(answered===true&&e.key==='Enter'){e.preventDefault();next();return}
   if(!answered&&cur&&cur.q.type==='mc'&&/^[1-9]$/.test(e.key)){const b=$('qBody').querySelectorAll('button')[e.key-1];if(b)b.click()}});
 function missList(){const uniq=[...new Map(S.miss.map(q=>[q.id,q])).values()];
@@ -1529,15 +1571,214 @@ function win(){if(S.state!=='over')music.play('win');
 function lose(){music.play('lose');const cid=S.campId,ch=S.ch;const acc=S.answered?Math.round(S.right/S.answered*100):0;
   endScreen(tr('lost'),tr('loseStats')(S.score,S.right,S.answered,acc),[[tr('retry'),()=>newRun(cid,ch)],[tr('map'),()=>openMap(cid),true]])}
 
+/* ---------- duello multigiocatore (Supabase Realtime: canali broadcast + presence, nessuna tabella) ---------- */
+const DUEL={hp:12,max:4,n:12,dmg:{mc:2,short:3,long:4},time:{mc:20,short:30,long:75},
+  sdk:'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js'};
+const DUEL_ID=Math.random().toString(36).slice(2,10);
+let D=null,sbClient=null,sdkP=null;
+function loadSdk(){if(window.supabase&&window.supabase.createClient)return Promise.resolve();
+  if(!sdkP)sdkP=new Promise((ok,ko)=>{const s=document.createElement('script');s.src=DUEL.sdk;s.onload=()=>window.supabase?ok():ko(new Error('sdk'));s.onerror=()=>{sdkP=null;ko(new Error('sdk'))};document.head.append(s);setTimeout(()=>ko(new Error('timeout')),15000)});
+  return sdkP}
+function duelClient(){if(!sbClient)sbClient=window.supabase.createClient(LB.url,LB.key,{auth:{persistSession:false,autoRefreshToken:false}});return sbClient}
+const dBox=()=>$('duelBox');
+function dPeek(on){$('ovDuel').classList.toggle('peek',!!on)}
+const dHudMode=on=>document.querySelector('.hud').classList.toggle('duel',!!on);
+function dCamps(){return[...BUILTIN.map(b=>b.id),'custom'].filter(id=>CAMPS[id]&&CAMPS[id].chapters.some(c=>c.qs.length))}
+function dSelHtml(){const sel=store.get('ab_duel',{camp:'bwl',ch:0});const ids=dCamps();if(!ids.length)return'';
+  const camp=ids.includes(sel.camp)?sel.camp:ids[0];
+  return `<div class="row"><label class="tg" style="flex:1 1 200px"><span>${esc(dt('course'))}</span> <select id="dCamp" style="width:auto;flex:1;min-height:44px">${ids.map(id=>`<option value="${id}"${id===camp?' selected':''}>${esc(CAMPS[id].name)}</option>`).join('')}</select></label>
+    <label class="tg" style="flex:1 1 260px"><span>${esc(dt('chapter'))}</span> <select id="dCh" style="width:auto;flex:1;min-height:44px"></select></label></div>`}
+function dSelWire(onChange){const cs=$('dCamp');if(!cs)return;
+  const fill=()=>{const c=CAMPS[cs.value];const sel=store.get('ab_duel',{camp:'bwl',ch:0});
+    const opts=c.chapters.map((x,i)=>x.qs.length?`<option value="${i}">${i+1}. ${esc(x.title)}</option>`:'').join('')+(c.chapters.length>1?`<option value="-1">∞ ${esc(dt('mixed'))}</option>`:'');
+    $('dCh').innerHTML=opts;if(sel.camp===cs.value&&[...$('dCh').options].some(o=>+o.value===sel.ch))$('dCh').value=String(sel.ch)};
+  const save=()=>{const v={camp:cs.value,ch:+$('dCh').value};store.set('ab_duel',v);onChange&&onChange(dSelVal())};
+  cs.onchange=()=>{fill();save()};$('dCh').onchange=save;fill()}
+function dSelVal(){const cs=$('dCamp');if(!cs||!CAMPS[cs.value])return null;const camp=cs.value,ch=+$('dCh').value,c=CAMPS[camp];
+  return{camp,ch,label:c.name+' · '+(ch<0?dt('mixed'):`${ch+1}. ${c.chapters[ch].title}`)}}
+function openDuel(){if(!lbOn())return;if(D)leaveRoom();scene('tavern',0);renderDuelMenu();show('ovDuel')}
+function renderDuelMenu(msg){dPeek(false);
+  dBox().innerHTML=`<h3>${esc(dt('h'))}</h3><p class="mute" style="margin:0">${esc(dt('p'))}</p>
+    <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span>${esc(dt('name'))}</span> <input id="dName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto" value="${esc(pName)}"></label></div>
+    ${dSelHtml()}
+    <div class="row"><button id="dCreate">${esc(dt('create'))}</button></div>
+    <p class="mute" style="margin:14px 0 0">${esc(dt('or'))}</p>
+    <div class="row"><input id="dCode" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${esc(dt('codePh'))}" style="width:7.5em;flex:0 0 auto;font:700 22px 'Pixelify Sans',monospace;letter-spacing:4px;text-transform:uppercase"><button class="ghost" id="dJoin">${esc(dt('join'))}</button></div>
+    <p id="dMsg" style="margin:10px 0 0;color:var(--coral)">${msg?esc(msg):''}</p>
+    <div class="row"><button class="ghost" id="dBack">${esc(dt('back'))}</button></div>`;
+  dSelWire();
+  const nameOk=()=>{const n=cleanName($('dName').value);$('dName').value=n;if(!n){$('dMsg').textContent=dt('needName');$('dName').focus();return false}if(n!==pName){pName=n;store.set('ab_name',n);$('pName').value=n}return true};
+  $('dCreate').onclick=()=>{if(!nameOk())return;const sel=dSelVal();if(!sel)return;const A='ABCDEFGHJKLMNPQRSTUVWXYZ';let c='';for(let i=0;i<5;i++)c+=A[Math.random()*A.length|0];joinRoom(c,sel)};
+  const join=()=>{if(!nameOk())return;const c=$('dCode').value.toUpperCase().replace(/[^A-Z]/g,'');if(c.length!==5){$('dMsg').textContent=dt('badCode');$('dCode').focus();return}joinRoom(c,dSelVal())};
+  $('dJoin').onclick=join;$('dCode').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();join()}};
+  $('dBack').onclick=()=>{renderHome()}}
+async function joinRoom(code,sel){
+  D={phase:'conn',code,sel,players:[],game:null,fx:[],parts:[],at:Date.now(),banner:'',ctlKey:''};const me=D;
+  dPeek(false);dBox().innerHTML=`<h3>${esc(dt('h'))}</h3><p>${esc(dt('connecting'))}</p>`;
+  const fail=()=>{if(D!==me)return;leaveRoom();renderDuelMenu(dt('noConn'))};
+  try{await loadSdk()}catch(e){fail();return}
+  if(D!==me)return;
+  let ch;try{ch=duelClient().channel('dex-'+code,{config:{broadcast:{self:false,ack:false},presence:{key:DUEL_ID}}})}catch(e){fail();return}
+  D.ch=ch;
+  ch.on('presence',{event:'sync'},()=>{if(D===me)dPresence()})
+    .on('broadcast',{event:'m'},({payload})=>{if(D===me)dMsg(payload)})
+    .subscribe(async st=>{if(D!==me)return;
+      if(st==='SUBSCRIBED'){try{await ch.track(dMeta())}catch(e){}if(D===me&&D.phase==='conn'){D.phase='lobby';renderLobby()}}
+      else if((st==='CHANNEL_ERROR'||st==='TIMED_OUT')&&D.phase==='conn')fail()});
+  setTimeout(()=>{if(D===me&&D.phase==='conn')fail()},15000)}
+function dMeta(){return{id:DUEL_ID,name:pName||'?',look:{...look},at:D.at,sel:D.sel||null,game:D.game&&!D.game.over?D.game.gid:null}}
+function dRetrack(){if(D&&D.ch)try{D.ch.track(dMeta())}catch(e){}}
+function leaveRoom(){const d=D;D=null;if(!d)return;clearTimeout(d.tmo);if(d.ch){try{d.ch.untrack()}catch(e){}try{sbClient&&sbClient.removeChannel(d.ch)}catch(e){}}}
+const dIsHost=()=>D&&D.players[0]&&D.players[0].id===DUEL_ID;
+function dPresence(){const st=D.ch.presenceState(),list=[];
+  for(const k in st){const m=(st[k]||[])[0];if(m&&m.id)list.push(m)}
+  list.sort((a,b)=>a.at-b.at||(a.id<b.id?-1:1));D.players=list;
+  const g=D.game;if(g&&!g.over){let ch=false;for(const id of g.ids)if(!g.left[id]&&!list.some(p=>p.id===id)){g.left[id]=true;ch=true}if(ch){dHud();dCheckEnd()}}
+  if(D.phase==='lobby'){if(!g&&list.findIndex(p=>p.id===DUEL_ID)>=DUEL.max&&!list.some(p=>p.game)){leaveRoom();renderDuelMenu(dt('full'));return}renderLobby()}}
+function renderLobby(){if(!D)return;dPeek(false);dHudMode(false);
+  const pl=D.players.slice(0,DUEL.max),host=pl[0],me=dIsHost(),running=D.players.some(p=>p.game&&p.id!==DUEL_ID);
+  const key=[me,host&&host.id,host&&host.sel&&host.sel.label,running,pl.length>1].join('|');
+  if(!$('dPl')||D.ctlKey!==key){D.ctlKey=key;
+    dBox().innerHTML=`<h3>${esc(dt('room')(''))}</h3><div class="dcode" id="dCodeBig">${esc(D.code)}</div><p class="mute" style="margin:0;text-align:center">${esc(dt('share'))}</p>
+      <p style="margin:12px 0 0"><strong id="dPlH"></strong> · <span class="mute" id="dMode"></span></p><ol class="lb" id="dPl"></ol>
+      <div id="dCtl" style="margin-top:8px"></div>
+      <p class="mute" style="margin:10px 0 0;font-size:14px">${esc(dt('rules')(DUEL.hp))}</p>
+      <div class="row"><button class="ghost" id="dLeave">${esc(dt('leave'))}</button></div>`;
+    $('dLeave').onclick=()=>{leaveRoom();renderDuelMenu()};
+    const ctl=$('dCtl');
+    if(running)ctl.innerHTML=`<p style="margin:0">${esc(dt('inGame'))}</p>`;
+    else if(me){ctl.innerHTML=dSelHtml()+`<div class="row"><button id="dStart">${esc(dt('start'))}</button></div><p class="mute" id="dNeed" style="margin:4px 0 0">${esc(dt('need2'))}</p>`;
+      dSelWire(v=>{D.sel=v;dRetrack()});const v=dSelVal();if(v&&(!D.sel||D.sel.label!==v.label)){D.sel=v;dRetrack()}
+      $('dStart').onclick=dStart}
+    else ctl.innerHTML=`<p style="margin:0">${esc(dt('waitHost')(host?host.name:'…'))}</p>${host&&host.sel?`<p class="mute" style="margin:4px 0 0">${esc(dt('course'))}: ${esc(host.sel.label)}</p>`:''}`}
+  $('dPlH').textContent=dt('players')(pl.length);$('dMode').textContent=pl.length>2?dt('modeF'):dt('mode2');
+  $('dPl').innerHTML=pl.map((p,i)=>`<li><span class="r">${i+1}</span><span>${esc(p.name)}${p.id===DUEL_ID?` <span class="mute">(${esc(dt('you'))})</span>`:''}${i===0?` <span class="mute">· ${esc(dt('host'))}</span>`:''}</span><span class="p">♥ ${DUEL.hp}</span></li>`).join('');
+  const sb=$('dStart');if(sb){sb.disabled=pl.length<2;$('dNeed').hidden=pl.length>=2}}
+function dSend(m){if(!D)return;m.from=DUEL_ID;dMsg(m);try{D.ch.send({type:'broadcast',event:'m',payload:m})}catch(e){}}
+function dStart(){if(!D||!dIsHost())return;const pl=D.players.slice(0,DUEL.max);const sel=dSelVal()||D.sel;if(pl.length<2||!sel||!CAMPS[sel.camp])return;
+  const c=CAMPS[sel.camp],pool=sel.ch<0?c.chapters.flatMap(x=>x.qs):c.chapters[sel.ch].qs;
+  const qs=shuffle(pool).slice(0,Math.min(DUEL.n,pool.length)).map(q=>({id:q.id,type:q.type,q:q.q,correct:q.correct,wrong:q.wrong,ans:q.ans,keys:q.keys,exp:q.exp}));
+  dSend({t:'start',gid:Math.random().toString(36).slice(2,9),camp:sel.camp,ch:sel.ch,label:sel.label,qs,pl:pl.map(p=>({id:p.id,name:p.name,look:p.look}))})}
+function dMsg(m){if(!D||!m||typeof m!=='object')return;
+  if(m.t==='start'){if(Array.isArray(m.pl)&&m.pl.some(p=>p.id===DUEL_ID)&&Array.isArray(m.qs)&&m.qs.length)dBegin(m);return}
+  const g=D.game;if(!g||m.gid!==g.gid||g.over||!g.ids.includes(m.from))return;
+  if(m.t==='a')dApply(m);else if(m.t==='done'){g.done[m.from]=true;dCheckEnd()}}
+function dBegin(m){clearTimeout(D.tmo);
+  const g={gid:m.gid,qs:m.qs,n:m.qs.length,camp:m.camp,ch:m.ch,label:m.label,ids:m.pl.map(p=>p.id),pl:{},hp:{},right:{},done:{},left:{},deadAt:{},k:0,qi:0,miss:[],flash:{},over:false};
+  for(const p of m.pl){let img=IMG.sub;try{img=buildHero(Object.assign({skin:0,hair:1,suit:0,acc:0,hat:'none',weapon:'wand',cls:'mage',race:'human'},p.look||{}))}catch(e){}
+    g.pl[p.id]={id:p.id,name:cleanName(p.name)||'?',look:p.look||{},img};g.hp[p.id]=DUEL.hp;g.right[p.id]=0}
+  D.game=g;D.cur=null;D.fx=[];D.parts=[];D.phase='intro';dHudMode(true);D.banner=dt('go');dRetrack();
+  scene(m.camp,m.ch);music.play((CAMP_THEME[m.camp]||'castle')+'_boss');dPeek(false);show(null);
+  D.tmo=setTimeout(dAsk,1700)}
+function dHud(){const g=D&&D.game;if(!g)return;
+  const html=g.ids.map(id=>{const out=g.hp[id]<=0||g.left[id];return `<span class="${id===DUEL_ID?'me':''}${out?' ko':''}">${esc(g.pl[id].name)} ♥ ${g.hp[id]}${g.left[id]?' · '+esc(dt('left')):''}</span>`}).join('');
+  document.querySelectorAll('.dhp').forEach(e=>{e.innerHTML=html;e.hidden=false})}
+function dStatus(text){dPeek(true);dBox().innerHTML=`<p style="margin:0"><strong>${esc(text)}</strong></p><div class="dhp"></div><div class="row"><button class="ghost" id="dQuit">${esc(dt('leave'))}</button></div>`;
+  $('dQuit').onclick=()=>{leaveRoom();renderHome()};dHud();show('ovDuel')}
+function dAsk(){if(!D||!D.game)return;const g=D.game;if(g.over)return;
+  if(g.hp[DUEL_ID]<=0){D.phase='dead';D.banner='';dStatus(dt('out'));return}
+  if(g.qi>=g.n){D.phase='wait';D.banner='';if(!g.done[DUEL_ID])dSend({t:'done',gid:g.gid});if(D&&D.game===g&&!g.over)dStatus(dt('doneWait'));return}
+  const q=g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};
+  $('qMon').textContent=dt('qHead')(g.qi+1,g.n);dHud();
+  $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
+  tMax=tLeft=DUEL.time[q.type]||30;$('tbar').hidden=false;$('tfill').style.width='100%';
+  const body=$('qBody');
+  if(q.type==='mc'){const opts=shuffle([q.correct,...(q.wrong||[])]);
+    body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
+    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(!D||!D.cur||D.cur.answered)return;const ok=b.dataset.o===q.correct;
+      body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');dResolve(ok)});
+    body.querySelector('button').focus()}
+  else{const long=q.type==='long';
+    body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
+    const a=$('ans');a.focus();a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();dCheck()}});
+    $('btnAns').onclick=dCheck;$('btnSkip').onclick=()=>dResolve(false)}
+  show('ovQuiz')}
+function dCheck(){if(!D||!D.cur||D.cur.answered)return;const q=D.cur.q,v=$('ans').value.trim();if(!v)return;
+  if(q.type==='short'){dResolve((q.ans||[]).some(a=>fuzzyEq(v,a)));return}
+  const kw=keyCheck(v,q.keys||[]);dResolve(kw.ok,tr('kw')(kw.hit.length,(q.keys||[]).length,kw.miss))}
+function dTick(dt_){if(!tMax||!D.cur||D.cur.answered)return;tLeft-=dt_;const f=Math.max(0,tLeft/tMax);const el=$('tfill');el.style.width=(f*100)+'%';el.style.background=f<.25?'var(--red)':f<.5?'var(--gold)':'var(--ok)';
+  if(tLeft<=0){const q=D.cur.q;if(q.type==='mc')$('qBody').querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});dResolve(false,'@timeout')}}
+function dTarget(){const g=D.game;const op=g.ids.filter(id=>id!==DUEL_ID&&g.hp[id]>0&&!g.left[id]);if(!op.length)return null;
+  const top=Math.max(...op.map(id=>g.hp[id]));const c=op.filter(id=>g.hp[id]===top);return c[Math.random()*c.length|0]}
+function dResolve(ok,note){if(!D||!D.cur||D.cur.answered)return;D.cur.answered=true;const g=D.game,q=D.cur.q;
+  const s=stats[q.id]||{r:0,w:0};ok?s.r++:s.w++;stats[q.id]=s;saveAll();
+  let html;
+  if(ok){const ffa=g.ids.length>2,d=(DUEL.dmg[q.type]||2)-(ffa?1:0),to=ffa?'*':dTarget();
+    html=`<strong>${esc(ffa?dt('hitAll')(d):to?dt('hit')(d,g.pl[to].name):dt('hitNone'))}</strong>`;g.qi++;dSend({t:'a',gid:g.gid,ok:true,to,d})}
+  else{const right=q.type==='mc'?q.correct:q.type==='short'?(q.ans||[]).join(' / '):(q.keys||[]).join(', ');
+    html=`<strong>${esc(note==='@timeout'?dt('timeout'):dt('self'))}</strong><br>${esc(dt('right'))} ${esc(right)}`;g.miss.push(q);g.qi++;dSend({t:'a',gid:g.gid,ok:false,to:DUEL_ID,d:1})}
+  if(!D||D.game!==g||g.over)return;
+  if(note&&note!=='@timeout')html+=`<br><span class="mute">${esc(note)}</span>`;
+  if(q.exp)html+=`<br>${esc(q.exp)}`;
+  const fb=$('qFb');fb.innerHTML=html;fb.className='fb on '+(ok?'ok':'no');
+  const b=$('btnAns');if(b)b.disabled=true;const sk=$('btnSkip');if(sk)sk.disabled=true;
+  $('qNext').hidden=false;$('btnNext').focus()}
+function dPos(id){const g=D.game,i=g.ids.indexOf(id),n=g.ids.length;return{x:W*(i+1)/(n+1),y:H/2+12}}
+function dApply(m){const g=D.game;const was={};for(const id of g.ids)was[id]=g.hp[id]>0;
+  const col=id=>(WEAPONS.find(w=>w.id===(g.pl[id].look||{}).weapon)||WEAPONS[0]).col;
+  if(m.ok){g.right[m.from]=(g.right[m.from]||0)+1;
+    const tg=m.to==='*'?g.ids.filter(id=>id!==m.from):[m.to],d=Math.max(0,Math.min(4,+m.d||0));
+    for(const to of tg)if(to&&g.ids.includes(to)&&g.hp[to]>0){g.hp[to]=Math.max(0,g.hp[to]-d);const a=dPos(m.from),b=dPos(to);D.fx.push({x:a.x,y:a.y-26,to,tx:b.x,ty:b.y-20,col:col(m.from)})}}
+  else if(g.hp[m.from]>0){g.hp[m.from]=Math.max(0,g.hp[m.from]-1);const a=dPos(m.from);dBurst(a.x,a.y-20,'#ff5d5d',12);g.flash[m.from]=.5}
+  for(const id of g.ids)if(was[id]&&g.hp[id]<=0)g.deadAt[id]=++g.k;
+  dHud();
+  if(g.hp[DUEL_ID]<=0&&D.phase==='quiz'&&D.cur&&!D.cur.answered){D.cur.answered=true;D.phase='dead';dStatus(dt('out'))}
+  dCheckEnd()}
+function dBurst(x,y,c,n){for(let i=0;i<n;i++){const a=Math.random()*6.28,s=20+Math.random()*50;D.parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:.7,c})}}
+function dCheckEnd(){const g=D&&D.game;if(!g||g.over)return;
+  const act=g.ids.filter(id=>g.hp[id]>0&&!g.left[id]);
+  if(act.length>1&&!act.every(id=>g.done[id]))return;
+  g.over=true;clearTimeout(D.tmo);D.cur=null;dRetrack();setTimeout(()=>{if(D&&D.game===g)dEnd()},1100)}
+function dEnd(){const g=D.game;D.phase='over';dPeek(false);
+  const alive=id=>g.hp[id]>0&&!g.left[id],dv=id=>g.left[id]?-1:(g.deadAt[id]||0);
+  const rank=g.ids.slice().sort((a,b)=>(alive(b)-alive(a))||(alive(a)?(g.hp[b]-g.hp[a]):(dv(b)-dv(a)))||(g.right[b]-g.right[a]));
+  const place=rank.indexOf(DUEL_ID)+1,solo=g.ids.filter(id=>id!==DUEL_ID).every(id=>g.left[id]);
+  music.play(place===1?'win':'lose');
+  $('endTitle').textContent=place===1?dt('win'):dt('place')(place);
+  $('endStats').textContent=(solo?dt('alone')+' ':'')+g.label;
+  $('endLB').innerHTML='<ol class="lb">'+rank.map((id,i)=>`<li><span class="r">${i+1}</span><span>${esc(g.pl[id].name)}${id===DUEL_ID?` <span class="mute">(${esc(dt('you'))})</span>`:''}${g.left[id]?` <span class="mute">· ${esc(dt('left'))}</span>`:g.hp[id]<=0?` <span class="mute">· ${esc(dt('ko'))}</span>`:''}</span><span class="p">${esc(dt('row')(g.hp[id],g.right[id]||0,g.n))}</span></li>`).join('')+'</ol>';
+  const uniq=[...new Map(g.miss.map(q=>[q.id,q])).values()];
+  $('endMiss').innerHTML=uniq.length?'<p style="margin:12px 0 0"><strong>'+esc(dt('review'))+'</strong></p><ul class="miss">'+uniq.map(q=>`<li>${esc(q.q)}<br><span class="mute">${esc(q.type==='mc'?q.correct:q.type==='short'?(q.ans||[]).join(' / '):(q.exp||(q.keys||[]).join(', ')))}</span></li>`).join('')+'</ul>':'';
+  $('endBtns').innerHTML='';
+  const mk=(l,f,gh)=>{const b=document.createElement('button');b.textContent=l;if(gh)b.className='ghost';b.onclick=f;$('endBtns').append(b)};
+  mk(dt('again'),()=>{if(!D)return;D.game=null;D.phase='lobby';D.ctlKey='';dRetrack();scene('tavern',0);music.play('lounge');renderLobby();show('ovDuel')});
+  mk(dt('exit'),()=>{leaveRoom();renderHome()},true);
+  show('ovEnd');$('endBtns').firstChild.focus()}
+function dNext(){const g=D&&D.game;if(!g||g.over)return;show(null);
+  if(g.hp[DUEL_ID]<=0){D.phase='dead';dStatus(dt('out'));return}
+  D.phase='anim';clearTimeout(D.tmo);D.tmo=setTimeout(dAsk,900)}
+addEventListener('keydown',e=>{if(!D||!D.cur||!$('ovQuiz').classList.contains('on'))return;
+  if(D.cur.answered&&e.key==='Enter'){e.preventDefault();dNext();return}
+  if(!D.cur.answered&&D.cur.q.type==='mc'&&/^[1-9]$/.test(e.key)){const b=$('qBody').querySelectorAll('button')[e.key-1];if(b)b.click()}});
+let dLast=0;
+function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast=t;
+  for(const s of D.fx){const tx=s.tx-s.x,ty=s.ty-s.y,dd=Math.hypot(tx,ty),st=230*d_;D.parts.push({x:s.x,y:s.y,vx:0,vy:0,l:.25,c:s.col});
+    if(dd<=st){s.done=true;dBurst(s.tx,s.ty,'#ff7a5c',18);g.flash[s.to]=.6}else{s.x+=tx/dd*st;s.y+=ty/dd*st}}
+  D.fx=D.fx.filter(s=>!s.done);
+  for(const id in g.flash)g.flash[id]=Math.max(0,g.flash[id]-d_);
+  cx.font='bold 7px "Pixelify Sans",monospace';cx.textAlign='center';
+  for(const id of g.ids){const p=g.pl[id],{x,y}=dPos(id),out=g.hp[id]<=0||g.left[id];
+    cx.globalAlpha=out?.35:1;
+    if(!(g.flash[id]&&(t*20|0)%2))spr(p.img,x,y,1.5,out?0:Math.sin(t*3+x)*1.5,x>W/2);
+    const w=34,f=g.hp[id]/DUEL.hp;cx.fillStyle='#000';cx.fillRect(Math.round(x-w/2)-1,Math.round(y-32),w+2,5);cx.fillStyle=f>.5?'#5ee07a':f>.25?'#ffcc3d':'#ff5d5d';cx.fillRect(Math.round(x-w/2),Math.round(y-31),Math.round(w*f),3);
+    cx.fillStyle='#000a';const nw=cx.measureText(p.name).width+6;cx.fillRect(Math.round(x-nw/2),Math.round(y-45),Math.round(nw),11);
+    cx.fillStyle=id===DUEL_ID?'#ffcc3d':'#fff';cx.fillText(p.name,Math.round(x),Math.round(y-36));cx.globalAlpha=1}
+  drawFx(t);
+  for(const pt of D.parts){pt.x+=pt.vx*d_;pt.y+=pt.vy*d_;pt.l-=d_;cx.fillStyle=pt.c;cx.fillRect(Math.round(pt.x),Math.round(pt.y),2,2)}
+  D.parts=D.parts.filter(pt=>pt.l>0);
+  for(const s of D.fx){cx.fillStyle=s.col;cx.fillRect(Math.round(s.x)-2,Math.round(s.y)-2,4,4)}
+  if(D.banner){cx.fillStyle='#000a';cx.fillRect(0,14,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.fillText(D.banner,W/2,28)}
+  cx.textAlign='left'}
+
 /* ---------- menu ---------- */
-function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB'].forEach(o=>$(o).classList.toggle('on',o===id))}
+function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB','ovDuel'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
 let homeShiftT=0,homeLay='',scrollT=0;
 addEventListener('scroll',()=>{scrollT=performance.now()},{capture:true,passive:true});
 function watchHome(){if(!$('ovHome').classList.contains('on')){homeLay='';return}const k=$('btnLook').offsetTop+','+$('btnLook').offsetLeft+','+$('camps').offsetHeight;if(k!==homeLay){if(homeLay)homeShiftT=performance.now();homeLay=k}}
 // un clic che arriva mentre il menu si sposta (caricamento) o mentre la pagina scorre ancora per inerzia (touchpad, rotella) viene ignorato
 function homeSettled(){watchHome();const n=performance.now();return n-homeShiftT>450&&n-scrollT>220}
-function renderHome(){music.play('lounge');
+function renderHome(){if(D)leaveRoom();dPeek(false);dHudMode(false);music.play('lounge');
   S=null;hud();scene('tavern',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
   $('camps').innerHTML=list.map(id=>{const c=CAMPS[id];
     if(id==='custom'&&!c)return `<button class="camp ghost" data-c="custom"><strong>${esc(tr('myCamp'))}</strong><span class="mute">${esc(tr('myCampSub'))}</span></button>`;
@@ -1563,6 +1804,7 @@ $('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)ope
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;
+$('btnDuel').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled())openDuel()};
 $('btnGoDeck').onclick=()=>homeSettled()&&$('deck').scrollIntoView({behavior:'smooth'});
 
 /* ---------- guardaroba ---------- */
