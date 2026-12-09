@@ -69,7 +69,7 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .mute{color:var(--mute);font-size:14px}
 .tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
 #ovHome{place-items:start center}
-.modes{margin-top:6px}.modes button{flex:1 1 150px}
+.modes{margin-top:6px}.modes.mp button{flex:1 1 160px;font-size:16px;padding:12px 14px}.modes button{flex:1 1 150px}
 .sech{margin:18px 0 0;padding-top:12px;border-top:2px dashed var(--line);font:700 17px "Pixelify Sans",monospace;color:var(--gold)}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
 .camp{display:block;position:relative;z-index:0;isolation:isolate;text-align:left;background:none;color:var(--parchInk);padding:16px 12px 12px;font:400 15px "Atkinson Hyperlegible",sans-serif;border:0;box-shadow:none}
@@ -98,7 +98,7 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 @media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .legend{display:grid;gap:4px;font-size:14px;margin:10px 0}.legend code{color:var(--gold);font-weight:700}
 :root[data-theme=light] .legend code{color:#a35a00}
-.dhp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.dhp span{font:700 15px "Pixelify Sans";background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:2px 8px}.dhp .me{border-color:var(--gold);color:var(--gold)}.dhp .ko{opacity:.45;text-decoration:line-through}
+.dhp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.dhp span{font:700 15px "Pixelify Sans";background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:2px 8px}.dhp .me{border-color:var(--gold);color:var(--gold)}.dhp .ko{opacity:.45;text-decoration:line-through}.dhp .boss{border-color:var(--red);color:#ffb3a8}
 .dcode{font:700 44px "Pixelify Sans";letter-spacing:10px;color:var(--gold);text-align:center;margin:4px 0;user-select:all}
 .ov.peek{background:transparent;align-items:end}
 .hud.duel>span{visibility:hidden}
@@ -129,7 +129,8 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <h3 data-t="homeH"></h3>
         <p class="mute" style="margin:0" data-t="homeP"></p>
         <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span data-lbt="nameL" style="white-space:nowrap"></span> <input id="pName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto"></label></div>
-        <div class="row modes"><button class="ghost" id="btnDuel" data-dt="btn" hidden></button><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
+        <div class="row modes mp" id="mpRow" hidden><button id="btnDuel" data-dt="btn"></button><button id="btnCoop" data-dt="btnC"></button></div>
+        <div class="row modes"><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
         <h4 class="sech" data-t="campH"></h4>
         <div class="camps" id="camps"></div>
       </div></div>
@@ -299,31 +300,40 @@ fr:{campAll:'🏆 Campagne entière',campSub:(c,n,b)=>`${c}/${n} chapitres · ${
  askName:'Écris un nom pour entrer au classement :',save:'Enregistrer',noEasyLost:'En entraînement, seul celui qui bat le boss entre au classement.',you:'toi',acc:(r,a)=>`${r}/${a} justes`,errs:n=>n<=1?n+' erreur':`${n} erreurs`,show:'🏆 Voir le classement',sending:'Envoi…',beatMe:'Ton record personnel ici reste meilleur.'}};
 const lt=k=>LBT[lang][k]??LBT.it[k];
 const DT={
-it:{btn:'⚔ Duello',h:'⚔ Duello',p:'Sfida da 1 a 3 amici: tutti ricevono le stesse domande e ogni risposta giusta colpisce un avversario. In 2 è un 1 contro 1, in 3 o 4 tutti contro tutti.',
+it:{btn:'⚔️ Duello',btnC:'👥 Cooperativa',h:'⚔️ Duello',p:'Sfida da 1 a 3 amici: tutti ricevono le stesse domande e ogni risposta giusta colpisce un avversario. In 2 è un 1 contro 1, in 3 o 4 tutti contro tutti.',hC:'👥 Cooperativa',pC:'Da 2 a 4 giocatori affrontano insieme il boss di un capitolo: ogni risposta giusta lo colpisce, chi cade a terra viene rianimato dalla risposta giusta di un compagno.',
+ modeL:'Modalità',modeD:'⚔️ Duello',modeC:'👥 Cooperativa',
+ rulesC:hp=>`Ognuno ha ${hp} ♥ e risponde alle sue domande. Risposta giusta: colpisci il boss (scelta multipla −2, risposta breve −3, risposta aperta −4). Sbagliata o tempo scaduto: il boss ti colpisce, perdi 1 ♥. Chi resta a 0 ♥ cade a terra: la prossima risposta giusta di un compagno lo rianima. Vincete se il boss cade, perdete se finite tutti a terra.`,
+ qHeadC:i=>`👥 Domanda ${i}`,coopHit:d=>`Giusto! Colpisci il boss: −${d}`,revive:(n,d)=>`Giusto! Rianimi ${n} e colpisci il boss: −${d}`,bossHit:'Sbagliato: il boss ti colpisce, perdi 1 ♥.',bossTO:'Tempo scaduto: il boss ti colpisce, perdi 1 ♥.',downed:'Sei a terra! Aspetta che un compagno ti rianimi rispondendo giusto…',goC:'Tutti insieme contro il boss!',coopWin:b=>`Avete sconfitto ${b}! 🏆`,coopLose:'Il boss ha sconfitto tutto il gruppo…',coopRow:(d,r)=>`${d} danni · ${r} giuste`,prog:'Il capitolo è segnato come completato nella tua campagna.',
  name:'Il tuo nome',course:'Corso',chapter:'Capitolo',mixed:'Capitoli misti',create:'Crea una stanza',or:'Oppure entra con il codice di un amico:',codePh:'CODICE',join:'Entra',back:'← Indietro',
  connecting:'Mi collego alla stanza…',noConn:'Non riesco a collegarmi al server del duello. Controlla la connessione e riprova.',full:'Questa stanza è piena (massimo 4 giocatori).',needName:'Scrivi prima il tuo nome.',badCode:'Il codice ha 5 lettere.',
- room:c=>'Stanza '+c,share:'Dai questo codice ai tuoi amici: lo scrivono in «Duello» e premono «Entra».',players:n=>`Giocatori (${n}/4)`,host:'crea la partita',you:'tu',
- start:'⚔ Inizia il duello',need2:'Serve almeno un altro giocatore.',waitHost:n=>`Aspetta che ${n} inizi la partita…`,leave:'Esci dalla stanza',mode2:'1 contro 1',modeF:'Tutti contro tutti',
+ room:c=>'Stanza '+c,share:'Dai questo codice ai tuoi amici: lo scrivono nella pagina «⚔️ Duello» o «👥 Cooperativa» e premono «Entra».',players:n=>`Giocatori (${n}/4)`,host:'crea la partita',you:'tu',
+ start:'⚔ Inizia la partita',need2:'Serve almeno un altro giocatore.',waitHost:n=>`Aspetta che ${n} inizi la partita…`,leave:'Esci dalla stanza',mode2:'1 contro 1',modeF:'Tutti contro tutti',
  inGame:'C’è una partita in corso: entrerai nella prossima.',
  rules:hp=>`Ognuno ha ${hp} ♥. In 1 contro 1 una risposta giusta toglie all’avversario 2 ♥ (scelta multipla), 3 (risposta breve) o 4 (risposta aperta). In tutti contro tutti colpisce tutti gli avversari insieme: 1, 2 o 3 ♥ ciascuno. Risposta sbagliata o tempo scaduto: perdi 1 ♥. Vince l’ultimo in piedi o, alla fine delle domande, chi ha più ♥.`,hitAll:d=>`Giusto! Colpisci tutti gli avversari: −${d} ♥ ciascuno`,
  qHead:(i,n)=>`⚔ Domanda ${i} di ${n}`,hit:(d,n)=>`Giusto! Colpisci ${n}: −${d} ♥`,hitNone:'Giusto!',self:'Sbagliato: perdi 1 ♥.',timeout:'Tempo scaduto: perdi 1 ♥.',right:'Risposta giusta:',
  out:'Sei stato sconfitto! Guarda come finisce il duello…',doneWait:'Hai risposto a tutte le domande. Aspetto gli altri…',
  win:'Hai vinto il duello! 🏆',place:p=>`Duello finito: sei arrivato ${p}°`,row:(hp,r,n)=>`♥ ${hp} · ${r}/${n} giuste`,ko:'sconfitto',left:'uscito',again:'Torna alla stanza',exit:'Esci',go:'Il duello comincia!',alone:'Gli altri sono usciti: hai vinto a tavolino.',review:'Da ripassare:'},
-de:{btn:'⚔ Duell',h:'⚔ Duell',p:'Fordere 1 bis 3 Freundinnen oder Freunde heraus: Alle bekommen dieselben Fragen, jede richtige Antwort trifft eine Gegnerin oder einen Gegner. Zu zweit ist es ein 1 gegen 1, zu dritt oder viert jeder gegen jeden.',
+de:{btn:'⚔️ Duell',btnC:'👥 Koop',h:'⚔️ Duell',p:'Fordere 1 bis 3 Freundinnen oder Freunde heraus: Alle bekommen dieselben Fragen, jede richtige Antwort trifft eine Gegnerin oder einen Gegner. Zu zweit ist es ein 1 gegen 1, zu dritt oder viert jeder gegen jeden.',hC:'👥 Koop',pC:'2 bis 4 Spielerinnen und Spieler kämpfen gemeinsam gegen den Boss eines Kapitels: Jede richtige Antwort trifft ihn, wer zu Boden geht, wird durch die richtige Antwort aus dem Team wiederbelebt.',
+ modeL:'Modus',modeD:'⚔️ Duell',modeC:'👥 Koop',
+ rulesC:hp=>`Alle haben ${hp} ♥ und beantworten ihre eigenen Fragen. Richtige Antwort: Du triffst den Boss (Multiple Choice −2, Kurzantwort −3, offene Antwort −4). Falsch oder Zeit abgelaufen: Der Boss trifft dich, du verlierst 1 ♥. Wer auf 0 ♥ fällt, geht zu Boden: Die nächste richtige Antwort aus dem Team belebt sie oder ihn wieder. Ihr gewinnt, wenn der Boss fällt, und verliert, wenn alle am Boden sind.`,
+ qHeadC:i=>`👥 Frage ${i}`,coopHit:d=>`Richtig! Du triffst den Boss: −${d}`,revive:(n,d)=>`Richtig! Du belebst ${n} wieder und triffst den Boss: −${d}`,bossHit:'Falsch: Der Boss trifft dich, du verlierst 1 ♥.',bossTO:'Zeit abgelaufen: Der Boss trifft dich, du verlierst 1 ♥.',downed:'Du bist am Boden! Warte, bis dich jemand mit einer richtigen Antwort wiederbelebt…',goC:'Alle zusammen gegen den Boss!',coopWin:b=>`Ihr habt ${b} besiegt! 🏆`,coopLose:'Der Boss hat die ganze Gruppe besiegt…',coopRow:(d,r)=>`${d} Schaden · ${r} richtig`,prog:'Das Kapitel ist in deiner Kampagne als geschafft markiert.',
  name:'Dein Name',course:'Kurs',chapter:'Kapitel',mixed:'Gemischte Kapitel',create:'Raum erstellen',or:'Oder mit dem Code einer Freundin oder eines Freundes beitreten:',codePh:'CODE',join:'Beitreten',back:'← Zurück',
  connecting:'Verbinde mit dem Raum…',noConn:'Keine Verbindung zum Duell-Server. Prüfe die Verbindung und versuche es noch einmal.',full:'Dieser Raum ist voll (höchstens 4 Spieler).',needName:'Gib zuerst deinen Namen ein.',badCode:'Der Code hat 5 Buchstaben.',
- room:c=>'Raum '+c,share:'Gib diesen Code deinen Freunden: Sie tippen ihn unter «Duell» ein und drücken «Beitreten».',players:n=>`Spieler (${n}/4)`,host:'erstellt das Spiel',you:'du',
- start:'⚔ Duell starten',need2:'Es braucht mindestens eine weitere Person.',waitHost:n=>`Warte, bis ${n} das Spiel startet…`,leave:'Raum verlassen',mode2:'1 gegen 1',modeF:'Jeder gegen jeden',
+ room:c=>'Raum '+c,share:'Gib diesen Code deinen Freunden: Sie tippen ihn auf der Seite «⚔️ Duell» oder «👥 Koop» ein und drücken «Beitreten».',players:n=>`Spieler (${n}/4)`,host:'erstellt das Spiel',you:'du',
+ start:'⚔ Spiel starten',need2:'Es braucht mindestens eine weitere Person.',waitHost:n=>`Warte, bis ${n} das Spiel startet…`,leave:'Raum verlassen',mode2:'1 gegen 1',modeF:'Jeder gegen jeden',
  inGame:'Gerade läuft ein Spiel: Du bist beim nächsten dabei.',
  rules:hp=>`Alle haben ${hp} ♥. Im 1 gegen 1 kostet eine richtige Antwort die Gegenseite 2 ♥ (Multiple Choice), 3 (Kurzantwort) oder 4 (offene Antwort). Bei jeder gegen jeden triffst du alle Gegner zugleich: je 1, 2 oder 3 ♥. Falsche Antwort oder Zeit abgelaufen: Du verlierst 1 ♥. Es gewinnt, wer als Letzte oder Letzter steht oder am Ende der Fragen die meisten ♥ hat.`,hitAll:d=>`Richtig! Du triffst alle Gegner: je −${d} ♥`,
  qHead:(i,n)=>`⚔ Frage ${i} von ${n}`,hit:(d,n)=>`Richtig! Du triffst ${n}: −${d} ♥`,hitNone:'Richtig!',self:'Falsch: Du verlierst 1 ♥.',timeout:'Zeit abgelaufen: Du verlierst 1 ♥.',right:'Richtige Antwort:',
  out:'Du bist besiegt! Schau zu, wie das Duell ausgeht…',doneWait:'Du hast alle Fragen beantwortet. Warte auf die anderen…',
  win:'Du hast das Duell gewonnen! 🏆',place:p=>`Duell vorbei: Du bist auf Platz ${p}`,row:(hp,r,n)=>`♥ ${hp} · ${r}/${n} richtig`,ko:'besiegt',left:'gegangen',again:'Zurück in den Raum',exit:'Verlassen',go:'Das Duell beginnt!',alone:'Die anderen sind gegangen: Du gewinnst kampflos.',review:'Zum Wiederholen:'},
-fr:{btn:'⚔ Duel',h:'⚔ Duel',p:'Défie 1 à 3 amis : tout le monde reçoit les mêmes questions et chaque bonne réponse frappe un adversaire. À 2 c’est un 1 contre 1, à 3 ou 4 chacun pour soi.',
+fr:{btn:'⚔️ Duel',btnC:'👥 Coop',h:'⚔️ Duel',p:'Défie 1 à 3 amis : tout le monde reçoit les mêmes questions et chaque bonne réponse frappe un adversaire. À 2 c’est un 1 contre 1, à 3 ou 4 chacun pour soi.',hC:'👥 Coop',pC:'De 2 à 4 joueurs affrontent ensemble le boss d’un chapitre : chaque bonne réponse le frappe, celui qui tombe est relevé par la bonne réponse d’un coéquipier.',
+ modeL:'Mode',modeD:'⚔️ Duel',modeC:'👥 Coop',
+ rulesC:hp=>`Chacun a ${hp} ♥ et répond à ses propres questions. Bonne réponse : tu frappes le boss (choix multiple −2, réponse courte −3, réponse ouverte −4). Mauvaise réponse ou temps écoulé : le boss te frappe, tu perds 1 ♥. Celui qui tombe à 0 ♥ est à terre : la prochaine bonne réponse d’un coéquipier le relève. Vous gagnez si le boss tombe, vous perdez si tout le monde est à terre.`,
+ qHeadC:i=>`👥 Question ${i}`,coopHit:d=>`Juste ! Tu frappes le boss : −${d}`,revive:(n,d)=>`Juste ! Tu relèves ${n} et tu frappes le boss : −${d}`,bossHit:'Faux : le boss te frappe, tu perds 1 ♥.',bossTO:'Temps écoulé : le boss te frappe, tu perds 1 ♥.',downed:'Tu es à terre ! Attends qu’un coéquipier te relève en répondant juste…',goC:'Tous ensemble contre le boss !',coopWin:b=>`Vous avez vaincu ${b} ! 🏆`,coopLose:'Le boss a vaincu tout le groupe…',coopRow:(d,r)=>`${d} dégâts · ${r} justes`,prog:'Le chapitre est marqué comme terminé dans ta campagne.',
  name:'Ton nom',course:'Cours',chapter:'Chapitre',mixed:'Chapitres mélangés',create:'Créer une salle',or:'Ou rejoins avec le code d’un ami :',codePh:'CODE',join:'Rejoindre',back:'← Retour',
  connecting:'Connexion à la salle…',noConn:'Impossible de joindre le serveur du duel. Vérifie la connexion et réessaie.',full:'Cette salle est pleine (4 joueurs au maximum).',needName:'Écris d’abord ton nom.',badCode:'Le code a 5 lettres.',
- room:c=>'Salle '+c,share:'Donne ce code à tes amis : ils le tapent dans « Duel » et appuient sur « Rejoindre ».',players:n=>`Joueurs (${n}/4)`,host:'crée la partie',you:'toi',
- start:'⚔ Lancer le duel',need2:'Il faut au moins un autre joueur.',waitHost:n=>`Attends que ${n} lance la partie…`,leave:'Quitter la salle',mode2:'1 contre 1',modeF:'Chacun pour soi',
+ room:c=>'Salle '+c,share:'Donne ce code à tes amis : ils le tapent sur la page « ⚔️ Duel » ou « 👥 Coop » et appuient sur « Rejoindre ».',players:n=>`Joueurs (${n}/4)`,host:'crée la partie',you:'toi',
+ start:'⚔ Lancer la partie',need2:'Il faut au moins un autre joueur.',waitHost:n=>`Attends que ${n} lance la partie…`,leave:'Quitter la salle',mode2:'1 contre 1',modeF:'Chacun pour soi',
  inGame:'Une partie est en cours : tu joueras à la suivante.',
  rules:hp=>`Chacun a ${hp} ♥. En 1 contre 1, une bonne réponse enlève à l’adversaire 2 ♥ (choix multiple), 3 (réponse courte) ou 4 (réponse ouverte). En chacun pour soi, elle frappe tous les adversaires à la fois : 1, 2 ou 3 ♥ chacun. Mauvaise réponse ou temps écoulé : tu perds 1 ♥. Gagne le dernier debout ou, à la fin des questions, celui qui a le plus de ♥.`,hitAll:d=>`Juste ! Tu frappes tous les adversaires : −${d} ♥ chacun`,
  qHead:(i,n)=>`⚔ Question ${i} sur ${n}`,hit:(d,n)=>`Juste ! Tu frappes ${n} : −${d} ♥`,hitNone:'Juste !',self:'Faux : tu perds 1 ♥.',timeout:'Temps écoulé : tu perds 1 ♥.',right:'Bonne réponse :',
@@ -1580,6 +1590,7 @@ function lose(){music.play('lose');const cid=S.campId,ch=S.ch;const acc=S.answer
 /* ---------- duello multigiocatore (Supabase Realtime: canali broadcast + presence, nessuna tabella) ---------- */
 const DUEL={hp:12,max:4,n:12,dmg:{mc:2,short:3,long:4},time:{mc:20,short:30,long:75},
   sdk:'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js'};
+const COOP={hp:3,boss:18,pool:60};
 const DUEL_ID=Math.random().toString(36).slice(2,10);
 let D=null,sbClient=null,sdkP=null;
 function loadSdk(){if(window.supabase&&window.supabase.createClient)return Promise.resolve();
@@ -1602,9 +1613,10 @@ function dSelWire(onChange){const cs=$('dCamp');if(!cs)return;
   cs.onchange=()=>{fill();save()};$('dCh').onchange=save;fill()}
 function dSelVal(){const cs=$('dCamp');if(!cs||!CAMPS[cs.value])return null;const camp=cs.value,ch=+$('dCh').value,c=CAMPS[camp];
   return{camp,ch,label:c.name+' · '+(ch<0?dt('mixed'):`${ch+1}. ${c.chapters[ch].title}`)}}
-function openDuel(){if(!lbOn())return;if(D)leaveRoom();scene('tavern',0);renderDuelMenu();show('ovDuel')}
+let dWant='duel';
+function openDuel(m){if(!lbOn())return;if(m)dWant=m;if(D)leaveRoom();scene('tavern',0);renderDuelMenu();show('ovDuel')}
 function renderDuelMenu(msg){dPeek(false);
-  dBox().innerHTML=`<h3>${esc(dt('h'))}</h3><p class="mute" style="margin:0">${esc(dt('p'))}</p>
+  const C=dWant==='coop';dBox().innerHTML=`<h3>${esc(dt(C?'hC':'h'))}</h3><p class="mute" style="margin:0">${esc(dt(C?'pC':'p'))}</p>
     <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span>${esc(dt('name'))}</span> <input id="dName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto" value="${esc(pName)}"></label></div>
     ${dSelHtml()}
     <div class="row"><button id="dCreate">${esc(dt('create'))}</button></div>
@@ -1619,7 +1631,7 @@ function renderDuelMenu(msg){dPeek(false);
   $('dJoin').onclick=join;$('dCode').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();join()}};
   $('dBack').onclick=()=>{renderHome()}}
 async function joinRoom(code,sel){
-  D={phase:'conn',code,sel,players:[],game:null,fx:[],parts:[],at:Date.now(),banner:'',ctlKey:''};const me=D;
+  D={phase:'conn',mode:dWant,code,sel,players:[],game:null,fx:[],parts:[],at:Date.now(),banner:'',ctlKey:''};const me=D;
   dPeek(false);dBox().innerHTML=`<h3>${esc(dt('h'))}</h3><p>${esc(dt('connecting'))}</p>`;
   const fail=()=>{if(D!==me)return;leaveRoom();renderDuelMenu(dt('noConn'))};
   try{await loadSdk()}catch(e){fail();return}
@@ -1632,7 +1644,7 @@ async function joinRoom(code,sel){
       if(st==='SUBSCRIBED'){try{await ch.track(dMeta())}catch(e){}if(D===me&&D.phase==='conn'){D.phase='lobby';renderLobby()}}
       else if((st==='CHANNEL_ERROR'||st==='TIMED_OUT')&&D.phase==='conn')fail()});
   setTimeout(()=>{if(D===me&&D.phase==='conn')fail()},15000)}
-function dMeta(){return{id:DUEL_ID,name:pName||'?',look:{...look},at:D.at,sel:D.sel||null,game:D.game&&!D.game.over?D.game.gid:null}}
+function dMeta(){return{id:DUEL_ID,name:pName||'?',look:{...look},at:D.at,sel:D.sel||null,mode:D.mode||'duel',game:D.game&&!D.game.over?D.game.gid:null}}
 function dRetrack(){if(D&&D.ch)try{D.ch.track(dMeta())}catch(e){}}
 function leaveRoom(){const d=D;D=null;if(!d)return;clearTimeout(d.tmo);if(d.ch){try{d.ch.untrack()}catch(e){}try{sbClient&&sbClient.removeChannel(d.ch)}catch(e){}}}
 const dIsHost=()=>D&&D.players[0]&&D.players[0].id===DUEL_ID;
@@ -1643,28 +1655,31 @@ function dPresence(){const st=D.ch.presenceState(),list=[];
   if(D.phase==='lobby'){if(!g&&list.findIndex(p=>p.id===DUEL_ID)>=DUEL.max&&!list.some(p=>p.game)){leaveRoom();renderDuelMenu(dt('full'));return}renderLobby()}}
 function renderLobby(){if(!D)return;dPeek(false);dHudMode(false);
   const pl=D.players.slice(0,DUEL.max),host=pl[0],me=dIsHost(),running=D.players.some(p=>p.game&&p.id!==DUEL_ID);
-  const key=[me,host&&host.id,host&&host.sel&&host.sel.label,running,pl.length>1].join('|');
+  const mode=me?(D.mode||'duel'):((host&&host.mode)||'duel'),coop=mode==='coop';
+  const key=[me,host&&host.id,host&&host.sel&&host.sel.label,running,pl.length>1,mode].join('|');
   if(!$('dPl')||D.ctlKey!==key){D.ctlKey=key;
-    dBox().innerHTML=`<h3>${esc(dt('room')(''))}</h3><div class="dcode" id="dCodeBig">${esc(D.code)}</div><p class="mute" style="margin:0;text-align:center">${esc(dt('share'))}</p>
+    dBox().innerHTML=`<h3>${esc(dt('room')('').trim())} · ${esc(dt(coop?'btnC':'btn'))}</h3><div class="dcode" id="dCodeBig">${esc(D.code)}</div><p class="mute" style="margin:0;text-align:center">${esc(dt('share'))}</p>
       <p style="margin:12px 0 0"><strong id="dPlH"></strong> · <span class="mute" id="dMode"></span></p><ol class="lb" id="dPl"></ol>
       <div id="dCtl" style="margin-top:8px"></div>
-      <p class="mute" style="margin:10px 0 0;font-size:14px">${esc(dt('rules')(DUEL.hp))}</p>
+      <p class="mute" id="dRules" style="margin:10px 0 0;font-size:14px"></p>
       <div class="row"><button class="ghost" id="dLeave">${esc(dt('leave'))}</button></div>`;
     $('dLeave').onclick=()=>{leaveRoom();renderDuelMenu()};
     const ctl=$('dCtl');
     if(running)ctl.innerHTML=`<p style="margin:0">${esc(dt('inGame'))}</p>`;
     else if(me){ctl.innerHTML=dSelHtml()+`<div class="row"><button id="dStart">${esc(dt('start'))}</button></div><p class="mute" id="dNeed" style="margin:4px 0 0">${esc(dt('need2'))}</p>`;
       dSelWire(v=>{D.sel=v;dRetrack()});const v=dSelVal();if(v&&(!D.sel||D.sel.label!==v.label)){D.sel=v;dRetrack()}
-      $('dStart').onclick=dStart}
+      $('dStart').onclick=dStart;}
     else ctl.innerHTML=`<p style="margin:0">${esc(dt('waitHost')(host?host.name:'…'))}</p>${host&&host.sel?`<p class="mute" style="margin:4px 0 0">${esc(dt('course'))}: ${esc(host.sel.label)}</p>`:''}`}
-  $('dPlH').textContent=dt('players')(pl.length);$('dMode').textContent=pl.length>2?dt('modeF'):dt('mode2');
-  $('dPl').innerHTML=pl.map((p,i)=>`<li><span class="r">${i+1}</span><span>${esc(p.name)}${p.id===DUEL_ID?` <span class="mute">(${esc(dt('you'))})</span>`:''}${i===0?` <span class="mute">· ${esc(dt('host'))}</span>`:''}</span><span class="p">♥ ${DUEL.hp}</span></li>`).join('');
+  $('dPlH').textContent=dt('players')(pl.length);$('dMode').textContent=coop?dt('modeC'):pl.length>2?dt('modeF'):dt('mode2');
+  $('dRules').textContent=coop?dt('rulesC')(COOP.hp):dt('rules')(DUEL.hp);
+  $('dPl').innerHTML=pl.map((p,i)=>`<li><span class="r">${i+1}</span><span>${esc(p.name)}${p.id===DUEL_ID?` <span class="mute">(${esc(dt('you'))})</span>`:''}${i===0?` <span class="mute">· ${esc(dt('host'))}</span>`:''}</span><span class="p">♥ ${coop?COOP.hp:DUEL.hp}</span></li>`).join('');
   const sb=$('dStart');if(sb){sb.disabled=pl.length<2;$('dNeed').hidden=pl.length>=2}}
 function dSend(m){if(!D)return;m.from=DUEL_ID;dMsg(m);try{D.ch.send({type:'broadcast',event:'m',payload:m})}catch(e){}}
 function dStart(){if(!D||!dIsHost())return;const pl=D.players.slice(0,DUEL.max);const sel=dSelVal()||D.sel;if(pl.length<2||!sel||!CAMPS[sel.camp])return;
   const c=CAMPS[sel.camp],pool=sel.ch<0?c.chapters.flatMap(x=>x.qs):c.chapters[sel.ch].qs;
-  const qs=shuffle(pool).slice(0,Math.min(DUEL.n,pool.length)).map(q=>({id:q.id,type:q.type,q:q.q,correct:q.correct,wrong:q.wrong,ans:q.ans,keys:q.keys,exp:q.exp}));
-  dSend({t:'start',gid:Math.random().toString(36).slice(2,9),camp:sel.camp,ch:sel.ch,label:sel.label,qs,pl:pl.map(p=>({id:p.id,name:p.name,look:p.look}))})}
+  const coop=D.mode==='coop';
+  const qs=shuffle(pool).slice(0,Math.min(coop?COOP.pool:DUEL.n,pool.length)).map(q=>({id:q.id,type:q.type,q:q.q,correct:q.correct,wrong:q.wrong,ans:q.ans,keys:q.keys,exp:q.exp}));
+  dSend({t:'start',mode:coop?'coop':'duel',bossHp:pl.length*COOP.boss,gid:Math.random().toString(36).slice(2,9),camp:sel.camp,ch:sel.ch,label:sel.label,qs,pl:pl.map(p=>({id:p.id,name:p.name,look:p.look}))})}
 function dMsg(m){if(!D||!m||typeof m!=='object')return;
   if(m.t==='start'){if(Array.isArray(m.pl)&&m.pl.some(p=>p.id===DUEL_ID)&&Array.isArray(m.qs)&&m.qs.length)dBegin(m);return}
   const g=D.game;if(!g||m.gid!==g.gid||g.over||!g.ids.includes(m.from))return;
@@ -1672,20 +1687,23 @@ function dMsg(m){if(!D||!m||typeof m!=='object')return;
 function dBegin(m){clearTimeout(D.tmo);
   const g={gid:m.gid,qs:m.qs,n:m.qs.length,camp:m.camp,ch:m.ch,label:m.label,ids:m.pl.map(p=>p.id),pl:{},hp:{},right:{},done:{},left:{},deadAt:{},k:0,qi:0,miss:[],flash:{},over:false};
   for(const p of m.pl){let img=IMG.sub;try{img=buildHero(Object.assign({skin:0,hair:1,suit:0,acc:0,hat:'none',weapon:'wand',cls:'mage',race:'human'},p.look||{}))}catch(e){}
-    g.pl[p.id]={id:p.id,name:cleanName(p.name)||'?',look:p.look||{},img};g.hp[p.id]=DUEL.hp;g.right[p.id]=0}
-  D.game=g;D.cur=null;D.fx=[];D.parts=[];D.phase='intro';dHudMode(true);D.banner=dt('go');dRetrack();
+    g.pl[p.id]={id:p.id,name:cleanName(p.name)||'?',look:p.look||{},img};g.hp[p.id]=m.mode==='coop'?COOP.hp:DUEL.hp;g.right[p.id]=0}
+  if(m.mode==='coop'){g.mode='coop';const hp=Math.max(1,Math.min(400,+m.bossHp||COOP.boss*2));g.boss={hp,max:hp,def:bossFor(m.camp,m.ch)};g.dmgBy={};g.downAt={};
+    const i=g.ids.indexOf(DUEL_ID),n=g.ids.length;g.myQ=m.qs.filter((_,k)=>k%n===i);if(!g.myQ.length)g.myQ=m.qs.slice()}else g.mode='duel';
+  D.game=g;D.cur=null;D.fx=[];D.parts=[];D.phase='intro';dHudMode(true);D.banner=g.mode==='coop'?dt('goC'):dt('go');dRetrack();
   scene(m.camp,m.ch);music.play((CAMP_THEME[m.camp]||'castle')+'_boss');dPeek(false);show(null);
   D.tmo=setTimeout(dAsk,1700)}
 function dHud(){const g=D&&D.game;if(!g)return;
-  const html=g.ids.map(id=>{const out=g.hp[id]<=0||g.left[id];return `<span class="${id===DUEL_ID?'me':''}${out?' ko':''}">${esc(g.pl[id].name)} ♥ ${g.hp[id]}${g.left[id]?' · '+esc(dt('left')):''}</span>`}).join('');
+  const html=(g.mode==='coop'?`<span class="boss">${esc(nm(g.boss.def.name))} ${g.boss.hp}/${g.boss.max}</span>`:'')+g.ids.map(id=>{const out=g.hp[id]<=0||g.left[id];return `<span class="${id===DUEL_ID?'me':''}${out?' ko':''}">${esc(g.pl[id].name)} ♥ ${g.hp[id]}${g.left[id]?' · '+esc(dt('left')):''}</span>`}).join('');
   document.querySelectorAll('.dhp').forEach(e=>{e.innerHTML=html;e.hidden=false})}
 function dStatus(text){dPeek(true);dBox().innerHTML=`<p style="margin:0"><strong>${esc(text)}</strong></p><div class="dhp"></div><div class="row"><button class="ghost" id="dQuit">${esc(dt('leave'))}</button></div>`;
   $('dQuit').onclick=()=>{leaveRoom();renderHome()};dHud();show('ovDuel')}
 function dAsk(){if(!D||!D.game)return;const g=D.game;if(g.over)return;
-  if(g.hp[DUEL_ID]<=0){D.phase='dead';D.banner='';dStatus(dt('out'));return}
-  if(g.qi>=g.n){D.phase='wait';D.banner='';if(!g.done[DUEL_ID])dSend({t:'done',gid:g.gid});if(D&&D.game===g&&!g.over)dStatus(dt('doneWait'));return}
-  const q=g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};quizT=performance.now();
-  $('qMon').textContent=dt('qHead')(g.qi+1,g.n);dHud();
+  if(g.mode==='coop'){if(g.hp[DUEL_ID]<=0){D.phase='down';D.banner='';dStatus(dt('downed'));return}}
+  else if(g.hp[DUEL_ID]<=0){D.phase='dead';D.banner='';dStatus(dt('out'));return}
+  if(g.mode!=='coop'&&g.qi>=g.n){D.phase='wait';D.banner='';if(!g.done[DUEL_ID])dSend({t:'done',gid:g.gid});if(D&&D.game===g&&!g.over)dStatus(dt('doneWait'));return}
+  const q=g.mode==='coop'?g.myQ[g.qi%g.myQ.length]:g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};quizT=performance.now();
+  $('qMon').textContent=g.mode==='coop'?dt('qHeadC')(g.qi+1):dt('qHead')(g.qi+1,g.n);dHud();
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
   tMax=tLeft=DUEL.time[q.type]||30;$('tbar').hidden=false;$('tfill').style.width='100%';
   const body=$('qBody');
@@ -1709,7 +1727,12 @@ function dTarget(){const g=D.game;const op=g.ids.filter(id=>id!==DUEL_ID&&g.hp[i
 function dResolve(ok,note){if(!D||!D.cur||D.cur.answered)return;D.cur.answered=true;const g=D.game,q=D.cur.q;
   const s=stats[q.id]||{r:0,w:0};ok?s.r++:s.w++;stats[q.id]=s;saveAll();
   let html;
-  if(ok){const ffa=g.ids.length>2,d=(DUEL.dmg[q.type]||2)-(ffa?1:0),to=ffa?'*':dTarget();
+  if(g.mode==='coop'){
+    if(ok){const d=DUEL.dmg[q.type]||2;const down=g.ids.filter(id=>id!==DUEL_ID&&g.hp[id]<=0&&!g.left[id]).sort((a,b)=>(g.downAt[a]||0)-(g.downAt[b]||0));const rev=down[0]||null;
+      html=`<strong>${esc(rev?dt('revive')(g.pl[rev].name,d):dt('coopHit')(d))}</strong>`;g.qi++;dSend({t:'a',gid:g.gid,ok:true,d,rev})}
+    else{const right=q.type==='mc'?q.correct:q.type==='short'?(q.ans||[]).join(' / '):(q.keys||[]).join(', ');
+      html=`<strong>${esc(note==='@timeout'?dt('bossTO'):dt('bossHit'))}</strong><br>${esc(dt('right'))} ${esc(right)}`;g.miss.push(q);g.qi++;dSend({t:'a',gid:g.gid,ok:false,d:1})}}
+  else if(ok){const ffa=g.ids.length>2,d=(DUEL.dmg[q.type]||2)-(ffa?1:0),to=ffa?'*':dTarget();
     html=`<strong>${esc(ffa?dt('hitAll')(d):to?dt('hit')(d,g.pl[to].name):dt('hitNone'))}</strong>`;g.qi++;dSend({t:'a',gid:g.gid,ok:true,to,d})}
   else{const right=q.type==='mc'?q.correct:q.type==='short'?(q.ans||[]).join(' / '):(q.keys||[]).join(', ');
     html=`<strong>${esc(note==='@timeout'?dt('timeout'):dt('self'))}</strong><br>${esc(dt('right'))} ${esc(right)}`;g.miss.push(q);g.qi++;dSend({t:'a',gid:g.gid,ok:false,to:DUEL_ID,d:1})}
@@ -1719,9 +1742,16 @@ function dResolve(ok,note){if(!D||!D.cur||D.cur.answered)return;D.cur.answered=t
   const fb=$('qFb');fb.innerHTML=html;fb.className='fb on '+(ok?'ok':'no');
   const b=$('btnAns');if(b)b.disabled=true;const sk=$('btnSkip');if(sk)sk.disabled=true;
   $('qNext').hidden=false;$('btnNext').focus()}
-function dPos(id){const g=D.game,i=g.ids.indexOf(id),n=g.ids.length;return{x:W*(i+1)/(n+1),y:H/2+12}}
+function dPos(id){const g=D.game;if(id==='boss')return{x:W/2,y:64};const i=g.ids.indexOf(id),n=g.ids.length;return{x:W*(i+1)/(n+1),y:g.mode==='coop'?H-30:H/2+12}}
 function dApply(m){const g=D.game;const was={};for(const id of g.ids)was[id]=g.hp[id]>0;
   const col=id=>(WEAPONS.find(w=>w.id===(g.pl[id].look||{}).weapon)||WEAPONS[0]).col;
+  if(g.mode==='coop'){const B=g.boss,a=dPos(m.from);
+    if(m.ok){g.right[m.from]=(g.right[m.from]||0)+1;const d=Math.max(0,Math.min(4,+m.d||0)),before=B.hp;B.hp=Math.max(0,B.hp-d);g.dmgBy[m.from]=(g.dmgBy[m.from]||0)+(before-B.hp);
+      D.fx.push({x:a.x,y:a.y-24,to:'boss',tx:W/2,ty:70,col:col(m.from)});
+      if(m.rev&&g.ids.includes(m.rev)&&g.hp[m.rev]<=0&&!g.left[m.rev]){g.hp[m.rev]=1;const r=dPos(m.rev);dBurst(r.x,r.y-20,'#8fe0a0',18);
+        if(m.rev===DUEL_ID&&D.phase==='down'){D.phase='anim';clearTimeout(D.tmo);D.tmo=setTimeout(dAsk,900)}}}
+    else if(g.hp[m.from]>0){g.hp[m.from]=Math.max(0,g.hp[m.from]-1);D.fx.push({x:W/2,y:78,to:m.from,tx:a.x,ty:a.y-20,col:'#ff5d5d'});if(g.hp[m.from]<=0)g.downAt[m.from]=++g.k}
+    dHud();dCheckEnd();return}
   if(m.ok){g.right[m.from]=(g.right[m.from]||0)+1;
     const tg=m.to==='*'?g.ids.filter(id=>id!==m.from):[m.to],d=Math.max(0,Math.min(4,+m.d||0));
     for(const to of tg)if(to&&g.ids.includes(to)&&g.hp[to]>0){g.hp[to]=Math.max(0,g.hp[to]-d);const a=dPos(m.from),b=dPos(to);D.fx.push({x:a.x,y:a.y-26,to,tx:b.x,ty:b.y-20,col:col(m.from)})}}
@@ -1732,10 +1762,12 @@ function dApply(m){const g=D.game;const was={};for(const id of g.ids)was[id]=g.h
   dCheckEnd()}
 function dBurst(x,y,c,n){for(let i=0;i<n;i++){const a=Math.random()*6.28,s=20+Math.random()*50;D.parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,l:.7,c})}}
 function dCheckEnd(){const g=D&&D.game;if(!g||g.over)return;
+  if(g.mode==='coop'){const act=g.ids.filter(id=>!g.left[id]);const win=g.boss.hp<=0,lose=act.length>0&&act.every(id=>g.hp[id]<=0);if(!win&&!lose)return;
+    g.win=win;g.over=true;clearTimeout(D.tmo);D.cur=null;dRetrack();setTimeout(()=>{if(D&&D.game===g)dEnd()},1300);return}
   const act=g.ids.filter(id=>g.hp[id]>0&&!g.left[id]);
   if(act.length>1&&!act.every(id=>g.done[id]))return;
   g.over=true;clearTimeout(D.tmo);D.cur=null;dRetrack();setTimeout(()=>{if(D&&D.game===g)dEnd()},1100)}
-function dEnd(){const g=D.game;D.phase='over';dPeek(false);
+function dEnd(){const g=D.game;D.phase='over';dPeek(false);if(g.mode==='coop')return dEndCoop(g);
   const alive=id=>g.hp[id]>0&&!g.left[id],dv=id=>g.left[id]?-1:(g.deadAt[id]||0);
   const rank=g.ids.slice().sort((a,b)=>(alive(b)-alive(a))||(alive(a)?(g.hp[b]-g.hp[a]):(dv(b)-dv(a)))||(g.right[b]-g.right[a]));
   const place=rank.indexOf(DUEL_ID)+1,solo=g.ids.filter(id=>id!==DUEL_ID).every(id=>g.left[id]);
@@ -1750,7 +1782,23 @@ function dEnd(){const g=D.game;D.phase='over';dPeek(false);
   mk(dt('again'),()=>{if(!D)return;D.game=null;D.phase='lobby';D.ctlKey='';dRetrack();scene('tavern',0);music.play('lounge');renderLobby();show('ovDuel')});
   mk(dt('exit'),()=>{leaveRoom();renderHome()},true);
   show('ovEnd');$('endBtns').firstChild.focus()}
+function dEndCoop(g){music.play(g.win?'win':'lose');
+  $('endTitle').textContent=g.win?dt('coopWin')(nm(g.boss.def.name)):dt('coopLose');
+  let note='';
+  if(g.win&&g.camp!=='custom'&&CAMPS[g.camp]&&(g.ch<0||CAMPS[g.camp].chapters[g.ch])){const P=prog[g.camp]=prog[g.camp]||{};const k=g.ch<0?'mix':g.ch;const old=P[k]||{stars:0,best:0};
+    P[k]={stars:Math.max(old.stars,Math.max(1,Math.min(3,g.hp[DUEL_ID]))),best:old.best||0,boss:true};saveAll();note=' '+dt('prog')}
+  $('endStats').textContent=g.label+'.'+note;
+  const rank=g.ids.slice().sort((a,b)=>((g.dmgBy[b]||0)-(g.dmgBy[a]||0))||((g.right[b]||0)-(g.right[a]||0)));
+  $('endLB').innerHTML='<ol class="lb">'+rank.map((id,i)=>`<li><span class="r">${i+1}</span><span>${esc(g.pl[id].name)}${id===DUEL_ID?` <span class="mute">(${esc(dt('you'))})</span>`:''}${g.left[id]?` <span class="mute">· ${esc(dt('left'))}</span>`:g.hp[id]<=0?` <span class="mute">· ${esc(dt('ko'))}</span>`:''}</span><span class="p">${esc(dt('coopRow')(g.dmgBy[id]||0,g.right[id]||0))}</span></li>`).join('')+'</ol>';
+  const uniq=[...new Map(g.miss.map(q=>[q.id,q])).values()];
+  $('endMiss').innerHTML=uniq.length?'<p style="margin:12px 0 0"><strong>'+esc(dt('review'))+'</strong></p><ul class="miss">'+uniq.map(q=>`<li>${esc(q.q)}<br><span class="mute">${esc(q.type==='mc'?q.correct:q.type==='short'?(q.ans||[]).join(' / '):(q.exp||(q.keys||[]).join(', ')))}</span></li>`).join('')+'</ul>':'';
+  $('endBtns').innerHTML='';
+  const mk=(l,f,gh)=>{const b=document.createElement('button');b.textContent=l;if(gh)b.className='ghost';b.onclick=f;$('endBtns').append(b)};
+  mk(dt('again'),()=>{if(!D)return;D.game=null;D.phase='lobby';D.ctlKey='';dRetrack();scene('tavern',0);music.play('lounge');renderLobby();show('ovDuel')});
+  mk(dt('exit'),()=>{leaveRoom();renderHome()},true);
+  show('ovEnd');$('endBtns').firstChild.focus()}
 function dNext(){const g=D&&D.game;if(!g||g.over)return;show(null);
+  if(g.mode==='coop'&&g.hp[DUEL_ID]<=0){D.phase='down';dStatus(dt('downed'));return}
   if(g.hp[DUEL_ID]<=0){D.phase='dead';dStatus(dt('out'));return}
   D.phase='anim';clearTimeout(D.tmo);D.tmo=setTimeout(dAsk,900)}
 addEventListener('keydown',e=>{if(!D||!D.cur||!$('ovQuiz').classList.contains('on'))return;
@@ -1759,21 +1807,26 @@ addEventListener('keydown',e=>{if(!D||!D.cur||!$('ovQuiz').classList.contains('o
 let dLast=0;
 function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast=t;
   for(const s of D.fx){const tx=s.tx-s.x,ty=s.ty-s.y,dd=Math.hypot(tx,ty),st=230*d_;D.parts.push({x:s.x,y:s.y,vx:0,vy:0,l:.25,c:s.col});
-    if(dd<=st){s.done=true;dBurst(s.tx,s.ty,'#ff7a5c',18);g.flash[s.to]=.6}else{s.x+=tx/dd*st;s.y+=ty/dd*st}}
+    if(dd<=st){s.done=true;dBurst(s.tx,s.ty,s.to==='boss'?'#ffcc3d':'#ff7a5c',18);g.flash[s.to]=.6}else{s.x+=tx/dd*st;s.y+=ty/dd*st}}
   D.fx=D.fx.filter(s=>!s.done);
   for(const id in g.flash)g.flash[id]=Math.max(0,g.flash[id]-d_);
   cx.font='bold 7px "Pixelify Sans",monospace';cx.textAlign='center';
+  const coop=g.mode==='coop',maxHp=coop?COOP.hp:DUEL.hp;
+  if(coop){const B=g.boss,im=IMG[B.def.img];
+    if(im&&(B.hp>0||g.over)&&!(g.flash.boss&&(t*20|0)%2)){cx.globalAlpha=B.hp>0?1:.3;spr(im,W/2,64,1.6,Math.sin(t*2)*2);cx.globalAlpha=1}
+    const bw=150,f=B.hp/B.max;cx.fillStyle='#000';cx.fillRect(W/2-bw/2-1,8,bw+2,7);cx.fillStyle='#ff5d5d';cx.fillRect(W/2-bw/2,9,Math.round(bw*f),5);
+    cx.fillStyle='#ffcc3d';cx.fillText(nm(B.def.name)+'  '+B.hp+'/'+B.max,W/2,24)}
   for(const id of g.ids){const p=g.pl[id],{x,y}=dPos(id),out=g.hp[id]<=0||g.left[id];
     cx.globalAlpha=out?.35:1;
-    if(!(g.flash[id]&&(t*20|0)%2))spr(p.img,x,y,1.5,out?0:Math.sin(t*3+x)*1.5,x>W/2);
-    const w=34,f=g.hp[id]/DUEL.hp;cx.fillStyle='#000';cx.fillRect(Math.round(x-w/2)-1,Math.round(y-32),w+2,5);cx.fillStyle=f>.5?'#5ee07a':f>.25?'#ffcc3d':'#ff5d5d';cx.fillRect(Math.round(x-w/2),Math.round(y-31),Math.round(w*f),3);
-    cx.fillStyle='#000a';const nw=cx.measureText(p.name).width+6;cx.fillRect(Math.round(x-nw/2),Math.round(y-45),Math.round(nw),11);
-    cx.fillStyle=id===DUEL_ID?'#ffcc3d':'#fff';cx.fillText(p.name,Math.round(x),Math.round(y-36));cx.globalAlpha=1}
+    if(!(g.flash[id]&&(t*20|0)%2))spr(p.img,x,y,coop?1.3:1.5,out?0:Math.sin(t*3+x)*1.5,!coop&&x>W/2);
+    const ly=coop?y+11:y,w=34,f=g.hp[id]/maxHp;cx.fillStyle='#000';cx.fillRect(Math.round(x-w/2)-1,Math.round(ly-32),w+2,5);cx.fillStyle=f>.5?'#5ee07a':f>.25?'#ffcc3d':'#ff5d5d';cx.fillRect(Math.round(x-w/2),Math.round(ly-31),Math.round(w*f),3);
+    cx.fillStyle='#000a';const nw=cx.measureText(p.name).width+6;cx.fillRect(Math.round(x-nw/2),Math.round(ly-45),Math.round(nw),11);
+    cx.fillStyle=id===DUEL_ID?'#ffcc3d':'#fff';cx.fillText(p.name,Math.round(x),Math.round(ly-36));cx.globalAlpha=1}
   drawFx(t);
   for(const pt of D.parts){pt.x+=pt.vx*d_;pt.y+=pt.vy*d_;pt.l-=d_;cx.fillStyle=pt.c;cx.fillRect(Math.round(pt.x),Math.round(pt.y),2,2)}
   D.parts=D.parts.filter(pt=>pt.l>0);
   for(const s of D.fx){cx.fillStyle=s.col;cx.fillRect(Math.round(s.x)-2,Math.round(s.y)-2,4,4)}
-  if(D.banner){cx.fillStyle='#000a';cx.fillRect(0,14,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.fillText(D.banner,W/2,28)}
+  if(D.banner){const by=coop?H/2+6:14;cx.fillStyle='#000a';cx.fillRect(0,by,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.fillText(D.banner,W/2,by+14)}
   cx.textAlign='left'}
 
 /* ---------- menu ---------- */
@@ -1813,7 +1866,7 @@ $('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)ope
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;
-$('btnDuel').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled('mode'))openDuel()};
+$('mpRow').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled('mode'))openDuel('duel')};$('btnCoop').onclick=()=>{if(homeSettled('mode'))openDuel('coop')};
 $('btnGoDeck').onclick=()=>homeSettled('mode')&&$('deck').scrollIntoView({behavior:'smooth'});
 
 /* ---------- guardaroba ---------- */
