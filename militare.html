@@ -1868,7 +1868,7 @@ function update(dt){
   if(!S.boss&&S.kills<S.goal){S.spawnT-=dt;if(S.spawnT<=0&&S.mons.length<Math.min(4,1+S.goal-S.kills)){spawn();S.spawnT=Math.max(1.6,3.6-S.kills*.2)}}
   if(!S.boss&&S.kills>=S.goal&&!S.mons.length&&!S.shots.length){S.boss={x:W/2,y:-20,hp:S.bossHp,ph:0,hit:0};hud();music.play((CAMP_THEME[S.campId]||'castle')+'_boss')}
   S.pearlT-=dt;if(S.pearlT<=0&&S.pearls.length<5){S.pearls.push({x:16+Math.random()*(W-32),y:room.top+10+Math.random()*(H-room.top-40)});S.pearlT=1.8}
-  for(const g of S.pearls.slice())if(Math.hypot(g.x-p.x,g.y-p.y)<9){S.pearls.splice(S.pearls.indexOf(g),1);S.score+=10;burst(g.x,g.y,'#e8eef4',8);hud()}
+  for(const g of S.pearls.slice())if(Math.abs(g.x-p.x)<12&&Math.abs(g.y-p.y)<25){S.pearls.splice(S.pearls.indexOf(g),1);S.score+=10;burst(g.x,g.y,'#e8eef4',8);hud()}
   for(const s of S.shots){const tx=s.to.x-s.x,ty=s.to.y-s.y,d=Math.hypot(tx,ty);const st=240*dt;
     S.parts.push({x:s.x,y:s.y,vx:0,vy:0,l:.25,c:s.col});
     if(d<=st){s.done=true;hitTarget(s)}else{s.x+=tx/d*st;s.y+=ty/d*st}}
