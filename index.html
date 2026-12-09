@@ -104,7 +104,7 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .hud.duel>span{visibility:hidden}
 .miss{margin:8px 0 0;padding-left:18px;font-size:15px}.miss li{margin-bottom:6px}
 .tag{display:inline-block;font:700 13px "Pixelify Sans";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
-.langs{display:flex;gap:6px;flex:none}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
+.langs{display:flex;gap:6px;flex:none}.side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.worlds{display:flex;gap:6px}.worlds button{padding:6px 10px}.worlds button.sel{background:var(--gold);color:#1a1300}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
 label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{width:22px;height:22px}
 .lb{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:4px}
 .lb li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:5px 10px;font-size:15px}
@@ -117,7 +117,8 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
 <div class="wrap">
   <div class="top">
     <div><h1><span class="torch" aria-hidden="true"></span>Dungeons &amp; Exams<span class="torch" aria-hidden="true"></span></h1><p data-t="intro"></p></div>
-    <div class="langs" role="group" aria-label="Lingua / Sprache / Langue"><button class="ghost" data-lang="it">IT</button><button class="ghost" data-lang="de">DE</button><button class="ghost" data-lang="fr">FR</button></div>
+    <div class="side"><div class="worlds" role="group" aria-label="Versione / Version"><button class="ghost sel" data-go="./">🐉 Fantasy</button><button class="ghost" data-go="militare.html" data-t="verMil">🪖 Militare</button></div>
+<div class="langs" role="group" aria-label="Lingua / Sprache / Langue"><button class="ghost" data-lang="it">IT</button><button class="ghost" data-lang="de">DE</button><button class="ghost" data-lang="fr">FR</button></div></div>
   </div>
 
   <div class="cab">
@@ -217,7 +218,7 @@ let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.
 const LG={it:'italiano',de:'Deutsch',fr:'français'};
 const T={
 it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il suo boss. Muoviti con WASD, le frecce o il dito: i mostri che ti raggiungono ti interrogano.',
- hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',campH:'📜 Campagne',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
+ verMil:'🪖 Militare',hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',campH:'📜 Campagne',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
  btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:"L'armeria: prepara il tuo eroe",lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
  deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
  notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
@@ -239,7 +240,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',musOn:'Musica attiva (clic per spegnere)',musOff:'Musica spenta (clic per accendere)',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
- hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',campH:'📜 Kampagnen',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
+ verMil:'🪖 Militär',hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',campH:'📜 Kampagnen',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
  btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Die Waffenkammer: Rüste deinen Helden aus',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
  deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
  notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
@@ -261,7 +262,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',musOn:'Musik an (klicken zum Ausschalten)',musOff:'Musik aus (klicken zum Einschalten)',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
- hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',campH:'📜 Campagnes',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
+ verMil:'🪖 Militaire',hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',campH:'📜 Campagnes',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
  btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'L’armurerie : équipe ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
  deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
  notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
@@ -1829,6 +1830,7 @@ function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast
   if(D.banner){const by=coop?H/2+6:14;cx.fillStyle='#000a';cx.fillRect(0,by,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.fillText(D.banner,W/2,by+14)}
   cx.textAlign='left'}
 
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{if(!b.classList.contains('sel'))location.href=b.dataset.go});
 /* ---------- menu ---------- */
 function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB','ovDuel'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
