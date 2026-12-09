@@ -1472,7 +1472,7 @@ function openMap(id){music.play('lounge');
   $('chs').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>newRun(id,+b.dataset.i));
   $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');
   $('optMode').innerHTML=tr('modeOpts').map((o,i)=>`<option value="${i}"${(i===1)===easy?' selected':''}>${esc(o)}</option>`).join('');show('ovMap')}
-$('pName').value=pName;$('pName').onchange=$('pName').onblur=()=>{const n=cleanName($('pName').value);$('pName').value=n;if(n!==pName){pName=n;store.set('ab_name',n)}};
+$('pName').value=pName;$('pName').closest('.row').hidden=!lbOn();$('pName').onchange=$('pName').onblur=()=>{const n=cleanName($('pName').value);$('pName').value=n;if(n!==pName){pName=n;store.set('ab_name',n)}};
 $('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)openMap(BUILTIN.map(b=>b.id).find(id=>CAMPS[id]===camp)||'custom');else renderHome()};
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
