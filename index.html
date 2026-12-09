@@ -78,6 +78,11 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .tag{display:inline-block;font:700 13px "Pixelify Sans";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
 .langs{display:flex;gap:6px;flex:none}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
 label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{width:22px;height:22px}
+.lb{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:4px}
+.lb li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:5px 10px;font-size:15px}
+.lb li .r{font:700 16px "Pixelify Sans";color:var(--coral);text-align:center}.lb li .p{font:700 16px "Pixelify Sans";color:var(--gold);white-space:nowrap}
+.lb li.me{outline:3px solid var(--gold);outline-offset:1px}.lb li .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#endLB{margin-top:10px}#endLB .row{margin-top:6px}#endLB input{width:auto;flex:1 1 160px}
 </style>
 </head>
 <body>
@@ -95,6 +100,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
       <div class="ov on" id="ovHome"><div class="card">
         <h3 data-t="homeH"></h3>
         <p class="mute" style="margin:0" data-t="homeP"></p>
+        <div class="row" style="margin-top:8px"><label class="tg" style="flex:1 1 260px"><span data-lbt="nameL" style="white-space:nowrap"></span> <input id="pName" maxlength="16" autocomplete="nickname" style="width:auto;flex:1;height:auto"></label></div>
         <div class="camps" id="camps"></div>
         <div class="row"><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
       </div></div>
@@ -102,7 +108,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
       <div class="ov" id="ovMap"><div class="card">
         <h3 id="mapTitle"></h3>
         <p class="mute" id="mapInfo" style="margin:0"></p>
-        <div class="row" style="margin-top:8px"><button class="ghost" id="btnBack" data-t="back"></button><label class="tg"><span data-t="timer"></span> <select id="optTimer" style="width:auto;min-height:44px"></select></label><label class="tg"><span data-t="mode"></span> <select id="optMode" style="width:auto;min-height:44px"></select></label></div>
+        <div class="row" style="margin-top:8px"><button class="ghost" id="btnBack" data-t="back"></button><button class="ghost" id="btnLB" data-lbt="lbBtn" hidden></button><label class="tg"><span data-t="timer"></span> <select id="optTimer" style="width:auto;min-height:44px"></select></label><label class="tg"><span data-t="mode"></span> <select id="optMode" style="width:auto;min-height:44px"></select></label></div>
         <div class="chs" id="chs"></div>
       </div></div>
 
@@ -111,6 +117,13 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <div class="look"><canvas id="pv" width="18" height="31"></canvas><div id="lookOpts"></div></div>
         <p class="mute" id="lookMsg" style="margin:4px 0 0" data-t="lookMsg"></p>
         <div class="row"><button id="btnLookDone" data-t="done"></button></div>
+      </div></div>
+
+      <div class="ov" id="ovLB"><div class="card">
+        <h3 id="lbTitle"></h3>
+        <div class="row" style="margin-top:4px"><button class="ghost" id="btnLBBack" data-lbt="back"></button><select id="lbCh" style="width:auto;flex:1;min-height:44px"></select></div>
+        <p class="mute" id="lbMsg" style="margin:8px 0 0"></p>
+        <ol class="lb" id="lbList"></ol>
       </div></div>
 
       <div class="ov" id="ovQuiz"><div class="card" role="dialog" aria-live="polite">
@@ -125,6 +138,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
       <div class="ov" id="ovEnd"><div class="card">
         <h3 id="endTitle"></h3>
         <p id="endStats" style="margin:0"></p>
+        <div id="endLB"></div>
         <div id="endMiss"></div>
         <div class="row" id="endBtns"></div>
       </div></div>
@@ -235,6 +249,58 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  cls:'Classe',race:'Peuple',scales:'Écailles',healed:'Le paladin récupère un cœur !',timer:'Temps de réponse',musOn:'Musique activée (clic pour couper)',musOff:'Musique coupée (clic pour activer)',mode:'Mode',modeOpts:['Normal','Entraînement (sans game over)'],noLoss:'Aucun cœur perdu (entraînement).',tOpts:['Pas de minuteur','Court','Normal','Long','Très long'],
  perk:{mage:'Mage : +30 % de temps pour répondre.',knight:'Chevalier : commence avec 4 cœurs au lieu de 3.',paladin:'Paladin : toutes les 5 bonnes réponses d\u2019affilée, il récupère un cœur.',barb:'Barbare : +50 % de points.',archer:'Archer : se déplace plus vite et esquive mieux.',rogue:'Voleur : pièces doublées.'}}};
 const tr=k=>T[lang][k]??T.it[k];
+/* ---------- classifica online (Supabase) ---------- */
+const LB={url:'https://kovtejazgoymfeunvixk.supabase.co',key:'sb_publishable_wk9OZlWLoYlkQDTI4yv6Kg_WTw3LzRh'};// URL del progetto e chiave pubblica "anon"/"publishable": entrambi pubblici per design, la sicurezza la fanno le regole RLS
+const LBT={
+it:{nameL:'Nome giocatore',namePh:'Il tuo nome (per la classifica)',lbBtn:'🏆 Classifica',back:'← Indietro',title:c=>'Classifica · '+c,mixed:'Capitoli misti',ch:(i,t)=>`Cap. ${i} · ${t}`,
+ loading:'Carico la classifica…',empty:'Ancora nessun punteggio qui: sii il primo!',err:'Classifica non raggiungibile (sei offline?).',sent:r=>`Punteggio salvato in classifica: sei ${r}°!`,sentNR:'Punteggio salvato in classifica.',
+ askName:'Scrivi un nome per entrare in classifica:',save:'Salva',noEasy:'In modalità allenamento il punteggio non entra in classifica.',you:'tu',acc:(r,a)=>`${r}/${a} giuste`,show:'🏆 Vedi classifica',sending:'Invio…',beatMe:'Il tuo record personale qui resta più alto.'},
+de:{nameL:'Spielername',namePh:'Dein Name (für die Rangliste)',lbBtn:'🏆 Rangliste',back:'← Zurück',title:c=>'Rangliste · '+c,mixed:'Gemischte Kapitel',ch:(i,t)=>`Kap. ${i} · ${t}`,
+ loading:'Lade Rangliste…',empty:'Noch keine Punkte hier: sei die oder der Erste!',err:'Rangliste nicht erreichbar (offline?).',sent:r=>`Punkte in der Rangliste gespeichert: Platz ${r}!`,sentNR:'Punkte in der Rangliste gespeichert.',
+ askName:'Gib einen Namen ein, um in die Rangliste zu kommen:',save:'Speichern',noEasy:'Im Trainingsmodus zählen die Punkte nicht für die Rangliste.',you:'du',acc:(r,a)=>`${r}/${a} richtig`,show:'🏆 Rangliste ansehen',sending:'Sende…',beatMe:'Dein persönlicher Rekord hier bleibt höher.'},
+fr:{nameL:'Nom du joueur',namePh:'Ton nom (pour le classement)',lbBtn:'🏆 Classement',back:'← Retour',title:c=>'Classement · '+c,mixed:'Chapitres mélangés',ch:(i,t)=>`Chap. ${i} · ${t}`,
+ loading:'Chargement du classement…',empty:'Encore aucun score ici : sois le premier !',err:'Classement inaccessible (hors ligne ?).',sent:r=>`Score enregistré : tu es ${r}${r===1?'er':'e'} !`,sentNR:'Score enregistré au classement.',
+ askName:'Écris un nom pour entrer au classement :',save:'Enregistrer',noEasy:'En mode entraînement, le score ne compte pas pour le classement.',you:'toi',acc:(r,a)=>`${r}/${a} justes`,show:'🏆 Voir le classement',sending:'Envoi…',beatMe:'Ton record personnel ici reste plus haut.'}};
+const lt=k=>LBT[lang][k]??LBT.it[k];
+const LB_CAMPS=['bwl','eu','welt'];
+let pName=store.get('ab_name','');
+const cleanName=v=>String(v||'').replace(/[\u0000-\u001f<>]/g,'').replace(/\s+/g,' ').trim().slice(0,16);
+function lbOn(){return !!(LB.url&&LB.key)}
+function lbHeaders(extra){const h={apikey:LB.key,'Content-Type':'application/json',...extra};if(LB.key.startsWith('eyJ'))h.Authorization='Bearer '+LB.key;return h}
+async function lbFetch(campId,ch){
+  const u=`${LB.url}/rest/v1/scores?select=name,score,stars,correct,answered,cls,won&camp=eq.${campId}&ch=eq.${ch}&order=score.desc,created_at.asc&limit=300`;
+  const r=await fetch(u,{headers:lbHeaders()});if(!r.ok)throw new Error('lb '+r.status);
+  const seen=new Set(),out=[];for(const e of await r.json()){const k=e.name.toLowerCase();if(seen.has(k))continue;seen.add(k);out.push(e)}return out}
+async function lbSend(row){const r=await fetch(`${LB.url}/rest/v1/scores`,{method:'POST',headers:lbHeaders({Prefer:'return=minimal'}),body:JSON.stringify(row)});if(!r.ok)throw new Error('lb '+r.status)}
+function lbRows(list,me,max){const mi=me?list.findIndex(e=>e.name.toLowerCase()===me.toLowerCase()):-1;
+  const li=(e,i)=>`<li class="${i===mi?'me':''}"><span class="r">${i<3?['🥇','🥈','🥉'][i]:i+1}</span><span class="nm"><strong>${esc(e.name)}</strong>${i===mi?' ('+esc(lt('you'))+')':''} <span class="mute">· ${esc(lt('acc')(e.correct,e.answered))}${e.won?' · '+'★'.repeat(e.stars):''}</span></span><span class="p">${e.score}</span></li>`;
+  let h=list.slice(0,max).map(li).join('');if(mi>=max)h+=`<li style="justify-content:center;display:block;text-align:center;border:0;background:none">…</li>`+li(list[mi],mi);return h}
+let lbBackTo=null;
+function openLB(campId,ch,back){if(!lbOn())return;lbBackTo=back;const c=CAMPS[campId];if(!c)return;
+  $('lbTitle').textContent=lt('title')(c.name);
+  const opts=c.chapters.map((x,i)=>`<option value="${i}">${esc(lt('ch')(i+1,x.title))}</option>`);if(c.chapters.length>1)opts.push(`<option value="-1">${esc(lt('mixed'))}</option>`);
+  $('lbCh').innerHTML=opts.join('');$('lbCh').value=String(ch);$('lbCh').onchange=()=>loadLB(campId,+$('lbCh').value);
+  show('ovLB');loadLB(campId,ch)}
+let lbReq=0;
+async function loadLB(campId,ch){const my=++lbReq;$('lbMsg').textContent=lt('loading');$('lbList').innerHTML='';
+  try{const list=await lbFetch(campId,ch);if(my!==lbReq)return;$('lbMsg').textContent=list.length?'':lt('empty');$('lbList').innerHTML=lbRows(list,pName,20)}
+  catch(e){if(my===lbReq)$('lbMsg').textContent=lt('err')}}
+function lbAfterRun(){const box=$('endLB');box.innerHTML='';
+  if(!lbOn()||!S||!LB_CAMPS.includes(S.campId)||!S.answered)return;
+  if(S.easy){box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('noEasy'))}</p>`;return}
+  const row={camp:S.campId,ch:S.ch,score:S.score,stars:S.hearts>0?Math.min(3,S.hearts):0,correct:S.right,answered:S.answered,cls:look.cls,won:S.hearts>0};
+  const campId=S.campId,ch=S.ch;
+  const showBtn=`<button class="ghost" id="btnEndLB">${esc(lt('show'))}</button>`;
+  const go=async name=>{box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('sending'))}</p>`;
+    try{await lbSend({...row,name});let msg=lt('sentNR');
+      try{const list=await lbFetch(campId,ch);const i=list.findIndex(e=>e.name.toLowerCase()===name.toLowerCase());if(i>=0){msg=lt('sent')(i+1);if(list[i].score>row.score)msg+=' '+lt('beatMe')}}catch(e){}
+      box.innerHTML=`<p style="margin:0"><strong>${esc(msg)}</strong></p><div class="row">${showBtn}</div>`}
+    catch(e){box.innerHTML=`<p class="mute" style="margin:0">${esc(lt('err'))}</p>`}
+    const b=$('btnEndLB');if(b)b.onclick=()=>openLB(campId,ch,'ovEnd')};
+  if(pName){go(pName);return}
+  box.innerHTML=`<p style="margin:0">${esc(lt('askName'))}</p><div class="row"><input id="endName" maxlength="16" placeholder="${esc(lt('namePh'))}"><button id="btnEndName">${esc(lt('save'))}</button></div>`;
+  const send=()=>{const n=cleanName($('endName').value);if(!n){$('endName').focus();return}pName=n;store.set('ab_name',n);$('pName').value=n;go(n)};
+  $('btnEndName').onclick=send;$('endName').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();send()}}}
 const NM={'Maschile':['Männlich','Masculin'],'Femminile':['Weiblich','Féminin'],'Normale':['Normal','Normal'],'Snello':['Schlank','Mince'],'Muscoloso':['Muskulös','Musclé'],'Compatto':['Gedrungen','Trapu'],
 'Calvo':['Glatze','Chauve'],'Corti':['Kurz','Courts'],'Lunghi':['Lang','Longs'],'A punta':['Stachelig','En pointes'],'Cresta':['Irokese','Crête'],'Coda':['Pferdeschwanz','Queue de cheval'],'Ricci':['Locken','Bouclés'],'Trecce':['Zöpfe','Tresses'],'Ciuffo':['Seitenscheitel','Mèche'],
 'Nessuna':['Keiner','Aucune'],'Barba corta':['Dreitagebart','Barbe courte'],'Baffi':['Schnurrbart','Moustache'],'Pizzetto':['Spitzbart','Bouc'],'Barba piena':['Vollbart','Barbe fournie'],'Barba lunga':['Langer Bart','Longue barbe'],
@@ -298,6 +364,7 @@ function applyLang(){
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=tr(e.dataset.t));
   document.querySelectorAll('[data-th]').forEach(e=>e.innerHTML=tr(e.dataset.th));
   document.querySelectorAll('[data-tp]').forEach(e=>e.placeholder=tr(e.dataset.tp));
+  document.querySelectorAll('[data-lbt]').forEach(e=>e.textContent=lt(e.dataset.lbt));$('pName').placeholder=lt('namePh');
   document.querySelectorAll('#nQ option').forEach(o=>o.textContent=tr('nq')(o.value));
   document.querySelectorAll('[data-lang]').forEach(b=>{b.classList.toggle('sel',b.dataset.lang===lang);b.setAttribute('aria-pressed',b.dataset.lang===lang)})}
 
@@ -1370,7 +1437,7 @@ addEventListener('keydown',e=>{
   if(!answered&&cur&&cur.q.type==='mc'&&/^[1-9]$/.test(e.key)){const b=$('qBody').querySelectorAll('button')[e.key-1];if(b)b.click()}});
 function missList(){const uniq=[...new Map(S.miss.map(q=>[q.id,q])).values()];
   return uniq.length?'<p style="margin:12px 0 0"><strong>'+esc(tr('review'))+'</strong></p><ul class="miss">'+uniq.map(q=>`<li>${esc(q.q)}<br><span class="mute">${esc(q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):(q.exp||q.keys.join(', ')))}</span></li>`).join('')+'</ul>':''}
-function endScreen(title,stats,btns){S.state='over';$('endTitle').textContent=title;$('endStats').textContent=stats;$('endMiss').innerHTML=missList();
+function endScreen(title,stats,btns){S.state='over';$('endTitle').textContent=title;$('endStats').textContent=stats;$('endMiss').innerHTML=missList();lbAfterRun();
   $('endBtns').innerHTML='';btns.forEach(([l,f,g])=>{const b=document.createElement('button');b.textContent=l;if(g)b.className='ghost';b.onclick=f;$('endBtns').append(b)});show('ovEnd');$('endBtns').firstChild.focus()}
 function win(){if(S.state!=='over')music.play('win');
   if(S.state==='over')return;const stars=S.easy?Math.max(1,Math.min(3,(look.cls==='knight'?4:3)-S.errs)):Math.min(3,S.hearts),bonus=look.cls==='rogue'?20:10;wallet.shells+=bonus;S.shells+=bonus;
@@ -1382,7 +1449,7 @@ function lose(){music.play('lose');const cid=S.campId,ch=S.ch;const acc=S.answer
   endScreen(tr('lost'),tr('loseStats')(S.score,S.right,S.answered,acc),[[tr('retry'),()=>newRun(cid,ch)],[tr('map'),()=>openMap(cid),true]])}
 
 /* ---------- menu ---------- */
-function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd'].forEach(o=>$(o).classList.toggle('on',o===id))}
+function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
 function renderHome(){music.play('lounge');
   S=null;hud();scene('custom',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
@@ -1400,10 +1467,13 @@ function openMap(id){music.play('lounge');
   const rows=camp.chapters.map((c,i)=>{const p=P[i];const st=starHtml(p?p.stars:0);
     return `<button class="ch ghost" data-i="${i}"><span class="n">${i+1}</span><span><strong>${esc(c.title)}</strong><br><span class="mute">${esc(nm(roomOf(id,i).n))} · ${esc(tr('qs')(c.qs.length))} · Boss: ${esc(nm(bossFor(id,i).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${st}</span></button>`});
   if(camp.chapters.length>1){const p=P.mix;rows.push(`<button class="ch ghost" data-i="-1"><span class="n">∞</span><span><strong>${esc(tr('mixed'))}</strong><br><span class="mute">${esc(nm(roomOf(id,-1).n))} · ${esc(tr('mixedSub'))} · Boss: ${esc(nm(bossFor(id,-1).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${starHtml(p?p.stars:0)}</span></button>`)}
+  $('btnLB').hidden=!(lbOn()&&LB_CAMPS.includes(id));$('btnLB').onclick=()=>openLB(id,0,'ovMap');
   $('chs').innerHTML=rows.join('');
   $('chs').querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>newRun(id,+b.dataset.i));
   $('optTimer').innerHTML=TMUL.map((m,i)=>`<option value="${m}"${m===timerMul?' selected':''}>${esc(tr('tOpts')[i])}${m?` (${Math.round(25*m)}–${Math.round(100*m)} s)`:''}</option>`).join('');
   $('optMode').innerHTML=tr('modeOpts').map((o,i)=>`<option value="${i}"${(i===1)===easy?' selected':''}>${esc(o)}</option>`).join('');show('ovMap')}
+$('pName').value=pName;$('pName').onchange=$('pName').onblur=()=>{const n=cleanName($('pName').value);$('pName').value=n;if(n!==pName){pName=n;store.set('ab_name',n)}};
+$('btnLBBack').onclick=()=>{if(lbBackTo==='ovEnd')show('ovEnd');else if(camp)openMap(BUILTIN.map(b=>b.id).find(id=>CAMPS[id]===camp)||'custom');else renderHome()};
 $('optMode').onchange=e=>{easy=e.target.value==='1';store.set('ab_easy',easy)};
 $('optTimer').onchange=e=>{timerMul=+e.target.value;store.set('ab_tmul',timerMul)};
 $('btnBack').onclick=renderHome;

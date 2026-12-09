@@ -1,0 +1,33 @@
+-- Classifica di Aula Arena / Exam Dungeon
+-- Incolla tutto in Supabase → SQL Editor → New query → Run.
+
+create table if not exists public.scores (
+  id          bigint generated always as identity primary key,
+  created_at  timestamptz not null default now(),
+  name        text     not null check (char_length(name) between 1 and 16 and name !~ '[<>]'),
+  camp        text     not null check (camp in ('bwl','eu','welt')),
+  ch          smallint not null check (ch between -1 and 40),
+  score       integer  not null check (score between 0 and 1000000),
+  stars       smallint not null default 0 check (stars between 0 and 3),
+  correct     smallint not null check (correct between 0 and 1000),
+  answered    smallint not null check (answered between 1 and 1000),
+  cls         text     check (char_length(cls) <= 12),
+  won         boolean  not null default false,
+  check (correct <= answered)
+);
+
+create index if not exists scores_board on public.scores (camp, ch, score desc);
+
+-- Sicurezza: chiunque può leggere e aggiungere punteggi,
+-- ma nessuno può modificarli o cancellarli (lo puoi fare solo tu dal pannello Supabase).
+alter table public.scores enable row level security;
+
+drop policy if exists "leggi classifica" on public.scores;
+create policy "leggi classifica" on public.scores
+  for select to anon, authenticated using (true);
+
+drop policy if exists "aggiungi punteggio" on public.scores;
+create policy "aggiungi punteggio" on public.scores
+  for insert to anon, authenticated with check (true);
+
+grant select, insert on public.scores to anon, authenticated;
