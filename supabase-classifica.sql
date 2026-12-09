@@ -31,3 +31,26 @@ create policy "aggiungi punteggio" on public.scores
   for insert to anon, authenticated with check (true);
 
 grant select, insert on public.scores to anon, authenticated;
+
+-- Classifica generale della campagna: somma del miglior punteggio di ogni giocatore in ogni capitolo
+-- (i "capitoli misti" non contano, per non sommare due volte le stesse domande).
+create or replace function public.campaign_board(p_camp text)
+returns table(name text, total bigint, chapters bigint, bosses bigint, stars bigint)
+language sql stable
+set search_path = public
+as $$
+  select (array_agg(t.n order by t.last desc))[1], sum(t.best), count(*), count(*) filter (where t.w), sum(t.st)
+  from (
+    select lower(s.name) as k, s.ch, max(s.score) as best, bool_or(s.won) as w,
+           coalesce(max(s.stars) filter (where s.won), 0) as st, max(s.created_at) as last,
+           (array_agg(s.name order by s.created_at desc))[1] as n
+    from public.scores s
+    where s.camp = p_camp and s.ch >= 0
+    group by 1, 2
+  ) t
+  group by t.k
+  order by 2 desc, max(t.last) asc
+  limit 200;
+$$;
+
+grant execute on function public.campaign_board(text) to anon, authenticated;
