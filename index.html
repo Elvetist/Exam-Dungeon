@@ -6,12 +6,32 @@
 <title>Dungeons &amp; Exams</title>
 <meta name="claude:search" content="Dungeons &amp; Exams è un gioco di studio in pixel art, in italiano, tedesco e francese: ogni materia d'esame è una campagna con la sua ambientazione, un castello, una nave o un dungeon, e ogni capitolo si gioca in una stanza diversa. Sconfiggi i mostri rispondendo a domande a risposta multipla, con una parola o aperte, poi affronti il boss del capitolo; scegli la classe dell'eroe (mago, cavaliere, paladino, barbaro, arciere, ladro) e la razza (umano, elfo, orco, draconico, nano) e con le monete compri cappelli e armi; il tempo per rispondere è regolabile. Ricorda un gioco arcade .io unito a flashcard e quiz a tempo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
+/* carattere pixel del gioco: Jersey 10 (5/8, b/6 e C/O ben distinti), ingrandito del 25% */
+@font-face {
+  font-family: 'GameFont';
+  font-style: normal;
+  font-weight: 100 900;
+  size-adjust: 125%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jersey10/v4/GftH7vZKsggXMf9n_J5n8Zjh-1w.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'GameFont';
+  font-style: normal;
+  font-weight: 100 900;
+  size-adjust: 125%;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/jersey10/v4/GftH7vZKsggXMf9n_J5n_5jh.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 /* VOICE: arcade allegro, ma le domande si leggono con calma come su un foglio d'esame.
    IDEA: un vecchio gioco d'avventura pixel: ogni materia è un luogo (castello, nave, dungeon), ogni capitolo una stanza con il suo boss.
    PICTURE: l'arena pixelata vista dall'alto, la stanza cambia a ogni capitolo, torce, arredi, mostri che arrivano dai bordi.
-   COLOUR and TYPE: taverna: legno scuro #1b120b, travi #4a2f1a, pergamena #ecdcb8, ottone #ffc547 e brace #ff8a4c; Pixelify Sans per titoli, Atkinson Hyperlegible per le domande.
+   COLOUR and TYPE: taverna: legno scuro #1b120b, travi #4a2f1a, pergamena #ecdcb8, ottone #ffc547 e brace #ff8a4c; Jersey 10 (GameFont) per titoli, Atkinson Hyperlegible per le domande.
    LAYOUT: titolo modesto, schermo di gioco a tutta larghezza (più alto su telefono), sotto il quaderno delle domande. */
 :root{color-scheme:dark;--bg:#1b120b;--panel:#2c1d12;--line:#5c3f27;--ink:#f6ead6;--mute:#cdb393;--gold:#ffc547;--coral:#ff8a4c;--red:#ff6b5b;--ok:#8fe0a0;
  --plank:#2e1d10;--plank2:#28190d;--seam:#140b05;--beam:#4a2f1a;--parch:#ecdcb8;--parchInk:#2a1a0c;--parchMute:#6a5238;--focus:#ffd88a}
@@ -29,7 +49,7 @@ body::before{content:"";display:block;height:34px;background:radial-gradient(cir
 @keyframes flick{0%{transform:scale(1,1) translateX(0)}50%{transform:scale(.9,1.12) translateX(.5px)}100%{transform:scale(1.06,.94) translateX(-.5px)}}
 @media(prefers-reduced-motion:reduce){.torch::after{animation:none}}
 h1,h2,h3,.px,.hud,button{font-variant-ligatures:none;font-feature-settings:"liga" 0}
-h1,h2,h3,.px{font-family:"Pixelify Sans",monospace;font-weight:700;line-height:1.05}
+h1,h2,h3,.px{font-family:"GameFont",monospace;font-weight:700;line-height:1.05}
 h1{font-size:clamp(32px,5vw,48px);margin:0}
 h2{font-size:28px;margin:0 0 12px}
 .wrap{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,36px) max(4vw,14px)}
@@ -39,8 +59,8 @@ h1{display:flex;align-items:end;color:var(--gold);text-shadow:3px 3px 0 #000,0 0
 :root[data-theme=light] h1{color:#7a3f10;text-shadow:2px 2px 0 #e9c58a}
 .cab{background:linear-gradient(#3a2414,#24150b);border:4px solid #0d0703;border-radius:10px;padding:10px;box-shadow:0 0 0 4px #7a4f2a,0 0 0 8px #0d0703,0 18px 40px #000a;position:relative}
 .cab::before,.cab::after{content:"";position:absolute;top:-6px;width:14px;height:14px;background:radial-gradient(circle at 35% 35%,#f0d590,#a87a30 60%,#5a3a10);border:2px solid #0d0703;border-radius:50%}.cab::before{left:-6px}.cab::after{right:-6px}
-.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "Pixelify Sans",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}#btnPause{font-size:12px;letter-spacing:-2px}.hbtns{margin-left:auto;display:flex;gap:6px;flex:none}.hbtns .mus{margin-left:0}@media(hover:none){.hk{display:none}}
-.hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "Pixelify Sans",monospace;color:#fff;padding:2px 6px 8px}
+.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "GameFont",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}#btnPause{font-size:12px;letter-spacing:-2px}.hbtns{margin-left:auto;display:flex;gap:6px;flex:none}.hbtns .mus{margin-left:0}@media(hover:none){.hk{display:none}}
+.hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "GameFont",monospace;color:#fff;padding:2px 6px 8px}
 .hud b{color:var(--gold)}
 .screen{position:relative;aspect-ratio:16/9;width:100%;background:#2a1a0e;border-radius:6px;overflow:hidden}
 canvas#cv{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;height:auto;aspect-ratio:16/9;image-rendering:pixelated;touch-action:none}
@@ -53,13 +73,13 @@ canvas#cv{position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%
 :root[data-theme=light] .card h3{color:#a35a00}
 .q{font-size:clamp(17px,2.2vw,20px);font-weight:700;margin:6px 0 14px}
 .choices{display:grid;gap:8px}
-button{font:700 16px "Pixelify Sans",monospace;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:6px;background:var(--gold);color:#1a1300;cursor:pointer;box-shadow:3px 3px 0 #000}
+button{font:700 16px "GameFont",monospace;min-height:44px;padding:8px 16px;border:3px solid #000;border-radius:6px;background:var(--gold);color:#1a1300;cursor:pointer;box-shadow:3px 3px 0 #000}
 button:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #000}
 button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 button.ghost{background:var(--panel);color:var(--ink)}
 button:disabled{opacity:.5;cursor:default}
 .choices button{background:var(--bg);color:var(--ink);text-align:left;font:400 16px "Atkinson Hyperlegible",sans-serif;display:flex;gap:10px}
-.choices button .k{font:700 16px "Pixelify Sans";color:var(--gold)}
+.choices button .k{font:700 16px "GameFont";color:var(--gold)}
 .choices button.good{background:#2f5a24;color:#fff}.choices button.bad{background:#6b2018;color:#fff}
 input,textarea,select{font:16px "Atkinson Hyperlegible",sans-serif;width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vertical}
@@ -70,7 +90,7 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
 #ovHome{place-items:start center}
 .modes{margin-top:6px}.modes.mp button{flex:1 1 160px;font-size:16px;padding:12px 14px}.modes button{flex:1 1 150px}
-.sech{margin:18px 0 0;padding-top:12px;border-top:2px dashed var(--line);font:700 17px "Pixelify Sans",monospace;color:var(--gold)}
+.sech{margin:18px 0 0;padding-top:12px;border-top:2px dashed var(--line);font:700 17px "GameFont",monospace;color:var(--gold)}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
 .camp{display:block;position:relative;z-index:0;isolation:isolate;text-align:left;background:none;color:var(--parchInk);padding:16px 12px 12px;font:400 15px "Atkinson Hyperlegible",sans-serif;border:0;box-shadow:none}
 .camp::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,#f4e6c6,var(--parch) 55%,#dcc59a);border:2px solid #6a4524;border-radius:3px 6px 4px 7px;box-shadow:3px 4px 0 #0009;transform:rotate(-.8deg);transition:transform .15s;pointer-events:none}
@@ -79,16 +99,16 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .camp::before{content:"";position:absolute;top:4px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff9a8a,#c0303a 55%,#5a1010);box-shadow:1px 2px 0 #0007;pointer-events:none}
 .camp .mute{color:var(--parchMute)}.camp .meter{background:#c9ae80}
 @media(prefers-reduced-motion:reduce){.camp::after,.camp:nth-child(even)::after{transform:none}}
-.camp strong{display:block;font:700 19px "Pixelify Sans";margin-bottom:4px}
+.camp strong{display:block;font:700 19px "GameFont";margin-bottom:4px}
 .meter{height:8px;background:var(--line);border-radius:4px;margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--coral)}
 .chs{display:grid;gap:8px;margin-top:10px}
 .ch{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:10px;align-items:center;text-align:left;background:var(--bg);color:var(--ink);font:400 15px "Atkinson Hyperlegible",sans-serif;padding:8px 12px}
-.ch .n{font:700 22px "Pixelify Sans";color:var(--coral);text-align:center}
-.ch .st{font:700 16px "Pixelify Sans";color:var(--gold);white-space:nowrap}
+.ch .n{font:700 22px "GameFont";color:var(--coral);text-align:center}
+.ch .st{font:700 16px "GameFont";color:var(--gold);white-space:nowrap}
 .look{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:560px){.look{grid-template-columns:minmax(0,1fr)}}
 #pv{width:108px;height:186px;image-rendering:pixelated;background:radial-gradient(ellipse 60% 14% at 50% 92%,#0006,transparent),repeating-linear-gradient(0deg,#5a3a20 0 10px,#4e321a 10px 11px),#5a3a20;border:3px solid #0d0703;box-shadow:inset 0 0 0 2px #7a4f2a,inset 0 0 16px #000a;border-radius:6px;justify-self:center}
-.opt{margin-bottom:10px}.opt>span{display:block;font:700 15px "Pixelify Sans";margin-bottom:4px}
+.opt{margin-bottom:10px}.opt>span{display:block;font:700 15px "GameFont";margin-bottom:4px}
 .sw{display:flex;flex-wrap:wrap;gap:6px}
 .sw button{min-height:40px;min-width:40px;padding:4px 10px;font-size:14px;box-shadow:2px 2px 0 #000;background:var(--bg);color:var(--ink)}
 .sw button.sel{outline:3px solid var(--gold);outline-offset:1px}
@@ -98,17 +118,17 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 @media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .legend{display:grid;gap:4px;font-size:14px;margin:10px 0}.legend code{color:var(--gold);font-weight:700}
 :root[data-theme=light] .legend code{color:#a35a00}
-.dhp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.dhp span{font:700 15px "Pixelify Sans";background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:2px 8px}.dhp .me{border-color:var(--gold);color:var(--gold)}.dhp .ko{opacity:.45;text-decoration:line-through}.dhp .boss{border-color:var(--red);color:#ffb3a8}
-.dcode{font:700 44px "Pixelify Sans";letter-spacing:10px;color:var(--gold);text-align:center;margin:4px 0;user-select:all}
+.dhp{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.dhp span{font:700 15px "GameFont";background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:2px 8px}.dhp .me{border-color:var(--gold);color:var(--gold)}.dhp .ko{opacity:.45;text-decoration:line-through}.dhp .boss{border-color:var(--red);color:#ffb3a8}
+.dcode{font:700 44px "GameFont";letter-spacing:10px;color:var(--gold);text-align:center;margin:4px 0;user-select:all}
 .ov.peek{background:transparent;align-items:end}
 .hud.duel>span{visibility:hidden}
 .miss{margin:8px 0 0;padding-left:18px;font-size:15px}.miss li{margin-bottom:6px}
-.tag{display:inline-block;font:700 13px "Pixelify Sans";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
+.tag{display:inline-block;font:700 13px "GameFont";padding:2px 8px;border-radius:4px;background:var(--line);margin-right:6px}
 .langs{display:flex;gap:6px;flex:none}.side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}.worlds{display:flex;gap:6px}.worlds button{padding:6px 10px}.worlds button.sel{background:var(--gold);color:#1a1300}.langs button{min-width:52px;padding:6px 10px}.langs button.sel{background:var(--gold);color:#1a1300}
 label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{width:22px;height:22px}
 .lb{margin:10px 0 0;padding:0;list-style:none;display:grid;gap:4px}
 .lb li{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:8px;align-items:center;background:var(--bg);border:2px solid var(--line);border-radius:6px;padding:5px 10px;font-size:15px}
-.lb li .r{font:700 16px "Pixelify Sans";color:var(--coral);text-align:center}.lb li .p{font:700 16px "Pixelify Sans";color:var(--gold);white-space:nowrap}
+.lb li .r{font:700 16px "GameFont";color:var(--coral);text-align:center}.lb li .p{font:700 16px "GameFont";color:var(--gold);white-space:nowrap}
 .lb li.me{outline:3px solid var(--gold);outline-offset:1px}.lb li .nm{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 #endLB{margin-top:10px}#endLB .row{margin-top:6px}#endLB input{width:auto;flex:1 1 160px}
 </style>
@@ -233,7 +253,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  bossAtk:(b,h)=>`${b} attacca! (${h} colpi per batterlo)`,mon:{mc:'Uno slime ti sfida!',short:'Un pipistrello ti sfida!',long:'Uno scheletro ti sfida!'},
  phLong:'Scrivi la tua risposta… (Ctrl+Invio per inviare)',phShort:'Una parola o un termine',answer:'Rispondi',dunno:'Non lo so',checking:'Correggo…',
  kw:(h,n,m)=>`Concetti trovati: ${h}/${n}${m.length?'. Mancavano: '+m.join(', '):''}.`,good:(p,s)=>`Giusto! +${p} punti, +${s} ${s>1?'monete':'moneta'}`,timeout:'Tempo scaduto!',wrong:'Sbagliato.',lostHeart:'Perdi un cuore.',rightAns:'Risposta giusta:',
- review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',pauseH:'Pausa',pauseP:'Il gioco è fermo, riprendi quando vuoi.',pauseK:'(Tasto P o Esc)',resume:'Riprendi',map:'Mappa',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
+ review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',pauseH:'Pausa',pauseP:'Il gioco è fermo, riprendi quando vuoi.',pauseK:'(Tasto P o Esc)',resume:'Riprendi',map:'Capitoli',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
  winStats:(s,r,a,c,m)=>`Punti ${s} · ${r}/${a} giuste (${c}%) · +${m} monete`,lost:'Sconfitto!',loseStats:(s,r,a,c)=>`Punti ${s} · ${r}/${a} giuste (${c}%). Ripassa queste e riprova.`,
  myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
  card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
@@ -255,7 +275,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  bossAtk:(b,h)=>`${b} greift an! (${h} Treffer nötig)`,mon:{mc:'Ein Schleim fordert dich heraus!',short:'Eine Fledermaus fordert dich heraus!',long:'Ein Skelett fordert dich heraus!'},
  phLong:'Schreibe deine Antwort… (Strg+Enter zum Senden)',phShort:'Ein Wort oder Fachbegriff',answer:'Antworten',dunno:'Weiss ich nicht',checking:'Wird korrigiert…',
  kw:(h,n,m)=>`Gefundene Begriffe: ${h}/${n}${m.length?'. Es fehlten: '+m.join(', '):''}.`,good:(p,s)=>`Richtig! +${p} Punkte, +${s} ${s>1?'Münzen':'Münze'}`,timeout:'Zeit abgelaufen!',wrong:'Falsch.',lostHeart:'Du verlierst ein Herz.',rightAns:'Richtige Antwort:',
- review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',pauseH:'Pause',pauseP:'Das Spiel ist angehalten, weiter, wann du willst.',pauseK:'(Taste P oder Esc)',resume:'Weiter',map:'Karte',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
+ review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',pauseH:'Pause',pauseP:'Das Spiel ist angehalten, weiter, wann du willst.',pauseK:'(Taste P oder Esc)',resume:'Weiter',map:'Alle Kapitel',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
  winStats:(s,r,a,c,m)=>`Punkte ${s} · ${r}/${a} richtig (${c}%) · +${m} Münzen`,lost:'Besiegt!',loseStats:(s,r,a,c)=>`Punkte ${s} · ${r}/${a} richtig (${c}%). Wiederhole diese Fragen und versuch es nochmal.`,
  myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
  card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
@@ -277,7 +297,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  bossAtk:(b,h)=>`${b} attaque ! (${h} coups pour le battre)`,mon:{mc:'Un slime te défie !',short:'Une chauve-souris te défie !',long:'Un squelette te défie !'},
  phLong:'Écris ta réponse… (Ctrl+Entrée pour envoyer)',phShort:'Un mot ou un terme',answer:'Répondre',dunno:'Je ne sais pas',checking:'Correction…',
  kw:(h,n,m)=>`Concepts trouvés : ${h}/${n}${m.length?'. Il manquait : '+m.join(', '):''}.`,good:(p,s)=>`Juste ! +${p} points, +${s} ${s>1?'pièces':'pièce'}`,timeout:'Temps écoulé !',wrong:'Faux.',lostHeart:'Tu perds un cœur.',rightAns:'Bonne réponse :',
- review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',pauseH:'Pause',pauseP:'Le jeu est en pause, reprends quand tu veux.',pauseK:'(Touche P ou Échap)',resume:'Reprendre',map:'Carte',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
+ review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',pauseH:'Pause',pauseP:'Le jeu est en pause, reprends quand tu veux.',pauseK:'(Touche P ou Échap)',resume:'Reprendre',map:'Chapitres',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
  winStats:(s,r,a,c,m)=>`Points ${s} · ${r}/${a} justes (${c} %) · +${m} pièces`,lost:'Vaincu !',loseStats:(s,r,a,c)=>`Points ${s} · ${r}/${a} justes (${c} %). Révise celles-ci et réessaie.`,
  myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
  card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
@@ -1998,7 +2018,7 @@ function draw(t){cx.setTransform(2,0,0,2,0,0);cx.imageSmoothingEnabled=false;
   drawFx(t);
   for(const pt of S.parts){cx.fillStyle=pt.c;cx.fillRect(Math.round(pt.x),Math.round(pt.y),2,2)}
   for(const s of S.shots){cx.fillStyle=s.col;cx.fillRect(Math.round(s.x)-2,Math.round(s.y)-2,4,4)}
-  if(S.boss&&S.boss.y<30&&S.boss.hp>0){cx.fillStyle='#000a';cx.fillRect(0,H/2-12,W,22);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.textAlign='center';cx.fillText('BOSS: '+nm(S.bossDef.name),W/2,H/2+3)}
+  if(S.boss&&S.boss.y<30&&S.boss.hp>0){cx.fillStyle='#000a';cx.fillRect(0,H/2-12,W,22);cx.fillStyle='#ffcc3d';cx.font='bold 12px "GameFont",monospace';cx.textAlign='center';cx.fillText('BOSS: '+nm(S.bossDef.name),W/2,H/2+3)}
   if(S.target){cx.strokeStyle='#ffcc3d88';cx.strokeRect(Math.round(S.target.x)-2,Math.round(S.target.y)-2,4,4)}}
 requestAnimationFrame(loop);
 
@@ -2117,7 +2137,7 @@ function renderDuelMenu(msg){dPeek(false);
     ${dSelHtml()}
     <div class="row"><button id="dCreate">${esc(dt('create'))}</button></div>
     <p class="mute" style="margin:14px 0 0">${esc(dt('or'))}</p>
-    <div class="row"><input id="dCode" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${esc(dt('codePh'))}" style="width:7.5em;flex:0 0 auto;font:700 22px 'Pixelify Sans',monospace;letter-spacing:4px;text-transform:uppercase"><button class="ghost" id="dJoin">${esc(dt('join'))}</button></div>
+    <div class="row"><input id="dCode" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="${esc(dt('codePh'))}" style="width:7.5em;flex:0 0 auto;font:700 22px 'GameFont',monospace;letter-spacing:4px;text-transform:uppercase"><button class="ghost" id="dJoin">${esc(dt('join'))}</button></div>
     <p id="dMsg" style="margin:10px 0 0;color:var(--coral)">${msg?esc(msg):''}</p>
     <div class="row"><button class="ghost" id="dBack">${esc(dt('back'))}</button></div>`;
   dSelWire();
@@ -2306,7 +2326,7 @@ function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast
     if(dd<=st){s.done=true;dBurst(s.tx,s.ty,s.to==='boss'?'#ffcc3d':'#ff7a5c',18);g.flash[s.to]=.6}else{s.x+=tx/dd*st;s.y+=ty/dd*st}}
   D.fx=D.fx.filter(s=>!s.done);
   for(const id in g.flash)g.flash[id]=Math.max(0,g.flash[id]-d_);
-  cx.font='bold 7px "Pixelify Sans",monospace';cx.textAlign='center';
+  cx.font='bold 7px "GameFont",monospace';cx.textAlign='center';
   const coop=g.mode==='coop',maxHp=coop?COOP.hp:DUEL.hp;
   if(coop){const B=g.boss,im=IMG[B.def.img];
     if(im&&(B.hp>0||g.over)&&!(g.flash.boss&&(t*20|0)%2)){cx.globalAlpha=B.hp>0?1:.3;spr(im,W/2,64,1.6,Math.sin(t*2)*2);cx.globalAlpha=1}
@@ -2322,7 +2342,7 @@ function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast
   for(const pt of D.parts){pt.x+=pt.vx*d_;pt.y+=pt.vy*d_;pt.l-=d_;cx.fillStyle=pt.c;cx.fillRect(Math.round(pt.x),Math.round(pt.y),2,2)}
   D.parts=D.parts.filter(pt=>pt.l>0);
   for(const s of D.fx){cx.fillStyle=s.col;cx.fillRect(Math.round(s.x)-2,Math.round(s.y)-2,4,4)}
-  if(D.banner){const by=coop?H/2+6:14;cx.fillStyle='#000a';cx.fillRect(0,by,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "Pixelify Sans",monospace';cx.fillText(D.banner,W/2,by+14)}
+  if(D.banner){const by=coop?H/2+6:14;cx.fillStyle='#000a';cx.fillRect(0,by,W,20);cx.fillStyle='#ffcc3d';cx.font='bold 12px "GameFont",monospace';cx.fillText(D.banner,W/2,by+14)}
   cx.textAlign='left'}
 
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{if(!b.classList.contains('sel'))location.href=b.dataset.go});
