@@ -22,7 +22,7 @@ def rep(a, b, n=1):
         sys.exit(f'Punto di aggancio non trovato ({c} invece di {n}): {a[:70]!r}')
     s = s.replace(a, b)
 
-# salvataggi separati per soldato e monete (i progressi dei corsi restano in comune)
+# soldato e oggetti comprati separati (progressi dei corsi e monete restano in comune: ab_prog, ab_coins)
 rep("store.get('ab_look'", "store.get('mil_look'")
 rep("store.set('ab_look'", "store.set('mil_look'")
 rep("store.get('ab_wallet'", "store.get('mil_wallet'")

@@ -555,13 +555,17 @@ const CAMPS={};
 let stats=store.get('aa_stats',{});
 let prog=store.get('ab_prog',{});
 let wallet=store.get('mil_wallet',{shells:0,owned:['none','beret','cap','stgw']});
+/* monete in comune fra versione fantasy e militare (gli oggetti comprati restano separati).
+   La prima volta si sommano le monete già raccolte nelle due versioni. */
+{const c=store.get('ab_coins',null);if(c==null){wallet.shells=['ab','mil'].reduce((t,v)=>t+((store.get(v+'_wallet',null)||{}).shells|0),0);store.set('ab_coins',wallet.shells)}else wallet.shells=c|0}
+addEventListener('storage',e=>{if(e.key==='ab_coins'&&e.newValue!=null){try{wallet.shells=JSON.parse(e.newValue)|0;hud()}catch(_){}}});
 let look=Object.assign({skin:0,hair:1,suit:0,acc:0,hat:'beret',weapon:'stgw',cls:'fant',race:'human'},store.get('mil_look',{}));
 if(!look.hairSt)look.hairSt=look.race==='orc'?'mohawk':'short';if(!look.beard)look.beard=look.race==='dwarf'?'long':'none';if(!look.body)look.body='normal';if(!look.sex)look.sex='m';if(look.outfit==null)look.outfit=0;
 let timerMul=store.get('ab_tmul',store.get('ab_timer',true)?1:0);
 const TMUL=[0,.6,1,1.6,2.5];
 let easy=store.get('ab_easy',false);
 let customTxt=store.get('aa_deck','');
-const saveAll=()=>{store.set('ab_prog',prog);store.set('mil_wallet',wallet);store.set('mil_look',look);store.set('aa_stats',stats)};
+const saveAll=()=>{store.set('ab_prog',prog);store.set('mil_wallet',wallet);store.set('ab_coins',wallet.shells);store.set('mil_look',look);store.set('aa_stats',stats)};
 
 /* ---------- sprite ---------- */
 const PAL={e:'#10131a',w:'#ffffff',Y:'#ffcc3d',W:'#7a5530',M:'#8a6a3c',G:'#cfd6e0',B:'#c9a14a',p:'#ff7ad9',c:'#9ff3ff',
