@@ -259,3 +259,451 @@ function milTag(g,t){const x=Math.round(g.x),y=Math.round(g.y+Math.sin(t*3+g.x))
   if(k>.6){cx.globalAlpha=Math.min(1,(k-.6)*3);cx.drawImage(IMG.coin,x+2,y-9,5,5);cx.globalAlpha=1}}
 /* ---- musiche militari: marce, tromba, corno delle Alpi (stesso motore chiptune) ---- */
 Object.assign(SONGS,{"lounge":{"bpm":80,"spb":4,"tracks":[{"w":0.25,"v":0.08,"n":"r:8 A4:2 D5:2 F5:4 E5:6 D5:2 C5:4 A4:4 Bb4:6 A4:2 G4:4 F4:4 E4:8 r:8 r:8 A4:2 D5:2 A5:4 G5:6 F5:2 E5:4 D5:4 C5:4 E5:4 D5:4 C#5:4 D5:12 r:4"},{"w":0.5,"v":0.035,"n":"F4:16 E4:16 D4:16 C#4:16 F4:16 D4:16 E4:16 F4:16"},{"w":"tri","v":0.26,"n":"D2:8 A2:8 C2:8 G2:8 Bb1:8 F2:8 A1:8 E2:8 D2:8 A2:8 G1:8 D2:8 A1:8 A1:8 D2:8 A1:8"},{"drum":1,"v":0.18,"n":"k.......s..ss...k.......s..ss...k.......s..ss...k.......s..ss...k.......s..ss...k.......s..ss...k.......s..ss...k.......s.ssssss"}]},"castle":{"bpm":116,"spb":4,"tracks":[{"w":0.25,"v":0.14,"n":"F4:2 Bb4:2 D5:2 F5:2 F5:4 D5:4 Eb5:2 C5:2 A4:2 F4:2 C5:4 A4:4 Bb4:2 D5:2 F5:2 Bb5:2 A5:2 G5:2 F5:2 Eb5:2 D5:4 C5:4 Bb4:8 G5:2 G5:2 F5:2 Eb5:2 D5:4 Bb4:4 C5:2 C5:2 D5:2 Eb5:2 F5:8 Bb5:3 A5:1 G5:3 F5:1 Eb5:4 C5:4 Bb4:4 F4:4 Bb4:8"},{"w":"tri","v":0.3,"n":"Bb2:4 F2:4 Bb2:4 F2:4 F2:4 C3:4 F2:4 C3:4 Bb2:4 F2:4 Bb2:4 F2:4 F2:4 C3:4 Bb2:8 Eb2:4 Bb2:4 Bb2:4 F2:4 F2:4 C3:4 F2:4 C3:4 Eb2:4 Bb2:4 F2:4 C3:4 Bb2:4 F2:4 Bb2:8"},{"w":0.5,"v":0.05,"n":"r:2 D4:2 r:2 F4:2 r:2 D4:2 r:2 F4:2 r:2 C4:2 r:2 A3:2 r:2 C4:2 r:2 A3:2 r:2 D4:2 r:2 F4:2 r:2 D4:2 r:2 F4:2 r:2 C4:2 r:2 D4:2 r:2 C4:2 r:2 D4:2 r:2 G4:2 r:2 Eb4:2 r:2 G4:2 r:2 Eb4:2 r:2 C4:2 r:2 A3:2 r:2 C4:2 r:2 A3:2 r:2 G4:2 r:2 C4:2 r:2 G4:2 r:2 C4:2 r:2 D4:2 r:2 F4:2 r:2 D4:2 r:2 F4:2"},{"drum":1,"v":0.45,"n":"k.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.h.s.hsk.h.s.ssk.s.s.s.ssssk..."}]},"dungeon":{"bpm":84,"spb":3,"tracks":[{"w":"tri","v":0.24,"n":"G4:3 C5:3 E5:3 G5:6 E5:3 F#5:3 G5:3 E5:3 C5:9 E5:3 G5:3 C6:3 Bb5:6 G5:3 A5:3 F#5:3 E5:3 D5:3 C5:6"},{"w":0.125,"v":0.045,"n":"C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 C4:1 E4:1 G4:1 Bb3:1 D4:1 F4:1 Bb3:1 D4:1 F4:1 Bb3:1 D4:1 F4:1 D4:1 F#4:1 A4:1 D4:1 F#4:1 A4:1 D4:1 F#4:1 A4:1 G3:1 B3:1 D4:1 G3:1 B3:1 D4:1 G3:1 B3:1 D4:1"},{"w":"tri","v":0.3,"n":"C2:9 G1:9 C2:9 C2:9 C2:9 Bb1:9 D2:9 G1:9"},{"drum":1,"v":0.3,"n":"k........k........k........k........k........k........k........k.....sss"}]},"ship":{"bpm":138,"spb":4,"tracks":[{"w":0.25,"v":0.13,"n":"E5:4 B4:2 E5:2 G5:4 F#5:4 E5:2 D5:2 B4:4 D5:8 C5:4 E5:2 G5:2 C6:4 B5:4 A5:2 G5:2 F#5:4 D5:8 E5:2 E5:2 G5:2 B5:2 E6:4 D6:4 B5:2 A5:2 G5:4 B5:8 C6:4 B5:2 A5:2 G5:4 E5:4 F#5:4 D#5:4 B4:8"},{"w":0.125,"v":0.035,"n":"E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 D4:1 F#4:1 A4:1 D5:1 D4:1 F#4:1 A4:1 D5:1 D4:1 F#4:1 A4:1 D5:1 D4:1 F#4:1 A4:1 D5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 E4:1 G4:1 B4:1 E5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 C4:1 E4:1 G4:1 C5:1 B3:1 D#4:1 F#4:1 B4:1 B3:1 D#4:1 F#4:1 B4:1 B3:1 D#4:1 F#4:1 B4:1 B3:1 D#4:1 F#4:1 B4:1"},{"w":"tri","v":0.3,"n":"E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 C2:2 C3:2 C2:2 C3:2 C2:2 C3:2 C2:2 C3:2 D2:2 D3:2 D2:2 D3:2 D2:2 D3:2 D2:2 D3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 E2:2 E3:2 C2:2 C3:2 C2:2 C3:2 C2:2 C3:2 C2:2 C3:2 B2:2 B3:2 B2:2 B3:2 B2:2 B3:2 B2:2 B3:2"},{"drum":1,"v":0.5,"n":"k.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hhk.h.s.hkk.h.s.hh"}]},"castle_boss":{"bpm":150,"spb":4,"tracks":[{"w":0.25,"v":0.15,"n":"C5:2 C5:1 C5:1 C5:2 Eb5:2 G5:4 F5:2 Eb5:2 D5:2 D5:1 D5:1 D5:2 F5:2 Ab5:4 G5:2 F5:2 Eb5:2 G5:2 C6:4 Bb5:2 Ab5:2 G5:4 F5:2 Eb5:2 D5:2 B4:2 C5:8"},{"w":0.5,"v":0.12,"n":"C2:2 C2:2 C2:2 C2:2 C2:2 C2:2 C2:2 C2:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2 Ab1:2 Ab1:2 Ab1:2 Ab1:2 Ab1:2 Ab1:2 Ab1:2 Ab1:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2 G1:2"},{"drum":1,"v":0.55,"n":"k.ssk.s.k.ssksssk.ssk.s.k.ssksssk.ssk.s.k.ssksssk.ssk.s.k.ssksss"}]},"dungeon_boss":{"bpm":144,"spb":4,"tracks":[{"w":0.125,"v":0.14,"n":"D5:3 A4:1 D5:2 F5:2 E5:4 A4:4 F5:3 E5:1 D5:2 C5:2 D5:4 A5:4 Bb5:3 A5:1 G5:2 F5:2 E5:2 F5:2 G5:4 A5:4 C#5:4 E5:4 A4:4"},{"w":0.5,"v":0.12,"n":"D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 D2:2 Bb1:2 Bb1:2 Bb1:2 Bb1:2 Bb1:2 Bb1:2 Bb1:2 Bb1:2 A1:2 A1:2 A1:2 A1:2 A1:2 A1:2 A1:2 A1:2"},{"drum":1,"v":0.55,"n":"k..sk..sk.k.s.ssk..sk..sk.k.s.ssk..sk..sk.k.s.ssk..sk..sk.k.s.ss"}]},"ship_boss":{"bpm":164,"spb":4,"tracks":[{"w":0.25,"v":0.11,"n":"E5:2 G5:2 B5:4 A5:2 G5:2 F#5:4 E5:2 G5:2 B5:4 C6:4 B5:4 A5:2 G5:2 F#5:2 E5:2 D5:4 F#5:4 E5:2 B4:2 D#5:4 E5:8"},{"w":"tri","v":0.32,"n":"E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 E2:1 E3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 C2:1 C3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 D2:1 D3:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1 B1:1 B2:1"},{"drum":1,"v":0.5,"n":"k.hsk.hsk.hsk.ssk.hsk.hsk.hsk.ssk.hsk.hsk.hsk.ssk.hsk.hsk.hsk.ss"}]},"win":{"bpm":150,"spb":4,"once":1,"tracks":[{"w":0.25,"v":0.16,"n":"G4:2 C5:2 E5:2 G5:6 E5:2 G5:10"},{"w":"tri","v":0.3,"n":"C3:6 G3:6 C3:12"},{"drum":1,"v":0.4,"n":"s.ss....k..............."}]},"lose":{"bpm":90,"spb":4,"once":1,"tracks":[{"w":0.5,"v":0.13,"n":"G4:6 E4:3 C4:9"},{"w":"tri","v":0.3,"n":"C3:9 C2:9"}]}});SONGS.default=SONGS.castle;
+/* ---- un boss diverso per ogni capitolo (militare) ---- */
+/* SERGENTE ISTRUTTORE ROSSO: berretto a visiera, megafono, urlo */
+(()=>{const G=Grid(30,28);
+  G.ell(14,18,9,6.5,'U');G.rect(7,22,21,23,'x');G.rect(13,22,15,23,'Y');   // busto e cinturone
+  G.pts([[9,15],[10,15],[9,16],[11,16]],'Y');G.pts([[10,16]],'R');    // medaglie
+  G.ell(6,13,3,2,'U').ell(22,13,3,2,'U');G.rect(4,12,8,12,'R').rect(20,12,24,12,'R');   // spalline
+  G.ell(4.5,17,2.6,4,'U');G.ell(4.5,21.5,2.1,1.8,'K');                // braccio sinistro e pugno
+  G.ell(23.5,15,2.6,3.5,'U');G.ell(24,12,1.8,1.6,'K');                // braccio destro
+  G.tri([[24,11],[29,7],[29,16]],'S');G.rect(28,8,29,15,'s');         // megafono
+  G.rect(9,24,12,27,'P').rect(16,24,19,27,'P');G.rect(9,27,12,27,'x').rect(16,27,19,27,'x');   // gambe
+  G.rect(12,11,16,13,'K');                                              // collo taurino
+  G.ell(14,8,4.4,3.7,'K');                                              // testa
+  G.line(10,6,13,7,'x').line(18,6,15,7,'x');G.pts([[12,7],[16,7]],'x');   // sopracciglia e occhi
+  G.ell(14,10.5,2.1,1.6,'M');G.rect(13,9,15,9,'w');                   // bocca urlante
+  G.pts([[11,9],[12,9],[16,9],[17,9]],'H');                           // baffi
+  G.ell(14,3,5.2,2.3,'U');G.rect(9,4,19,4,'R');G.rect(8,5,20,5,'x');  // berretto a visiera
+  G.pts([[4,6],[3,7],[5,4],[24,4],[25,3],[23,6]],'Y');                // grida
+  BOSS3.bs_sergeant={pal:{U:'#7a3832',R:'#d6302a',K:'#e8b890',M:'#5a1010',w:'#ffffff',H:'#5a3a20',Y:'#ffcc3d',S:'#d0d4da',s:'#8a9098',P:'#4a3a34',x:'#1a1414'},rows:G.rows()}})();
+/* ROBOT DELL'ISPEZIONE: corpo rettangolare, occhio-lente, cartellina e penna, righello */
+(()=>{const G=Grid(28,30);
+  G.rect(10,25,12,28,'D').rect(16,25,18,28,'D');G.rect(9,29,13,29,'x').rect(15,29,19,29,'x');   // gambe
+  G.rect(7,12,21,24,'M');G.rect(7,12,21,13,'R');G.rect(7,23,21,24,'R');   // corpo con fasce rosse
+  G.rect(10,15,18,21,'P');G.pts([[11,16],[17,16]],'r');G.px(13,16,'q');G.px(15,16,'y');   // pannello e lucine
+  G.line(11,18,17,18,'x');G.line(11,20,17,20,'x');                    // griglia
+  G.pts([[8,14],[20,14],[8,22],[20,22]],'o');                         // rivetti
+  G.rect(4,13,6,18,'D');                                              // braccio sinistro
+  G.rect(0,15,7,26,'W');G.rect(1,17,6,25,'A');G.rect(2,14,5,16,'S');  // cartellina
+  for(const y of [19,21,23]){G.line(3,y,5,y,'x');G.px(2,y,'r')}       // righe e spunte
+  G.line(7,17,7,24,'b');G.px(7,25,'x');                               // penna
+  G.rect(22,13,24,17,'D');                                            // braccio destro
+  G.rect(25,1,26,24,'Y');for(let y=2;y<24;y+=2)G.px(25,y,'x');        // righello
+  G.rect(23,16,26,18,'S');                                            // mano sul righello
+  G.rect(12,10,16,11,'D');                                            // collo
+  G.rect(8,2,20,9,'M');G.rect(8,2,20,2,'R');                          // testa
+  G.line(14,0,14,1,'x');G.px(14,0,'r');                               // antennina
+  G.ell(14,5.5,3.3,2.9,'S');G.ell(14,5.5,2.3,2,'x');G.ell(14,5.5,1.3,1.1,'r');G.px(13,5,'w');   // occhio-lente
+  G.line(9,3,11,4,'x').line(19,3,17,4,'x');                           // sopracciglia metalliche
+  G.line(10,8,18,8,'x');                                              // bocca a fessura
+  BOSS3.bs_inspector={pal:{M:'#8a9098',D:'#5a6068',P:'#4a5058',R:'#b8302a',r:'#ff3a3a',q:'#6fe36a',y:'#ffd23a',o:'#2a2e34',x:'#1a1a20',w:'#ffffff',W:'#7a5030',A:'#eeeadc',S:'#c4ccd6',b:'#3a6ad8',Y:'#e8c040'},rows:G.rows()}})();
+/* PENTOLONE DEL RANCIO: pentola con faccia, braccia, mestolo, minestra verde */
+(()=>{const G=Grid(30,27);
+  G.pts([[9,26],[11,25],[13,26],[16,25],[18,26],[20,25]],'F');G.pts([[10,26],[12,26],[17,26],[19,26],[15,26]],'Y');   // fuocherello
+  G.rect(9,23,11,25,'x').rect(18,23,20,25,'x');                       // piedini
+  G.ell(14.5,16,10.5,7.5,'M');G.rect(4,10,25,16,'M');                 // pentola
+  G.rect(4,19,25,20,'R');                                             // fascia rossa
+  G.rect(2,9,27,10,'S');                                              // bordo
+  G.ell(14.5,8.5,10,1.8,'V');G.pts([[8,8],[13,9],[19,8],[22,9]],'g'); // minestra
+  G.ell(10,6,1.8,1.6,'V').ell(17,5,2.2,2,'V');G.ell(20,2,1.2,1.1,'V');G.ell(13,2.5,1,1,'V');   // bolle
+  G.pts([[9,5],[16,4],[20,1]],'q');
+  G.ell(1.5,14,1.6,2.5,'M');G.ell(1.5,17.5,1.6,1.4,'D');              // braccio sinistro
+  G.ell(27.5,13,1.6,2.2,'M');                                         // braccio destro
+  G.line(28,13,23,1,'W',1);G.ell(22,2,2.6,1.8,'S');G.ell(22,1.6,1.6,0.8,'V');   // mestolo
+  G.rect(27,11,29,13,'D');                                            // mano sul mestolo
+  G.rect(9,12,12,14,'w').rect(17,12,20,14,'w');G.rect(11,13,12,14,'r').rect(17,13,18,14,'r');   // occhi
+  G.line(8,11,12,12,'x').line(21,11,17,12,'x');                       // sopracciglia
+  G.rect(11,16,18,18,'m');G.pts([[11,16],[13,16],[15,16],[17,16],[12,18],[14,18],[16,18],[18,18]],'w');   // bocca dentata
+  G.pts([[6,15],[23,15]],'o');                                        // rivetti
+  BOSS3.bs_cauldron={pal:{M:'#8a9098',D:'#5a6068',S:'#c4ccd6',R:'#b8302a',V:'#7bb83a',g:'#4a7a20',q:'#c8f080',w:'#ffffff',r:'#e02020',m:'#3a1010',x:'#1a1a20',o:'#3a3e44',W:'#6a4a2a',F:'#e8502a',Y:'#ffcc3d'},rows:G.rows()}})();
+/* TORRETTA AUTOMATICA: treppiede, doppia canna, sensore rosso, cassetta munizioni */
+(()=>{const G=Grid(31,26);
+  G.line(14,16,6,25,'D',1).line(15,16,24,25,'D',1).line(15,16,15,25,'D');   // treppiede
+  G.pts([[5,25],[6,25],[24,25],[25,25],[14,25],[16,25]],'x');
+  G.rect(11,14,19,17,'M');                                            // perno
+  G.rect(6,5,22,14,'O');G.rect(6,5,22,6,'R');G.rect(8,12,20,12,'R');  // corpo
+  G.rect(22,7,30,8,'S').rect(22,11,30,12,'S');G.pts([[30,7],[30,8],[30,11],[30,12]],'x');   // doppia canna
+  G.rect(22,6,24,13,'M');                                             // culatta
+  G.ell(16,9,2.6,2.2,'x');G.ell(16,9,1.6,1.3,'r');G.px(15,8,'w');     // sensore rosso
+  G.line(12,7,14,8,'x');                                              // ciglio
+  G.rect(10,2,14,4,'M');G.line(12,0,12,1,'x');G.px(12,0,'r');         // antenna radar
+  G.pts([[8,8],[8,10],[20,8]],'o');
+  G.rect(0,13,6,18,'O');G.rect(0,13,6,13,'D');G.rect(2,15,4,16,'Y');  // cassetta munizioni
+  for(let i=0;i<5;i++)G.px(5+i,12-i%2,'Y');                           // nastro di cartucce
+  BOSS3.bs_turret={pal:{O:'#6b6a44',R:'#b8302a',M:'#8a9098',D:'#5a6068',S:'#c4ccd6',Y:'#e8c040',x:'#1a1a20',r:'#ff3a3a',w:'#ffffff',o:'#2a2a20'},rows:G.rows()}})();
+/* DOTTORE PAZZO: camice insanguinato, occhiali tondi, mannaia alzata */
+(()=>{const G=Grid(30,31);
+  G.rect(7,13,19,26,'A').tri([[7,15],[5,26],[7,26]],'A').tri([[19,15],[21,26],[19,26]],'A');   // camice
+  G.line(13,13,13,26,'a');G.pts([[12,16],[12,20],[12,24]],'x');      // apertura e bottoni
+  G.pts([[9,17],[10,17],[10,18],[16,21],[17,21],[16,22],[8,23],[18,15],[15,25],[14,18]],'R');   // macchie
+  G.rect(4,14,6,21,'A');G.ell(5,22.5,1.6,1.4,'K');G.line(4,23,1,27,'c');G.px(1,27,'S');   // braccio e siringa
+  G.rect(19,8,21,14,'A');G.ell(20.5,6.5,1.6,1.5,'K');                  // braccio alzato
+  G.rect(20,2,21,6,'W');G.rect(20,0,28,4,'S');G.rect(28,0,28,4,'w');G.rect(20,4,28,4,'s');G.px(22,1,'x');G.pts([[25,2],[26,3],[27,1],[24,3]],'R');   // mannaia: manico e lama
+  G.rect(9,27,11,29,'P').rect(15,27,17,29,'P');G.rect(8,30,11,30,'x').rect(15,30,18,30,'x');   // gambe
+  G.ell(13,8,3.8,3.4,'K');                                              // testa
+  G.ell(13,4.5,5,2.2,'H');G.pts([[8,3],[9,2],[11,1],[14,1],[17,2],[18,3],[7,5],[19,5],[8,7],[18,7]],'H');   // capelli arruffati
+  G.rect(10,7,11,8,'c').rect(15,7,16,8,'c');G.pts([[12,7],[14,7]],'x');G.pts([[10,7],[15,7]],'w');   // occhiali
+  G.line(10,10,16,10,'x');G.pts([[11,10],[13,10],[15,10]],'w');G.pts([[10,9],[16,9]],'x');   // ghigno
+  G.rect(11,12,15,12,'A');                                              // colletto
+  BOSS3.bs_doctor={pal:{A:'#eeeee8',a:'#b8b8b0',R:'#b0202a',K:'#f0c8a0',H:'#d8d8d8',c:'#9fe8ff',w:'#ffffff',S:'#c4ccd6',s:'#7a828c',W:'#5a3a1e',P:'#4a4e56',x:'#1a1a20'},rows:G.rows()}})();
+/* BERSAGLIO CORAZZATO: cerchi rosso-bianchi, gambe meccaniche, occhi arrabbiati, buchi */
+(()=>{const G=Grid(28,31);
+  G.line(10,20,6,25,'D',1).line(6,25,8,29,'D',1).line(17,20,21,25,'D',1).line(21,25,19,29,'D',1);   // gambe meccaniche
+  G.pts([[6,25],[21,25]],'S');G.rect(5,30,10,30,'x').rect(17,30,22,30,'x');   // ginocchia e piedi
+  G.line(3,11,0,15,'D',1).line(24,11,27,15,'D',1);G.pts([[0,16],[1,16],[27,16],[26,16]],'S');   // braccine
+  G.ell(13.5,11,11,10.5,'R');G.ell(13.5,11,8.6,8.2,'A');G.ell(13.5,11,6.3,6,'R');G.ell(13.5,11,4,3.8,'A');G.ell(13.5,11,1.8,1.7,'R');   // cerchi
+  G.rect(7,7,10,9,'w').rect(17,7,20,9,'w');G.rect(9,8,10,9,'x').rect(17,8,18,9,'x');   // occhi
+  G.line(6,5,10,6,'x').line(21,5,17,6,'x');                           // sopracciglia
+  G.rect(10,15,17,16,'m');G.pts([[10,15],[12,15],[14,15],[16,15],[11,16],[13,16],[15,16],[17,16]],'w');   // denti
+  G.pts([[5,13],[21,4],[19,17],[4,6],[14,2]],'x');G.pts([[6,13],[22,4],[20,17]],'k');   // buchi di proiettile
+  BOSS3.bs_target={pal:{R:'#d6302a',A:'#eeeadc',D:'#5a6068',S:'#a8b0ba',w:'#ffffff',x:'#1a1a20',m:'#4a1010',k:'#6a6060'},rows:G.rows()}})();
+/* RAGNO MECCANICO: corpo tondo, occhio rosso, sei zampe, antenne */
+(()=>{const G=Grid(32,25);
+  const leg=(a,b,c)=>{G.line(a[0],a[1],b[0],b[1],'D',1).line(b[0],b[1],c[0],c[1],'D',1);G.px(b[0],b[1],'S');G.px(c[0],c[1],'x')};
+  for(const s of [1,-1]){const X=x=>s>0?x:31-x;
+    leg([X(10),9],[X(4),3],[X(1),13]);leg([X(10),13],[X(3),10],[X(1),21]);leg([X(11),15],[X(7),17],[X(5),24])}
+  G.line(13,6,10,1,'x').line(18,6,21,1,'x');G.pts([[10,0],[21,0]],'r');   // antenne
+  G.ell(15.5,11,7.5,6,'M');G.ell(15.5,8,5.5,2,'P');                   // corpo
+  G.line(9,15,22,15,'R');G.pts([[10,10],[21,10],[12,6],[19,6]],'o');  // fascia rossa e rivetti
+  G.ell(15.5,11,3,2.6,'x');G.ell(15.5,11,2,1.6,'r');G.px(14,10,'w');  // occhio
+  G.line(12,7,14,8,'x').line(19,7,17,8,'x');                          // cipiglio
+  G.pts([[13,17],[14,18],[18,17],[17,18]],'S');                       // chele
+  BOSS3.bs_mechspider={pal:{M:'#8a9098',P:'#a8b0ba',D:'#5a6068',S:'#c4ccd6',R:'#b8302a',r:'#ff3a3a',w:'#ffffff',x:'#1a1a20',o:'#3a3e44'},rows:G.rows()}})();
+/* DISTURBATORE RADIO: antenne storte, altoparlante, onde e scintille */
+(()=>{const G=Grid(30,30);
+  G.rect(10,25,12,28,'D').rect(17,25,19,28,'D');G.rect(9,29,13,29,'x').rect(16,29,20,29,'x');   // gambe
+  G.rect(7,13,22,24,'O');G.rect(7,13,22,14,'R');                      // corpo
+  G.ell(14.5,19,4.2,3.8,'x');G.ell(14.5,19,3,2.7,'S');G.ell(14.5,19,1.6,1.4,'x');G.pts([[11,19],[18,19],[14,16],[15,22]],'o');   // altoparlante
+  G.pts([[8,16],[21,16]],'r');G.pts([[8,18],[21,18]],'q');            // lucine
+  G.rect(4,14,6,20,'D').rect(23,14,25,20,'D');G.rect(3,20,6,22,'S').rect(23,20,26,22,'S');   // braccia
+  G.line(11,5,10,2,'x').line(10,2,7,1,'x');G.px(7,0,'r');              // antenne storte
+  G.line(13,5,13,0,'x');G.px(13,0,'Y');
+  G.line(16,5,17,2,'x').line(17,2,20,2,'x');G.px(21,1,'r');
+  G.line(19,5,23,3,'x');G.px(24,3,'Y');
+  G.line(9,5,6,4,'x');G.px(5,4,'Y');
+  G.rect(8,5,21,12,'M');G.rect(8,5,21,5,'R');                         // testa
+  G.ell(11.5,8,2,1.8,'x');G.ell(11.5,8,1.2,1,'r');G.rect(16,8,18,9,'x');G.px(17,8,'r');   // occhi storti
+  G.line(10,11,19,11,'x');G.pts([[11,10],[13,11],[15,10],[17,11]],'x'); // bocca a zig-zag
+  for(const s of [1,-1]){const X=x=>s>0?x:29-x;                       // onde di disturbo
+    G.pts([[X(1),15],[X(0),17],[X(0),18],[X(1),20]],'c');G.pts([[X(3),17],[X(2),18]],'c')}
+  G.pts([[2,6],[3,7],[2,8],[3,9]],'Y');G.pts([[27,8],[26,9],[27,10],[26,11]],'Y');G.pts([[25,24],[26,25],[4,25],[3,24]],'Y');   // scintille
+  BOSS3.bs_jammer={pal:{O:'#6b6a44',R:'#b8302a',M:'#8a9098',D:'#5a6068',S:'#c4ccd6',x:'#1a1a20',o:'#3a3e44',r:'#ff3a3a',q:'#6fe36a',c:'#7fd8f0',Y:'#ffd23a'},rows:G.rows()}})();
+/* TALPA PERFORATRICE: corazza rossa, trivella a spirale, cingoli */
+(()=>{const G=Grid(32,25);
+  G.rect(2,18,23,23,'x');for(const x of [5,10,15,20])G.ell(x,20.5,2,2,'S');   // cingoli e ruote
+  G.ell(13,12,11,7,'O');G.rect(3,15,23,17,'O');                        // corpo
+  G.line(4,14,22,14,'R',1);G.pts([[8,8],[12,6],[18,7]],'o');          // fascia rossa e rivetti
+  G.ell(9,9,3,2.2,'c');G.pts([[8,8],[9,8]],'w');                       // oblò
+  G.pts([[17,9],[19,9]],'r');G.line(16,8,18,8,'x').line(20,8,19,8,'x');   // occhi cattivi
+  G.tri([[23,6],[23,19],[31,12.5]],'T');for(let i=0;i<4;i++)G.line(24+i*2,7+i,25+i*2,18-i,'s');   // trivella a spirale
+  G.rect(4,2,5,7,'x');G.ell(4.5,0.5,1.8,1.2,'H');G.ell(7,1,1.2,1,'H'); // scarico e fumo
+  G.pts([[22,19],[23,20],[24,21],[21,20]],'B');                       // artigli
+  BOSS3.bs_mole={pal:{O:'#6b6a44',R:'#c0302a',o:'#2a2a20',c:'#7fd0e8',w:'#ffffff',r:'#ff4a3a',x:'#1a1a18',S:'#8a8e96',T:'#c8ccd4',s:'#6a6e76',H:'#9a9a9a',B:'#d8d0b8'},rows:G.rows()}})();
+/* SABOTATORE NOTTURNO: passamontagna, visore notturno verde, tronchesi, candelotto finto */
+(()=>{const G=Grid(28,30);
+  G.rect(9,25,12,28,'N').rect(15,25,18,28,'N');G.rect(8,29,12,29,'x').rect(15,29,19,29,'x');   // gambe
+  G.rect(8,13,19,24,'N');G.rect(8,21,19,22,'L');G.pts([[10,21],[17,21]],'Y');   // tuta e cinturone
+  G.rect(9,17,11,19,'L').rect(16,17,18,19,'L');                       // tasche
+  G.rect(8,14,9,16,'R');                                              // fascia rossa al braccio
+  G.rect(4,13,6,19,'N');G.ell(5,20.5,1.7,1.5,'B');                  // braccio sinistro
+  G.rect(0,20,5,25,'R');G.line(0,21,5,21,'W').line(0,24,5,24,'W');G.pts([[1,22],[3,22],[2,23],[4,23]],'r');   // candelotto finto
+  G.line(2,19,1,16,'W');G.pts([[0,15],[2,15],[1,14],[1,15]],'Y');            // miccia
+  G.rect(20,10,22,16,'N');G.ell(21,9,1.6,1.5,'B');                    // braccio alzato
+  G.line(20,8,24,2,'S',1);G.line(21,9,26,5,'S');G.line(22,10,27,7,'R',1);G.line(19,9,22,4,'R');   // tronchesi
+  G.ell(13.5,8,4.3,4,'B');G.rect(11,12,16,12,'B');                    // testa in passamontagna
+  G.rect(10,6,12,8,'G').rect(15,6,17,8,'G');G.px(11,7,'q');G.px(16,7,'q');G.rect(13,7,14,7,'G');   // visore notturno
+  G.line(9,6,18,6,'x');
+  G.rect(12,10,15,10,'K');G.pts([[12,10],[15,10]],'w');               // bocca nel passamontagna
+  BOSS3.bs_saboteur={pal:{N:'#4a5268',L:'#68708a',B:'#33333d',G:'#4a6a3a',q:'#7aff6a',K:'#e8b890',w:'#ffffff',x:'#141418',R:'#c0302a',r:'#ff8a3a',Y:'#ffd23a',S:'#c4ccd6',W:'#d8d0b8'},rows:G.rows()}})();
+/* ROBOT ARTIFICIERE: tozzo, casco antibomba, braccio a pinza, lucine */
+(()=>{const G=Grid(31,27);
+  G.rect(2,21,22,26,'x');for(const x of [5,10,15,20])G.ell(x,23.5,2,2,'S');   // cingoli
+  G.rect(3,12,22,20,'O');G.rect(3,17,22,18,'Y');for(let x=3;x<=22;x+=3)G.pts([[x,17],[x+1,18]],'x');   // corpo e strisce di pericolo
+  G.pts([[5,14],[7,14],[9,14]],'r');G.pts([[6,15],[8,15]],'q');G.px(10,15,'y');   // lucine
+  G.ell(3,14,2.2,2.5,'M');                                            // spalla sinistra
+  G.line(22,13,26,8,'S',1);G.ell(22,13,2,2,'M');G.px(26,8,'D');       // braccio a pinza
+  G.line(26,8,24,3,'S',1).line(27,8,30,3,'S',1);G.pts([[24,2],[30,2]],'S');   // pinza
+  G.ell(12.5,7,6.5,5.5,'O');G.rect(6,10,19,12,'O');                   // casco antibomba
+  G.rect(8,5,17,9,'c');G.rect(8,5,17,5,'C');G.line(8,9,17,9,'C');     // visiera
+  G.rect(10,7,11,8,'r').rect(14,7,15,8,'r');G.line(9,6,11,7,'x').line(16,6,14,7,'x');   // occhi cattivi
+  G.rect(6,11,19,11,'R');                                             // bordo rosso
+  G.line(12,1,12,0,'x');G.pts([[11,0],[13,0]],'R');G.px(12,0,'r');    // lampeggiante
+  BOSS3.bs_bombbot={pal:{O:'#6b6a44',R:'#b8302a',M:'#8a9098',D:'#5a6068',S:'#a8b0ba',Y:'#e8c040',x:'#1a1a18',r:'#ff3a3a',q:'#6fe36a',y:'#ffd23a',c:'#5aa0b8',C:'#3a6a80'},rows:G.rows()}})();
+/* TRASFORMATORE IMPAZZITO: cassone grigio, isolatori, faccia, scariche elettriche */
+(()=>{const G=Grid(30,28);
+  G.rect(5,25,8,27,'x').rect(21,25,24,27,'x');                        // piedi
+  G.rect(2,11,4,23,'D').rect(25,11,27,23,'D');for(let y=12;y<23;y+=2){G.line(2,y,4,y,'x');G.line(25,y,27,y,'x')}   // alette di raffreddamento
+  G.rect(5,8,24,25,'M');G.rect(5,8,24,9,'R');G.rect(5,24,24,25,'R');  // cassone
+  for(const x of [9,15,21]){G.line(x,3,x,7,'S');G.ell(x,7,2.2,0.9,'I').ell(x,5,1.8,0.8,'I').ell(x,3,1.4,0.7,'I');G.px(x,1,'S')}   // isolatori
+  G.rect(9,12,12,14,'y').rect(17,12,20,14,'y');G.rect(10,13,11,14,'x').rect(18,13,19,14,'x');   // occhi
+  G.line(8,11,12,12,'x').line(21,11,17,12,'x');                       // sopracciglia
+  G.rect(10,17,19,19,'m');for(let x=10;x<=19;x+=2)G.pts([[x,17],[x+1,19]],'w');   // denti
+  G.tri([[14.5,20],[12,24],[17,24]],'Y');G.pts([[14,21],[15,22],[14,23]],'x');   // cartello di pericolo
+  G.pts([[12,1],[11,2],[12,3],[18,0],[17,1],[18,2],[24,2],[25,3],[24,4],[26,5],[5,3],[4,4],[5,5],[3,6]],'y');   // scariche gialle
+  G.pts([[0,9],[1,10],[0,11],[29,14],[28,15],[29,16],[1,25],[0,26],[28,24],[29,25]],'c');   // scariche azzurre
+  BOSS3.bs_transformer={pal:{M:'#8a9098',D:'#5a6068',S:'#c4ccd6',R:'#b8302a',I:'#c8a070',Y:'#e8c040',y:'#ffe85a',c:'#7fe0ff',x:'#1a1a20',m:'#2a2a30',w:'#ffffff'},rows:G.rows()}})();
+/* OBICE SEMOVENTE: canna lunga, cingoli e ruote, fumo */
+(()=>{const G=Grid(32,24);
+  G.rect(1,18,24,23,'x');for(const x of [4,9,14,19])G.ell(x,20.5,2,2,'S');G.ell(23,19.5,1.5,1.5,'S');   // cingoli e ruote
+  G.rect(2,13,25,17,'O');G.line(2,15,25,15,'R');G.pts([[4,14],[23,14],[4,16],[23,16]],'o');   // scafo
+  G.line(16,8,27,3,'S',1).line(16,9,27,4,'S',1).line(16,10,27,5,'s',1);G.rect(26,2,29,6,'M');G.pts([[29,4],[29,5]],'x');   // canna e freno di bocca
+  G.ell(12,10,7,4.2,'O');G.rect(5,10,19,13,'O');                      // torretta
+  G.rect(6,8,12,10,'x');G.pts([[8,9],[11,9]],'r');G.line(6,7,9,8,'x').line(13,7,11,8,'x');   // feritoia con occhi
+  G.line(5,12,19,12,'R');
+  G.rect(3,5,4,8,'D');                                                // scarico
+  G.ell(30.5,1,1.5,1.2,'H').ell(28,0.5,1.2,0.8,'H');G.ell(31,4.5,1,1,'H');G.ell(4,2.5,1.4,1.3,'H');G.px(2,1,'H');   // fumo
+  BOSS3.bs_howitzer={pal:{O:'#6b6a44',R:'#b8302a',M:'#8a9098',D:'#5a6068',S:'#a8b0ba',H:'#c8c8c8',s:'#6a7078',x:'#1a1a18',r:'#ff3a3a',o:'#2a2a20'},rows:G.rows()}})();
+/* VERME INFORMATICO: segmenti a pixel verdi e neri, occhi rossi, codice binario */
+(()=>{const G=Grid(30,28);
+  const seg=[[3,24,1],[7,23,2],[11,22,2],[15,20,2],[18,17,2],[20,13,2]];
+  seg.forEach(([x,y,r],i)=>{G.rect(x-r,y-r,x+r,y+r,i%2?'N':'V');G.px(x,y,i%2?'q':'k')});
+  G.rect(15,1,27,10,'V');G.rect(15,1,27,1,'N');                       // testa
+  G.pts([[16,3],[26,3],[16,9],[26,9],[21,2]],'k');
+  G.rect(17,3,19,5,'x').rect(23,3,25,5,'x');G.rect(18,4,19,5,'r').rect(23,4,24,5,'r');   // occhi rossi
+  G.rect(17,7,25,9,'x');G.pts([[17,7],[19,7],[21,7],[23,7],[25,7],[18,9],[20,9],[22,9],[24,9]],'w');   // bocca
+  const one=(x,y)=>G.pts([[x,y],[x,y+1],[x,y+2],[x-1,y]],'q');
+  const zero=(x,y)=>{G.rect(x,y,x+2,y+3,'q');G.rect(x+1,y+1,x+1,y+2,'.')};
+  one(2,2);zero(5,5);one(9,1);zero(2,11);one(8,14);zero(25,17);one(28,13);zero(24,22);one(11,8);
+  BOSS3.bs_worm={pal:{V:'#3aa040',N:'#1e3a24',k:'#9aff7a',q:'#6aff6a',x:'#0e140e',r:'#ff3030',w:'#e8ffe8'},rows:G.rows()}})();
+/* ROBOT NBC: tuta gialla, maschera antigas, bombola verde che perde */
+(()=>{const G=Grid(30,30);
+  G.ell(26,5,3,2.5,'U').ell(23,2.5,2.4,2,'U').ell(27.5,1.5,2,1.4,'U');G.pts([[25,4],[22,2],[28,1]],'g');   // nuvola tossica
+  G.rect(19,11,24,23,'V');G.rect(20,9,23,10,'D');G.line(22,8,24,6,'S');G.pts([[20,14],[20,18]],'q');G.rect(19,16,24,16,'R');   // bombola
+  G.rect(9,25,12,28,'Y').rect(16,25,19,28,'Y');G.rect(8,29,12,29,'x').rect(16,29,20,29,'x');   // gambe e stivali
+  G.rect(8,13,20,24,'Y');G.rect(8,20,20,21,'R');G.line(14,13,14,19,'D');   // tuta e cintura
+  G.rect(4,14,6,20,'Y');G.ell(5,21.5,1.7,1.5,'x');                  // braccio sinistro
+  G.rect(22,14,24,20,'Y');G.ell(23,21.5,1.6,1.5,'x');                 // braccio destro
+  G.ell(14,7.5,5.5,5,'Y');                                            // cappuccio
+  G.ell(14,8,4,3.4,'K');                                              // maschera antigas
+  G.ell(12,7,1.5,1.4,'c').ell(16,7,1.5,1.4,'c');G.pts([[12,7],[16,7]],'r');   // lenti con occhi rossi
+  G.rect(13,10,15,12,'S');G.pts([[13,12],[15,12],[14,11]],'o');       // filtro
+  G.line(15,12,19,14,'x');                                            // tubo
+  BOSS3.bs_nbcbot={pal:{Y:'#d8b830',R:'#b8302a',D:'#8a7420',K:'#3a3e44',c:'#9fe8ff',r:'#ff3030',S:'#a8b0ba',o:'#1a1a20',x:'#1a1a20',V:'#4a8a3a',q:'#b8f080',U:'#9ed05a',g:'#6a9a30'},rows:G.rows()}})();
+/* DRONE SUBACQUEO: sottomarino con elica, luci, periscopio, bolle */
+(()=>{const G=Grid(32,22);
+  G.ell(1.5,10,1,2.6,'S').ell(1.5,16,1,2.6,'S');       // elica
+  G.rect(3,12,5,14,'D');                                              // mozzo
+  G.ell(16,13,11,5,'M');G.line(6,12,26,12,'R');                       // scafo con fascia rossa
+  G.tri([[7,9],[11,9],[7,6]],'D').tri([[7,17],[11,17],[7,20]],'D');   // pinne
+  G.rect(13,5,19,9,'M');G.rect(13,5,19,5,'R');                        // torretta
+  G.line(17,5,17,1,'D');G.line(17,1,20,1,'D');G.px(21,1,'c');         // periscopio
+  G.pts([[11,14],[15,14],[19,14]],'c');G.pts([[11,15],[15,15],[19,15]],'C');   // oblò
+  G.ell(25,13,1.8,1.6,'x');G.ell(25,13,1,0.9,'r');G.px(24,12,'w');G.line(23,10,25,11,'x');   // occhio-telecamera
+  G.pts([[28,9],[29,8],[30,9],[28,17],[29,18],[30,17]],'y');G.pts([[27,10],[27,16]],'y');   // luci
+  G.pts([[1,4],[3,2],[5,5],[9,1],[24,3],[29,2],[30,5]],'b');G.ell(6,2,1,1,'b');G.ell(27,5,1,0.9,'b');   // bolle
+  BOSS3.bs_subdrone={pal:{M:'#7a8088',D:'#4a5058',S:'#c4ccd6',R:'#b8302a',c:'#9fe8ff',C:'#5aa0b8',x:'#1a1a20',r:'#ff3a3a',w:'#ffffff',y:'#ffe85a',b:'#a8e0ff'},rows:G.rows()}})();
+/* ORSO DELLE ALPI: in piedi, arrabbiato, zaino militare rubato, scatolette */
+(()=>{const G=Grid(28,30);
+  G.rect(5,9,22,18,'O');G.rect(5,9,22,10,'R');G.pts([[7,12],[20,12]],'o');   // zaino dietro
+  G.ell(9.5,27,3,2.5,'F').ell(18.5,27,3,2.5,'F');G.pts([[7,29],[9,29],[11,29],[16,29],[18,29],[20,29]],'B');   // gambe e artigli
+  G.ell(14,19,8,8,'F');G.ell(14,20.5,5,5.5,'L');                      // corpo e pancia
+  G.line(9,13,10,24,'D',1).line(19,13,17,24,'D',1);                   // spallacci
+  G.ell(4,16,2.5,4.2,'F').ell(24,16,2.5,4.2,'F');                     // braccia
+  G.rect(1,19,5,24,'S').rect(23,19,27,24,'S');G.rect(1,20,5,22,'R').rect(23,20,27,22,'R');   // scatolette
+  G.ell(3,19.5,2,1.6,'F').ell(25,19.5,2,1.6,'F');G.pts([[2,19],[4,19],[24,19],[26,19]],'B');   // zampe
+  G.ell(9.5,3.5,2,1.8,'F').ell(18.5,3.5,2,1.8,'F');G.pts([[9.5,3.5],[18.5,3.5]],'N');   // orecchie
+  G.ell(14,8,5.2,4.6,'F');                                            // testa
+  G.ell(14,10.5,2.8,1.9,'N');G.rect(13,9,15,9,'x');                   // muso e naso
+  G.rect(11,11,17,12,'m');G.pts([[11,11],[17,11],[12,12],[16,12]],'w');   // ringhio
+  G.pts([[11,7],[17,7]],'r');G.line(9,5,12,6,'x').line(19,5,16,6,'x');   // occhi e sopracciglia
+  BOSS3.bs_bear={pal:{F:'#7a4a2c',L:'#a87048',N:'#c89a70',B:'#eee4c8',O:'#6b6a44',R:'#b8302a',o:'#2a2a20',D:'#4a4a30',S:'#a8b0ba',x:'#1a1210',m:'#4a1010',w:'#ffffff',r:'#ff3a3a'},rows:G.rows()}})();
+/* COMANDANTE VALANGA: mimetica da neve, giacca rossa, colbacco, sci e mitragliatrice giocattolo */
+(()=>{const G=Grid(30,30);
+  G.line(3,6,3,27,'D');G.ell(3,25,1.5,0.6,'D');                       // racchetta
+  G.rect(0,28,25,28,'R');G.pts([[26,27],[27,26],[0,28]],'R');G.rect(4,29,24,29,'.');   // sci
+  G.rect(9,21,12,27,'T').rect(15,21,18,27,'T');G.pts([[10,22],[12,24],[9,26],[16,23],[17,25],[15,26],[11,27]],'X');   // pantaloni mimetici
+  G.rect(8,13,19,22,'R');G.rect(8,19,19,19,'x');G.px(13,19,'Y');G.pts([[13,15],[13,17]],'Y');   // giacca rossa
+  G.rect(8,12,19,13,'A');G.rect(8,22,19,22,'A');                      // bordi di pelliccia
+  G.ell(6,15,2,3,'T');G.ell(4.5,18,1.6,1.4,'K');G.pts([[6,14],[5,16]],'X');   // braccio sinistro sulla racchetta
+  G.ell(21,16,2,3,'T');G.pts([[21,15]],'X');                         // braccio destro
+  G.rect(14,16,26,17,'G');G.rect(26,16,28,16,'G');G.px(29,16,'q');G.ell(18,19,1.8,1.6,'G');G.rect(12,16,14,18,'G');   // mitragliatrice giocattolo
+  G.ell(21.5,17,1.4,1.3,'K');
+  G.ell(13.5,8,3.8,3.4,'K');                                          // testa
+  G.ell(13.5,3.5,5.2,2.4,'H');G.rect(8,4,9,8,'H').rect(18,4,19,8,'H');G.px(13,2,'R');   // colbacco di pelliccia
+  G.pts([[11,7],[16,7]],'x');G.line(10,6,12,7,'x').line(17,6,15,7,'x');   // occhi
+  G.rect(11,10,16,10,'A');G.pts([[10,11],[17,11]],'A');G.px(13.5,9,'p'); // baffoni e naso rosso
+  G.pts([[0,2],[2,0],[25,3],[27,1],[28,6],[24,8]],'b');               // fiocchi di neve
+  BOSS3.bs_avalanche={pal:{T:'#e8eef4',X:'#a8b8c8',R:'#c8302a',A:'#f8f8f0',x:'#1a1a20',Y:'#ffcc3d',K:'#e8b890',G:'#4a4e56',q:'#ff8a2a',H:'#d8d0c0',D:'#5a6068',p:'#e86060',b:'#ffffff'},rows:G.rows()}})();
+/* CACCIA NEMICO: visto dall'alto, ali a freccia, abitacolo con occhi, missili sotto le ali */
+(()=>{const G=Grid(30,26);
+  G.tri([[15,6],[0,19],[15,19]],'M').tri([[14,6],[29,19],[14,19]],'M');   // ali a freccia
+  G.rect(0,18,2,19,'R').rect(27,18,29,19,'R');                          // estremità rosse
+  G.tri([[15,17],[8,25],[15,25]],'M').tri([[14,17],[21,25],[14,25]],'M');   // impennaggi
+  G.rect(8,24,10,25,'R').rect(19,24,21,25,'R');
+  for(const [x,y0,y1] of [[4,13,18],[8,10,17],[25,13,18],[21,10,17]]){G.rect(x,y0,x+1,y1,'W');G.rect(x,y0,x+1,y0,'R');G.pts([[x-1,y1],[x+2,y1]],'s')}   // missili
+  G.ell(14.5,12,3.3,12.5,'F');                                          // fusoliera
+  G.rect(10,10,10,14,'x').rect(19,10,19,14,'x');                        // prese d'aria
+  G.ell(14.5,1.6,1.6,2,'R');                                           // muso rosso
+  G.ell(14.5,7.5,4,5,'F');
+  G.ell(14.5,7,3.2,3.6,'c');                                              // abitacolo
+  G.rect(12,6,13,7,'w').rect(16,6,17,7,'w');G.pts([[13,7],[16,7]],'r');G.pts([[12,5],[13,6],[17,5],[16,6]],'x');   // occhi cattivi
+  G.line(13,9,16,9,'x');G.pts([[14,9],[15,9]],'w');G.pts([[12,8],[17,8]],'x');   // ghigno sul vetro
+  G.line(14,13,14,20,'R').line(15,13,15,20,'R');                        // fascia rossa
+  G.pts([[13,25],[14,25],[15,25],[16,25]],'o');                         // fiamma ugello
+  BOSS3.bs_fighter={pal:{F:'#a4aab2',M:'#7a8089',R:'#c8302a',W:'#e8e8e0',s:'#5a5e66',c:'#7fd0e8',r:'#ff3a2a',x:'#1a1a20',w:'#ffffff',o:'#ffb030'},rows:G.rows()}})();
+/* DIRIGIBILE SPIA: involucro rosso-grigio, gondola, telecamera, antenna, eliche */
+(()=>{const G=Grid(30,25);
+  G.tri([[6,7],[0,1],[0,9]],'R').tri([[6,13],[0,19],[0,11]],'R').rect(0,1,1,19,'R');G.line(1,2,1,18,'D');      // pinne di coda
+  G.ell(15,10,13.5,7.5,'G');                                            // involucro
+  G.only((x,y)=>x>=9&&x<=11||x>=19&&x<=20,'G','R');                     // fasce rosse
+  G.line(4,10,26,10,'g');                                               // cucitura
+  G.ell(24,8,2.4,2,'w');G.rect(24,8,25,9,'r');G.px(25,9,'x');G.line(21,5,25,6,'x');   // occhio cattivo
+  G.line(14,2,14,0,'x');G.pts([[13,0],[15,0]],'r');                     // antenna
+  G.rect(10,17,20,20,'D');G.rect(12,18,13,19,'c').rect(16,18,17,19,'c');G.pts([[12,18],[17,18]],'w');   // gondola e finestrini
+  G.line(9,17,11,16,'x').line(21,17,19,16,'x');                         // cavi
+  G.rect(14,21,16,22,'S');G.px(15,23,'r');G.pts([[14,23],[16,23]],'x'); // telecamera
+  G.rect(8,18,9,19,'S');G.line(7,15,7,22,'b');                          // elica sinistra
+  G.rect(21,18,22,19,'S');G.line(23,15,23,22,'b');                      // elica destra
+  BOSS3.bs_blimp={pal:{G:'#9a9ea6',g:'#6a6e76',R:'#b8302a',D:'#5a4a3e',S:'#7a7e86',Y:'#ffcc3d',c:'#7fd0e8',b:'#d8dce4',r:'#ff3a2a',x:'#1a1a20',w:'#ffffff'},rows:G.rows()}})();
+/* UFFICIALE OMBRA: impermeabile lungo, cappello, occhiali scuri, valigetta, ombra */
+(()=>{const G=Grid(26,30);
+  G.ell(12,28,11,1.8,'z');                                              // ombra a terra
+  G.rect(7,12,17,27,'C').tri([[7,14],[4,27],[7,27]],'C').tri([[17,14],[20,27],[17,27]],'C');   // impermeabile
+  G.line(12,13,12,27,'k');G.pts([[11,16],[11,20],[13,16],[13,20]],'x'); // abbottonatura
+  G.rect(6,19,18,20,'B');G.rect(11,19,13,20,'Y');                       // cintura
+  G.ell(6,14,2.6,2,'C').ell(18,14,2.6,2,'C');                            // spalle
+  G.rect(3,14,6,22,'C');G.ell(4.5,23,1.5,1.3,'K');                       // braccio sinistro
+  G.rect(18,14,21,20,'C');G.ell(20,21,1.4,1.2,'K');                      // braccio destro
+  G.rect(17,22,24,27,'V');G.rect(19,21,22,21,'x');G.rect(17,24,24,24,'v');G.px(20,25,'Y').px(21,25,'Y');   // valigetta
+  G.rect(9,27,11,28,'x').rect(13,27,15,28,'x');                          // scarpe
+  G.tri([[8,9],[12,14],[9,14]],'C').tri([[16,9],[12,14],[15,14]],'C');  // bavero alzato
+  G.ell(12,8,3.4,3.4,'K');                                               // viso
+  G.rect(12,12,12,14,'R');                                               // cravatta
+  G.rect(8,6,16,8,'k');G.rect(9,7,11,8,'x').rect(13,7,15,8,'x');G.pts([[10,7],[14,7]],'r');   // occhiali scuri
+  G.line(10,10,14,11,'x');                                               // ghigno storto
+  G.rect(4,4,20,5,'H');G.ell(12,2.5,4.5,2.6,'H');G.rect(8,3,16,3,'R');   // cappello con nastro
+  BOSS3.bs_shadow={pal:{C:'#4a4f5c',B:'#2e3038',H:'#2a2c34',K:'#c8b4a0',R:'#b8302a',V:'#6a4a2e',v:'#4a3020',Y:'#ffcc3d',k:'#121216',x:'#0e0e12',r:'#ff4a3a',z:'#141418'},rows:G.rows()}})();
+/* ROBOT SALDATORE: robot tozzo con maschera da saldatore, bombola sulla schiena, tubi, torcia con scintille, chiave inglese */
+(()=>{const G=Grid(31,30);
+  G.rect(3,6,6,20,'G');G.rect(4,5,5,5,'G');G.rect(4,4,5,4,'x');G.pts([[4,9],[5,9],[4,15],[5,15]],'g');   // bombola del gas sulla schiena
+  G.rect(8,26,12,29,'P').rect(17,26,21,29,'P');G.rect(7,29,13,29,'x').rect(16,29,22,29,'x');G.rect(8,26,12,26,'x').rect(17,26,21,26,'x');   // gambe e stivali
+  G.rect(7,12,23,25,'M');G.rect(7,12,23,13,'L');                       // corpo e bordo superiore
+  for(let x=7;x<=23;x++)if((x>>1)%2)G.rect(x,24,x,25,'Y');else G.rect(x,24,x,25,'x');   // fascia di pericolo gialla e nera
+  G.rect(7,17,23,18,'R');                                               // fascia rossa
+  G.ell(11,15,1.6,1.4,'w');G.px(11,15,'x');G.px(12,14,'r');            // manometro
+  G.rect(15,14,21,15,'m');G.pts([[16,14],[18,14],[20,14]],'q');        // lucine di stato
+  G.rect(11,20,19,23,'m');G.pts([[12,21],[14,21],[16,21],[18,21],[13,22],[15,22],[17,22]],'q');   // griglia di raffreddamento
+  G.pts([[8,14],[22,14],[8,22],[22,22],[8,19],[22,19]],'x');            // bulloni
+  G.pts([[20,20],[21,21],[19,22],[21,19]],'s');                         // bruciature
+  G.ell(5,14,2.8,2.8,'M').ell(25,14,2.8,2.8,'M');G.pts([[5,14],[25,14]],'x');   // spalle snodate
+  G.rect(3,17,6,22,'M');G.rect(3,19,6,19,'x');G.rect(2,23,6,24,'S');G.rect(1,25,3,28,'S');G.rect(4,26,6,27,'S');G.px(2,28,'x');   // braccio con chiave inglese
+  G.rect(24,17,27,21,'M');G.rect(24,19,27,19,'x');G.rect(26,21,29,23,'S');G.rect(29,21,30,22,'x');   // braccio con torcia
+  G.line(6,6,9,11,'H');G.pts([[24,16],[25,16],[26,16]],'H');                          // tubi del gas
+  G.pts([[30,19],[28,18],[30,16],[27,17],[29,14],[26,20],[30,24],[28,25]],'Y');G.pts([[29,18],[28,17],[30,20]],'w');G.pts([[29,20],[30,21]],'o');   // scintille e fiamma
+  G.rect(10,2,20,11,'M');G.rect(9,4,21,10,'M');G.rect(9,10,21,11,'L');  // testa
+  G.rect(11,4,19,8,'K');G.rect(12,5,18,7,'o');G.pts([[13,6],[17,6]],'Y');G.rect(11,4,19,4,'s');   // maschera con bagliore
+  G.pts([[9,6],[21,6]],'S');G.pts([[9,7],[21,7]],'x');                  // cerniere della maschera
+  G.rect(14,0,16,1,'R');G.px(15,0,'r');G.pts([[12,0],[18,0]],'Y');      // lampeggiante
+  G.pts([[11,9],[13,9],[15,9],[17,9],[19,9]],'x');                      // presa d'aria
+  BOSS3.bs_welder={pal:{M:'#7c8086',L:'#9aa0a8',R:'#c0302a',m:'#3a3d42',q:'#ff8a3a',P:'#5a5e64',S:'#b8bec6',s:'#4a4c50',x:'#1a1a1e',K:'#22252a',o:'#ff9a2a',Y:'#ffd23a',w:'#ffffff',r:'#ff4a3a',G:'#3f7a4a',g:'#d8d8d8',H:'#2a2c30'},rows:G.rows()}})();
+/* BOMBARDIERE: dall'alto, quattro motori, portellone aperto con bombe */
+(()=>{const G=Grid(32,28);
+  G.rect(0,10,31,15,'M').ell(0.5,12.5,1.5,2.5,'M').ell(31,12.5,1.5,2.5,'M');   // ali dritte
+  G.rect(0,13,2,15,'R').rect(29,13,31,15,'R');
+  G.rect(9,23,22,25,'M');G.rect(9,24,10,25,'R').rect(21,24,22,25,'R');  // stabilizzatori
+  G.ell(15.5,13.5,4.2,13.5,'F');                                        // fusoliera
+  for(const x of [4,9,22,27]){G.ell(x,10,1.6,3,'D');G.line(x-3,7,x+3,7,'b');G.px(x,7,'x')}   // motori ed eliche
+  G.rect(13,13,18,20,'x');                                              // portellone aperto
+  for(const [x,y] of [[14,14],[17,14],[14,18],[17,18]]){G.rect(x,y,x,y+1,'Y');G.px(x,y+1,'q')}   // bombe
+  G.rect(12,13,12,20,'R').rect(19,13,19,20,'R');                        // portelloni rossi
+  G.ell(15.5,5,4,4.5,'F');G.ell(15.5,4.5,3.2,3,'c');                                             // muso vetrato
+  G.rect(13,4,14,5,'w').rect(17,4,18,5,'w');G.pts([[14,5],[17,5]],'r');G.pts([[13,3],[14,3],[17,3],[18,3]],'x');   // occhi
+  G.line(14,7,17,7,'x');                                                // bocca
+  G.rect(15,0,16,1,'R');                                                // punta
+  G.ell(15.5,24.5,1.5,1.8,'c');G.px(15,25,'x').px(16,25,'x');           // torretta di coda
+  BOSS3.bs_bomber={pal:{F:'#6b6a44',M:'#5a5a3c',D:'#4a4a44',R:'#b8302a',b:'#c8ccd4',Y:'#c8b050',q:'#b8302a',c:'#7fd0e8',r:'#ff3a2a',x:'#1a1a18'},rows:G.rows()}})();
+/* RADAR MOBILE CORAZZATO: parabola enorme su cingoli, onde radar, lucine */
+(()=>{const G=Grid(30,28);
+  G.rect(2,22,25,27,'x');for(const x of [5,10,15,20,23])G.ell(x,24.5,1.8,1.8,'S');   // cingoli
+  G.rect(3,16,24,21,'O');G.rect(18,12,25,21,'O');                        // scafo e cabina
+  G.line(3,19,24,19,'R');                                                // fascia rossa
+  G.rect(20,13,24,15,'c');G.rect(21,14,21,15,'r').rect(23,14,23,15,'r');G.line(20,13,22,14,'x').line(24,13,23,14,'x');   // finestrino con occhi
+  G.pts([[5,17],[8,17],[11,17],[14,17]],'o');                            // rivetti
+  G.rect(10,10,12,16,'S');G.rect(8,15,14,16,'S');                        // albero
+  G.ell(9,7,7,6.5,'P');G.ell(10,7,5,5,'p');                              // parabola
+  G.line(9,7,13,4,'k');G.ell(13.5,3.5,1.4,1.4,'r');                      // illuminatore
+  G.pts([[17,2],[18,3],[18,4],[17,5]],'q');G.pts([[20,0],[21,1],[22,2],[22,3],[22,4],[22,5],[21,6]],'q');   // onde
+  G.pts([[26,1],[27,3],[27,5],[26,7]],'q');
+  G.px(25,11,'r').px(19,11,'e').px(3,15,'r');G.line(25,11,25,12,'k');   // lucine
+  BOSS3.bs_radar={pal:{O:'#5e6440',R:'#b8302a',S:'#8a8e96',P:'#c4c8d0',p:'#9aa0aa',k:'#3a3e46',c:'#7fd0e8',o:'#2a2a20',r:'#ff3a2a',e:'#ffdd44',q:'#7fff7a',x:'#1a1a18'},rows:G.rows()}})();
+/* ELICOTTERO DA TRASPORTO: bimotore a rotori in tandem, visto di lato */
+(()=>{const G=Grid(32,25);
+  G.line(0,3,15,3,'b').line(16,1,31,1,'b');                              // pale dei rotori
+  G.rect(3,4,8,8,'O').rect(23,2,27,8,'O');G.rect(5,3,6,3,'x').rect(25,1,25,1,'x');   // piloni
+  G.rect(2,8,26,18,'O');G.ell(26,13,5,5.5,'O');G.tri([[2,9],[0,8],[2,15]],'O');   // fusoliera
+  G.rect(3,6,6,8,'O');
+  G.ell(27,12,3,2.6,'c');G.rect(26,11,26,12,'r').rect(29,11,29,12,'r');G.pts([[25,10],[26,10],[28,10],[29,10]],'x');   // vetrata con occhi
+  G.line(26,15,29,15,'x');G.pts([[27,15],[28,15]],'w');                  // bocca
+  G.line(2,13,23,13,'R');                                                // fascia rossa
+  for(const x of [6,10,14])G.rect(x,10,x+1,11,'c');                      // oblò
+  G.rect(16,10,20,17,'D');G.line(16,13,20,13,'k');                       // portellone
+  G.rect(5,16,12,18,'D');G.rect(4,15,13,15,'D');                         // sponsons/motori
+  G.rect(6,19,7,20,'x').rect(21,19,22,20,'x');G.ell(6.5,21,1.5,1.5,'x').ell(21.5,21,1.5,1.5,'x');   // carrello
+  G.pts([[7,21],[22,21]],'S');
+  BOSS3.bs_transport={pal:{O:'#6b6a44',D:'#55553a',R:'#b8302a',b:'#c8ccd4',c:'#7fd0e8',S:'#8a8e96',r:'#ff3a2a',k:'#2a2a20',x:'#1a1a18',w:'#ffffff'},rows:G.rows()}})();
+/* AUTOCISTERNA CORAZZATA: cisterna blindata, simbolo infiammabile, fiamma allo scarico */
+(()=>{const G=Grid(32,25);
+  G.rect(1,17,30,19,'x');                                                // telaio
+  G.ell(11,11,10.5,6.5,'T');G.rect(1,6,20,17,'T');                       // cisterna
+  G.ell(1.5,11.5,1.4,5.5,'S');                                           // fondo cisterna
+  G.only((x,y)=>y===6||y===16||x===8||x===15,'T','S');                   // piastre di blindatura
+  G.pts([[3,8],[3,14],[10,8],[10,14],[17,8],[17,14]],'o');               // rivetti
+  G.tri([[11,8],[14,11],[11,14]],'Y').tri([[11,8],[8,11],[11,14]],'Y');  // rombo pericolo
+  G.pts([[11,10],[10,11],[11,11],[12,11],[11,12],[10,12],[12,12]],'R');G.px(11,9,'R');   // fiamma nel simbolo
+  G.rect(22,7,30,17,'C');G.rect(21,10,22,17,'C');                        // cabina
+  G.rect(24,8,29,11,'c');G.rect(25,9,25,10,'r').rect(28,9,28,10,'r');G.line(24,8,26,9,'x').line(29,8,27,9,'x');   // parabrezza con occhi
+  G.rect(29,13,31,16,'S');for(const y of [14,15])G.line(29,y,31,y,'k');  // griglia/paraurti
+  G.line(23,13,28,13,'R');                                               // fascia rossa
+  G.rect(20,4,21,9,'k');                                                 // scarico
+  G.ell(20.5,1.8,1.8,2,'f');G.pts([[20,2],[21,2],[20,1],[21,3]],'e');G.pts([[19,0],[22,0]],'f');   // fiamma
+  for(const x of [4,9,18,27]){G.ell(x,21,2.6,2.6,'l');G.ell(x,21,1.3,1.3,'b');G.px(x,21,'x')}   // ruote
+  BOSS3.bs_tanker={pal:{l:'#34342f',b:'#9a9ea6',T:'#7a7e72',S:'#5a5e56',C:'#6b6a44',R:'#c8302a',Y:'#ffcc3d',c:'#7fd0e8',k:'#2a2a28',o:'#2a2a20',r:'#ff3a2a',x:'#1a1a18',f:'#ff8a20',e:'#ffdd44'},rows:G.rows()}})();
+/* DRONE INVISIBILE: ala volante nera, sfumata ai bordi, luci rosse */
+(()=>{const G=Grid(30,22);
+  G.tri([[15,1],[0,14],[15,14]],'N').tri([[14,1],[29,14],[14,14]],'N');  // ala
+  G.tri([[0,14],[7,18],[7,14]],'N').tri([[29,14],[22,18],[22,14]],'N');  // bordo d'uscita a W
+  G.tri([[7,14],[11,20],[15,14]],'N').tri([[22,14],[18,20],[14,14]],'N');
+  G.only((x,y)=>(x<6||x>23)&&(x+y)%2===0,'N','m');                       // bordi trasparenti
+  G.only((x,y)=>(x<3||x>26)&&(x+y)%2===1,'N','l');
+  G.ell(14.5,9,3.5,6,'D');                                               // dorso
+  G.line(10,12,5,15,'l').line(19,12,24,15,'l');                          // riflessi
+  G.rect(12,7,13,7,'r').rect(16,7,17,7,'r');G.pts([[11,6],[18,6]],'x');G.pts([[12,8],[17,8]],'q');   // visori rossi
+  G.line(13,10,16,10,'q');                                               // fessura
+  G.pts([[1,13],[28,13],[14,1],[15,1]],'r');                             // luci di posizione
+  G.pts([[11,19],[18,19]],'q');
+  BOSS3.bs_stealth={pal:{N:'#2a2c38',D:'#1e2028',m:'#4a5068',l:'#6a7290',r:'#ff2a2a',q:'#a01818',x:'#0a0a0e'},rows:G.rows()}})();
+/* BOMBA PLANANTE: bomba con alette, faccia cattiva, scintille dalla coda */
+(()=>{const G=Grid(30,24);
+  G.tri([[7,12],[0,5],[4,12]],'F').tri([[7,12],[0,19],[4,12]],'F');      // impennaggi
+  G.rect(3,11,8,13,'F');
+  G.tri([[8,0],[12,0],[19,7]],'W').tri([[8,0],[19,7],[12,7]],'W').tri([[8,23],[12,23],[19,17]],'W').tri([[8,23],[19,17],[12,17]],'W'); // alette plananti
+  G.ell(17,12,10.5,6.5,'B');                                             // corpo
+  G.only((x,y)=>x>=10&&x<=11,'B','R');                                   // fascia rossa
+  G.ell(26,12,2,3.5,'S');                                                // ogiva
+  G.rect(18,9,19,10,'w').rect(23,9,24,10,'w');G.pts([[19,10],[23,10]],'r');G.line(17,7,20,9,'x').line(25,7,22,9,'x');   // occhi
+  G.rect(18,13,25,15,'M');for(const x of [18,20,22,24])G.px(x,13,'w');for(const x of [19,21,23,25])G.px(x,15,'w');   // bocca dentata
+  G.pts([[14,8],[13,15],[15,16]],'o');                                   // rivetti
+  G.pts([[1,11],[0,13],[2,9],[1,15],[0,10]],'e');G.pts([[2,12],[1,12],[0,8],[2,16]],'f');   // scintille
+  BOSS3.bs_glidebomb={pal:{B:'#5e6440',F:'#4a4e34',W:'#7a8089',R:'#c8302a',S:'#8a8e96',M:'#5a1010',w:'#ffffff',r:'#ff2a2a',x:'#1a1a18',o:'#2a2a20',e:'#ffdd44',f:'#ff8a20'},rows:G.rows()}})();
+/* CACCIA NOTTURNO: visto di fronte, nero-blu, visori verdi, luci di posizione */
+(()=>{const G=Grid(32,24);
+  G.tri([[9,0],[11,0],[12,11]],'N').tri([[22,0],[20,0],[19,11]],'N');   // derive verticali
+  G.rect(9,0,11,2,'N').rect(20,0,22,2,'N');G.pts([[10,0],[21,0]],'r');
+  G.tri([[16,11],[0,15],[16,16]],'N').tri([[15,11],[31,15],[15,16]],'N');   // ali
+  G.rect(0,15,2,16,'N').rect(29,15,31,16,'N');G.pts([[0,15],[1,15]],'r');G.pts([[30,15],[31,15]],'q');   // luci di posizione
+  for(const x of [5,26]){G.ell(x,18.5,1.5,1.5,'S');G.px(x,18,'R')}       // missili (di fronte)
+  for(const x of [9,22])G.ell(x,17.5,1.2,1.2,'S');
+  G.ell(10,14,3,3,'D').ell(21,14,3,3,'D');G.ell(10,14,1.8,1.8,'x').ell(21,14,1.8,1.8,'x');   // prese d'aria
+  G.ell(15.5,13,5,6,'N');                                                // fusoliera
+  G.ell(15.5,8,3.6,3.2,'c');                                             // tettuccio
+  G.ell(15.5,9,2,1.6,'H');G.rect(14,8,17,8,'q');G.pts([[14,8],[17,8]],'g');   // casco con visori verdi
+  G.ell(15.5,15.5,2.4,2.4,'D');G.ell(15.5,15.5,1,1,'x');                 // muso radar
+  G.line(13,19,18,19,'x');G.pts([[14,19],[16,19]],'w');                  // ghigno
+  G.rect(14,20,17,22,'D');G.rect(15,23,16,23,'x');                       // carrello
+  BOSS3.bs_nightfighter={pal:{N:'#262a40',D:'#3a4060',S:'#8a8e96',R:'#c8302a',c:'#3a5878',H:'#1a1c28',g:'#9aff6a',q:'#3ae04a',r:'#ff2a2a',x:'#0e0e14',w:'#ffffff'},rows:G.rows()}})();
+for(const k of ["bs_sergeant", "bs_inspector", "bs_cauldron", "bs_turret", "bs_doctor", "bs_target", "bs_mechspider", "bs_jammer", "bs_mole", "bs_saboteur", "bs_bombbot", "bs_transformer", "bs_howitzer", "bs_worm", "bs_nbcbot", "bs_subdrone", "bs_bear", "bs_avalanche", "bs_fighter", "bs_blimp", "bs_shadow", "bs_welder", "bs_bomber", "bs_radar", "bs_transport", "bs_tanker", "bs_stealth", "bs_glidebomb", "bs_nightfighter"])IMG[k]=hd(BOSS3[k].rows,BOSS3[k].pal);
+THEMES.castle.bosses=[{img:"bs_sergeant",name:"Sergente istruttore rosso"},{img:"bs_inspector",name:"Robot dell'ispezione"},{img:"general",name:"Generale Rosso"},{img:"bs_cauldron",name:"Pentolone del rancio"},{img:"bs_turret",name:"Torretta automatica"},{img:"bs_doctor",name:"Dottore pazzo"},{img:"bs_target",name:"Bersaglio corazzato"},{img:"tank",name:"Carro armato rosso"},{img:"bs_mechspider",name:"Ragno meccanico"},{img:"bs_jammer",name:"Disturbatore radio"}];
+THEMES.dungeon.bosses=[{img:"mech",name:"Mech della fortezza"},{img:"bs_mole",name:"Talpa perforatrice"},{img:"bs_saboteur",name:"Sabotatore notturno"},{img:"bs_bombbot",name:"Robot artificiere"},{img:"bs_transformer",name:"Trasformatore impazzito"},{img:"bs_howitzer",name:"Obice semovente"},{img:"ai",name:"Supercomputer IA"},{img:"bs_worm",name:"Verme informatico"},{img:"bs_nbcbot",name:"Robot NBC"},{img:"bs_subdrone",name:"Drone subacqueo"},{img:"bs_bear",name:"Orso delle Alpi"},{img:"bs_avalanche",name:"Comandante Valanga"}];
+THEMES.ship.bosses=[{img:"bs_fighter",name:"Caccia nemico"},{img:"gunship",name:"Elicottero d'attacco"},{img:"bs_blimp",name:"Dirigibile spia"},{img:"bs_shadow",name:"Ufficiale ombra"},{img:"bs_welder",name:"Robot saldatore"},{img:"bs_bomber",name:"Bombardiere"},{img:"bs_radar",name:"Radar mobile corazzato"},{img:"bs_transport",name:"Elicottero da trasporto"},{img:"bs_tanker",name:"Autocisterna corazzata"},{img:"bs_stealth",name:"Drone invisibile"},{img:"bs_glidebomb",name:"Bomba planante"},{img:"swarm",name:"Sciame di droni"},{img:"bs_nightfighter",name:"Caccia notturno"}];
+Object.assign(NM,{"Sergente istruttore rosso":["Roter Drillsergeant","Sergent instructeur rouge"],"Robot dell'ispezione":["Inspektionsroboter","Robot d'inspection"],"Pentolone del rancio":["Lebender Suppenkessel","Marmite de la soupe"],"Torretta automatica":["Automatischer Geschützturm","Tourelle automatique"],"Dottore pazzo":["Verrückter Doktor","Docteur fou"],"Bersaglio corazzato":["Gepanzerte Zielscheibe","Cible blindée"],"Ragno meccanico":["Mechanische Spinne","Araignée mécanique"],"Disturbatore radio":["Funkstörer","Brouilleur radio"],"Talpa perforatrice":["Bohrmaulwurf","Taupe foreuse"],"Sabotatore notturno":["Nächtlicher Saboteur","Saboteur nocturne"],"Robot artificiere":["Entschärfungsroboter","Robot démineur"],"Trasformatore impazzito":["Durchgedrehter Transformator","Transformateur fou"],"Obice semovente":["Panzerhaubitze","Obusier automoteur"],"Verme informatico":["Computerwurm","Ver informatique"],"Robot NBC":["ABC-Roboter","Robot NBC"],"Drone subacqueo":["Unterwasserdrohne","Drone sous-marin"],"Orso delle Alpi":["Alpenbär","Ours des Alpes"],"Comandante Valanga":["Kommandant Lawine","Commandant Avalanche"],"Caccia nemico":["Feindlicher Kampfjet","Chasseur ennemi"],"Dirigibile spia":["Spionage-Luftschiff","Dirigeable espion"],"Ufficiale ombra":["Schattenoffizier","Officier de l'ombre"],"Robot saldatore":["Schweissroboter","Robot soudeur"],"Bombardiere":["Bomber","Bombardier"],"Radar mobile corazzato":["Gepanzertes Mobilradar","Radar mobile blindé"],"Elicottero da trasporto":["Transporthelikopter","Hélicoptère de transport"],"Autocisterna corazzata":["Gepanzerter Tankwagen","Camion-citerne blindé"],"Drone invisibile":["Tarnkappendrohne","Drone furtif"],"Bomba planante":["Gleitbombe","Bombe planante"],"Caccia notturno":["Nachtjäger","Chasseur de nuit"]});

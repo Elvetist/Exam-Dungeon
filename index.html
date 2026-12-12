@@ -400,7 +400,7 @@ function lbAfterRun(){const box=$('endLB');box.innerHTML='';
   box.innerHTML=`<p style="margin:0">${esc(lt('askName'))}</p><div class="row"><input id="endName" maxlength="16" placeholder="${esc(lt('namePh'))}"><button id="btnEndName">${esc(lt('save'))}</button></div>`;
   const send=()=>{const n=cleanName($('endName').value);if(!n){$('endName').focus();return}pName=n;store.set('ab_name',n);$('pName').value=n;go(n)};
   $('btnEndName').onclick=send;$('endName').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();e.stopPropagation();send()}}}
-const NM={'Maschile':['Männlich','Masculin'],'Femminile':['Weiblich','Féminin'],'Normale':['Normal','Normal'],'Snello':['Schlank','Mince'],'Muscoloso':['Muskulös','Musclé'],'Compatto':['Gedrungen','Trapu'],
+const NM={"Grifone del cortile":["Hofgreif","Griffon de la cour"],"Re usurpatore":["Usurpatorkönig","Roi usurpateur"],"Grimorio vivente":["Lebendes Zauberbuch","Grimoire vivant"],"Orco cuoco":["Oger-Koch","Ogre cuisinier"],"Armatura animata":["Belebte Rüstung","Armure animée"],"Vescovo zombie":["Zombie-Bischof","Évêque zombie"],"Troll ingordo":["Verfressener Troll","Troll glouton"],"Vampiro":["Vampir","Vampire"],"Il carceriere":["Der Kerkermeister","Le geôlier"],"Arcimago oscuro":["Dunkler Erzmagier","Archimage obscur"],"Minotauro":["Minotaurus","Minotaure"],"Scorpione gigante":["Riesenskorpion","Scorpion géant"],"Basilisco di cristallo":["Kristallbasilisk","Basilic de cristal"],"Re dei ratti":["Rattenkönig","Roi des rats"],"Spettro della biblioteca":["Bibliotheksgespenst","Spectre de la bibliothèque"],"Re fungo":["Pilzkönig","Roi champignon"],"Regina ragno":["Spinnenkönigin","Reine araignée"],"Demone di fuoco":["Feuerdämon","Démon de feu"],"Mimic":["Mimic","Mimic"],"Capitano pirata":["Piratenkapitän","Capitaine pirate"],"Granchio gigante":["Riesenkrabbe","Crabe géant"],"Cannoniere scheletro":["Skelett-Kanonier","Canonnier squelette"],"Cuoco di bordo":["Schiffskoch","Cuisinier de bord"],"Sirena":["Sirene","Sirène"],"Pappagallo gigante":["Riesenpapagei","Perroquet géant"],"Arpia":["Harpyie","Harpie"],"Medico fantasma":["Geisterarzt","Médecin fantôme"],"Banshee della nebbia":["Nebel-Banshee","Banshee du brouillard"],"Barile esplosivo":["Pulverfass","Baril explosif"],'Maschile':['Männlich','Masculin'],'Femminile':['Weiblich','Féminin'],'Normale':['Normal','Normal'],'Snello':['Schlank','Mince'],'Muscoloso':['Muskulös','Musclé'],'Compatto':['Gedrungen','Trapu'],
 'Calvo':['Glatze','Chauve'],'Corti':['Kurz','Courts'],'Lunghi':['Lang','Longs'],'A punta':['Stachelig','En pointes'],'Cresta':['Irokese','Crête'],'Coda':['Pferdeschwanz','Queue de cheval'],'Ricci':['Locken','Bouclés'],'Trecce':['Zöpfe','Tresses'],'Ciuffo':['Seitenscheitel','Mèche'],
 'Nessuna':['Keiner','Aucune'],'Barba corta':['Dreitagebart','Barbe courte'],'Baffi':['Schnurrbart','Moustache'],'Pizzetto':['Spitzbart','Bouc'],'Barba piena':['Vollbart','Barbe fournie'],'Barba lunga':['Langer Bart','Longue barbe'],
 'Cappuccio':['Kapuze','Capuche'],'Diadema':['Stirnreif','Diadème'],'Cappello piumato':['Federhut','Chapeau à plume'],'Tricorno':['Dreispitz','Tricorne'],'Elmo cornuto':['Hörnerhelm','Casque à cornes'],
@@ -1224,11 +1224,488 @@ let bg=makeBg(0);
 const bubbles=Array.from({length:16},()=>({x:Math.random()*W,y:Math.random()*H,s:4+Math.random()*8}));
 
 const MON={mc:{img:'slime',name:'Slime',pts:100},short:{img:'bat',name:'Pipistrello',pts:150},long:{img:'skel',name:'Scheletro',pts:250}};
+/* ---------- un boss diverso per ogni capitolo ---------- */
+/* GRIFONE DEL CORTILE: testa e ali d'aquila, corpo di leone, artigli */
+(()=>{const G=Grid(32,27);
+  G.tri([[14,12],[21,0],[28,7]],'B');                                  // ala lontana
+  G.line(25,17,29,13,'L',1);G.line(29,13,30,9,'L');G.ell(30,8,1.6,1.8,'D');   // coda con ciuffo
+  G.rect(21,19,24,25,'L').rect(25,18,27,24,'L');G.pts([[21,26],[22,26],[23,26],[25,25],[26,25],[27,25]],'x');   // zampe posteriori
+  G.ell(18.5,17,8.5,5,'L');G.ell(19,20,5,1.5,'N');                     // corpo di leone e pancia
+  G.tri([[10,12],[16,0],[25,10]],'F');                                 // ala vicina
+  G.pts([[16,1],[17,2],[18,3],[19,4],[20,5],[21,6],[22,7],[23,8],[24,9]],'A');   // bordo bianco ala
+  G.line(14,4,22,10,'B');G.line(12,8,18,11,'B');                      // file di penne
+  G.pts([[12,11],[14,12],[16,12],[18,12],[20,12],[22,11]],'D');
+  G.ell(10.5,15,4,5,'N');G.pts([[9,13],[11,15],[9,17],[12,18]],'L');                                              // petto piumato
+  G.rect(11,20,13,24,'Y');G.pts([[10,25],[12,25],[14,25]],'x');       // zampa d'aquila a terra
+  G.line(9,18,6,20,'Y',1);G.pts([[4,19],[4,21],[5,22],[7,22]],'w');   // zampa artigliata alzata
+  G.ell(8.5,8,4,3.6,'A');G.pts([[12,5],[13,6],[12,4]],'A');            // testa e cresta
+  G.tri([[5,6],[1,8],[5,11]],'Y');G.pts([[1,9],[2,10]],'Y');G.line(2,9,5,9,'x');   // becco adunco
+  G.pts([[6,6],[7,6],[8,6],[9,7]],'x');G.pts([[7,7],[8,7]],'r');                             // occhio feroce
+  BOSS3.bs_griffin={pal:{L:'#c28a40',N:'#e0b070',D:'#6a4220',F:'#8a5a2e',B:'#5e3c20',A:'#efe8d8',Y:'#f0b830',x:'#1a1210',r:'#ff3a2a',w:'#f4ecd8'},rows:G.rows()}})();
+/* RE USURPATORE: armatura scura, corona, mantello rosso con ermellino, spada alzata */
+(()=>{const G=Grid(28,31);
+  G.rect(6,12,21,29,'R').tri([[6,14],[2,29],[6,29]],'R').tri([[21,14],[25,29],[21,29]],'R');   // mantello
+  G.pts([[3,29],[24,29]],'.');
+  G.rect(9,25,12,29,'A').rect(15,25,18,29,'A');G.rect(8,30,12,30,'x').rect(15,30,19,30,'x');   // gambe e stivali
+  G.rect(8,13,19,24,'A');G.rect(8,22,19,22,'x');G.rect(13,22,14,22,'Y');   // corazza e cintura
+  G.ell(13.5,17,2,2,'a');G.px(13,17,'r');G.px(14,17,'r');              // gemma sul petto
+  G.rect(4,14,6,21,'A');G.ell(5,22,1.7,1.5,'A');                       // braccio sinistro
+  G.rect(21,13,23,17,'A');                                             // braccio alzato
+  G.rect(22,0,23,8,'S');G.rect(19,9,26,9,'Y');G.ell(22.5,11,1.8,1.6,'A');G.rect(22,13,23,13,'Y');   // spada
+  G.ell(7.5,13,3,2.2,'A').ell(19.5,13,3,2.2,'A');G.rect(5,12,9,12,'Y').rect(18,12,22,12,'Y');   // spallacci
+  G.ell(13.5,12,5.5,1.6,'W');G.pts([[10,12],[13,13],[16,12],[18,12]],'x');   // collo d'ermellino
+  G.ell(13.5,8,3.6,3.3,'K');                                           // testa
+  G.ell(13.5,10.5,3.2,1.6,'H');G.line(12,10,15,10,'x');                // barba e bocca
+  G.line(10,6,12,7,'x').line(17,6,15,7,'x');G.pts([[12,8],[15,8]],'r');G.pts([[12,7],[15,7]],'K');   // occhi e sopracciglia
+  G.rect(9,3,18,5,'Y');G.pts([[9,2],[9,1],[11,2],[13,1],[13,0],[14,1],[14,0],[16,2],[18,2],[18,1]],'Y');   // corona
+  G.pts([[11,4],[16,4]],'r');G.pts([[13,4],[14,4]],'c');               // gemme
+  BOSS3.bs_usurper={pal:{R:'#b02830',A:'#4a4e66',a:'#2c2e40',W:'#f0ece0',K:'#e8c8a8',H:'#3a2a24',S:'#d0d6e0',Y:'#f0c040',x:'#16141c',r:'#ff3a3a',c:'#6ad8ff'},rows:G.rows()}})();
+/* GRIMORIO VIVENTE: libro aperto volante con fauci, occhio, pagine svolazzanti, rune viola */
+(()=>{const G=Grid(30,26);
+  G.rect(1,7,28,21,'V');G.pts([[1,7],[28,7],[1,21],[28,21]],'Y');G.pts([[2,8],[27,8],[2,20],[27,20]],'Y');   // copertina e angoli
+  G.rect(3,5,14,19,'A').rect(15,5,26,19,'A');G.pts([[3,5],[4,5],[25,5],[26,5]],'.');   // pagine
+  G.line(14,5,14,19,'a');G.line(15,5,15,19,'a');                      // piega
+  G.ell(14.5,14,6,3.6,'M');                                            // fauci
+  for(let x=9;x<=20;x+=2){G.px(x,11,'t');G.px(x+1,17,'t')}G.pts([[10,12],[12,12],[17,12],[19,12],[11,16],[14,16],[16,16],[18,16]],'t');   // denti
+  G.ell(14.5,7.6,3.4,2.1,'w');G.rect(13,6,16,9,'r');G.pts([[12,7],[12,8],[17,7],[17,8]],'r');G.rect(14,7,15,8,'x');G.px(13,6,'w');   // occhio
+  G.line(11,5,13,6,'x').line(18,5,16,6,'x');                           // palpebre arrabbiate
+  for(const [x,y] of [[5,8],[5,12],[5,16],[22,8],[22,12],[22,16]])G.pts([[x,y],[x+1,y],[x+2,y-1],[x+1,y+1]],'m');   // rune
+  G.rect(20,22,21,25,'R');G.px(20,25,'.');                             // segnalibro
+  G.tri([[0,0],[4,0],[2,3]],'P');G.tri([[25,0],[29,1],[27,4]],'P');G.tri([[0,22],[4,24],[1,25]],'P');   // pagine svolazzanti
+  G.pts([[1,1],[2,1],[26,1],[27,2],[2,23]],'q');
+  G.pts([[7,0],[22,3],[9,24],[27,24],[29,15],[0,15]],'m');             // scintille di magia
+  BOSS3.bs_grimoire={pal:{V:'#5a2a6a',A:'#efe2c0',a:'#c8b890',P:'#e6dab8',q:'#8a7a60',Y:'#e0b040',M:'#3a0e1e',t:'#f6f2e6',w:'#ffffff',r:'#ff3a3a',x:'#1a1018',m:'#c46cff',R:'#c02a3a'},rows:G.rows()}})();
+/* ORCO CUOCO: orco verde grasso, cappello da cuoco, grembiule macchiato, mannaia */
+(()=>{const G=Grid(30,30);
+  G.ell(14,19,10,8,'G');                                               // pancione
+  G.rect(8,15,20,25,'A').ell(14,25,6,2,'A');G.rect(8,15,20,15,'a');  // grembiule
+  G.pts([[10,18],[11,18],[11,19],[17,21],[18,21],[13,23],[16,17],[9,22]],'D');G.pts([[12,20],[18,24],[15,19]],'R');   // macchie
+  G.ell(3.5,18,2.6,4.5,'G');G.ell(3.5,23,2.2,2,'G');                  // braccio sinistro
+  G.ell(24.5,14,2.6,3.6,'G');G.ell(25.5,10,2,1.8,'G');                // braccio alzato
+  G.rect(25,4,26,9,'W');G.rect(21,0,29,4,'S');G.rect(21,4,29,4,'s');G.px(23,1,'x');G.pts([[27,2],[28,3]],'R');   // mannaia
+  G.rect(8,26,12,28,'G').rect(16,26,20,28,'G');G.rect(7,29,12,29,'x').rect(16,29,21,29,'x');   // gambe
+  G.ell(14,9.5,5.6,4.4,'G');G.pts([[8,8],[7,7],[6,7],[20,8],[21,7],[22,7]],'G');   // testa e orecchie
+  G.line(10,7,13,8,'x').line(18,7,15,8,'x');G.pts([[11,8],[12,9],[17,8],[16,9]],'r');G.pts([[11,9],[17,9]],'x');   // sopracciglia e occhi
+  G.ell(14,10,1.4,1,'N');                                               // nasone
+  G.line(10,12,18,12,'x');G.pts([[10,11],[18,11]],'w');G.pts([[12,13],[13,13],[15,13],[16,13]],'x');   // bocca e zanne
+  G.ell(14,1.8,4.6,2,'A');G.rect(10,2,18,4,'A');G.rect(10,4,18,4,'a'); // cappello da cuoco
+  BOSS3.bs_ogrecook={pal:{G:'#6a9a3a',N:'#4f7a2a',A:'#f0f0ea',a:'#c4c4bc',D:'#8a5a30',R:'#b02a2a',S:'#c8d0da',s:'#7a828c',W:'#5a3a1e',x:'#1a1a14',r:'#ff3a2a',w:'#fff6d8'},rows:G.rows()}})();
+/* ARMATURA ANIMATA: armatura vuota, occhi luminosi nell'elmo, spadone e scudo */
+(()=>{const G=Grid(28,31);
+  G.rect(4,1,5,17,'S');G.pts([[4,0],[5,0]],'S');G.rect(2,18,8,18,'Y');G.rect(4,19,5,22,'W');G.pts([[4,23],[5,23]],'Y');   // spadone
+  G.rect(9,26,12,30,'A').rect(15,26,18,30,'A');G.rect(8,30,12,30,'x').rect(15,30,19,30,'x');   // gambe
+  G.rect(9,12,18,21,'A');G.rect(9,22,18,25,'A');G.rect(9,22,18,22,'k');G.line(13,13,13,21,'k');   // corazza e fiancali
+  G.rect(10,21,17,21,'m');                                             // vuoto alla vita
+  G.rect(6,14,8,19,'A');G.ell(5,20,1.8,1.6,'A');                       // braccio sullo spadone
+  G.ell(8,12,3,2.4,'A').ell(19,12,3,2.4,'A');                          // spallacci
+  G.rect(16,11,25,19,'B').tri([[16,19],[25,19],[20.5,27]],'B');G.rect(16,11,25,11,'Y');G.line(16,11,20.5,27,'Y');G.line(25,11,20.5,27,'Y');   // scudo
+  G.rect(20,13,21,22,'R').rect(18,15,23,16,'R');                       // emblema
+  G.ell(13.5,6,4,4.4,'A');G.rect(10,11,17,11,'m');                     // elmo e collo vuoto
+  G.rect(10,6,17,7,'x');G.pts([[11,6],[12,6],[15,6],[16,6]],'e');G.pts([[11,7],[16,7]],'e');   // visiera e occhi
+  G.line(13,8,13,10,'k').line(14,8,14,10,'k');
+  G.pts([[13,1],[14,0],[15,0],[16,0],[17,1],[18,2],[19,3],[19,4]],'R');   // pennacchio
+  BOSS3.bs_armor={pal:{A:'#9aa2b2',k:'#4a505c',m:'#7a3aa8',x:'#121218',e:'#ffe040',S:'#dce2ea',Y:'#d6a634',W:'#5a3a1e',B:'#3a4a78',R:'#c0302a'},rows:G.rows()}})();
+/* VESCOVO ZOMBIE: mitra, pastorale, paramenti strappati, pelle verde */
+(()=>{const G=Grid(28,31);
+  G.line(4,5,4,30,'W',1);                                              // pastorale
+  G.pts([[4,4],[4,3],[5,2],[6,1],[7,1],[8,2],[8,3],[7,4],[6,4]],'Y');   // ricciolo
+  G.rect(8,13,20,30,'V').tri([[8,15],[4,30],[8,30]],'V').tri([[20,15],[24,30],[20,30]],'V');   // casula
+  G.rect(5,27,23,30,'A');                                              // camice bianco
+  G.pts([[6,30],[9,30],[13,30],[18,30],[21,30],[23,29],[5,29],[16,30]],'.');   // orlo strappato
+  G.rect(13,13,15,27,'Y').rect(11,17,17,18,'Y');                      // stola con croce
+  G.pts([[9,20],[10,24],[19,22],[18,26],[7,26]],'D');                  // strappi
+  G.ell(8,14,3,2.4,'V').ell(20,14,3,2.4,'V');                          // spalle
+  G.rect(5,14,8,18,'V');G.rect(4,18,6,20,'G');G.px(3,19,'G');         // braccio e mano sul bastone
+  G.rect(20,14,23,19,'V');G.rect(21,20,24,21,'G');G.pts([[21,22],[23,22],[25,21]],'x');   // mano artigliata
+  G.ell(14,10,3.7,3.2,'G');                                            // testa
+  G.pts([[12,11],[16,9],[11,9],[15,12]],'g');                          // marciume
+  G.rect(11,9,12,10,'x').rect(15,9,16,10,'x');G.pts([[12,9],[16,10]],'r');   // occhi
+  G.rect(12,12,16,12,'x');G.pts([[12,12],[14,12],[16,12]],'A');       // denti
+  G.rect(10,3,18,7,'A').tri([[10,4],[14,0],[18,4]],'A');               // mitra
+  G.rect(10,7,18,7,'Y').rect(14,1,14,7,'Y').rect(12,3,16,3,'Y');      // bordi e croce dorati
+  BOSS3.bs_bishop={pal:{V:'#5b2a72',D:'#3a1a4a',A:'#e6dfcc',Y:'#d6a634',G:'#8fae63',g:'#5d7a3e',x:'#1a1420',r:'#ff4a5a',W:'#6a4a2a'},rows:G.rows()}})();
+/* TROLL INGORDO: enorme, pancione, cosciotto in mano, tovagliolo al collo */
+(()=>{const G=Grid(32,30);
+  G.ell(16,18,11,8.5,'T');G.ell(16,21,7,5.5,'B');G.px(16,22,'x');     // corpo e pancia
+  G.pts([[8,15],[23,14],[10,20],[22,19]],'D');                        // verruche
+  G.ell(4,17,3,5,'T');G.ell(4,23,2.6,2.3,'T');                         // braccio sinistro
+  G.ell(27.5,15,3,4.5,'T');G.ell(27.5,10.5,2.4,2,'T');                // braccio alzato
+  G.rect(27,6,28,9,'A');G.pts([[26,9],[29,9]],'A');G.ell(27.5,3.5,3,3,'M');G.pts([[26,2],[28,1]],'m');G.px(30,3,'.');G.px(30,2,'.');   // cosciotto morsicato
+  G.rect(8,26,13,28,'T').rect(19,26,24,28,'T');G.pts([[8,29],[10,29],[12,29],[19,29],[21,29],[23,29]],'x');   // gambe
+  G.tri([[10,11],[22,11],[16,18]],'A');for(const [x,y] of [[12,11],[14,11],[16,11],[18,11],[20,11],[13,13],[15,13],[17,13],[19,13],[14,15],[16,15],[15,17]])G.px(x,y,'R');   // tovagliolo a quadri
+  G.ell(16,6.5,4.8,4,'T');G.pts([[10,5],[11,6],[22,5],[21,6]],'T');   // testa e orecchie
+  G.pts([[14,2],[15,1],[17,2],[16,1]],'H');                           // ciuffo
+  G.ell(16,7.5,1.6,1.4,'D');                                           // nasone
+  G.pts([[14,6],[18,6]],'r');G.line(13,5,15,5,'x').line(17,5,19,5,'x');   // occhi
+  G.line(13,10,19,10,'x');G.pts([[13,9],[19,9]],'w');                 // bocca e zanne
+  BOSS3.bs_troll={pal:{T:'#6f8a6a',B:'#a8b48c',D:'#4a6248',H:'#3a3020',A:'#f2f0e8',R:'#c83232',M:'#a8582a',m:'#e8a060',x:'#161a14',r:'#ff3a2a',w:'#fff6d8'},rows:G.rows()}})();
+/* VAMPIRO: mantello a collo alto nero/rosso, pelle pallida, canini, pipistrelli */
+(()=>{const G=Grid(28,31);
+  G.tri([[14,9],[2,30],[26,30]],'K');G.pts([[2,30],[5,30],[9,30],[19,30],[23,30],[26,30]],'.');   // mantello
+  G.tri([[14,13],[7,30],[21,30]],'R');                                 // fodera rossa
+  G.rect(11,13,16,30,'U');G.rect(13,13,14,17,'W');G.px(13,13,'r');G.px(14,13,'r');   // abito, camicia, gemma
+  G.rect(11,29,16,30,'x');G.line(13,21,13,28,'x');                     // gambe
+  G.tri([[4,2],[11,13],[8,14]],'K').tri([[23,2],[16,13],[19,14]],'K'); // collo alto
+  G.tri([[5,4],[10,12],[9,13]],'R').tri([[22,4],[17,12],[18,13]],'R');
+  G.rect(5,18,7,19,'P');G.pts([[5,20],[7,20]],'P');           // mano artigliata
+  G.rect(21,15,23,16,'P');G.pts([[21,14],[23,14]],'P');
+  G.ell(13.5,8,3.4,3.6,'P');G.pts([[9,7],[9,8],[18,7],[18,8]],'P');   // testa e orecchie a punta
+  G.ell(13.5,5,3.8,1.8,'H');G.pts([[13,7],[14,7],[10,6],[17,6]],'H'); // capelli a punta
+  G.line(11,7,12,8,'x').line(16,7,15,8,'x');G.pts([[12,8],[15,8]],'r');G.pts([[12,7],[15,7]],'P');   // occhi
+  G.line(12,11,15,11,'x');G.pts([[12,12],[15,12]],'w');               // bocca e canini
+  for(const [x,y] of [[3,2],[24,2],[24,24],[3,24]]){G.pts([[x-3,y-2],[x-2,y-1],[x-1,y],[x,y],[x+1,y],[x+2,y-1],[x+3,y-2],[x-3,y-1],[x+3,y-1],[x-2,y],[x+2,y],[x,y+1],[x-1,y-1],[x+1,y-1]],'Q');G.px(x,y,'r')}   // pipistrelli
+  BOSS3.bs_vampire={pal:{K:'#241a2c',R:'#b0202e',U:'#3a3044',W:'#e8e4ee',P:'#d8dcec',H:'#14101a',Q:'#4a3058',x:'#0e0a10',r:'#ff3040',w:'#ffffff'},rows:G.rows()}})();
+/* IL CARCERIERE: gigante incappucciato, mazzo di chiavi, catena con palla */
+(()=>{const G=Grid(30,31);
+  G.rect(9,24,13,29,'P').rect(16,24,20,29,'P');G.rect(8,30,13,30,'x').rect(16,30,21,30,'x');   // gambe
+  G.ell(14.5,17,8,7.5,'V');G.rect(7,21,22,22,'x');G.rect(13,21,15,22,'Y');G.line(10,12,14,20,'x');G.line(19,12,15,20,'x');   // gilet di cuoio e cinghie
+  G.ell(5,14,2.8,2.6,'K');G.rect(4,15,6,17,'K');G.rect(3,18,6,20,'P');G.ell(4.5,21.5,2.1,1.7,'K');   // braccio sinistro e bracciale
+  G.ell(24,14,2.8,2.6,'K');G.rect(23,15,25,17,'K');G.rect(23,18,26,20,'P');G.ell(24.5,21.5,2.1,1.7,'K');   // braccio destro
+  for(let a=0;a<14;a++)G.px(4.5+Math.cos(a/14*6.283)*2.2,25+Math.sin(a/14*6.283)*2.2,'Y');   // anello delle chiavi
+  G.rect(2,27,2,30,'Y');G.pts([[1,29],[1,30]],'Y');G.rect(5,27,5,30,'Y');G.pts([[6,29],[6,30]],'Y');G.line(7,26,9,29,'Y');G.pts([[9,28],[10,29]],'Y');   // chiavi
+  G.line(25,23,26,26,'S',1);G.pts([[25,24],[26,26]],'s');            // catena
+  G.ell(26.5,28,2.6,2.4,'B');G.pts([[25,27],[26,27]],'w');            // palla di ferro
+  G.ell(14.5,7,5.5,6,'H');G.pts([[14,0],[15,0]],'H');                 // cappuccio
+  G.ell(14.5,8,3.4,3.4,'x');G.pts([[13,8],[16,8]],'r');G.pts([[12,8],[17,8]],'z');   // volto in ombra e occhi
+  G.ell(14.5,13,6,1.6,'H');                                            // mantellina
+  BOSS3.bs_jailer={pal:{H:'#4e3e30',V:'#7a4e2a',K:'#c89870',P:'#3a3434',Y:'#e8b830',S:'#9aa0aa',s:'#5a606a',B:'#4a4e58',w:'#b0b8c4',x:'#120e0c',r:'#ff3020',z:'#a01810'},rows:G.rows()}})();
+/* ARCIMAGO OSCURO: cappello a punta, barba, bastone con cristallo, aura */
+(()=>{const G=Grid(28,31);
+  G.tri([[14,10],[3,30],[24,30]],'V');G.rect(4,29,23,30,'Y');          // tunica
+  G.pts([[8,22],[18,25],[11,27],[16,18],[7,28]],'z');                  // stelle sulla tunica
+  G.tri([[8,13],[2,20],[7,20]],'V');G.ell(3,19,1.6,1.4,'K');           // manica e mano sinistra
+  G.ell(3,15,2,2,'m');G.pts([[3,15]],'w');G.pts([[1,12],[5,12],[0,16],[6,16]],'m');   // incantesimo
+  G.line(23,4,23,30,'W');                                              // bastone
+  G.tri([[18,12],[24,18],[19,20]],'V');G.ell(22.5,16,1.6,1.4,'K');     // manica e mano destra
+  G.tri([[23,0],[21,3],[25,3]],'C').tri([[21,3],[25,3],[23,6]],'C');G.px(22,2,'w');   // cristallo
+  G.pts([[20,1],[26,1],[19,4],[27,5],[21,7],[25,7]],'m');              // aura del cristallo
+  G.ell(13.5,11,3,2.6,'K');                                            // viso
+  G.tri([[10,12],[17,12],[13.5,23]],'A');G.line(12,13,15,13,'x');      // barba
+  G.line(11,9,12,9,'x').line(16,9,15,9,'x');G.pts([[12,10],[15,10]],'e');   // occhi luminosi
+  G.ell(13.5,8,7,1.4,'D');G.tri([[8,8],[19,8],[20,0]],'D');G.tri([[17,1],[21,0],[22,3]],'D');   // cappello
+  G.rect(9,7,18,7,'R');G.pts([[14,4],[17,3]],'z');                     // fascia e stelle
+  G.pts([[0,4],[1,24],[27,12],[26,24],[6,3],[0,9]],'m');               // particelle d'aura
+  BOSS3.bs_archmage={pal:{V:'#3e2a68',D:'#241a3c',R:'#8a2a8a',Y:'#d6a634',z:'#ffd84a',K:'#e2bc98',A:'#e4e4ee',W:'#5a3a24',C:'#8a5cff',m:'#c87aff',w:'#ffffff',x:'#16121c',e:'#ff4a30'},rows:G.rows()}})();
+/* MINOTAURO: corna, anello al naso, ascia bipenne */
+(()=>{const G=Grid(32,28);
+  G.line(27,4,27,27,'W',1);                                            // manico
+  G.tri([[27,7],[31,3],[31,13]],'S').tri([[27,7],[23,3],[23,13]],'S');  // lame
+  G.ell(14,18,8,6,'F');G.ell(14,17,4.5,3.2,'L');                       // busto, petto
+  G.ell(4.5,16,2.6,4,'F').ell(23.5,15,2.6,4,'F');                      // braccia
+  G.ell(4.5,21,2.3,2,'F').ell(25.5,12,2.2,2,'F');                      // pugni (destro sul manico)
+  G.rect(8,22,20,24,'R');G.pts([[10,24],[13,24],[17,24]],'D');        // perizoma
+  G.rect(9,25,12,27,'F').rect(16,25,19,27,'F');G.rect(9,27,12,27,'x').rect(16,27,19,27,'x');   // gambe e zoccoli
+  G.ell(14,7,4.6,4,'F');G.rect(7,7,9,8,'F').rect(19,7,21,8,'F');      // testa e orecchie
+  G.ell(14,10.3,3.4,2.2,'N');                                           // muso
+  G.pts([[12,10],[16,10]],'x');G.pts([[13,12],[14,13],[15,12]],'Y');   // narici e anello
+  G.pts([[9,5],[8,5],[8,4],[7,4],[7,3],[6,3],[6,2],[5,2],[5,1],[6,1],[6,0]],'B');   // corno sinistro
+  G.pts([[19,5],[20,5],[20,4],[21,4],[21,3],[22,3],[22,2],[23,2],[23,1],[22,1],[22,0]],'B');   // corno destro
+  G.pts([[13,3],[14,3],[15,3],[14,2]],'D');                           // ciuffo
+  G.pts([[11,7],[17,7]],'r');G.pts([[10,6],[11,6],[17,6],[18,6]],'x');   // occhi e sopracciglia
+  BOSS3.bs_minotaur={pal:{F:'#7a4a2c',L:'#9a6640',N:'#c08a70',B:'#eee4c8',R:'#9e2a2a',D:'#6a1a1a',S:'#b8c0cc',W:'#5a3a1e',Y:'#ffcc3d',x:'#1a1210',r:'#ff4a3a'},rows:G.rows()}})();
+/* SCORPIONE GIGANTE: chele grandi, coda col pungiglione alzata */
+(()=>{const G=Grid(32,24);
+  for(const x of [13,17,21,25]){G.line(x,18,x-2,22,'D');G.line(x-2,22,x-3,23,'D')}   // zampe
+  for(const [x,y,r] of [[25,16,2.6],[27.5,13,2.4],[28.5,9.5,2.2],[27.5,6,2],[25,3.5,1.9],[22,2.5,1.8]])G.ell(x,y,r,r,'O');   // coda
+  G.tri([[20,1],[20,4],[16,5]],'S');G.px(15,6,'g');                    // pungiglione e veleno
+  G.ell(18,16,8,3.6,'O');for(const x of [14,18,22])G.line(x,13,x,19,'D');   // corpo segmentato
+  G.ell(9.5,15.5,3.6,3,'O');G.pts([[8,13],[10,13]],'r');G.pts([[9,13]],'x');   // testa e occhi
+  G.line(7,14,5,10,'O',1);G.ell(5,7.5,2.8,2.6,'O');G.line(4,6,1,3,'O',1);G.px(0,4,'O');G.line(3,9,0,10,'O',1);   // chela alta aperta
+  G.line(7,18,5,20,'O',1);G.ell(4,20.5,2.4,2,'O');G.line(3,19,0,18,'O');G.line(3,22,0,22,'O');   // chela bassa
+  G.pts([[7,17],[8,18]],'w');                                          // tenaglie della bocca
+  BOSS3.bs_scorpion={pal:{O:'#b04a2a',D:'#6a2418',S:'#f0d070',g:'#8aff4a',r:'#ffe040',x:'#1a0e0a',w:'#f0e0c0'},rows:G.rows()}})();
+/* BASILISCO DI CRISTALLO: serpente-lucertola con cristalli azzurri, occhi brillanti */
+(()=>{const G=Grid(32,24);
+  G.ell(20,18.5,10,4,'G');G.ell(29,14,2,2.6,'G');G.pts([[30,11],[31,10]],'G');   // spire e coda
+  G.ell(20,20.5,8,1.6,'B');                                            // ventre
+  G.rect(13,21,14,23,'G').rect(25,21,26,23,'G');G.pts([[12,23],[24,23],[15,23],[27,23]],'x');   // zampette
+  G.ell(14,15,3,3,'G');G.ell(11,11.5,3,3,'G');                         // collo
+  for(const [x,y,h] of [[16,15,4],[19,15,5],[22,15,4],[25,15,3],[13,11,3],[10,8,3],[28,12,2]])G.tri([[x-1,y],[x+1,y],[x,y-h]],'C');   // cristalli
+  G.pts([[19,11],[22,12],[16,12]],'c');
+  G.ell(7.5,8,5,3.6,'G');G.ell(2.8,9.6,2.8,2.2,'G');                   // testa e muso
+  G.line(0,10,7,11,'x');G.pts([[1,11],[3,11],[5,11]],'w');            // bocca e denti
+  G.line(4,5,9,5,'x');G.rect(5,6,8,7,'e');G.pts([[6,6],[7,6]],'w');G.pts([[7,7],[7,6]],'x');G.px(6,6,'w');   // occhio brillante
+  G.pts([[1,8]],'x');G.tri([[9,4],[11,4],[11,0]],'C');G.tri([[6,4],[8,4],[7,1]],'C');   // narice e cristalli sulla testa
+  BOSS3.bs_basilisk={pal:{G:'#3a8a6a',B:'#a8d090',C:'#5ad0f0',c:'#d4f6ff',e:'#ffee40',x:'#0e1a16',w:'#ffffff'},rows:G.rows()}})();
+/* RE DEI RATTI: ratto in piedi, corona storta, mantello logoro, rattini */
+(()=>{const G=Grid(28,30);
+  G.rect(7,12,21,27,'V');G.pts([[7,27],[9,26],[11,27],[16,27],[19,26],[21,27],[8,22],[20,20]],'.');   // mantello logoro
+  G.line(19,24,23,24,'N');G.line(23,24,26,20,'N');G.px(26,19,'N');    // coda
+  G.ell(14,19,6,7,'F');G.ell(14,20,3.6,5,'B');                         // corpo e pancia
+  G.ell(8,19,1.6,1.4,'N');G.ell(20,17,1.6,1.4,'N');G.line(21,25,21,10,'W');G.ell(21,9,1.6,1.6,'A');   // zampe e scettro d'osso
+  G.rect(10,26,12,27,'N').rect(16,26,18,27,'N');                       // piedi
+  G.ell(9,4,2.4,2.4,'F').ell(19,4,2.4,2.4,'F');G.ell(9,4,1.2,1.2,'N').ell(19,4,1.2,1.2,'N');   // orecchie
+  G.ell(14,8,4.5,3.8,'F');G.ell(14,11,2.4,2,'F');G.px(14,12,'k');      // testa e muso
+  G.pts([[12,8],[16,8]],'r');G.line(11,7,12,7,'x').line(17,7,16,7,'x');   // occhi
+  G.pts([[13,13],[14,13]],'w');G.line(9,11,11,12,'q').line(19,11,17,12,'q');   // dentoni e baffi
+  G.line(12,4,18,2,'Y',1);G.pts([[12,3],[15,1],[15,2],[18,0],[19,1]],'Y');G.px(15,3,'r');   // corona storta
+  for(const [x,y,d] of [[4,28,-1],[23,28,1]]){G.line(x-2*d,y,x-5*d,y-1,'N');G.ell(x,y,2.4,1.4,'D');G.ell(x+3*d,y-1,1.5,1.2,'D');G.pts([[x+2*d,y-3],[x+2*d,y-2]],'N');G.px(x+3*d,y-1,'r');G.px(x+5*d,y-1,'k')}   // rattini
+  BOSS3.bs_ratking={pal:{F:'#7a6a62',D:'#56484a',B:'#b0a092',N:'#e89a9a',V:'#6a2a5a',W:'#e8e0cc',A:'#efe8d8',Y:'#e8b830',k:'#d06070',r:'#ff3030',w:'#fffbe8',x:'#141012',q:'#d8d0c8'},rows:G.rows()}})();
+/* SPETTRO DELLA BIBLIOTECA: fantasma azzurro con occhiali e libri fluttuanti */
+(()=>{const G=Grid(28,28);
+  G.ell(14,10,7,7,'C');G.tri([[7,11],[21,11],[19,24]],'C');G.tri([[19,20],[19,24],[23,27]],'C');   // corpo e coda
+  for(let y=19;y<28;y++)for(let x=0;x<28;x++)if((x+y)%2===0&&y>21)G.px(x,y,G.g[y][x]==='C'?'c':'.');   // dissolvenza
+  G.ell(5.5,13,2,3,'C').ell(22.5,13,2,3,'C');G.pts([[4,16],[23,16]],'C');   // braccia spettrali
+  G.ell(11,9,2.2,2.2,'q').ell(17,9,2.2,2.2,'q');G.ell(11,9,1.2,1.2,'w').ell(17,9,1.2,1.2,'w');G.pts([[13,9],[14,9],[15,9]],'q');   // occhiali
+  G.pts([[11,9],[17,9]],'r');                                          // occhi
+  G.ell(14,14,1.6,2,'M');                                              // bocca che geme
+  G.pts([[8,5],[9,4]],'c');                                            // riflesso
+  for(const [x,y,k] of [[0,1,'R'],[22,0,'G'],[0,21,'V'],[23,19,'R']]){G.rect(x,y,x+4,y+3,k);G.rect(x+4,y+1,x+4,y+2,'A');G.rect(x,y,x,y+3,'D');G.px(x+2,y+1,'Y')}   // libri
+  G.pts([[6,0],[26,7],[2,8],[25,25]],'c');
+  BOSS3.bs_libghost={pal:{C:'#7ec8f0',c:'#c8ecff',q:'#2a3448',w:'#e8f8ff',r:'#ff4a4a',M:'#1e3a5a',R:'#8a5530',G:'#2f4f8a',V:'#5a3a8a',A:'#efe6cc',D:'#2a1c14',Y:'#e0b040'},rows:G.rows()}})();
+/* RE FUNGO: cappello rosso a pois, faccia arrabbiata, corona, spore */
+(()=>{const G=Grid(28,30);
+  G.ell(10,28,3.2,1.6,'S').ell(18,28,3.2,1.6,'S');                     // piedi
+  G.ell(14,21,7,6.5,'S');G.ell(4.5,20,2,1.6,'S').ell(23.5,20,2,1.6,'S');   // gambo e braccia
+  G.ell(14,12,13,8.5,'R');G.rect(0,15,27,21,'.');G.ell(14,21,7,6.5,'S');G.ell(4.5,20,2,1.6,'S').ell(23.5,20,2,1.6,'S');   // cappello
+  G.rect(3,14,25,15,'U');G.ell(14,21,7,6.5,'S');                       // lamelle
+  for(const [x,y,r] of [[8,8,2],[17,6,2.2],[22,10,1.6],[4,12,1.3],[13,11,1.5],[24,13,1]])G.ell(x,y,r,r*0.8,'W');   // pois
+  G.line(10,17,12,18,'x').line(18,17,16,18,'x');G.pts([[12,19],[16,19],[11,19],[17,19]],'r');   // occhi arrabbiati
+  G.line(11,23,17,23,'x');G.pts([[11,24],[17,24]],'x');G.pts([[12,22],[14,22],[16,22]],'w');   // bocca ringhiosa
+  G.rect(10,2,18,4,'Y');G.pts([[10,1],[10,0],[12,1],[14,1],[14,0],[16,1],[18,1],[18,0]],'Y');G.px(14,3,'r');   // corona
+  G.pts([[1,2],[25,1],[1,24],[26,24],[3,5],[27,7]],'z');               // spore
+  BOSS3.bs_mushking={pal:{R:'#d0302a',W:'#f4f0e4',U:'#d8c0a0',S:'#ecdcbc',Y:'#f0c030',x:'#1a1210',r:'#ff3030',w:'#ffffff',z:'#c8e060'},rows:G.rows()}})();
+/* REGINA RAGNO: ragno enorme scuro, segni rossi, tanti occhi, piccola corona */
+(()=>{const G=Grid(32,26);
+  for(const [kx,ky,fx,fy] of [[8,4,3,14],[5,8,1,19],[5,13,1,24],[8,17,5,25]]){G.line(13,15,kx,ky,'L',1);G.line(kx,ky,fx,fy,'L');G.line(17,15,31-kx,ky,'L',1);G.line(31-kx,ky,31-fx,fy,'L');G.px(kx,ky,'R');G.px(31-kx,ky,'R')}   // zampe
+  G.ell(15.5,10,7,5.5,'K');G.tri([[15.5,7],[13.5,5],[17.5,5]],'R');G.tri([[15.5,7],[13.5,9],[17.5,9]],'R');G.pts([[11,7],[20,7],[10,11],[21,11]],'R');   // addome e clessidra
+  G.ell(15.5,19,5,4,'K');                                              // cefalotorace
+  G.rect(13,14,18,15,'Y');G.pts([[13,13],[13,12],[15,13],[16,13],[15,12],[16,12],[18,13],[18,12]],'Y');G.px(15,14,'c');G.px(16,14,'c');   // coroncina
+  G.pts([[13,18],[14,17],[17,17],[18,18],[12,19],[19,19]],'r');G.pts([[14,19],[15,19],[16,19],[17,19],[14,20],[17,20]],'e');   // tanti occhi
+  G.pts([[14,22],[14,23],[17,22],[17,23],[13,24],[18,24]],'w');        // cheliceri
+  BOSS3.bs_spiderqueen={pal:{K:'#2e2638',L:'#54456a',R:'#d02a3a',r:'#ff3a3a',e:'#ffd040',w:'#e8e0d0',Y:'#f0c030',c:'#ff4a8a'},rows:G.rows()}})();
+/* DEMONE DI FUOCO: rosso, corna, capelli di fiamma, ali, tridente */
+(()=>{const G=Grid(32,31);
+  G.tri([[11,13],[0,2],[2,19]],'W');G.tri([[19,13],[30,3],[29,17]],'W');   // ali
+  G.line(11,13,0,2,'x');G.line(11,13,3,9,'x');G.line(19,13,30,3,'x');G.line(19,13,28,10,'x');   // ossa delle ali
+  G.pts([[1,18],[2,15],[29,16],[30,13]],'.');
+  G.line(19,24,24,28,'R');G.tri([[23,28],[27,27],[25,30]],'R');       // coda
+  G.rect(10,24,13,28,'R').rect(17,24,20,28,'R');G.rect(9,29,13,30,'x').rect(17,29,21,30,'x');   // gambe e zoccoli
+  G.ell(15,18,6,6.5,'R');G.rect(10,22,20,24,'K');G.pts([[12,15],[18,15],[15,17],[15,19]],'D');   // torso e cintura
+  G.ell(7.5,16,2.4,4,'R');G.ell(7,20.5,2,1.8,'R');                    // braccio sinistro
+  G.ell(22.5,14,2.4,3.5,'R');G.ell(24.5,13,1.8,1.6,'R');              // braccio sul tridente
+  G.line(25,3,25,30,'S');G.rect(22,4,28,4,'Y');G.rect(22,0,22,4,'Y').rect(25,0,25,4,'Y').rect(28,0,28,4,'Y');G.pts([[22,0],[25,0],[28,0]],'S');   // tridente
+  G.ell(25,13,1.8,1.6,'R');
+  G.tri([[11,7],[19,7],[15,0]],'O');G.tri([[11,7],[14,5],[12,1]],'O');G.tri([[19,7],[16,5],[18,1]],'O');G.tri([[13,7],[17,7],[15,2]],'F');G.pts([[12,3],[18,3]],'F');   // capelli di fiamma
+  G.ell(15,9.5,3.8,3.6,'R');                                           // testa
+  G.pts([[11,8],[10,7],[9,6],[9,5],[8,4],[8,3],[19,8],[20,7],[21,6],[21,5],[22,4],[22,3]],'B'); // corna
+  G.line(12,8,14,9,'x').line(18,8,16,9,'x');G.pts([[13,10],[14,10],[16,10],[17,10]],'e');   // occhi
+  G.line(13,12,17,12,'x');G.pts([[13,11],[17,11],[14,12],[16,12]],'w');   // ghigno e zanne
+  BOSS3.bs_firedemon={pal:{R:'#c8322a',D:'#8a1e1a',W:'#5a1a2a',K:'#2a1a1a',O:'#ff8a1e',F:'#ffd84a',B:'#e8dcc0',S:'#6a6470',Y:'#e8b830',e:'#ffee40',w:'#ffffff',x:'#160c0c'},rows:G.rows()}})();
+/* MIMIC: forziere con denti, lingua e occhi */
+(()=>{const G=Grid(30,25);
+  G.rect(3,13,26,23,'W').rect(3,13,26,14,'S').rect(3,22,26,23,'S').rect(7,13,8,23,'S').rect(21,13,22,23,'S');   // cassa
+  G.rect(4,7,25,12,'M');                                                // bocca
+  for(let x=4;x<=24;x+=3){G.pts([[x,8],[x+1,8],[x,9]],'t');G.pts([[x+1,12],[x+2,12],[x+2,11]],'t')}   // denti
+  G.rect(3,1,26,6,'W').rect(3,5,26,6,'S').rect(7,1,8,6,'S').rect(21,1,22,6,'S');   // coperchio
+  G.ell(12,3,1.8,1.4,'Y').ell(17,3,1.8,1.4,'Y');G.pts([[12,3],[17,3]],'x');G.line(10,1,13,2,'x').line(19,1,16,2,'x');   // occhi
+  G.ell(15,13,3.2,1.6,'T').rect(14,14,16,16,'T');G.px(15,15,'D');     // lingua penzolante
+  G.rect(13,18,16,20,'Y');G.px(14,19,'x');                            // serratura
+  G.pts([[3,24],[5,24],[24,24],[26,24]],'x');                         // artigli
+  G.pts([[1,22],[2,23],[28,23],[27,22],[0,23]],'Y');                  // monete
+  BOSS3.bs_mimic={pal:{W:'#8a5a30',S:'#8c929c',M:'#3a0e16',t:'#f4efe0',T:'#e05a7a',D:'#a03050',Y:'#ffcc3d',x:'#1a1210'},rows:G.rows()}})();
+/* CAPITANO PIRATA: tricorno con teschio, benda, barba, uncino, sciabola */
+(()=>{const G=Grid(30,31);
+  G.rect(8,13,19,27,'C').tri([[8,15],[5,27],[8,27]],'C').tri([[19,15],[22,27],[19,27]],'C');   // giacca lunga
+  G.rect(11,13,16,26,'A');G.pts([[12,15],[12,18],[12,23],[15,16],[15,24]],'D');               // camicia
+  G.rect(8,20,19,21,'B');G.rect(12,20,14,21,'Y');G.px(13,20,'x');                            // cinturone
+  G.pts([[8,15],[8,18],[8,24],[19,17],[19,23]],'Y');                                          // bottoni d'oro
+  G.rect(9,27,12,30,'P').rect(15,27,18,30,'P');G.rect(8,30,12,30,'x').rect(15,30,19,30,'x');  // stivali
+  G.rect(5,14,8,20,'C');G.rect(4,20,7,21,'A');G.rect(5,22,6,22,'S');                         // braccio e polsino
+  G.pts([[5,23],[5,24],[4,25],[3,25],[2,24],[2,23]],'S');                                     // uncino
+  G.rect(19,10,22,15,'C');G.rect(20,9,23,10,'A');G.ell(22,7.5,1.6,1.4,'K');                  // braccio alzato
+  G.rect(20,6,24,6,'Y');G.pts([[21,5],[23,5]],'Y');                                           // elsa
+  G.pts([[23,4],[24,3],[24,2],[25,1],[26,0],[22,4]],'S');G.pts([[23,3],[24,1],[25,0],[23,2]],'s');   // lama curva
+  G.ell(13.5,9,3.8,3.4,'K');                                                                  // testa
+  G.ell(13.5,12.3,4.2,2.6,'H');G.pts([[11,15],[13,15],[15,15],[16,14]],'H');                 // barba
+  G.rect(12,11,15,11,'x');G.pts([[12,11],[14,11]],'w');                                       // ghigno
+  G.line(10,6,17,9,'x');G.rect(15,8,16,9,'x');                                                // benda
+  G.rect(11,8,12,8,'x');G.px(11,8,'r');G.line(10,7,12,7,'x');                                 // occhio cattivo
+  G.ell(13.5,3.8,6,2.6,'T');G.rect(5,5,22,6,'T');G.pts([[4,4],[4,5],[23,4],[23,5]],'T');     // tricorno
+  G.rect(5,6,22,6,'Y');G.pts([[4,4],[23,4]],'Y');                                             // bordo d'oro
+  G.rect(12,2,15,4,'w');G.pts([[12,3],[14,3]],'x');G.pts([[13,4],[15,4]],'x');G.pts([[11,5],[16,5]],'w');   // teschio
+  BOSS3.bs_pirate={pal:{C:'#a32a2e',A:'#e6dfcc',D:'#b8ad94',B:'#5a3a1e',Y:'#e0b040',P:'#3a2a24',S:'#c8ced8',s:'#8a909a',K:'#e8b890',H:'#2e2420',T:'#3a3446',x:'#1a1214',r:'#ff3a3a',w:'#ffffff'},rows:G.rows()}})();
+/* CAPITANO FANTASMA: pirata spettrale verde-azzurro, tricorno logoro, sciabola, niente gambe */
+(()=>{const G=Grid(30,30);
+  G.ell(14,15,7,5.5,'C').rect(8,15,20,23,'C');                         // giacca
+  G.tri([[8,22],[20,22],[14,29]],'C');for(let y=24;y<30;y++)for(let x=0;x<30;x++)if((x+y)%2&&G.g[y][x]==='C')G.px(x,y,'c');   // coda di nebbia
+  G.pts([[9,24],[11,26],[18,25],[16,27],[7,23]],'.');                  // strappi
+  G.rect(13,14,15,22,'D');G.pts([[12,16],[12,19],[16,16],[16,19]],'Y');   // bottoni d'oro
+  G.ell(5,15,2.4,3.6,'C').ell(23,14,2.4,3.6,'C');                       // maniche
+  G.ell(4.5,19.5,1.6,1.4,'S');G.ell(24.5,11,1.6,1.4,'S');              // mani
+  G.line(25,10,29,1,'B',1);G.rect(23,9,26,10,'Y');                      // sciabola
+  G.ell(14,10,4.2,3.8,'S');                                             // teschio pallido
+  G.rect(11,9,12,10,'x').rect(16,9,17,10,'x');G.pts([[12,9],[16,9]],'g');   // orbite con luce verde
+  G.px(14,11,'x');G.rect(12,13,16,13,'x');G.pts([[12,13],[14,13],[16,13]],'S');   // naso e denti
+  G.tri([[6,6],[22,6],[14,0]],'K').rect(6,5,22,6,'K');G.rect(7,6,21,6,'Y');G.pts([[13,3],[14,2],[15,3],[14,4]],'S');   // tricorno con teschietto
+  G.pts([[2,4],[27,14],[1,22],[26,24],[3,11]],'c');                     // fuochi fatui
+  BOSS3.bs_ghostcap={pal:{C:'#4aa890',c:'#8ae0c8',D:'#2a6a5a',S:'#dff4ea',K:'#1e3a34',Y:'#d6c34a',B:'#b8e8dc',H:'#a8d8c8',g:'#7dff9a',x:'#0a1a16'},rows:G.rows()}})();
+/* GRANCHIO GIGANTE: chela enorme, occhi sugli steli */
+(()=>{const G=Grid(32,26);
+  for(let i=0;i<3;i++){G.line(7,17+i*2,2,21+i*2,'R',1);G.px(1,22+i*2,'R');G.line(20,18+i*2,24,22+i*2,'R',1);G.px(25,23+i*2,'R')}   // zampe
+  G.ell(13.5,16,9.5,5.5,'R');G.ell(13.5,19.5,6,1.8,'O');                                      // corpo e pancia
+  G.pts([[7,14],[9,13],[18,13],[20,15],[6,17],[21,17]],'D');                                  // macchie
+  G.rect(10,6,11,12,'R').rect(16,6,17,12,'R');                                                // steli
+  G.ell(10.5,4,2.2,2.2,'W').ell(16.5,4,2.2,2.2,'W');G.rect(10,4,11,5,'x').rect(16,4,17,5,'x');G.pts([[11,4],[16,4]],'r');   // occhi
+  G.pts([[9,2],[10,2],[11,2],[16,2],[17,2],[18,2],[9,3],[18,3]],'x');                          // palpebre cattive
+  G.rect(10,17,17,18,'x');G.pts([[10,17],[12,17],[14,17],[16,17],[11,18],[13,18],[15,18],[17,18]],'w');   // bocca con denti
+  G.line(5,15,3,12,'R',1);G.ell(3,10,2.2,2,'R');G.tri([[1,10],[0,5],[3,9]],'R').tri([[4,9],[6,5],[5,10]],'R');G.pts([[0,5],[6,5]],'O');   // chela piccola
+  G.line(21,15,23,13,'R',1);G.ell(25.5,13,5,4,'R');                                          // braccio e palmo grande
+  G.tri([[20,12],[25,11],[21,0]],'R').tri([[25,11],[31,13],[30,0]],'R');                     // dita aperte della chela
+  G.pts([[21,0],[21,1],[30,0],[30,1]],'O');G.pts([[22,6],[23,9],[28,5],[27,8]],'O');         // punte e dentelli
+  G.pts([[24,14],[27,15],[29,12]],'D');
+  G.pts([[2,1],[4,0],[1,3],[29,22],[30,20]],'c');                                             // bolle
+  BOSS3.bs_crab={pal:{R:'#cc3a2a',O:'#f0a070',D:'#8a2018',W:'#f4f0e4',x:'#1a1210',r:'#ff3030',w:'#ffffff',c:'#9fe0ff'},rows:G.rows()}})();
+/* CANNONIERE SCHELETRO: bandana, cannone con miccia, palle di cannone */
+(()=>{const G=Grid(32,28);
+  G.ell(3,25.5,2,2,'I').ell(7,25.5,2,2,'I').ell(5,22.5,2,2,'I');G.pts([[2,24],[6,24],[4,21]],'q');   // pila di palle
+  G.rect(9,21,16,24,'U');G.pts([[9,24],[11,24],[15,24]],'.');G.pts([[12,22],[14,23]],'u');   // brache strappate
+  G.line(10,25,10,26,'B').line(15,25,15,26,'B');G.rect(9,27,11,27,'P').rect(14,27,16,27,'P');   // ossa e scarpe
+  G.line(12,11,12,20,'B');for(const y of [12,14,16,18])G.line(9,y,15,y,'B');                 // costole
+  G.ell(12,20.5,3,1.2,'B');G.rect(8,11,16,11,'B');                                           // bacino e spalle
+  G.line(8,12,6,17,'B').line(6,17,8,20,'B');                                                  // braccio sinistro
+  G.line(16,12,18,15,'B').line(18,15,20,13,'B');G.pts([[20,12],[21,12]],'B');               // braccio destro
+  G.line(21,12,23,8,'W');G.pts([[23,7],[24,6]],'o');G.pts([[23,6],[25,7],[24,5]],'l');        // miccia accesa
+  G.ell(12,6.5,4.2,3.8,'B');G.rect(10,10,14,11,'B');                                         // teschio
+  G.ell(10.3,6.5,1.4,1.3,'x').ell(13.8,6.5,1.4,1.3,'x');G.pts([[10,6],[14,6]],'r');        // orbite
+  G.px(12,8,'x');G.rect(10,10,14,10,'x');G.pts([[10,10],[12,10],[14,10]],'w');               // naso e denti
+  G.ell(12,3.6,4.6,2,'R');G.rect(7,4,17,4,'R');G.pts([[9,3],[13,2],[15,4]],'w');            // bandana a pois
+  G.pts([[17,5],[18,6],[18,7],[19,8],[17,6]],'R');                                            // nodo
+  G.ell(26,22,3,3,'W');G.ell(26,22,1,1,'P');G.rect(19,20,29,21,'W');                          // ruota e affusto
+  G.rect(19,14,29,18,'I');G.rect(28,13,30,19,'I');G.rect(22,14,22,18,'i');G.pts([[30,16]],'x');   // canna
+  G.px(20,13,'I');G.pts([[20,12]],'o');                                                       // focone
+  BOSS3.bs_gunner={pal:{B:'#e8e2cc',U:'#3a5a8a',u:'#2a4060',P:'#3a2a24',W:'#7a5030',I:'#3c4048',i:'#5a606a',q:'#7a808a',R:'#c42a2a',x:'#141014',r:'#ff4a2a',w:'#ffffff',o:'#ff9a20',l:'#fff070'},rows:G.rows()}})();
+/* CUOCO DI BORDO: cappello sporco, gamba di legno, mestolo gigante, pentola */
+(()=>{const G=Grid(31,30);
+  G.ell(15,18,9,7.5,'T');for(const y of [12,14,16,18,20,22,24])G.line(6,y,24,y,'t');         // maglia a righe
+  G.rect(11,13,19,25,'A').ell(15,23,5,2.5,'A');G.pts([[13,16],[14,17],[17,20],[12,21],[18,15],[16,23]],'D');   // grembiule macchiato
+  G.rect(10,25,13,28,'P');G.rect(9,29,13,29,'x');G.rect(17,25,18,29,'W');G.px(17,29,'x');   // stivale e gamba di legno
+  G.ell(4.5,17,2.5,3.5,'T');G.ell(4.5,20.5,1.8,1.6,'K');                                      // braccio sinistro
+  G.rect(0,21,8,26,'I');G.rect(0,20,8,20,'i');G.ell(4,20,3.5,0.8,'g');G.pts([[2,19],[5,18],[7,19]],'g');G.pts([[3,22],[6,24]],'i');   // pentola
+  G.ell(25,15,2.5,3.5,'T');G.ell(25,11.5,1.8,1.6,'K');                                       // braccio destro alzato
+  G.line(25,11,27,4,'S',1);G.ell(27.5,2.5,3,2.3,'S');G.ell(27.5,2,2,1.2,'g');G.px(29,5,'g');   // mestolo gigante
+  G.rect(13,12,17,13,'K');G.ell(15,9,4.5,3.8,'K');                                           // testa
+  G.pts([[11,10],[12,11],[18,11],[19,10],[13,12],[17,12]],'k');                                // barba ispida
+  G.line(11,7,14,8,'x').line(19,7,16,8,'x');G.pts([[13,8],[17,8]],'x');G.pts([[13,8]],'r');G.pts([[17,8]],'r');   // occhi
+  G.ell(15,10.5,1.4,0.8,'N');G.pts([[12,11],[13,11],[17,11],[18,11]],'H');G.rect(13,12,17,12,'x');G.pts([[14,12],[16,12]],'w');   // naso, baffi, bocca
+  G.ell(15,2.5,5.5,2.6,'A');G.rect(11,3,19,6,'A');G.rect(10,6,20,6,'a');                    // cappello da cuoco
+  G.pts([[12,2],[17,1],[18,4],[13,5],[16,3]],'D');                                            // macchie sul cappello
+  BOSS3.bs_shipcook={pal:{T:'#2e4a7a',t:'#e8e8e8',A:'#ece6d4',a:'#c8bca0',D:'#a88a5a',P:'#3a2a24',W:'#8a5a30',K:'#e8b890',k:'#b08060',N:'#d88a70',H:'#4a2a18',I:'#5a5e66',i:'#8a9098',g:'#7ac040',S:'#c8ced8',x:'#1a1214',r:'#ff3a3a',w:'#ffffff'},rows:G.rows()}})();
+/* SIRENA: coda verde-azzurra, capelli lunghi, tridente, sguardo cattivo */
+(()=>{const G=Grid(30,31);
+  G.ell(14,10,6,5.5,'H');G.rect(8,10,11,21,'H').rect(17,10,20,19,'H');G.pts([[7,13],[7,17],[7,20],[21,12],[21,16],[8,22],[10,22],[20,20]],'H');   // capelli lunghi
+  G.ell(14,21,5,3.5,'F');G.line(13,24,11,27,'F',1);G.line(11,27,6,28,'F',1);G.line(6,28,4,27,'F',1);   // fianchi e coda arricciata
+  G.tri([[5,27],[0,22],[1,27]],'f').tri([[5,27],[0,30],[3,30]],'f');                          // pinna
+  G.pts([[11,20],[13,21],[15,20],[17,21],[12,22],[14,23],[16,22],[12,25],[9,28],[7,28]],'s');   // squame
+  G.rect(11,13,17,19,'K');G.ell(14,13.5,4,1.6,'K');                                           // busto
+  G.pts([[11,15],[12,15],[13,15],[15,15],[16,15],[17,15],[12,16],[16,16]],'P');              // conchiglie
+  G.line(10,14,8,18,'K',1);G.ell(9,19,1.3,1.2,'K');                                           // braccio sul fianco
+  G.line(18,14,21,12,'K',1);                                                                  // braccio col tridente
+  G.line(23,1,23,30,'Y');G.rect(20,3,26,3,'Y');G.line(20,0,20,3,'Y').line(26,0,26,3,'Y');G.line(23,0,23,2,'Y');G.pts([[20,0],[23,0],[26,0]],'S');   // tridente
+  G.ell(22.5,12,1.5,1.3,'K');
+  G.ell(14,7.5,3.6,3.6,'K');G.ell(14,4,4,1.6,'H');G.pts([[10,5],[18,5],[10,6],[18,6]],'H');  // testa e frangia
+  G.line(11,6,13,7,'x').line(17,6,15,7,'x');G.pts([[12,8],[16,8]],'l');   // occhi cattivi
+  G.pts([[13,10],[14,10],[15,10],[16,9]],'m');                                                // ghigno
+  G.pts([[12,2],[14,1],[16,2]],'P');                                                          // perle
+  BOSS3.bs_siren={pal:{H:'#7a2a8a',F:'#2aa890',f:'#4ad8c8',s:'#1a7a70',K:'#c0e4d4',P:'#f0a8c8',Y:'#e0b040',S:'#fff0a0',x:'#141018',l:'#ffe040',m:'#7a1a3a'},rows:G.rows()}})();
+/* PAPPAGALLO GIGANTE: becco aperto, piumaggio rosso blu giallo, cappellino pirata */
+(()=>{const G=Grid(30,30);
+  G.rect(4,27,27,28,'W');G.pts([[6,29],[25,29]],'W');                                         // trespolo
+  G.tri([[14,22],[12,29],[18,29]],'B').tri([[16,22],[17,29],[21,28]],'R');                    // coda
+  G.ell(16,17,7,8,'R');G.ell(15,19,4,4,'O');                                                  // corpo
+  G.ell(20,17,5,7,'B');G.ell(20,12.5,4.5,2.5,'Y');G.pts([[21,23],[23,22],[18,24]],'B');       // ala
+  for(const y of [15,18,21])G.line(17,y,24,y+1,'b');
+  G.pts([[13,26],[15,26],[17,26],[19,26],[14,25],[18,25]],'G');                                // artigli
+  G.ell(14,8.5,6,5,'R');                                                                      // testa
+  G.ell(12,7.5,2.6,2.3,'w');G.rect(11,7,12,8,'x');G.px(12,7,'r');G.line(9,5,13,6,'x');       // occhio
+  G.tri([[9,6],[1,8],[9,11]],'N');G.pts([[1,9],[2,10],[1,10]],'N');                           // becco superiore uncinato
+  G.tri([[9,12],[4,14],[9,15]],'N');                                                          // becco inferiore
+  G.tri([[9,10],[3,11],[9,13]],'M');G.pts([[6,12],[7,12],[8,12]],'Q');                       // bocca aperta e lingua
+  G.ell(15.5,3.5,5.5,1.7,'T');G.rect(9,4,22,4,'T');G.pts([[8,3],[23,3]],'T');G.rect(9,5,22,5,'Y');   // cappellino
+  G.rect(15,2,16,3,'w');G.px(15,3,'x');                                                       // teschietto
+  G.pts([[3,4],[4,3],[2,2]],'w');                                                             // squawk
+  BOSS3.bs_parrot={pal:{R:'#d63030',O:'#e85a40',B:'#2a62c8',b:'#1a3a8a',Y:'#f0c030',W:'#7a5030',G:'#6a6a70',N:'#e8dcc0',M:'#5a1018',Q:'#e07080',T:'#3a3446',x:'#141014',r:'#ff3030',w:'#ffffff'},rows:G.rows()}})();
+/* ARPIA: ali grigio-viola, artigli, capelli selvaggi */
+(()=>{const G=Grid(32,28);
+  G.tri([[13,10],[0,1],[3,21]],'V').tri([[19,10],[31,1],[28,21]],'V');                       // ali
+  G.pts([[1,4],[0,7],[1,11],[1,15],[2,19],[30,4],[31,7],[30,11],[30,15],[29,19]],'V');
+  for(let i=0;i<4;i++){G.line(12,11,1+i,5+i*4,'v');G.line(20,11,30-i,5+i*4,'v')}             // penne
+  G.ell(16,19,4.5,4.5,'V');G.pts([[13,21],[16,22],[19,21],[14,19],[18,19]],'v');            // ventre piumato
+  G.line(14,23,13,25,'Y').line(18,23,19,25,'Y');                                              // zampe
+  G.pts([[11,26],[12,26],[13,26],[14,26],[18,26],[19,26],[20,26],[21,26],[11,27],[14,27],[18,27],[21,27]],'S');   // artigli
+  G.rect(14,12,18,15,'K');G.ell(16,12,3.5,1.6,'K');                                          // busto
+  G.ell(16,7.5,3.2,3.2,'K');                                                                  // testa
+  G.pts([[11,3],[12,2],[13,1],[15,0],[17,1],[19,1],[20,3],[21,4],[12,5],[20,6],[11,6],[21,8],[12,9],[20,10],[19,9],[13,8],[10,4],[22,5]],'H');   // capelli selvaggi
+  G.ell(16,4.5,4,1.8,'H');
+  G.line(13,6,15,7,'x').line(19,6,17,7,'x');G.pts([[14,7],[18,7]],'r');                      // occhi
+  G.ell(16,9.6,1.3,0.9,'m');G.pts([[15,9],[17,9]],'w');                                       // bocca con zanne
+  BOSS3.bs_harpy={pal:{V:'#7a6a8e',v:'#4a3e5e',K:'#d8b0a0',H:'#b83a6a',Y:'#d8a030',S:'#e8e4d8',x:'#141018',r:'#ff3a3a',m:'#5a1018',w:'#ffffff'},rows:G.rows()}})();
+/* MEDICO FANTASMA: maschera a becco, cappello, mantello, sega chirurgica */
+(()=>{const G=Grid(30,31);
+  G.ell(14,19,7,7,'C');G.tri([[7,19],[21,19],[14,29]],'C');                                   // mantello
+  G.only((x,y)=>y>24&&(x+y)%3==0,'C','E');G.ell(13,29,2,1.2,'E');G.ell(17,30,1.5,1,'E');G.pts([[9,25],[19,24],[10,27]],'E');   // nebbia spettrale
+  G.line(14,14,14,24,'c');                                                                    // apertura mantello
+  G.ell(6.5,19,2,3.5,'C');G.ell(6,22.5,1.5,1.4,'E');                                         // braccio sinistro
+  G.rect(20,12,22,17,'C');G.ell(22,11,1.5,1.4,'E');                                          // braccio destro alzato
+  G.rect(21,6,22,10,'W');G.rect(22,2,29,5,'S');G.rect(22,5,29,5,'s');G.pts([[23,6],[25,6],[27,6],[29,6]],'s');G.rect(21,1,22,6,'W');   // sega
+  G.ell(14,10,4.5,4,'C');                                                                     // cappuccio
+  G.ell(13.5,10,3,2.8,'N');G.tri([[11,9],[1,14],[11,13]],'N');G.line(3,14,11,12,'n');       // maschera a becco
+  G.rect(11,8,12,9,'l').rect(15,8,16,9,'l');G.pts([[11,8],[15,8]],'w');G.line(13,8,14,8,'x');   // lenti luminose
+  G.ell(14,6,7.5,1.3,'T');G.rect(10,1,18,5,'T');G.rect(10,4,18,4,'B');                       // cappello
+  G.pts([[1,4],[3,2],[26,13],[27,15],[3,25]],'E');                                            // fuochi fatui
+  BOSS3.bs_ghostdoc={pal:{C:'#3e7a64',E:'#a8f0c0',c:'#2a5a48',N:'#e0d8b8',n:'#a89a78',T:'#2a2e34',B:'#8a3a3a',W:'#5a3a1e',S:'#c8d4d0',s:'#7a8a86',x:'#141418',l:'#d8ff50',w:'#ffffff'},rows:G.rows()}})();
+/* BANSHEE DELLA NEBBIA: urlo, capelli fluttuanti, coda di nebbia */
+(()=>{const G=Grid(30,31);
+  G.ell(15,7,7,5.5,'H');G.tri([[8,6],[1,0],[10,3]],'H').tri([[22,6],[29,0],[20,3]],'H').tri([[9,9],[0,7],[8,13]],'H').tri([[21,9],[30,7],[22,13]],'H');   // capelli fluttuanti
+  G.tri([[12,3],[11,0],[15,2]],'H').tri([[18,3],[19,0],[15,2]],'H');G.line(3,8,8,9,'h').line(27,8,22,9,'h').line(4,2,9,5,'h').line(26,2,21,5,'h');   // ciocche
+  G.tri([[9,14],[21,14],[15,27]],'A');G.ell(15,16,6,3.5,'A');                                 // corpo spettrale
+  G.line(15,26,18,29,'A',1);G.line(18,29,23,28,'A',1);                                        // coda
+  G.ell(9,27,3,1.5,'M').ell(22,25,2.5,1.3,'M').ell(26,29,3,1.3,'M').ell(13,30,3.5,1,'M').ell(5,30,2,0.8,'M');   // nebbia
+  G.pts([[12,19],[13,22],[17,20],[18,23],[15,25]],'a');                                       // drappeggi
+  G.tri([[10,14],[3,21],[9,20]],'A').tri([[20,14],[27,21],[21,20]],'A');                      // maniche
+  G.pts([[3,22],[5,22],[7,21],[27,22],[25,22],[23,21]],'A');G.pts([[2,23],[4,23],[6,22],[28,23],[26,23],[24,22]],'k');   // dita artigliate
+  G.ell(15,8.5,3.6,4.4,'A');                                                                  // testa
+  G.ell(13.3,7,1.1,1.3,'x').ell(16.7,7,1.1,1.3,'x');G.pts([[13,7],[17,7]],'c');              // orbite
+  G.ell(15,11.5,1.4,2.4,'m');G.px(15,10,'x');                                                 // bocca urlante
+  G.pts([[10,13],[9,15],[20,13],[21,15]],'c');                                                // onde dell'urlo
+  BOSS3.bs_banshee={pal:{A:'#dce2ea',a:'#aab4c4',H:'#a8b8e0',h:'#7888b8',k:'#c8d0e0',M:'#8e98a8',x:'#141820',c:'#7ae8ff',m:'#2a1a2a'},rows:G.rows()}})();
+/* BARILE ESPLOSIVO VIVENTE: miccia accesa, faccia cattiva, braccia corte, bombe */
+(()=>{const G=Grid(30,28);
+  G.rect(8,24,10,26,'D').rect(17,24,19,26,'D');G.rect(7,27,10,27,'x').rect(17,27,20,27,'x'); // gambe
+  G.rect(6,5,21,24,'W');G.ell(13.5,14.5,9.5,8,'W');                                           // botte
+  for(const x of [8,12,16,20])G.line(x,6,x,23,'D');                                           // doghe
+  G.rect(5,7,22,8,'S').rect(5,21,22,22,'S');G.pts([[7,7],[20,7],[7,21],[20,21]],'o');         // cerchi di ferro
+  G.ell(13.5,5,7.5,1.2,'L');                                                                  // coperchio
+  G.rect(8,10,19,19,'W');                                                                     // faccia sulle doghe
+  G.line(8,10,12,12,'x').line(19,10,15,12,'x');G.rect(10,12,11,13,'l').rect(16,12,17,13,'l');G.pts([[11,13],[16,13]],'r');   // occhi
+  G.rect(9,16,18,18,'x');G.pts([[9,16],[11,16],[13,16],[15,16],[17,16],[10,18],[12,18],[14,18],[16,18],[18,18]],'w');   // ghigno
+  G.ell(3.5,15,2,2.5,'D');G.ell(24,14,2,2.5,'D');                                            // braccine
+  G.ell(2.5,19,2.4,2.4,'I');G.pts([[2,16],[1,15]],'x');G.px(0,14,'o');G.pts([[1,18],[2,18]],'i');        // bomba sinistra
+  G.ell(26.5,18,2.4,2.4,'I');G.pts([[27,15],[28,14]],'x');G.px(29,13,'o');G.pts([[25,17],[26,17]],'i');   // bomba destra
+  G.line(14,4,15,2,'F');G.px(16,1,'F');G.pts([[17,0],[17,1],[16,0]],'o');G.pts([[18,0],[18,2],[16,2]],'l');   // miccia accesa
+  G.pts([[12,26],[14,27],[15,26],[23,26],[4,27]],'q');                                        // polvere
+  BOSS3.bs_powderkeg={pal:{W:'#9a6036',D:'#5a3418',L:'#b8804a',S:'#6a6e78',F:'#c8b080',I:'#3a3e4a',i:'#8a909c',x:'#141010',r:'#ff2a2a',l:'#ffe040',w:'#ffffff',o:'#ff8a20',q:'#3a3a3a'},rows:G.rows()}})();
+/* SERPENTE DI MARE: spire che escono dalle onde, cresta a pinna, fauci aperte */
+(()=>{const G=Grid(32,25);
+  const seg=(cx,cy,r)=>G.ell(cx,cy,r,r,'T');
+  for(let i=0;i<=24;i++){const t=i/24;G.ell(1+t*10,21-Math.sin(t*Math.PI)*9,1.7,1.9,'T')}      // prima spira
+  for(let i=0;i<=24;i++){const t=i/24;G.ell(11+t*10,21-Math.sin(t*Math.PI)*8,1.9,2.1,'T')}     // seconda spira
+  for(let i=0;i<=16;i++){const t=i/16;G.ell(21+t*3.5,20-t*12,2.3,2.3,'T')}                       // collo
+  G.only((x,y)=>y>=13&&(x+y)%5===0,'T','U');                            // squame
+  G.ell(25,6,4.5,3.4,'T');G.tri([[25,5],[31,7],[25,10]],'T');          // testa e muso
+  G.rect(27,8,31,9,'M');G.pts([[27,8],[29,8],[31,8],[28,9],[30,9]],'w');   // fauci con denti
+  G.pts([[24,4],[25,4]],'Y');G.px(25,4,'x');                            // occhio
+  G.tri([[20,4],[22,1],[23,9]],'F');G.tri([[4,12],[6,9],[8,13]],'F');G.tri([[14,13],[16,10],[18,14]],'F');   // pinne
+  const free=(x,y)=>x>=0&&x<32&&y>=0&&y<25&&G.g[y][x]==='.';const P=(x,y,k)=>{if(free(x,y))G.px(x,y,k)};
+  const drop=(x,y)=>{if(free(x,y)&&free(x,y+1)){G.px(x,y,'d');G.px(x,y+1,'D')}};
+  for(const bx of [1,11,21])for(const [dx,dy] of [[-2,23],[-3,22],[-4,21],[2,23],[3,22],[4,21],[-1,24],[1,24],[-5,20],[5,20]])P(bx+dx,dy,'D');   // spruzzi a corona dove le spire toccano terra
+  for(const [x,y] of [[1,14],[6,11],[16,9],[15,4],[18,1],[29,1],[31,4],[30,13],[27,15],[8,20],[16,20]])drop(x,y);   // gocce che volano
+  BOSS3.bs_seaserpent={pal:{D:'#5ab4ff',d:'#e8f8ff',T:'#2f8a7a',U:'#25695e',F:'#c8463a',M:'#3a0e16',w:'#ffffff',Y:'#ffe04a',x:'#101010',A:'#2f6fc0',a:'#d8f0ff',N:'#25579a'},rows:G.rows()}})();
 const BOSSES=[{img:'golem',name:'Golem di Pietra'},{img:'dragon',name:'Drago Rosso'},{img:'lich',name:'Re Scheletro'}];
 /* ---------- ambientazioni: castello, nave, dungeon ---------- */
 const F=(fl,a,b,l)=>[fl,a,b,l];
 const THEMES={
-castle:{label:'Castello',mixBoss:{img:'dragon',name:'Drago del Castello'},bosses:[{img:'golem',name:'Guardiano di Pietra'},{img:'lich',name:'Re Scheletro'},{img:'dragon',name:'Drago Rosso'}],mix:1,rooms:[
+castle:{label:'Castello',mixBoss:{img:'dragon',name:'Drago del Castello'},bosses:[{img:"bs_griffin",name:"Grifone del cortile"},{img:"bs_usurper",name:"Re usurpatore"},{img:"bs_grimoire",name:"Grimorio vivente"},{img:"bs_ogrecook",name:"Orco cuoco"},{img:"bs_armor",name:"Armatura animata"},{img:"bs_bishop",name:"Vescovo zombie"},{img:"bs_troll",name:"Troll ingordo"},{img:"bs_vampire",name:"Vampiro"},{img:"bs_jailer",name:"Il carceriere"},{img:"bs_archmage",name:"Arcimago oscuro"}],mix:1,rooms:[
  {n:'Cortile',floor:F('cobble','#8f897c','#857f73','#6a655c'),wall:['sky','#7fb8e8','#a8d4f5','#4f4b44'],deco:['grassedge','fountain','banners'],fx:'dust'},
  {n:'Sala del trono',floor:F('stone','#6f6a75','#66616c','#45414b'),wall:['brick','#5a5560','#524d58','#36323b'],deco:['carpet','throne','banners','torches'],fx:'dust'},
  {n:'Biblioteca',floor:F('wood','#8a5a34','#7f5230','#4a2e18'),wall:['brick','#5a4a40','#52443a','#36292a'],deco:['shelves','carpetH','candles'],fx:'dust'},
@@ -1239,7 +1716,7 @@ castle:{label:'Castello',mixBoss:{img:'dragon',name:'Drago del Castello'},bosses
  {n:'Bastioni di notte',floor:F('stone','#5a6070','#545a6a','#383d4a'),wall:['sky','#141c36','#22305a','#383d4a'],deco:['lanternsTop','banners','cannonsDeck'],fx:'dust',dark:.25},
  {n:'Prigioni',floor:F('stone','#4a4a4e','#444448','#2c2c30'),wall:['brick','#3e3e44','#38383e','#222226'],deco:['cells','bones','torches'],fx:'drip',dark:.4},
  {n:'Torre del mago',floor:F('stone','#5a4a72','#54446a','#362a4a'),wall:['brick','#4a3c60','#443658','#2a2040'],deco:['windows','carpet','crystals'],fx:'sparkle',dark:.15}]},
-ship:{label:'Nave',mixBoss:{img:'kraken',name:'Kraken del Ripasso'},bosses:[{img:'kraken',name:'Kraken'},{img:'lich',name:'Capitano Fantasma'},{img:'dragon',name:'Serpente di Mare'}],mix:11,rooms:[
+ship:{label:'Nave',mixBoss:{img:'kraken',name:'Kraken del Ripasso'},bosses:[{img:"bs_pirate",name:"Capitano pirata"},{img:"bs_ghostcap",name:"Capitano Fantasma"},{img:"bs_crab",name:"Granchio gigante"},{img:"bs_gunner",name:"Cannoniere scheletro"},{img:"bs_shipcook",name:"Cuoco di bordo"},{img:"bs_siren",name:"Sirena"},{img:"bs_parrot",name:"Pappagallo gigante"},{img:"bs_harpy",name:"Arpia"},{img:"bs_ghostdoc",name:"Medico fantasma"},{img:"bs_banshee",name:"Banshee della nebbia"},{img:"bs_powderkeg",name:"Barile esplosivo"},{img:"kraken",name:"Kraken"},{img:"bs_seaserpent",name:"Serpente di Mare"}],mix:11,rooms:[
  {n:'Ponte principale',floor:F('wood','#a0703c','#966836','#5a3a1c'),wall:['sea','#2f7fd6','#8fd0ff'],deco:['mast','ropes','crates'],fx:'none'},
  {n:'Cabina del capitano',floor:F('wood','#7a4a2a','#704426','#3e2412'),wall:['plank','#5a3820','#4e301a','#2e1a0c'],deco:['portholes','carpet','maptable','candles'],fx:'dust'},
  {n:'Stiva',floor:F('wood','#5a3a20','#52341c','#2e1c0c'),wall:['plank','#432a16','#3b2412','#22140a'],deco:['barrels','crates','ropes','lanterns'],fx:'dust',dark:.35},
@@ -1253,7 +1730,7 @@ ship:{label:'Nave',mixBoss:{img:'kraken',name:'Kraken del Ripasso'},bosses:[{img
  {n:'Santabarbara',floor:F('wood','#4a3018','#422a14','#22140a'),wall:['plank','#3a2410','#321e0c','#1a0e06'],deco:['barrels','crates','lanterns'],fx:'dust',dark:.45},
  {n:'Ponte nella tempesta',floor:F('wood','#6a5a4a','#605244','#3a3028'),wall:['sea','#1a3050','#5a7a9a'],deco:['mast','ropes','barrels'],fx:'rain',dark:.25},
  {n:'Ponte di notte',floor:F('wood','#5a4a3a','#524234','#2e241a'),wall:['sea','#0e1a36','#3a5a8a'],deco:['mast','lanterns','cannonsDeck'],fx:'none',dark:.3}]},
-dungeon:{label:'Dungeon',mixBoss:{img:'lich',name:'Lich del Ripasso'},bosses:[{img:'golem',name:'Golem delle Rovine'},{img:'lich',name:'Lich'},{img:'dragon',name:'Drago degli Abissi'}],mix:11,rooms:[
+dungeon:{label:'Dungeon',mixBoss:{img:'lich',name:'Lich del Ripasso'},bosses:[{img:"golem",name:"Golem delle Rovine"},{img:"bs_minotaur",name:"Minotauro"},{img:"lich",name:"Lich"},{img:"bs_scorpion",name:"Scorpione gigante"},{img:"bs_basilisk",name:"Basilisco di cristallo"},{img:"bs_ratking",name:"Re dei ratti"},{img:"bs_libghost",name:"Spettro della biblioteca"},{img:"bs_mushking",name:"Re fungo"},{img:"bs_spiderqueen",name:"Regina ragno"},{img:"bs_firedemon",name:"Demone di fuoco"},{img:"bs_mimic",name:"Mimic"},{img:"dragon",name:"Drago degli Abissi"}],mix:11,rooms:[
  {n:'Ingresso del dungeon',floor:F('stone','#5a5a60','#545459','#36363a'),wall:['brick','#48484e','#424248','#28282c'],deco:['torches','cobwebs','bones'],fx:'dust',dark:.25},
  {n:'Corridoio di pietra',floor:F('stone','#4e5058','#484a52','#2e3036'),wall:['brick','#404248','#3a3c42','#24262a'],deco:['torches','banners','cobwebs'],fx:'drip',dark:.3},
  {n:'Cripta',floor:F('tile','#4a4650','#44404a','#2a2830'),wall:['brick','#3a3640','#34303a','#201e24'],deco:['coffins','candles','cobwebs'],fx:'drip',dark:.4},
@@ -1273,7 +1750,7 @@ let room={outdoor:true,top:10,torches:[],fx:'none',dark:0},vign=null;
 const motes=Array.from({length:26},()=>({x:Math.random()*W,y:Math.random()*H,s:.5+Math.random(),o:Math.random()*6}));
 function themeOf(id){return THEMES[CAMP_THEME[id]]||null}
 function roomOf(id,ch){const th=themeOf(id);if(!th)return{n:BIOMES[(ch<0?5:ch)%BIOMES.length].n};return th.rooms[ch<0?th.mix:ch%th.rooms.length]}
-function bossFor(id,ch){const th=themeOf(id);if(ch<0)return th?th.mixBoss:{img:'dragon',name:'Drago del Ripasso'};return(th?th.bosses:BOSSES)[ch%3]}
+function bossFor(id,ch){const th=themeOf(id);if(ch<0)return th?th.mixBoss:{img:'dragon',name:'Drago del Ripasso'};const L=th?th.bosses:BOSSES;return L[ch%L.length]}
 /* ---------- mostri per ambientazione ---------- */
 const MONS={
  slime:{n:{it:['Uno slime','Slime'],de:['Ein Schleim','Schleim'],fr:['Un slime','Slime']}},
