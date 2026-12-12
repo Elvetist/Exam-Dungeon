@@ -2005,7 +2005,7 @@ function ask(target,boss){
     const long=q.type==='long';
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
     const a=$('ans');a.focus();
-    a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();check()}});
+    a.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();if(!long||e.ctrlKey||e.metaKey){e.preventDefault();check()}}});
     $('btnAns').onclick=check;$('btnSkip').onclick=()=>{if(!answered&&qReady())resolve(false)};
   }
   show('ovQuiz')}
@@ -2039,7 +2039,7 @@ function resolve(ok,note){
   const b=$('btnAns');if(b)b.disabled=true;const sk=$('btnSkip');if(sk)sk.disabled=true;
   $('qNext').hidden=false;$('btnNext').focus();saveAll();hud()}
 function next(){
-  const {t,ok}=cur;cur=null;
+  if(!cur)return;const {t,ok}=cur;cur=null;
   if(ok&&isBoss){const d=Math.hypot(t.x-S.p.x,t.y-S.p.y)||1;t.x+=(t.x-S.p.x)/d*45;t.y=Math.max(20,t.y+(t.y-S.p.y)/d*45);t.hit=1.5}
   if(ok){S.kills+=isBoss?0:1;if(!isBoss)t.hit=1;S.shots.push({x:S.p.x,y:S.p.y-6,to:t,col:(WEAPONS.find(w=>w.id===look.weapon)||WEAPONS[0]).col})}
   else if(isBoss){const d=Math.hypot(t.x-S.p.x,t.y-S.p.y)||1;t.x+=(t.x-S.p.x)/d*60;t.y=Math.max(20,t.y+(t.y-S.p.y)/d*60);t.hit=1}
@@ -2192,7 +2192,7 @@ function dAsk(){if(!D||!D.game)return;const g=D.game;if(g.over)return;
     body.querySelector('button').focus()}
   else{const long=q.type==='long';
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
-    const a=$('ans');a.focus();a.addEventListener('keydown',e=>{if(e.key==='Enter'&&(!long||e.ctrlKey||e.metaKey)){e.preventDefault();dCheck()}});
+    const a=$('ans');a.focus();a.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();if(!long||e.ctrlKey||e.metaKey){e.preventDefault();dCheck()}}});
     $('btnAns').onclick=dCheck;$('btnSkip').onclick=()=>{if(qReady())dResolve(false)}}
   show('ovQuiz')}
 function dCheck(){if(!D||!D.cur||D.cur.answered)return;const q=D.cur.q,v=$('ans').value.trim();if(!v)return;
