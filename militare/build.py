@@ -52,7 +52,8 @@ rep("const {rows,hand}=heroGrid(L);", "milPal(pal,L);let {rows,hand}=heroGrid(L)
 
 # soldati del treno: il cavallo accanto al soldato; anteprima dell'armeria larga quanto serve
 rep("g.drawImage(body,hx,hy,2,1,hx,hy,2,1);\n  return c}", "g.drawImage(body,hx,hy,2,1,hx,hy,2,1);\n  return milMount(c,L)}")
-rep("pv.clearRect(0,0,18,31);pv.drawImage(IMG.sub,0,0)", "{const im=IMG.sub,w=im.trimW||im.width;pv.canvas.width=w;pv.canvas.height=im.height;const k=Math.min(6,176/w);pv.canvas.style.width=w*k+'px';pv.canvas.style.height=im.height*k+'px';pv.imageSmoothingEnabled=false;pv.drawImage(im,im.trimX||0,0,w,im.height,0,0,w,im.height)}")
+rep("function heroPv(c,im,big){c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(im,0,0)}",
+    "function heroPv(c,im,big){const w=im.trimW||im.width;c.width=w;c.height=im.height;const k=Math.min(big?6:3,(big?176:88)/w);c.style.width=w*k+'px';c.style.height=im.height*k+'px';const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(im,im.trimX||0,0,w,im.height,0,0,w,im.height)}")
 # strato eroe prima della prima costruzione del soldato
 rep("\nIMG.sub=buildHero(look);\n", "\n" + hero + "\nIMG.sub=buildHero(look);\n")
 # strato mondo dopo i mostri e le ambientazioni
@@ -70,7 +71,7 @@ rep("+pick('race',RACES,tr('race'))", "")
 rep("+cols('suit',SUIT,tr('suit'))+cols('acc',ACC,tr('acc'))", "")
 rep("pick('outfit',OUTFITS[look.cls].map((o,i)=>({id:i,n:o.n})),tr('outfit'))", "milOutfits()")
 rep("    else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;",
-    "    else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){const c=+b.dataset.c;if(wallet.shells<c){$('lookMsg').textContent=tr('need')(c,wallet.shells);return}wallet.shells-=c;wallet.owned.push(b.dataset.own);$('lookMsg').textContent=tr('bought');look.outfit=+v}\n"
+    "    else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){lookTry={k:'outfit',val:+v,own:b.dataset.own,c:+b.dataset.c,n:b.textContent.split(' · ')[0]};$('lookMsg').textContent='';renderLook();$('buyBox')&&$('buyBox').scrollIntoView({block:'nearest',behavior:'smooth'});return}\n"
     "    else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;")
 # poteri delle funzioni: ogni funzione usa uno dei sei poteri del gioco base
 for old in ['knight', 'mage', 'barb', 'paladin', 'archer', 'rogue']:

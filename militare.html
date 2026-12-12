@@ -107,6 +107,9 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .ch .st{font:700 16px "GameFont";color:var(--gold);white-space:nowrap}
 .look{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:start}
 @media(max-width:560px){.look{grid-template-columns:minmax(0,1fr)}}
+.buy{display:flex;gap:12px;align-items:center;margin-top:8px;padding:10px;border:2px solid var(--gold);border-radius:8px;background:#0006}
+.buy canvas{width:54px;height:93px;flex:none;image-rendering:pixelated;background:#5a3a20;border:2px solid #0d0703;border-radius:4px}
+.buy .row{margin-top:8px}.buy p{margin:0}.sw button.try{outline:3px dashed var(--gold);outline-offset:2px}
 #pv{width:108px;height:186px;image-rendering:pixelated;background:radial-gradient(ellipse 60% 14% at 50% 92%,#0006,transparent),repeating-linear-gradient(0deg,#5a3a20 0 10px,#4e321a 10px 11px),#5a3a20;border:3px solid #0d0703;box-shadow:inset 0 0 0 2px #7a4f2a,inset 0 0 16px #000a;border-radius:6px;justify-self:center}
 .opt{margin-bottom:10px}.opt>span{display:block;font:700 15px "GameFont";margin-bottom:4px}
 .sw{display:flex;flex-wrap:wrap;gap:6px}
@@ -271,7 +274,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
  card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
  qs:n=>n+' domande',defeated:'sconfitto',mixed:'Ripasso misto',mixedSub:'domande da tutti i capitoli',coins:n=>'Monete: '+n,cost:c=>c+' monete',
- hat:'Cappello',weapon:'Arma',sex:'Sesso',body:'Corporatura',outfit:'Vestito della classe',hairSt:'Acconciatura',beard:'Barba',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',
+ hat:'Cappello',weapon:'Arma',sex:'Sesso',body:'Corporatura',outfit:'Vestito della classe',hairSt:'Acconciatura',beard:'Barba',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',tryH:'Anteprima',buyBtn:c=>'Compra per '+c,cancelBtn:'Annulla',tryMsg:'Ecco come ti starebbe. Vuoi comprarlo?',
  saved:(c,q,n)=>`Salvato: ${c} capitoli, ${q} domande. La trovi tra le campagne come "${n}".`,noneValid:'Nessuna domanda valida trovata.',sure:'Sicuro? Tocca di nuovo',resetDone:'Progressi e stelle azzerati (monete e vestiti restano).',
  loaded:f=>`Caricato "${f}".`,copied:'Prompt copiato: incollalo in una chat con Claude, poi copia il risultato nel mazzo e premi Salva.',copyFail:'Copia non riuscita: il prompt è nel riquadro, selezionalo e copialo.',notesHere:'(incolla qui i tuoi appunti)',
  genShort:'Incolla almeno qualche paragrafo di appunti.',genReading:'Claude sta leggendo i tuoi appunti…',genWriting:n=>`Sto scrivendo le domande… (${n})`,genAdded:(n,c)=>`Aggiunte ${n} domande in ${c} capitoli. Controllale a destra, poi gioca la campagna.`,
@@ -293,7 +296,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
  card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
  qs:n=>n+' Fragen',defeated:'besiegt',mixed:'Gemischte Wiederholung',mixedSub:'Fragen aus allen Kapiteln',coins:n=>'Münzen: '+n,cost:c=>c+' Münzen',
- hat:'Hut',weapon:'Waffe',sex:'Geschlecht',body:'Statur',outfit:'Klassen-Outfit',hairSt:'Frisur',beard:'Bart',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',
+ hat:'Hut',weapon:'Waffe',sex:'Geschlecht',body:'Statur',outfit:'Klassen-Outfit',hairSt:'Frisur',beard:'Bart',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',tryH:'Vorschau',buyBtn:c=>'Kaufen für '+c,cancelBtn:'Abbrechen',tryMsg:'So würde es dir stehen. Möchtest du es kaufen?',
  saved:(c,q,n)=>`Gespeichert: ${c} Kapitel, ${q} Fragen. Du findest sie bei den Kampagnen als «${n}».`,noneValid:'Keine gültigen Fragen gefunden.',sure:'Sicher? Nochmal tippen',resetDone:'Fortschritt und Sterne zurückgesetzt (Münzen und Kleidung bleiben).',
  loaded:f=>`«${f}» geladen.`,copied:'Prompt kopiert: Füge ihn in einen Chat mit Claude ein, kopiere das Ergebnis in den Stapel und klicke auf Speichern.',copyFail:'Kopieren fehlgeschlagen: Der Prompt steht im Feld, markiere und kopiere ihn.',notesHere:'(hier deine Notizen einfügen)',
  genShort:'Füge mindestens ein paar Absätze Notizen ein.',genReading:'Claude liest deine Notizen…',genWriting:n=>`Fragen werden geschrieben… (${n})`,genAdded:(n,c)=>`${n} Fragen in ${c} Kapiteln hinzugefügt. Prüfe sie rechts und spiele dann die Kampagne.`,
@@ -315,7 +318,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
  card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
  qs:n=>n+' questions',defeated:'vaincu',mixed:'Révision mixte',mixedSub:'questions de tous les chapitres',coins:n=>'Pièces : '+n,cost:c=>c+' pièces',
- hat:'Chapeau',weapon:'Arme',sex:'Sexe',body:'Corpulence',outfit:'Tenue de classe',hairSt:'Coiffure',beard:'Barbe',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',
+ hat:'Chapeau',weapon:'Arme',sex:'Sexe',body:'Corpulence',outfit:'Tenue de classe',hairSt:'Coiffure',beard:'Barbe',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',tryH:'Aperçu',buyBtn:c=>'Acheter pour '+c,cancelBtn:'Annuler',tryMsg:'Voici le résultat. Tu veux l’acheter ?',
  saved:(c,q,n)=>`Enregistré : ${c} chapitres, ${q} questions. Tu la trouves dans les campagnes sous « ${n} ».`,noneValid:'Aucune question valide trouvée.',sure:'Sûr ? Touche encore',resetDone:'Progression et étoiles réinitialisées (pièces et tenues conservées).',
  loaded:f=>`« ${f} » chargé.`,copied:'Prompt copié : colle-le dans un chat avec Claude, puis copie le résultat dans le paquet et clique sur Enregistrer.',copyFail:'Copie impossible : le prompt est dans le champ, sélectionne-le et copie-le.',notesHere:'(colle tes notes ici)',
  genShort:'Colle au moins quelques paragraphes de notes.',genReading:'Claude lit tes notes…',genWriting:n=>`Écriture des questions… (${n})`,genAdded:(n,c)=>`${n} questions ajoutées en ${c} chapitres. Vérifie-les à droite, puis joue la campagne.`,
@@ -3233,23 +3236,34 @@ $('mpRow').hidden=!lbOn();$('btnDuel').onclick=()=>{if(homeSettled('mode'))openD
 $('btnGoDeck').onclick=()=>homeSettled('mode')&&$('deck').scrollIntoView({behavior:'smooth'});
 
 /* ---------- guardaroba ---------- */
+let lookTry=null;// oggetto non ancora comprato in prova: {k,val,own,c,n}
+function heroPv(c,im,big){const w=im.trimW||im.width;c.width=w;c.height=im.height;const k=Math.min(big?6:3,(big?176:88)/w);c.style.width=w*k+'px';c.style.height=im.height*k+'px';const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(im,im.trimX||0,0,w,im.height,0,0,w,im.height)}
 function renderLook(){
-  const pv=$('pv').getContext('2d');pv.imageSmoothingEnabled=false;{const im=IMG.sub,w=im.trimW||im.width;pv.canvas.width=w;pv.canvas.height=im.height;const k=Math.min(6,176/w);pv.canvas.style.width=w*k+'px';pv.canvas.style.height=im.height*k+'px';pv.imageSmoothingEnabled=false;pv.drawImage(im,im.trimX||0,0,w,im.height,0,0,w,im.height)};
+  const shown=lookTry?buildHero({...look,[lookTry.k]:lookTry.val}):IMG.sub;
+  heroPv($('pv'),shown,1);
   const cols=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map((c,i)=>`<button class="col${look[k]===i?' sel':''}" data-k="${k}" data-v="${i}" style="background:${c}" aria-label="${label} ${i+1}"></button>`).join('')}</div></div>`;
   const items=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map(it=>{const own=wallet.owned.includes(it.id);return `<button class="${look[k]===it.id?'sel':''}" data-k="${k}" data-v="${it.id}" data-c="${it.c}">${esc(nm(it.n))}${own?'':' · '+esc(tr('cost')(it.c))}</button>`}).join('')}</div></div>`;
   const pick=(k,arr,label)=>`<div class="opt"><span>${label}</span><div class="sw">${arr.map(it=>`<button class="${String(look[k])===String(it.id)?'sel':''}" data-k="${k}" data-v="${it.id}">${esc(nm(it.n))}</button>`).join('')}</div></div>`;
   $('lookOpts').innerHTML=`<p class="px" style="margin:0 0 8px;color:var(--gold)">${esc(tr('coins')(wallet.shells))}</p>`+pick('cls',CLASSES,tr('cls'))+`<p class="mute" style="margin:-4px 0 10px">${esc(milPerk(look.cls))}</p>`+pick('sex',[{id:'m',n:'Maschile'},{id:'f',n:'Femminile'}],tr('sex'))+pick('body',Object.keys(BODYTYPES).map(id=>({id,n:BODYN[id]})),tr('body'))+milOutfits()+(look.race==='dragon'?'':pick('hairSt',Object.keys(HAIRS).map(id=>({id,n:HAIRN[id]})),tr('hairSt'))+pick('beard',Object.keys(BEARDS).map(id=>({id,n:BEARDN[id]})),tr('beard')))+items('hat',HATS,tr('hat'))+items('weapon',WEAPONS,tr('weapon'))+cols('hair',HAIR,tr('hair'))+cols('skin',raceOf(look).skin,look.race==='dragon'?tr('scales'):tr('skin'));
+  if(lookTry){const tb=[...$('lookOpts').querySelectorAll('[data-k]')].find(x=>x.dataset.k===lookTry.k&&x.dataset.v===String(lookTry.val));
+    if(tb){tb.classList.add('try');const ok=wallet.shells>=lookTry.c;
+      tb.closest('.opt').insertAdjacentHTML('beforeend',`<div class="buy" id="buyBox"><canvas width="18" height="31"></canvas><div><p><strong>${esc(tr('tryH'))}: ${esc(lookTry.n)}</strong> · ${esc(tr('cost')(lookTry.c))}</p><p class="mute">${esc(ok?tr('tryMsg'):tr('need')(lookTry.c,wallet.shells))}</p><div class="row">${ok?`<button data-buy>${esc(tr('buyBtn')(tr('cost')(lookTry.c)))}</button>`:''}<button class="ghost" data-cancel>${esc(tr('cancelBtn'))}</button></div></div></div>`);
+      heroPv($('buyBox').querySelector('canvas'),shown)}}
   $('lookOpts').querySelectorAll('button').forEach(b=>b.onclick=()=>{const k=b.dataset.k,v=b.dataset.v;
-    if(k==='hat'||k==='weapon'){if(!wallet.owned.includes(v)){const c=+b.dataset.c;if(wallet.shells<c){$('lookMsg').textContent=tr('need')(c,wallet.shells);return}wallet.shells-=c;wallet.owned.push(v);$('lookMsg').textContent=tr('bought')}look[k]=v}
+    if(b.dataset.cancel!=null){lookTry=null;$('lookMsg').textContent='';renderLook();return}
+    if(b.dataset.buy!=null){const t=lookTry;lookTry=null;if(!t||wallet.shells<t.c)return renderLook();
+      wallet.shells-=t.c;wallet.owned.push(t.own);look[t.k]=t.val;$('lookMsg').textContent=tr('bought');IMG.sub=buildHero(look);saveAll();hud();renderLook();return}
+    lookTry=null;
+    if(k==='hat'||k==='weapon'){if(!wallet.owned.includes(v)){lookTry={k,val:v,own:v,c:+b.dataset.c,n:b.textContent.split(' · ')[0]};$('lookMsg').textContent='';renderLook();$('buyBox')&&$('buyBox').scrollIntoView({block:'nearest',behavior:'smooth'});return}look[k]=v}
     else if(k==='cls'){look.cls=v;look.outfit=0;const w=clsOf(look).w;if(!wallet.owned.includes(w))wallet.owned.push(w);look.weapon=w;$('lookMsg').textContent=milPerk(v)}
     else if(k==='race'){look.race=v;if(v==='dwarf'&&look.beard==='none')look.beard='long';if(v==='orc'&&look.hairSt==='short')look.hairSt='mohawk'}
     else if(k==='sex'){look.sex=v;if(v==='f'){if(look.hairSt==='short'||look.hairSt==='bald')look.hairSt='long';look.beard='none'}else if(look.hairSt==='long')look.hairSt='short'}
-    else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){const c=+b.dataset.c;if(wallet.shells<c){$('lookMsg').textContent=tr('need')(c,wallet.shells);return}wallet.shells-=c;wallet.owned.push(b.dataset.own);$('lookMsg').textContent=tr('bought');look.outfit=+v}
+    else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){lookTry={k:'outfit',val:+v,own:b.dataset.own,c:+b.dataset.c,n:b.textContent.split(' · ')[0]};$('lookMsg').textContent='';renderLook();$('buyBox')&&$('buyBox').scrollIntoView({block:'nearest',behavior:'smooth'});return}
     else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;
     else look[k]=+v;
     IMG.sub=buildHero(look);saveAll();hud();renderLook()})}
 $('btnLook').onclick=()=>{if(!homeSettled('mode'))return;scene('armory',0);$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
-$('btnLookDone').onclick=renderHome;
+$('btnLookDone').onclick=()=>{lookTry=null;renderHome()};
 {const b=$('btnMusic');const upd=()=>{b.classList.toggle('off',!music.on);b.title=tr(music.on?'musOn':'musOff')};b.onclick=e=>{e.stopPropagation();music.unlock();music.toggle();upd();b.blur()};upd()}
 
 /* ---------- caricamento campagne ---------- */
