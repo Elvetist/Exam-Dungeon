@@ -39,7 +39,7 @@ h1{display:flex;align-items:end;color:var(--gold);text-shadow:3px 3px 0 #000,0 0
 :root[data-theme=light] h1{color:#7a3f10;text-shadow:2px 2px 0 #e9c58a}
 .cab{background:linear-gradient(#3a2414,#24150b);border:4px solid #0d0703;border-radius:10px;padding:10px;box-shadow:0 0 0 4px #7a4f2a,0 0 0 8px #0d0703,0 18px 40px #000a;position:relative}
 .cab::before,.cab::after{content:"";position:absolute;top:-6px;width:14px;height:14px;background:radial-gradient(circle at 35% 35%,#f0d590,#a87a30 60%,#5a3a10);border:2px solid #0d0703;border-radius:50%}.cab::before{left:-6px}.cab::after{right:-6px}
-.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "Pixelify Sans",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}
+.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "Pixelify Sans",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}#btnPause{font-size:12px;letter-spacing:-2px}.hbtns{margin-left:auto;display:flex;gap:6px;flex:none}.hbtns .mus{margin-left:0}@media(hover:none){.hk{display:none}}
 .hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "Pixelify Sans",monospace;color:#fff;padding:2px 6px 8px}
 .hud b{color:var(--gold)}
 .screen{position:relative;aspect-ratio:16/9;width:100%;background:#2a1a0e;border-radius:6px;overflow:hidden}
@@ -122,7 +122,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
   </div>
 
   <div class="cab">
-    <div class="hud"><span><span data-t="hHearts"></span> <b id="hHearts">♥♥♥</b></span><span><span data-t="hPoints"></span> <b id="hScore">0</b></span><span>Combo <b id="hCombo">x1</b></span><span id="hGoalW"><span data-t="hGoal"></span> <b id="hGoal">–</b></span><span><span data-t="hCoins"></span> <b id="hShells">0</b></span><button id="btnMusic" class="mus" aria-label="Musica">♪</button></div>
+    <div class="hud"><span><span data-t="hHearts"></span> <b id="hHearts">♥♥♥</b></span><span><span data-t="hPoints"></span> <b id="hScore">0</b></span><span>Combo <b id="hCombo">x1</b></span><span id="hGoalW"><span data-t="hGoal"></span> <b id="hGoal">–</b></span><span><span data-t="hCoins"></span> <b id="hShells">0</b></span><span class="hbtns"><button id="btnPause" class="mus" aria-label="Pausa" hidden>❚❚</button><button id="btnMusic" class="mus" aria-label="Musica">♪</button></span></div>
     <div class="screen" id="screen">
       <canvas id="cv" width="640" height="360"></canvas>
 
@@ -166,6 +166,12 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <div id="qBody"></div>
         <div class="fb" id="qFb"></div>
         <div class="row" id="qNext" hidden><button id="btnNext" data-t="next"></button></div>
+      </div></div>
+
+      <div class="ov" id="ovPause"><div class="card" role="dialog" style="text-align:center">
+        <h3 data-t="pauseH"></h3>
+        <p class="mute" style="margin:0"><span data-t="pauseP"></span> <span class="hk" data-t="pauseK"></span></p>
+        <div class="row" style="justify-content:center"><button id="btnResume" data-t="resume"></button><button class="ghost" id="btnPRestart" data-t="replay"></button><button class="ghost" id="btnPMap" data-t="map"></button></div>
       </div></div>
 
       <div class="ov" id="ovDuel"><div class="card" id="duelBox"></div></div>
@@ -227,7 +233,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  bossAtk:(b,h)=>`${b} attacca! (${h} colpi per batterlo)`,mon:{mc:'Uno slime ti sfida!',short:'Un pipistrello ti sfida!',long:'Uno scheletro ti sfida!'},
  phLong:'Scrivi la tua risposta… (Ctrl+Invio per inviare)',phShort:'Una parola o un termine',answer:'Rispondi',dunno:'Non lo so',checking:'Correggo…',
  kw:(h,n,m)=>`Concetti trovati: ${h}/${n}${m.length?'. Mancavano: '+m.join(', '):''}.`,good:(p,s)=>`Giusto! +${p} punti, +${s} ${s>1?'monete':'moneta'}`,timeout:'Tempo scaduto!',wrong:'Sbagliato.',lostHeart:'Perdi un cuore.',rightAns:'Risposta giusta:',
- review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',map:'Mappa',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
+ review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',pauseH:'Pausa',pauseP:'Il gioco è fermo, riprendi quando vuoi.',pauseK:'(Tasto P o Esc)',resume:'Riprendi',map:'Mappa',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
  winStats:(s,r,a,c,m)=>`Punti ${s} · ${r}/${a} giuste (${c}%) · +${m} monete`,lost:'Sconfitto!',loseStats:(s,r,a,c)=>`Punti ${s} · ${r}/${a} giuste (${c}%). Ripassa queste e riprova.`,
  myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
  card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
@@ -249,7 +255,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  bossAtk:(b,h)=>`${b} greift an! (${h} Treffer nötig)`,mon:{mc:'Ein Schleim fordert dich heraus!',short:'Eine Fledermaus fordert dich heraus!',long:'Ein Skelett fordert dich heraus!'},
  phLong:'Schreibe deine Antwort… (Strg+Enter zum Senden)',phShort:'Ein Wort oder Fachbegriff',answer:'Antworten',dunno:'Weiss ich nicht',checking:'Wird korrigiert…',
  kw:(h,n,m)=>`Gefundene Begriffe: ${h}/${n}${m.length?'. Es fehlten: '+m.join(', '):''}.`,good:(p,s)=>`Richtig! +${p} Punkte, +${s} ${s>1?'Münzen':'Münze'}`,timeout:'Zeit abgelaufen!',wrong:'Falsch.',lostHeart:'Du verlierst ein Herz.',rightAns:'Richtige Antwort:',
- review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',map:'Karte',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
+ review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',pauseH:'Pause',pauseP:'Das Spiel ist angehalten, weiter, wann du willst.',pauseK:'(Taste P oder Esc)',resume:'Weiter',map:'Karte',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
  winStats:(s,r,a,c,m)=>`Punkte ${s} · ${r}/${a} richtig (${c}%) · +${m} Münzen`,lost:'Besiegt!',loseStats:(s,r,a,c)=>`Punkte ${s} · ${r}/${a} richtig (${c}%). Wiederhole diese Fragen und versuch es nochmal.`,
  myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
  card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
@@ -271,7 +277,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  bossAtk:(b,h)=>`${b} attaque ! (${h} coups pour le battre)`,mon:{mc:'Un slime te défie !',short:'Une chauve-souris te défie !',long:'Un squelette te défie !'},
  phLong:'Écris ta réponse… (Ctrl+Entrée pour envoyer)',phShort:'Un mot ou un terme',answer:'Répondre',dunno:'Je ne sais pas',checking:'Correction…',
  kw:(h,n,m)=>`Concepts trouvés : ${h}/${n}${m.length?'. Il manquait : '+m.join(', '):''}.`,good:(p,s)=>`Juste ! +${p} points, +${s} ${s>1?'pièces':'pièce'}`,timeout:'Temps écoulé !',wrong:'Faux.',lostHeart:'Tu perds un cœur.',rightAns:'Bonne réponse :',
- review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',map:'Carte',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
+ review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',pauseH:'Pause',pauseP:'Le jeu est en pause, reprends quand tu veux.',pauseK:'(Touche P ou Échap)',resume:'Reprendre',map:'Carte',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
  winStats:(s,r,a,c,m)=>`Points ${s} · ${r}/${a} justes (${c} %) · +${m} pièces`,lost:'Vaincu !',loseStats:(s,r,a,c)=>`Points ${s} · ${r}/${a} justes (${c} %). Révise celles-ci et réessaie.`,
  myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
  card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
@@ -1940,7 +1946,19 @@ function loop(now){const dt=Math.min(.05,(now-last)/1000);last=now;
   if(S&&S.state==='play')update(dt);
   if(S&&S.state==='quiz')tick(dt);
   if(D&&D.phase==='quiz')dTick(dt);
+  {const pv=!(S&&(S.state==='play'||S.state==='pause')&&!(D&&D.game));if(btnPause.hidden!==pv)btnPause.hidden=pv}
   draw(now/1000);watchHome();requestAnimationFrame(loop)}
+/* ---------- pausa ---------- */
+const btnPause=$('btnPause');
+function pauseGame(){if(!S||S.state!=='play'||(D&&D.game))return;S.state='pause';for(const k in keys)keys[k]=0;drag=false;S.target=null;show('ovPause');$('btnResume').focus()}
+function resumeGame(){if(!S||S.state!=='pause')return;S.state='play';last=performance.now();show(null)}
+btnPause.onclick=e=>{e.stopPropagation();S&&S.state==='pause'?resumeGame():pauseGame();btnPause.blur()};
+$('btnResume').onclick=resumeGame;
+$('btnPRestart').onclick=()=>{if(S&&S.state==='pause')newRun(S.campId,S.ch)};
+$('btnPMap').onclick=()=>{if(S&&S.state==='pause')openMap(S.campId)};
+addEventListener('keydown',e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)||!S)return;const k=e.key.toLowerCase();
+  if(k==='p'||k==='escape'){if(S.state==='play'){e.preventDefault();pauseGame()}else if(S.state==='pause'){e.preventDefault();resumeGame()}}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pauseGame()});
 const SPD=()=>look.cls==='archer'?96:72;
 function update(dt){
   S.t+=dt;const p=S.p;
@@ -2309,7 +2327,7 @@ function drawDuel(t){const g=D.game;const d_=Math.min(.05,dLast?t-dLast:0);dLast
 
 document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{if(!b.classList.contains('sel'))location.href=b.dataset.go});
 /* ---------- menu ---------- */
-function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB','ovDuel'].forEach(o=>$(o).classList.toggle('on',o===id))}
+function show(id){['ovHome','ovMap','ovLook','ovQuiz','ovEnd','ovLB','ovDuel','ovPause'].forEach(o=>$(o).classList.toggle('on',o===id))}
 function campDone(id){const c=CAMPS[id];if(!c)return 0;const P=prog[id]||{};return c.chapters.filter((_,i)=>P[i]&&P[i].boss).length}
 let homeShiftT=0,homeLay='',modeShiftT=0,modeLay='',scrollT=0;
 addEventListener('scroll',()=>{scrollT=performance.now()},{capture:true,passive:true});
