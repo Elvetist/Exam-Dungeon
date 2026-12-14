@@ -1,928 +1,1079 @@
 # Materia: Europäische Integration
 ## Kapitel 1: Geschichte der europäischen Integration
-? Welches zentrale politische Ziel verfolgte die Schuman-Erklärung vom 9. Mai 1950?
-* Einen Krieg zwischen Frankreich und Deutschland «materiell unmöglich» machen, indem Kohle und Stahl einer gemeinsamen Hohen Behörde unterstellt werden
-- Sofort eine europäische politische Föderation mit einem direkt gewählten Parlament schaffen
-- Eine Zollunion für alle Industrieprodukte Westeuropas errichten
-- Eine Europäische Verteidigungsgemeinschaft mit einer gemeinsamen Armee schaffen
-> Schuman wollte den deutsch-französischen Gegensatz durch eine «Solidarität der Tat» im Bereich Kohle und Stahl überwinden, als erste Etappe zu einer europäischen Föderation.
 
-? Welche Staaten waren die sechs Gründungsmitglieder der EGKS (Montanunion)?
-* Belgien, Frankreich, Deutschland, Italien, Luxemburg, Niederlande
-- Belgien, Frankreich, Deutschland, Italien, Vereinigtes Königreich, Niederlande
-- Frankreich, Deutschland, Italien, Spanien, Belgien, Luxemburg
-- Frankreich, Deutschland, Italien, Dänemark, Niederlande, Belgien
-> Die sechs Gründungsstaaten der Europäischen Gemeinschaft für Kohle und Stahl (1950/51, Vertrag von Paris) waren B, F, D, I, L und NL; das Vereinigte Königreich trat erst 1973 bei.
+? Ist es richtig, dass der Europarat ein Organ der EU ist?
+- Ja
+* Nein
+> Der Europarat ist eine Demokratie- und Menschenrechtsorganisation, aber kein EU-Organ; die Verwechslung mit dem Europäischen Rat oder dem Rat der EU ist eine klassische Fangfrage.
 
-? Was schufen die Römischen Verträge von 1957?
-* Die EWG und Euratom, mit Zollunion und Gemeinsamem Markt auf Basis der vier Freiheiten
-- Die Europäische Union mit drei Säulen und die Wirtschafts- und Währungsunion
-- Den Europarat und die EMRK
-- Den Schengen-Raum und die Abschaffung der Binnengrenzkontrollen
-> Die Römischen Verträge schufen die Europäische Wirtschaftsgemeinschaft und Euratom: Zollunion, Gemeinsamer Markt (Waren, Dienstleistungen, Personen, Kapital), Gemeinsame Agrarpolitik, Handelspolitik und Wettbewerbsrecht.
+? Ist es richtig, dass die Römischen Verträge die EWG und Euratom schufen, mit einer Zollunion und einem Gemeinsamen Markt auf Basis von vier Grundfreiheiten?
+* Ja
+- Nein
+> Die Römischen Verträge brachten Zollunion, Gemeinsamen Markt (Waren, Dienstleistungen, Personen, Kapital), Gemeinsame Agrarpolitik, Aussenhandelspolitik und Wettbewerbsrecht.
 
-? Welche Neuerung wurde NICHT durch den Vertrag von Maastricht (1992) eingeführt?
-* Die Grundrechtecharta im gleichen Rang wie die Verträge
-- Die Drei-Säulen-Struktur (EG, GASP, Polizei und Justiz)
-- Die Wirtschafts- und Währungsunion
-- Die Unionsbürgerschaft und das Mitentscheidungsverfahren
-> Die Grundrechtecharta wurde erst mit Lissabon (2009) verbindlich; Maastricht schuf die EU mit drei Säulen, die WWU, die Unionsbürgerschaft und die Mitentscheidung.
+? Ist es richtig, dass Jean Monnet die Ansicht vertrat, Europa werde in Krisen entstehen und die Summe der Lösungen für diese Krisen sein?
+* Ja
+- Nein
+> «L'Europe se fera dans les crises et elle sera la somme des solutions apportées à ces crises»: Integration schreitet gerade durch Krisen voran, was die Polykrise seit 2008 erneut zeigt.
 
-? Welche Aussage zum Vertrag von Lissabon (in Kraft seit 2009) ist korrekt?
-* Er hat die Säulenstruktur abgeschafft, das Parlament gestärkt und die qualifizierte Mehrheit im Rat ausgeweitet
-- Er hat erstmals die Direktwahl des Europäischen Parlaments eingeführt
-- Er war der 2005 abgelehnte Verfassungsvertrag
-- Er hat mit der Einheitlichen Europäischen Akte den Binnenmarkt geschaffen
-> Lissabon war eine «Kompromissreform» nach dem Scheitern des Verfassungsvertrags (2005): Grundrechtecharta, Abschaffung der Säulen, weitere Parlamentarisierung und mehr QMV.
+? Ist es richtig, dass die sektorale Integration misst, wie viele Staaten an der Integration teilnehmen?
+- Ja
+* Nein
+> Die Zahl der Staaten ist die horizontale Integration (territoriale Ausdehnung); die sektorale Integration misst die Breite, also wie viele Politikfelder erfasst sind.
 
-? Welche Organisation wird oft mit der EU verwechselt, ist aber KEIN Organ der EU?
-* Der Europarat, gegründet 1949
-- Der Europäische Rat
-- Der Rat der EU
-- Der Gerichtshof der EU (EuGH)
-> Der Europarat ist eine Organisation für Demokratie und Menschenrechte; er ist kein EU-Organ, und dies ist eine klassische Fangfrage.
+? Ist es richtig, dass der Schengen-Vertrag zunächst ausserhalb des Rahmens der EG geschlossen wurde?
+* Ja
+- Nein
+> Schengen begann als Vertrag einzelner Staaten ausserhalb der EG und wurde erst später Teil des EU-Rahmens.
 
-? Welches sind die drei im Kurs vorgestellten Dimensionen der Integration?
-* Vertikal (Tiefe), sektoral (Breite), horizontal (territoriale Ausdehnung)
-- Wirtschaftlich, politisch, kulturell
-- Legislativ, exekutiv, judikativ
-- Supranational, intergouvernemental, transnational
-> Die vertikale Integration misst, wie zentral entschieden wird, die sektorale, wie viele Politikbereiche erfasst sind, die horizontale, wie viele Staaten teilnehmen.
+? Ist es richtig, dass die Einheitliche Europäische Akte die Drei-Säulen-Struktur der EU einführte?
+- Ja
+* Nein
+> Die Einheitliche Europäische Akte lancierte das Binnenmarktprogramm; die drei Säulen (EG, GASP, Polizei/Justiz) kamen erst mit Maastricht.
 
-? In welchem Jahr wurden die Römischen Verträge unterzeichnet?
-= 1957
-> 1957 wurden die EWG und Euratom gegründet.
+?+ Welche Aussagen zur Schuman-Erklärung und zur EGKS (Montanunion) treffen zu?
+- Das Vereinigte Königreich gehörte zu den sechs Gründerstaaten der EGKS
+* Ein Krieg zwischen Frankreich und Deutschland sollte «materiell unmöglich» werden
+- Mit der EGKS wurde eine Europäische Verteidigungsgemeinschaft mit gemeinsamer Armee geschaffen
+* Kohle und Stahl wurden einer gemeinsamen Hohen Behörde unterstellt
+* Zur EGKS gehörten neben der Hohen Behörde ein Ministerrat, ein Gerichtshof und eine Gemeinsame Versammlung
+> Die Integration begann als Friedensprojekt über die Wirtschaft (Kohle und Stahl) mit sechs Gründerstaaten (B, F, D, I, L, NL); die Verteidigungsgemeinschaft (EVG) scheiterte, das Vereinigte Königreich trat erst später bei.
 
-? In welchem Jahr fand die erste Direktwahl des EP statt?
-= 1979
-> Seit 1979 wird das Europäische Parlament alle fünf Jahre direkt gewählt.
+?+ Welche Neuerungen gehen auf den Vertrag von Maastricht zurück? Welche Aussagen treffen zu?
+* Die Drei-Säulen-Struktur (EG, GASP, Polizei und Justiz)
+- Die verbindliche Grundrechtecharta
+* Die Wirtschafts- und Währungsunion
+- Das Binnenmarktprogramm
+* Die Unionsbürgerschaft und das Mitentscheidungsverfahren
+> Maastricht schuf die EU mit drei Säulen, WWU, Unionsbürgerschaft und Mitentscheidung; die Grundrechtecharta kam mit Lissabon, das Binnenmarktprogramm mit der Einheitlichen Europäischen Akte.
 
-? Welcher Akt von 1986 lancierte das Binnenmarktprogramm?
-= Einheitliche Europäische Akte | EEA
-> Die Einheitliche Europäische Akte (1986) leitete das Binnenmarktprogramm ein.
+?+ Welche Zuordnungen zu den drei Dimensionen der Integration treffen zu?
+- Horizontale Integration: wie viele Politikfelder vergemeinschaftet sind
+* Vertikale Integration: institutionelle Tiefe, also wie zentral entschieden wird (z.B. Einstimmigkeit vs. QMV und EP)
+- Vertikale Integration: territoriale Ausdehnung durch Erweiterungen
+* Sektorale Integration: Breite der erfassten Politikfelder (Kompetenzordnung)
+> Vertikal = Tiefe (Entscheidungsweise), sektoral = Breite (Politikfelder), horizontal = territoriale Ausdehnung (Zahl der Staaten, Erweiterungen).
 
-? Wie heissen die Beitrittskriterien von 1993 (Demokratie, Marktwirtschaft, Acquis)?
-= Kopenhagener Kriterien | Kopenhagen
-> Die Kopenhagener Kriterien verlangen Demokratie und Menschenrechte, eine funktionierende Marktwirtschaft und die Übernahme des Acquis communautaire.
+?+ Welche Bedingungen gehören zu den Kopenhagener Kriterien für einen EU-Beitritt? Welche Aussagen treffen zu?
+* Demokratie und Achtung der Menschenrechte
+- Teilnahme an der Währungsunion ab dem Beitritt
+* Eine funktionierende Marktwirtschaft
+- Vorgängige Mitgliedschaft in der EFTA
+* Übernahme des Acquis communautaire
+> Die Kopenhagener Kriterien verlangen Demokratie und Menschenrechte, eine funktionierende Marktwirtschaft und die Übernahme des gesamten EU-Rechtsbestands (Acquis); Euro oder EFTA sind keine Bedingungen.
 
-? Welcher französische Politiker sagte «L'Europe se fera dans les crises»?
-= Jean Monnet | Monnet
-> Monnet, erster Präsident der Hohen Behörde, vertrat die Ansicht, Europa werde die Summe der Lösungen sein, die für Krisen gefunden werden.
+?+ Wie definiert Ernst Haas Integration? Welche Aussagen treffen zu?
+- Integration bedeutet allein, dass die Zahl der Mitgliedstaaten wächst
+- Integration ist Zusammenarbeit von Staaten, die dabei ihre volle Souveränität und alle Zuständigkeiten behalten
+* Politische Akteure verlagern Loyalitäten, Erwartungen und politische Aktivitäten auf ein neues Zentrum, dessen Institutionen Zuständigkeit über die Nationalstaaten beanspruchen
+- Integration bedeutet den Beitritt eines Staates zum Europarat
+> Für Haas ist Integration ein Prozess der Verlagerung von Loyalitäten, Erwartungen und Aktivitäten auf ein neues Zentrum mit eigenen Zuständigkeiten; blosse Erweiterung oder reine Staatenkooperation erfasst das nicht.
 
-? Erkläre, wie Ernst Haas (1958) Integration definiert.
-~ Loyalitätstransfer, Erwartungen, politische Aktivitäten, neues Zentrum, supranationale Institutionen
-> Für Haas verlagern politische Akteure ihre Loyalitäten, Erwartungen und politischen Aktivitäten auf ein neues Zentrum, dessen Institutionen Zuständigkeiten gegenüber den Nationalstaaten beanspruchen.
+?+ Welche Aussagen zum Vertrag von Lissabon treffen zu?
+* Er war eine Kompromissreform nach dem Scheitern des Verfassungsvertrags
+- Er führte erstmals die Direktwahl des Europäischen Parlaments ein
+* Er löste die Säulenstruktur auf und machte die Grundrechtecharta verbindlich
+- Er schuf die Wirtschafts- und Währungsunion
+* Er brachte eine weitere Parlamentarisierung und mehr QMV im Rat
+> Lissabon rettete Teile des gescheiterten Verfassungsvertrags: Grundrechtecharta, Auflösung der Säulen, stärkeres EP, mehr QMV; die Direktwahl des EP gab es schon lange vorher, die WWU stammt aus Maastricht.
 
-? Beschreibe die Grundlogik der europäischen Integration in ihrer Anfangsphase und wie sie sich später entwickelt hat.
-~ Friedensprojekt, wirtschaftliche Integration, Kohle und Stahl, Vertiefung, Erweiterung, Polykrise
-> Die Integration entstand als Friedensprojekt durch Wirtschaft (Kohle und Stahl) und entwickelte sich in Tiefe, Breite und territorialer Ausdehnung; seit 2008 ist sie von einer Polykrise geprägt (Euro, Migration, Brexit, Covid, Ukraine).
+? Erkläre die drei Dimensionen der europäischen Integration und nenne zu jeder ein Beispiel.
+~ vertikale Integration, sektorale Integration, horizontale Integration, Erweiterungen
+> Die vertikale Integration betrifft die institutionelle Tiefe, also ob einstimmig oder mit QMV und EP entschieden wird. Die sektorale Integration betrifft die Breite, also wie viele Politikfelder die EU (ausschliesslich, geteilt oder unterstützend) regelt. Die horizontale Integration betrifft die territoriale Ausdehnung, sichtbar in den Erweiterungen bis zur Osterweiterung.
 
-? Warum wurde neben der Hohen Behörde der EGKS der Ministerrat geschaffen, und was zeigt dies über den Charakter der Integration?
-~ Druck NL und D, intergouvernementales Gegengewicht, supranationale Hohe Behörde, permanente Spannung
-> Der Rat entstand auf Druck der Niederlande und Deutschlands als intergouvernementales Gegengewicht zur supranationalen Hohen Behörde; von Beginn an kombiniert die Integration supranationale und intergouvernementale Logik.
+? Erkläre, wie Ernst Haas Integration definiert, und wende die Definition auf die Gründung der EGKS an.
+~ Loyalitäten, Erwartungen, neues Zentrum, Hohe Behörde
+> Nach Haas verlagern politische Akteure ihre Loyalitäten, Erwartungen und politischen Aktivitäten auf ein neues Zentrum, dessen Institutionen Zuständigkeit über die Nationalstaaten beanspruchen. Bei der EGKS wurde dieses Zentrum die supranationale Hohe Behörde, der Kohle und Stahl der sechs Gründerstaaten unterstellt wurden. Die Akteure des Sektors richteten ihre Erwartungen damit zunehmend auf die europäische Ebene aus.
+
+? Beschreibe die Grundlogik der europäischen Integration in der Anfangsphase und wie sie sich später entwickelt hat.
+~ Friedensprojekt, Kohle und Stahl, Vertiefung, Erweiterung, Polykrise
+> Die Integration begann als Friedensprojekt über die Wirtschaft: Mit Kohle und Stahl unter einer gemeinsamen Behörde sollte Krieg zwischen Frankreich und Deutschland unmöglich werden. Danach wurde sie schrittweise vertieft (Römische Verträge, Binnenmarkt, Maastricht, Lissabon) und erweitert, mit Rückschlägen wie dem Scheitern von EVG und Verfassungsvertrag. Seit 2008 ist sie von einer Polykrise geprägt, was Monnets Satz bestätigt, dass Europa in Krisen entsteht.
 
 ## Kapitel 2: Die EU als politisches System
-? Welche Institution hat in der EU das Initiativrecht?
+
+? Ist es richtig, dass der Europäische Rat Gesetzgebungsakte erlässt?
+- Ja
+* Nein
+> Der Europäische Rat gibt die grossen Leitlinien vor, setzt aber kein Recht; Gesetzgeber sind EP und Rat der EU auf Vorschlag der Kommission.
+
+? Ist es richtig, dass die Kommission an den Sitzungen des Rats der EU teilnimmt, dort aber kein Stimmrecht hat?
+* Ja
+- Nein
+> Die Kommission ist im Rat anwesend und bringt ihre Vorschläge ein, abstimmen dürfen aber nur die Minister der Mitgliedstaaten.
+
+? Ist es richtig, dass die rotierende Ratspräsidentschaft ein eigenes Initiativrecht für Gesetzesvorschläge hat?
+- Ja
+* Nein
+> Die Präsidentschaft organisiert und leitet die Ratstagungen, sucht Kompromisse und vertritt den Rat gegenüber anderen Organen; das Initiativrecht liegt bei der Kommission.
+
+? Ist es richtig, dass der Rat der EU in der GASP einstimmig entscheidet?
+* Ja
+- Nein
+> Im ordentlichen Gesetzgebungsverfahren entscheidet der Rat mit QMV, in der GASP hat er die alleinige Kompetenz und entscheidet einstimmig (intergouvernementale Methode).
+
+? Ist es richtig, dass das Europäische Parlament die Kommission nur als Ganzes bestätigen oder abberufen kann?
+* Ja
+- Nein
+> Das EP bestätigt die Kommission als Kollegium und kann sie nur als Ganzes abberufen, nicht einzelne Kommissare.
+
+? Ist es richtig, dass eine erfolgreiche Europäische Bürgerinitiative die Kommission verpflichtet, einen Rechtsakt vorzuschlagen?
+- Ja
+* Nein
+> Die Europäische Bürgerinitiative ist nur eine nicht bindende Aufforderung an die Kommission; anders als die Schweizer Volksinitiative führt sie weder zu einer Abstimmung noch zu einer Verfassungsänderung.
+
+?+ Welche Organe folgen im Kurs einer supranationalen Logik? Welche Aussagen treffen zu?
 * Die Europäische Kommission
+- Der Rat der EU
+* Das Europäische Parlament
 - Der Europäische Rat
-- Das Europäische Parlament
-- Die rotierende Ratspräsidentschaft des Rats der EU
-> Nur die Kommission schlägt Gesetze vor (Agenda-Setter); der Europäische Rat erlässt keine Gesetzgebungsakte.
+* Der Europäische Gerichtshof (EuGH)
+> Kommission, EP und EuGH vertreten das Gemeinschaftsinteresse (bzw. funktionale Interessen); Rat der EU und Europäischer Rat vertreten die Mitgliedstaaten und sind intergouvernemental.
 
-? Wie funktioniert die qualifizierte Mehrheit (QMV) im Rat der EU?
-* Mindestens 55% der Mitgliedstaaten (15 von 27), die mindestens 65% der EU-Bevölkerung vertreten
-- Die einfache Mehrheit der Mitgliedstaaten, unabhängig von der Bevölkerung
-- Mindestens zwei Drittel der Staaten, die mindestens 50% der Bevölkerung vertreten
-- Mindestens 65% der Mitgliedstaaten, die 55% der Bevölkerung vertreten
-> Die QMV ist eine doppelte Mehrheit, die Staatengleichheit und Bürgergleichheit kombiniert; sie ist keine einfache Mehrheit.
+?+ Welche Kompetenzen hat die Europäische Kommission? Welche Aussagen treffen zu?
+- Sie stimmt im Rat der EU über Gesetze mit ab
+* Sie hat das Initiativrecht und ist damit Agenda-Setter
+* Sie überwacht als «Hüterin der Verträge» die Anwendung des EU-Rechts
+- Sie legt die grossen politischen Leitlinien der EU fest
+* Sie vertritt die EU nach aussen, z.B. in der WTO, und verwaltet den Haushalt
+> Initiativrecht, Überwachung des EU-Rechts, Aussenvertretung und Haushaltsverwaltung sind Kommissionsaufgaben; die Leitlinien setzt der Europäische Rat, und im Rat hat die Kommission kein Stimmrecht.
 
-? Welche Aufgabe hat der Europäische Rat?
-* Die grossen politischen Leitlinien festlegen und den Kommissionspräsidenten vorschlagen, ohne Gesetze zu erlassen
-- Gemeinsam mit dem Parlament mit qualifizierter Mehrheit Gesetze verabschieden
-- Als «Hüterin der Verträge» die Anwendung des EU-Rechts kontrollieren
-- Die funktionalen Interessen der europäischen Bürger vertreten
-> Der Europäische Rat (Staats- und Regierungschefs) gibt die Leitlinien vor, schlägt den Kommissionspräsidenten und den Hohen Vertreter vor und entscheidet in der Regel im Konsens, setzt aber kein Recht.
+?+ Welche Aussagen zur qualifizierten Mehrheit (QMV) im Rat der EU treffen zu?
+- Es genügt die einfache Mehrheit der Mitgliedstaaten, unabhängig von der Bevölkerung
+* Sie ist eine doppelte Mehrheit aus Mitgliedstaaten und EU-Bevölkerung
+- Sie ist die Regel für Entscheidungen in der GASP
+* Sie kombiniert Staatengleichheit und Bürgergleichheit
+> Die QMV verlangt eine Mehrheit der Staaten, die zugleich eine Mehrheit der Bevölkerung vertreten, und verbindet so beide Gleichheitsprinzipien; in der GASP gilt Einstimmigkeit.
 
-? Welches Organ ist in der Tabelle der «Gewaltenteilung» der EU die intergouvernementale Exekutive?
-* Der Europäische Rat
+?+ Welche Aussagen zur Gemeinschaftsmethode treffen zu?
+* Die Kommission schlägt vor
+- Der Rat entscheidet einstimmig
+* Parlament und Rat entscheiden gleichberechtigt, der Rat mit QMV
+- Das Parlament wird nur angehört
+* Sie entspricht dem ordentlichen Gesetzgebungsverfahren
+> In der Gemeinschaftsmethode entscheiden EP und Rat (QMV) gleichberechtigt auf Vorschlag der Kommission; Einstimmigkeit und ein schwaches EP kennzeichnen die intergouvernementale Methode.
+
+?+ Welche Argumente für ein Demokratiedefizit der EU werden im Kurs genannt? Welche Aussagen treffen zu?
+* Unklare Verantwortlichkeiten durch die Gewaltenverschränkung
+- Das Europäische Parlament wird nicht direkt gewählt
+* Rat und Kommission sind nur indirekt legitimiert
+- Die Kommission hat kein Initiativrecht
+* Es fehlt ein «Demos», also eine integrierte europäische Öffentlichkeit mit Medien und Parteien
+> Genannt werden unklare Verantwortlichkeiten, indirekte Legitimation, ein EP mit imperfekter Legitimation und begrenzten Befugnissen, schwache direktdemokratische Kanäle und «no demos»; das EP wird aber direkt gewählt.
+
+?+ Welches Organ ist im Schema der Gewaltenverschränkung die intergouvernementale (nationale) Exekutive? Welche Aussagen treffen zu?
 - Die Europäische Kommission
 - Der Rat der EU
-- Das Europäische Parlament
-> Die supranationale Exekutive ist die Kommission, die intergouvernementale der Europäische Rat; der Rat der EU ist die intergouvernementale Legislative.
-
-? Was kennzeichnet die Gemeinschaftsmethode?
-* Die Kommission schlägt vor, Parlament und Rat (mit QMV) entscheiden gleichberechtigt
-- Der Europäische Rat entscheidet einstimmig und das Parlament wird nur angehört
-- Das Parlament schlägt vor und die Kommission entscheidet mit Mehrheit
-- Die Mitgliedstaaten verhandeln Verträge ausserhalb des EU-Rahmens
-> Die Gemeinschaftsmethode entspricht dem ordentlichen Gesetzgebungsverfahren; die intergouvernementale Methode (z.B. GASP) sieht Einstimmigkeit und ein schwaches Parlament vor.
-
-? Welche Aussage zur Ratspräsidentschaft ist korrekt?
-* Sie organisiert und leitet die Ratssitzungen und sucht Kompromisse, hat aber kein Initiativrecht
-- Sie kann die Aussenpolitik der EU eigenständig führen
-- Sie dauert zweieinhalb Jahre und wird vom Parlament gewählt
-- Sie führt auch den Vorsitz im Rat für Auswärtige Angelegenheiten
-> Die Präsidentschaft rotiert alle sechs Monate, organisiert die Arbeit und vertritt den Rat gegenüber den anderen Institutionen; den Rat für Auswärtige Angelegenheiten leitet der Hohe Vertreter.
-
-? Welches der folgenden ist KEIN im Kurs vorgestelltes Argument des Demokratiedefizits?
-* Das Europäische Parlament wird nicht direkt gewählt
-- Unklare Verantwortlichkeiten durch die Gewaltenverschränkung
-- Nur indirekte Legitimation von Rat und Kommission
-- Fehlen eines «Demos» und einer integrierten europäischen Öffentlichkeit
-> Das EP wird seit 1979 direkt gewählt; das Defizit betrifft seine unvollkommene Legitimation und begrenzten Befugnisse, nicht das Fehlen von Wahlen.
-
-? Welche Institution wird «Hüterin der Verträge» genannt?
-= Europäische Kommission | Kommission
-> Die Kommission überwacht die Anwendung des EU-Rechts und leitet Vertragsverletzungsverfahren ein (Art. 17 EUV).
-
-? Wie heisst das Organ der Staats- und Regierungschefs, das mit der Einheitlichen Akte institutionalisiert wurde und seit Lissabon EU-Organ ist?
-= Europäischer Rat
-> Der Europäische Rat tritt mindestens viermal jährlich zusammen und hat einen Präsidenten mit einer Amtszeit von 2,5 Jahren.
-
-? Wie heisst das Verfahren, in dem die Kommission vorschlägt und EP und Rat gleichberechtigt entscheiden?
-= ordentliches Gesetzgebungsverfahren | Mitentscheidungsverfahren | Mitentscheidung
-> Es ist das Standardverfahren der Gemeinschaftsmethode, in Maastricht als Mitentscheidung eingeführt.
-
-? In welcher Stadt hat das Europäische Parlament gemäss Kursmaterial seinen Sitz?
-= Strassburg | Strasbourg
-> Das EP hat seinen Sitz in Strassburg und ist ein nach Fraktionen organisiertes Arbeitsparlament mit Ausschüssen.
+* Der Europäische Rat
+- Die nationalen Verfassungsgerichte
+> Supranationale Exekutive ist die Kommission, intergouvernementale Exekutive der Europäische Rat; der Rat der EU ist die intergouvernementale Legislative, die nationalen Verfassungsgerichte die nationale Judikative.
 
 ? Erkläre, warum man in der EU von «Gewaltenverschränkung» statt von Gewaltenteilung spricht.
-~ supranationale Organe, intergouvernementale Organe, geteilte Legislative, Initiative Kommission, unklare Verantwortlichkeiten
-> Die EU kombiniert supranationale (Kommission, EP, Gerichtshof) und intergouvernementale Organe (Rat, Europäischer Rat), die sich die Funktionen teilen: So liegt die Gesetzgebung auf Vorschlag der Kommission bei EP und Rat. Dies macht die Verantwortlichkeiten unklar.
+~ supranationale Organe, intergouvernementale Organe, geteilte Gesetzgebung, unklare Verantwortlichkeiten
+> Die EU kombiniert supranationale Organe (Kommission, EP, EuGH) mit intergouvernementalen (Rat der EU, Europäischer Rat), die sich die Funktionen teilen. So liegt die Gesetzgebung bei EP und Rat, aber nur auf Vorschlag der Kommission, die zugleich Exekutive ist. Diese Verschränkung macht Verantwortlichkeiten unklar, was ein Argument des Demokratiedefizits ist.
 
-? Vergleiche die Europäische Bürgerinitiative mit der Schweizer Volksinitiative.
-~ eine Million Unterschriften, ein Viertel der Staaten, nicht verbindlich, Volksabstimmung, Verfassungsänderung
-> Die EBI erfordert 1 Million Unterschriften aus mindestens einem Viertel der Staaten und ist nur eine unverbindliche Aufforderung an die Kommission; die Schweizer Initiative führt mit 100'000 Unterschriften zu einer Volksabstimmung und ändert bei Annahme die Verfassung.
+? Vergleiche die Europäische Bürgerinitiative mit der Schweizer Volksinitiative und beurteile, ob die Bürgerinitiative das Demokratiedefizit verringert.
+~ nicht bindend, Aufforderung an Kommission, Volksabstimmung, Verfassungsänderung
+> Die Europäische Bürgerinitiative braucht Unterschriften aus mindestens einem Viertel der Staaten, ist aber nur eine nicht bindende Aufforderung an die Kommission und kann die Verträge nicht ändern. Die Schweizer Volksinitiative führt dagegen zu einer Volksabstimmung und bei Annahme zu einer Verfassungsänderung. Die Bürgerinitiative stärkt die direktdemokratischen Kanäle daher nur schwach und behebt das Demokratiedefizit kaum.
 
-? Welche drei Elemente unterscheiden die Entscheidungsverfahren der EU?
-~ exklusive Kommissionsinitiative, Zustimmung EP, QMV oder Einstimmigkeit
-> Die Verfahren unterscheiden sich durch (1) das exklusive Initiativrecht der Kommission, (2) das Erfordernis der Zustimmung des EP und (3) die Abstimmung im Rat mit qualifizierter Mehrheit oder Einstimmigkeit.
+? Vergleiche den Rat der EU und das Europäische Parlament: Welche Interessen vertreten sie und wie wirken sie in der Gesetzgebung zusammen?
+~ territoriale Interessen, funktionale Interessen, Fachminister, Direktwahl, gleichberechtigt
+> Der Rat der EU besteht aus den Fachministern der Mitgliedstaaten und vertritt nationale, territoriale Interessen (intergouvernemental). Das direkt gewählte EP ist nach Fraktionen organisiert und vertritt eher funktionale als territoriale Interessen (supranational). Im ordentlichen Gesetzgebungsverfahren entscheiden beide gleichberechtigt auf Vorschlag der Kommission, der Rat mit QMV.
 
 ## Kapitel 3: Die EU als Rechtsgemeinschaft
-? Welcher Rechtsakt des Sekundärrechts gilt ohne Umsetzung unmittelbar in allen Mitgliedstaaten?
-* Die Verordnung
-- Die Richtlinie
-- Die Empfehlung
-- Die Stellungnahme
-> Die Verordnung hat allgemeine Geltung und ist in allen Teilen verbindlich; die Richtlinie ist nur hinsichtlich der Ziele verbindlich und muss fristgerecht umgesetzt werden.
 
-? Welches Prinzip begründete das Urteil Van Gend en Loos (1963)?
-* Die Direktwirkung: Auch Einzelne sind Rechtssubjekte des EU-Rechts und können sich darauf berufen
-- Den Vorrang des EU-Rechts vor nationalem Recht
-- Die gegenseitige Anerkennung von Produkten
-- Die Ultra-vires-Kontrolle durch nationale Verfassungsgerichte
-> Van Gend en Loos definierte das Gemeinschaftsrecht als «neue Rechtsordnung» mit Direktwirkung; der Vorrang kam mit Costa/ENEL (1964).
+? Ist es richtig, dass eine Richtlinie unmittelbar in allen Mitgliedstaaten gilt, ohne dass sie in nationales Recht umgesetzt werden muss?
+- Ja
+* Nein
+> Unmittelbar gilt die Verordnung; die Richtlinie ist nur hinsichtlich ihrer Ziele verbindlich und muss innert Frist umgesetzt werden, mit nationalem Gestaltungsspielraum.
 
-? Welche Aussage zur Direktwirkung von Richtlinien ist korrekt?
-* Richtlinien haben nur vertikale Direktwirkung, also gegenüber dem Staat
-- Richtlinien haben wie Verordnungen vertikale und horizontale Direktwirkung
-- Richtlinien haben nie Direktwirkung
-- Richtlinien haben nur zwischen Privaten Direktwirkung
-> Verordnungen wirken vertikal und horizontal, Richtlinien nur vertikal (gegenüber dem Staat).
+? Ist es richtig, dass Richtlinien nur vertikale Direktwirkung entfalten, also gegenüber dem Staat?
+* Ja
+- Nein
+> Verordnungen wirken vertikal und horizontal (auch zwischen Privaten), Richtlinien nur vertikal gegenüber dem Staat.
 
-? Welches Verfahren vor dem Gerichtshof macht den Grossteil der Fälle aus?
-* Das Vorabentscheidungsverfahren (Art. 267 AEUV)
-- Das Vertragsverletzungsverfahren (Art. 258 AEUV)
-- Die Nichtigkeitsklage (Art. 263 AEUV)
-- Die Untätigkeitsklage (Art. 265 AEUV)
-> Im Vorabentscheidungsverfahren legen nationale Gerichte Auslegungsfragen vor; das Urteil ist verbindlich, muss aber vom nationalen Gericht angewandt werden.
+? Ist es richtig, dass das Urteil Van Gend en Loos den Anwendungsvorrang des EU-Rechts begründete?
+- Ja
+* Nein
+> Van Gend en Loos begründete die Direktwirkung (EU-Recht als «neue Rechtsordnung», auch Einzelne sind Rechtssubjekte); der Anwendungsvorrang geht auf Costa v ENEL zurück.
 
-? Welcher Staat setzt gemäss dem PCP-Ansatz (Börzel 2021) EU-Recht tendenziell am schlechtesten um?
-* Ein mächtiger Staat mit geringer Verwaltungskapazität und starker Politisierung
+? Ist es richtig, dass die Grundrechtecharta die Mitgliedstaaten nur bei der Umsetzung von EU-Recht bindet?
+* Ja
+- Nein
+> Die Charta ist seit Lissabon gleichrangig mit den Verträgen, bindet die EU, die Mitgliedstaaten aber nur, wenn sie EU-Recht umsetzen.
+
+? Ist es richtig, dass die Osterweiterung die Nichteinhaltung von EU-Recht deutlich erhöht hat?
+- Ja
+* Nein
+> Laut Kurs hat die Osterweiterung die Nichteinhaltung nicht erhöht; zu den schlechteren Umsetzern zählen auch Gründerstaaten wie I, F, B und D.
+
+? Ist es richtig, dass das deutsche Bundesverfassungsgericht den Vorrang des EU-Rechts anerkennt, sich aber eine Ultra-vires-Kontrolle vorbehält?
+* Ja
+- Nein
+> Das BVerfG spricht von einem «Kooperationsverhältnis»: Es akzeptiert den Vorrang, prüft aber, ob die EU ihre Kompetenzen überschreitet; andere Verfassungsgerichte folgen ihm.
+
+?+ Welche Aussagen zum Sekundärrecht der EU treffen zu?
+* Eine Verordnung ist abstrakt-generell, voll verbindlich und gilt unmittelbar in allen Mitgliedstaaten
+- Empfehlungen und Stellungnahmen sind für die Mitgliedstaaten verbindlich
+* Ein Beschluss ist im Einzelfall verbindlich, z.B. für Staaten, Unternehmen oder Individuen
+- Die Grundrechtecharta gehört zum Sekundärrecht
+* Eine Richtlinie ist in ihren Zielen verbindlich und lässt bei der Umsetzung nationalen Gestaltungsspielraum
+> Verordnung, Richtlinie und Beschluss sind verbindlich, Empfehlung und Stellungnahme nicht (nur für die Auslegung relevant); die Charta ist Primärrecht.
+
+?+ Welche Aussagen zum Primärrecht der EU treffen zu?
+- Die Grundrechtecharta steht im Rang unter den Verträgen
+* Der EUV regelt unter anderem Organe, Beitritt, Austritt, Grundwerte und die GASP
+- Der AEUV geht auf den Vertrag von Maastricht zurück
+* Der AEUV regelt die Kompetenzen, Aufgaben und Zuständigkeiten der EU
+> Der EUV (aus Maastricht) regelt Organe, Beitritt, Austritt, Werte und GASP, der AEUV (aus dem EWG-Vertrag) die Kompetenzen; die Charta ist seit Lissabon gleichrangig mit den Verträgen.
+
+?+ Welche Aussagen zum Vorabentscheidungsverfahren treffen zu?
+* Nationale Gerichte legen dem EuGH Fragen zur Auslegung von EU-Recht vor
+- Es wird von der Kommission gegen einen Mitgliedstaat eingeleitet, der EU-Recht verletzt
+* Das Urteil bindet, muss aber vom nationalen Gericht umgesetzt werden
+- Es dient vor allem der Kontrolle der EU-Organe, wenn diese untätig bleiben
+> Das Vorabentscheidungsverfahren macht den Grossteil der Verfahren aus; gegen Mitgliedstaaten richtet sich das Vertragsverletzungsverfahren, die Kontrolle der Organe erfolgt über Nichtigkeits- und Untätigkeitsklage.
+
+?+ Welcher Staat setzt gemäss dem PCP-Ansatz (Börzel) EU-Recht tendenziell am schlechtesten um? Welche Aussagen treffen zu?
 - Ein kleiner Staat mit effizienter Verwaltung, der die EU als legitim betrachtet
+* Ein mächtiger Staat mit wenig Verwaltungskapazität und starker Politisierung
 - Ein mächtiger Staat mit effizienter Verwaltung und geringer Politisierung
-- Ein kleiner Staat mit geringer Kapazität, der die EU aber als legitim betrachtet
-> Power, Capacity, Politicization: Mächtige Staaten gestalten die EU-Politik besser, setzen sie aber schlechter um; Kapazität und wahrgenommene Legitimität verbessern die Umsetzung.
+- Ein kleiner Staat mit wenig Kapazität, der die EU aber als legitim betrachtet
+> Power: Mächtige gestalten EU-Politik besser, setzen sie aber schlechter um; Capacity: effiziente Verwaltungen setzen besser um; Politicization: wer die EU für legitim hält, setzt besser um. Faustregel: mächtig + wenig Kapazität + stark politisiert = schlechter Umsetzer.
 
-? Gemäss der eigenen Antwort der Zusammenfassung (nicht auf den Folien): Warum wird Art. 7 EUV (Aussetzung der Stimmrechte) als «stumpfes Schwert» bezeichnet?
-* Weil die Feststellung einer schwerwiegenden Verletzung Einstimmigkeit im Europäischen Rat erfordert und Ungarn und Polen sich gegenseitig schützten
-- Weil die Entscheidung beim Gerichtshof liegt, der keine Zuständigkeit für Werte hat
-- Weil er nur vom Europäischen Parlament mit einfacher Mehrheit aktiviert werden kann
-- Weil er nur symbolische Bussen ohne Auswirkungen auf die Mittel vorsieht
-> Das Einstimmigkeitserfordernis blockiert Art. 7 (eigene Antwort der Zusammenfassung); der Rechtsstaatsmechanismus kürzt dagegen EU-Mittel mit QMV-Beschluss des Rates.
+?+ Warum ist Democratic Backsliding in der EU laut Kelemen möglich? Welche Aussagen treffen zu?
+* Partielle Politisierung: Parteifamilien schützen ihre Mitglieder, und es gilt eine Norm der Nichteinmischung
+- Die Kommission hat ein Vetorecht bei nationalen Wahlen
+* EU-Subventionen und Investitionen stützen das Wachstum der betroffenen Staaten
+- EU-Recht hat in den neuen Mitgliedstaaten keine Direktwirkung
+* Die Freizügigkeit erlaubt Gegnern die Auswanderung, Rücküberweisungen stabilisieren das Regime
+> Kelemen nennt drei Faktoren: partielle Politisierung (z.B. Fidesz in der EVP), Geld aus der EU und Freizügigkeit (Exit-Option und Rücküberweisungen).
 
-? Welcher Faktor erklärt gemäss Kelemen (2020) NICHT, warum Democratic Backsliding in der EU möglich ist?
-* Das Vetorecht der Kommission bei nationalen Wahlen
-- Die partielle Politisierung: Parteienfamilien schützen ihre Mitglieder
-- EU-Gelder, die das Wirtschaftswachstum stützen
-- Die Freizügigkeit, die Oppositionellen die Auswanderung ermöglicht
-> Kelemen nennt partielle Politisierung (z.B. Fidesz in der EVP), EU-Geld und Freizügigkeit (Exit und Rücküberweisungen).
+?+ Welche Aussagen zur Durchsetzung des EU-Rechts treffen zu?
+* Die Kommission führt als Hüterin der Verträge Vertragsverletzungsverfahren gegen Mitgliedstaaten
+- Vertragsverletzungsverfahren können nur von Privatpersonen eingeleitet werden
+* Auch ein anderer Mitgliedstaat kann ein Vertragsverletzungsverfahren einleiten
+- Gemäss der These der supranationalen Nachsicht setzt die Kommission das Recht besonders streng durch, weil die Regierungen mehr Integration wollen
+* Gemäss der These der supranationalen Nachsicht setzt die Kommission zurückhaltend durch, um ihr Initiativrecht nicht zu gefährden
+> Vertragsverletzungsverfahren leitet die Kommission oder ein anderer Staat ein; nach Kelemen und Pavone zieht die Kommission den politischen Dialog vor, weil die Regierungen weniger Integration wollen.
 
-? Welches Urteil von 1964 begründete den Anwendungsvorrang des EU-Rechts?
-= Costa/ENEL | Costa v ENEL | Costa
-> Das EU-Recht geht dem nationalen Recht vor und unterscheidet sich damit vom klassischen Völkerrecht.
+? Vergleiche den Anwendungsvorrang des EU-Rechts mit dem Verhältnis von Bundesrecht und Gliedstaaten in einem Föderalstaat wie der Schweiz. Wo liegen die Grenzen dieser «Konstitutionalisierung»?
+~ Direktwirkung, Anwendungsvorrang, Bundesrecht, Ultra-vires-Kontrolle, Durchsetzung
+> Mit Direktwirkung (Van Gend en Loos) und Anwendungsvorrang (Costa v ENEL) hat der EuGH das EU-Recht «konstitutionalisiert»: Es bricht nationales Recht wie Bundesrecht im Föderalstaat das Recht der Gliedstaaten, und unterscheidet sich so vom Völkerrecht. Die EU ist damit rechtlich eine Quasi-Föderation, hängt bei der Durchsetzung aber von den Mitgliedstaaten und ihren Gerichten ab. Zudem behalten sich Verfassungsgerichte wie das deutsche BVerfG eine Ultra-vires-Kontrolle vor, und das polnische Verfassungsgericht hat den Vorrang offen infrage gestellt.
 
-? Welches Prinzip ist mit dem Urteil Cassis de Dijon (1979) verbunden?
-= gegenseitige Anerkennung | Herkunftslandprinzip
-> Ein in einem Mitgliedstaat rechtmässig verkauftes Produkt darf überall verkauft werden: negative Integration, die Druck für gemeinsame Regeln erzeugt.
+? Erkläre das Phänomen des Democratic Backsliding und beurteile die Instrumente der EU dagegen.
+~ schrittweiser Abbau, Vertragsverletzungsverfahren, Einstimmigkeit, Rechtsstaatsmechanismus, Kürzung EU-Gelder
+> Democratic Backsliding ist der graduelle Abbau demokratischer Normen durch gewählte Regierungen bei erhaltener Fassade von Wahlen, etwa in Ungarn und in Polen unter der PiS. Die EU kann Vertragsverletzungsverfahren führen; Art. 7 EUV gilt als stumpfes Schwert, weil die Feststellung Einstimmigkeit im Europäischen Rat braucht und sich die betroffenen Staaten gegenseitig schützen. Wirksamer ist der Rechtsstaatsmechanismus, mit dem der Rat per QMV EU-Gelder kürzen kann.
 
-? Wie heisst die These von Kelemen und Pavone (2023), wonach die Kommission das Recht zurückhaltend durchsetzt?
-= supranationale Nachsicht | supranational forbearance
-> Die Kommission bevorzugt den politischen Dialog, um ihr Initiativrecht nicht zu gefährden, da die Regierungen weniger Integration wollen.
-
-? Wie heisst der Vertrag, der auf den EWG-Vertrag von 1957 zurückgeht und die Zuständigkeiten der EU regelt?
-= AEUV | Vertrag über die Arbeitsweise der EU | Vertrag über die Arbeitsweise der Europäischen Union
-> Der EUV (seit Maastricht) regelt Organe und Werte; der AEUV regelt Zuständigkeiten und Aufgaben.
-
-? Was versteht man unter der «Konstitutionalisierung» des EU-Rechts und wo liegen ihre Grenzen?
-~ Direktwirkung, Vorrang, Quasi-Föderation, Abhängigkeit von Staaten, Ultra-vires-Kontrolle
-> Mit Direktwirkung und Vorrang hat der Gerichtshof das EU-Recht dem Recht einer Föderation angenähert; die Durchsetzung hängt jedoch von den Staaten ab, und Gerichte wie das deutsche BVerfG behalten sich eine Ultra-vires-Kontrolle vor, während das polnische Verfassungsgericht den Vorrang bestritten hat.
-
-? Erkläre das Phänomen des Democratic Backsliding und die Instrumente der EU zu seiner Bekämpfung.
-~ schrittweiser Abbau, Vertragsverletzungsverfahren, Artikel 7, Rechtsstaatsmechanismus, Mittelkürzung
-> Backsliding ist der schrittweise Abbau demokratischer Normen durch gewählte Regierungen (Ungarn, Polen 2015-2023). Die EU verfügt über das Vertragsverletzungsverfahren, Art. 7 EUV (durch Einstimmigkeit blockiert) und den Konditionalitätsmechanismus, der Mittel mit QMV kürzt.
-
-? Unterscheide Primärrecht und Sekundärrecht und nenne die Rechtsakte des Sekundärrechts.
-~ EUV und AEUV, Grundrechtecharta, Verordnung, Richtlinie, Beschluss, Empfehlung
-> Das Primärrecht (EUV, AEUV, Grundrechtecharta) hat Verfassungscharakter; das Sekundärrecht umfasst Verordnungen (unmittelbar), Richtlinien (umzusetzen), Beschlüsse (Einzelfall) sowie Empfehlungen und Stellungnahmen (unverbindlich).
+? Erkläre das Prinzip der gegenseitigen Anerkennung (Cassis de Dijon) und warum es zugleich negative und positive Integration fördert. Wie verhält sich die Schweiz dazu?
+~ gegenseitige Anerkennung, negative Integration, positive Integration, einseitig
+> Nach Cassis de Dijon darf ein Produkt, das in einem Mitgliedstaat rechtmässig verkauft wird, überall verkauft werden; das ist ein Grundprinzip des Binnenmarkts. Es wirkt deregulierend (negative Integration, Gefahr eines «race to the bottom»), erzeugt aber Druck, gemeinsame Regeln zu schaffen (positive Integration). Die Schweiz wendet das Prinzip seit 2010 einseitig an.
 
 ## Kapitel 4: Die EU als System differenzierter Integration
-? Was versteht man unter vertikaler Differenzierung?
-* Den je nach Politikbereich unterschiedlichen Grad der Zentralisierung von Entscheidungen
-- Die Tatsache, dass nicht alle Staaten an allen Politiken teilnehmen
-- Den Unterschied zwischen Primärrecht und Sekundärrecht
-- Die Hierarchie zwischen Gerichtshof und nationalen Gerichten
-> Vertikale Differenzierung betrifft die je nach Sektor unterschiedliche EU-Zuständigkeit (z.B. Verteidigung 1,5 gegenüber Geldpolitik 5,0 auf der Skala 0-5).
 
-? Welches Beispiel veranschaulicht horizontale Differenzierung?
-* EU, Eurozone, Schengen-Raum und EWR haben unterschiedliche territoriale Ausdehnungen
-- Die Geldpolitik ist stärker zentralisiert als die Verteidigung
-- Der Rat stimmt in manchen Bereichen mit QMV und in anderen einstimmig ab
-- Verordnungen gelten unmittelbar, Richtlinien nicht
-> Horizontale Differenzierung bedeutet, dass die territoriale Ausdehnung je nach Politikbereich variiert; auch Nichtmitglieder wie die Schweiz nehmen teil.
+? Ist es richtig, dass vertikale Differenzierung die je nach Politikfeld unterschiedliche Zentralisierung der Entscheidungen bezeichnet?
+* Ja
+- Nein
+> Ja. Vertikale Differenzierung betrifft den Grad der EU-Zuständigkeit pro Politikfeld (z.B. Geldpolitik stark, Verteidigung schwach zentralisiert).
 
-? Welches Merkmal gehört zur konstitutionellen DI?
-* Durch Souveränität und Identität motiviert, typisch für Vertragsänderungen, meist dauerhaft
-- Durch Effizienz und Kapazität motiviert, typisch für Erweiterungen, meist vorübergehend
-- Durch Effizienz motiviert, mit Vertiefung verbunden, meist vorübergehend
-- Durch Identität motiviert, mit Erweiterungen verbunden, meist vorübergehend
-> Die konstitutionelle DI (sovereignty) dient der Vertiefung (deepening), z.B. die WWU-Opt-outs von DK und UK in Maastricht; die instrumentelle DI (capacity) dient der Erweiterung (widening).
+? Ist es richtig, dass horizontale Differenzierung bedeutet, dass die EU je nach Politikfeld unterschiedlich viel Entscheidungskompetenz hat?
+- Ja
+* Nein
+> Nein. Das ist vertikale Differenzierung. Horizontale Differenzierung meint die je Politikfeld unterschiedliche territoriale Ausdehnung (EU, Eurozone, Schengenraum, EWR sind nicht deckungsgleich).
 
-? Welches Ereignis ist das typische Beispiel instrumenteller DI?
-* Die «Big Bang»-Erweiterung 2004/07 mit Übergangsfristen
+? Ist es richtig, dass die instrumentelle DI vor allem bei Vertragsänderungen entsteht und meist dauerhaft ist?
+- Ja
+* Nein
+> Nein. Das beschreibt die konstitutionelle DI (Souveränität, Identität, deepening). Die instrumentelle DI entsteht v.a. bei Erweiterungsrunden (Übergangsfristen) und ist meist temporär.
+
+? Gilt die horizontale DI im Kurs als zentraler Ausgleichsmechanismus zwischen Erweiterung (widening) und Vertiefung (deepening)?
+* Ja
+- Nein
+> Ja. Wegen der grossen politischen, wirtschaftlichen und sozialen Heterogenität erlaubt sie, die EU zu erweitern und gleichzeitig zu vertiefen.
+
+? Ist es richtig, dass die Schweiz eine asymmetrische Föderation ist, weil die Kantone unterschiedliche Kompetenzen haben?
+- Ja
+* Nein
+> Nein. Die Bundesverfassung gibt allen Kantonen die gleichen Kompetenzen; die Schweiz ist symmetrisch. Asymmetrisch sind z.B. Schottland, Quebec, Katalonien oder Südtirol.
+
+? Ist es richtig, dass gemäss Hooghe & Marks (2023) die «coming-together differentiation» dem Gewinn an Grösse bei Kollektivgütern dient und oft temporär ist?
+* Ja
+- Nein
+> Ja. Sie entspricht etwa dem «Europa der zwei Geschwindigkeiten»; die «holding-together differentiation» dagegen hält gespaltene Gemeinwesen dauerhaft zusammen.
+
+?+ Welche Aussagen zu den drei Dimensionen politischer Systeme (Leuffen et al.) treffen zu?
+- Funktionale Breite bezeichnet, wie viele Gliedstaaten an einer Politik teilnehmen
+* Zentralisierung betrifft, wo politische Autorität und administrative, fiskalische oder militärische Kapazitäten liegen
+- Demokratische Legitimation ist neben Zentralisierung und funktionaler Breite die dritte Dimension
+* Territoriale Ausdehnung betrifft, wie viele Gliedstaaten ein Gemeinwesen abdeckt
+* Funktionale Breite betrifft, in wie vielen Politikfeldern Recht gesetzt und durchgesetzt wird
+> Die drei Dimensionen sind Zentralisierung, funktionale Breite und territoriale Ausdehnung. Die Zahl der teilnehmenden Staaten gehört zur territorialen Ausdehnung, nicht zur funktionalen Breite.
+
+?+ Welche Beispiele veranschaulichen horizontale Differenzierung? Welche Aussagen treffen zu?
+- Die Geldpolitik ist stärker zentralisiert als die Verteidigungspolitik
+* EU, Eurozone, Schengenraum und Zollunion haben unterschiedliche Mitgliederkreise
+- Im Rat wird je nach Politikfeld mit qualifizierter Mehrheit oder einstimmig entschieden
+* Die Schweiz nimmt als Nicht-Mitglied an Schengen und teilweise am Binnenmarkt teil
+> Horizontale DI betrifft die territoriale Ausdehnung, auch über die Mitglieder hinaus. Unterschiede in Zentralisierung oder Abstimmungsregeln sind vertikale Differenzierung.
+
+?+ Welche Merkmale gehören zur konstitutionellen DI? Welche Aussagen treffen zu?
+* Sie ist durch Souveränität und Identität motiviert
+- Ihr typischer Anlass sind Erweiterungsrunden mit Übergangsfristen
+* Sie ist meist permanent
+- Sie ist durch Effizienz, Verteilung und Kapazität motiviert
+* Sie dient der Vertiefung (deepening)
+> Konstitutionelle DI entsteht bei Vertragsänderungen, oft nach Referenden (z.B. WWU-Opt-outs von DK und UK in Maastricht). Effizienz, Kapazität und Übergangsfristen kennzeichnen die instrumentelle DI.
+
+?+ Welches Ereignis ist ein typisches Beispiel für instrumentelle DI? Welche Aussagen treffen zu?
 - Die WWU-Opt-outs von Dänemark und dem Vereinigten Königreich in Maastricht
-- Das Brexit-Referendum von 2016
-- Das Opt-out Polens von der Grundrechtecharta
-> Instrumentelle DI entsteht aus Kapazitäts- und Effizienzunterschieden bei Erweiterungen und ist meist vorübergehend (Übergangsfristen).
+- Der Brexit
+* Die Übergangsfristen bei der «big bang»-Osterweiterung 2004/07
+- Die marktbasierte Integration zwischen Rom und Maastricht
+> Instrumentelle DI dient dem widening und überbrückt Kapazitätsunterschiede neuer Mitglieder, meist temporär. Die Maastricht-Opt-outs sind konstitutionelle DI.
 
-? Warum gilt die Schweiz NICHT als asymmetrische Föderation?
-* Weil die Bundesverfassung allen Kantonen die gleichen Zuständigkeiten zuweist
-- Weil sie keine Kantone mit unterschiedlichen Sprachen hat
-- Weil alle Zuständigkeiten auf Bundesebene zentralisiert sind
-- Weil die Kantone nicht an der Verfassungsrevision mitwirken
-> Eine Föderation ist asymmetrisch, wenn Zuständigkeiten oder Rechte ungleich auf die Gliedstaaten verteilt sind (Schottland, Québec, Katalonien, Südtirol); in der Schweiz haben alle Kantone die gleichen Zuständigkeiten.
+?+ Welche Aussagen zur vertikalen Differenzierung treffen zu?
+* Zwischen Rom und Maastricht fand vor allem marktbasierte Integration statt
+- Vertikale Differenzierung ist erst mit dem Vertrag von Lissabon entstanden
+* Justiz und Inneres sowie die GASP bleiben weniger supranational als der Binnenmarkt
+- Die Verteidigungspolitik ist heute der am stärksten zentralisierte Politikbereich
+> Vertikale Differenzierung ist seit den 1950er Jahren fester Bestandteil der Verträge; der Binnenmarkt ist Kern der supranationalen Kompetenz, die Verteidigung ist am wenigsten zentralisiert.
 
-? Was kennzeichnet gemäss Hooghe und Marks (2023) die «holding-together differentiation»?
-* Sie hält gespaltene Gemeinschaften zusammen, ist dauerhaft und birgt das Risiko eines selbstverstärkenden Feedbacks
-- Sie dient der Skalengewinnung bei Kollektivgütern und ist meist vorübergehend
-- Sie gilt nur für neue Mitgliedstaaten während der Übergangsfristen
-- Sie wird vom Gerichtshof zum Schutz des Binnenmarkts beschlossen
-> Die holding-together differentiation ist dauerhaft, und ein Sonderstatus kann den Separatismus verstärken (These: Brexit); die coming-together differentiation ist oft vorübergehend («Europa der zwei Geschwindigkeiten»).
+?+ Welche Aussagen zur «holding-together differentiation» (Hooghe & Marks 2023) treffen zu?
+- Sie dient vor allem dem Gewinn an Grösse bei Kollektivgütern
+* Sie hält gespaltene Gemeinwesen zusammen
+- Sie ist typischerweise temporär wie ein «Europa der zwei Geschwindigkeiten»
+* Sie birgt das Risiko eines selbstverstärkenden Feedbacks, weil ein Sonderstatus Separatismus stärken kann
+> Holding-together differentiation ist dauerhaft und kann Abspaltungstendenzen verstärken (These: Brexit). Grössengewinn und temporärer Charakter gehören zur coming-together differentiation.
 
-? Welche Funktion erfüllt die horizontale DI gemäss Kurs?
-* Sie ist der zentrale Ausgleichsmechanismus zwischen Erweiterung und Vertiefung
-- Sie dient ausschliesslich dazu, Staaten auszuschliessen, die die Rechtsstaatlichkeit verletzen
-- Sie ersetzt die Abstimmung mit qualifizierter Mehrheit im Rat
-- Sie garantiert, dass alle Staaten alle Politiken im gleichen Tempo anwenden
-> Bei starker politischer, wirtschaftlicher und sozialer Heterogenität ermöglicht die horizontale DI, widening und deepening zu vereinbaren.
+? Vergleiche die differenzierte Integration in der EU mit dem Schweizer Föderalismus.
+~ asymmetrischer Föderalismus, gleiche Kompetenzen, horizontale DI, vertikale DI
+> Horizontale DI ähnelt einem asymmetrischen Föderalismus, weil nicht alle Mitgliedstaaten an allen Politiken teilnehmen; vertikale DI entspricht je nach Politikfeld unterschiedlichen zentralen Kompetenzen. Die Schweiz ist dagegen symmetrisch, da die Bundesverfassung allen Kantonen die gleichen Kompetenzen gibt.
 
-? Wer definierte 1996 DI als «the general mode of integration strategies which try to reconcile heterogeneity»?
-= Stubb | Alexander Stubb
-> Die Definition von Stubb (1996) betont, dass Differenzierung dem Umgang mit Heterogenität in der EU dient.
+? Erkläre den Unterschied zwischen instrumenteller und konstitutioneller DI und nenne je ein Beispiel.
+~ Kapazität, Souveränität, Übergangsfristen, Opt-outs, permanent
+> Instrumentelle DI ist durch Effizienz und Kapazität motiviert, dient der Erweiterung und ist meist temporär, z.B. Übergangsfristen der Osterweiterung 2004/07. Konstitutionelle DI ist durch Souveränität und Identität motiviert, entsteht bei Vertragsänderungen und ist meist permanent, z.B. die WWU-Opt-outs von DK und UK in Maastricht.
 
-? Wie heisst auf Englisch die Vertiefung der Integration, der die konstitutionelle DI dient?
-= deepening | Vertiefung
-> Die konstitutionelle DI dient dem deepening, die instrumentelle dem widening (Erweiterung).
-
-? Welcher Autor ist Hauptautor des Bandes (2022), der die EU zusammen mit Rittberger und Schimmelfennig als «System differenzierter Integration» beschreibt?
-= Leuffen | Dirk Leuffen
-> Leuffen, Rittberger und Schimmelfennig (2022) beschreiben die EU als «one Europe» mit je nach Funktion variierender Zentralisierung und territorialer Ausdehnung.
-
-? Welches sind die drei Dimensionen politischer Systeme gemäss Leuffen et al. und wie hängen sie mit DI zusammen?
-~ Zentralisierung, funktionale Breite, territoriale Ausdehnung, vertikal, horizontal
-> Zentralisierung, funktionale Breite und territoriale Ausdehnung beschreiben ein politisches System; die vertikale DI betrifft die je nach Sektor variierende Zentralisierung, die horizontale DI die variierende territoriale Ausdehnung.
-
-? Diskutiere Vor- und Nachteile der differenzierten Integration.
-~ Fortschritt trotz Vetos, Umgang mit Heterogenität, Komplexität, weniger Transparenz, Europa à la carte
-> DI ermöglicht Fortschritt trotz Vetos und Heterogenität und hält die Staaten im System; sie erhöht jedoch Komplexität und Intransparenz, birgt die Gefahr des «Rosinenpickens» (Europa à la carte) und schafft Ungleichheiten zwischen Zentrum und Peripherie. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
-
-? Vergleiche die DI in der EU mit dem Schweizer Föderalismus.
-~ asymmetrischer Föderalismus, horizontale DI, vertikale DI, gleiche Kantone, variable Zuständigkeiten
-> Die horizontale DI ähnelt einem asymmetrischen Föderalismus, weil nicht alle Staaten an allen Politiken teilnehmen, während die vertikale DI je nach Sektor variierenden zentralen Zuständigkeiten entspricht. Die Schweiz ist dagegen symmetrisch: Alle Kantone haben die gleichen Zuständigkeiten.
+? Warum gilt Differenzierung als normaler Modus der EU-Integration? Diskutiere Vor- und Nachteile.
+~ Heterogenität, Fortschritt trotz Veto, Komplexität, Rosinenpicken, weniger Transparenz
+> Differenzierung verarbeitet die grosse Heterogenität der Staaten (Stubb 1996) und ermöglicht Fortschritt trotz Vetospielern, ohne Staaten aus dem System zu drängen. Nachteile sind Komplexität, weniger Transparenz, die Gefahr von «Rosinenpicken» (Europa à la carte) und Ungleichheit zwischen Kern und Peripherie. (Vor- und Nachteile: Eigene Antwort der Zusammenfassung.)
 
 ## Kapitel 5: Integrationstheorien
-? Welche Art von Spillover beschreibt die Logik «Binnenmarkt → gemeinsame Währung»?
-* Funktionaler Spillover
-- Politischer Spillover
-- Institutioneller Spillover
-- Geografischer Spillover
-> Funktionaler Spillover entsteht aus der Sachlogik: Die Integration eines Sektors erzeugt Externalitäten, die Integration in einem anderen erfordern.
 
-? Wer sind gemäss Neofunktionalismus die zentralen Akteure der Integration?
-* Kommission, Gerichtshof und transnationale Gruppen
-- Die nationalen Regierungen und mächtige inländische Interessengruppen
-- Die öffentliche Meinung und die politischen Parteien
-- Der Europäische Rat und die nationalen Verfassungsgerichte
-> Der Neofunktionalismus (Haas 1958) betont supranationale und transnationale Akteure; der LI setzt auf Regierungen, der Postfunktionalismus auf öffentliche Meinung und Parteien.
+? Ist es richtig, dass der Neofunktionalismus supranationale Akteure wie Kommission und EuGH als Treiber der Integration betont?
+* Ja
+- Nein
+> Ja. Gemäss Neofunktionalismus (Haas 1958) treiben supranationale Institutionen und transnationale Gruppen die Integration voran, u.a. über Spill-over.
 
-? Welche Phase gehört NICHT zum Dreistufenmodell des liberalen Intergouvernementalismus (Moravcsik)?
-* Übertragung der Loyalitäten der Bürger auf das supranationale Zentrum
-- Nationale Präferenzbildung
-- Zwischenstaatliche Verhandlungen auf Basis asymmetrischer Interdependenz
-- Institutionenwahl zur Sicherung glaubwürdiger Verpflichtungen (credible commitments)
-> Der Loyalitätstransfer ist ein neofunktionalistisches Konzept (Haas); der LI sieht Präferenzen, Verhandlungen und Institutionenwahl vor.
+? Ist es richtig, dass der liberale Intergouvernementalismus eine Eigendynamik der Integration mit positiver Feedback-Schlaufe erwartet?
+- Ja
+* Nein
+> Nein. Positives Feedback und Eigendynamik erwartet der Neofunktionalismus. Für den LI gibt es keine Eigendynamik: Die Regierungen kontrollieren den Prozess.
 
-? Warum heisst der liberale Intergouvernementalismus «liberal»?
-* Weil nationale Präferenzen aus den wirtschaftlichen Interessen mächtiger inländischer Gruppen entstehen
-- Weil er politisch den freien europäischen Markt unterstützt
-- Weil er die Bürger als Hauptakteure der Integration betrachtet
-- Weil er sich dem Realismus widersetzt, indem er die Rolle der Regierungen bestreitet
-> Es gibt kein einheitliches nationales Interesse: Es variiert je nach Sektor gemäss den Interessen mächtiger Gruppen (z.B. Verbände); das Gegenteil ist der realistische Intergouvernementalismus (Hoffmann 1966).
+? Entstehen im liberalen Intergouvernementalismus die nationalen Präferenzen aus den wirtschaftlichen Interessen mächtiger inländischer Gruppen?
+* Ja
+- Nein
+> Ja. Darum heisst er «liberal»: Es gibt kein einheitliches nationales Interesse, es variiert nach Sektor (Gegensatz: realistischer Intergouvernementalismus, Hoffmann).
 
-? Welche Kritik wird am liberalen Intergouvernementalismus geübt?
-* Er erklärt nur die «high politics» und unterschätzt supranationale Akteure und Dynamiken über die Zeit
-- Er kann die Stagnation der «Eurosklerose» nicht erklären
+? Ist es richtig, dass der Postfunktionalismus die Integration aus der Sicht der «Integrationsgewinner» betrachtet?
+- Ja
+* Nein
+> Nein. Der Postfunktionalismus nimmt die Sicht der «Integrationsverlierer» ein; die Sicht der Gewinner ist typisch für den Neofunktionalismus.
+
+? Ist es richtig, dass gemäss Hooghe & Marks heute ein «permissive consensus» herrscht, der den Regierungen auf EU-Ebene grossen Spielraum lässt?
+- Ja
+* Nein
+> Nein. Der «permissive consensus» (unpolitisierte, elitengeprägte Integration) gehört der Vergangenheit an; heute schränkt ein «constraining dissensus» den Spielraum der Regierungen ein.
+
+? Ist es richtig, dass gemäss LI der Staat, der am meisten von einer Einigung gewinnt, die meisten Zugeständnisse macht?
+* Ja
+- Nein
+> Ja. Das Ergebnis zwischenstaatlicher Verhandlungen spiegelt die relative Verhandlungsmacht (asymmetrische Interdependenz); bei Einstimmigkeit liegt das Ergebnis auf dem kleinsten gemeinsamen Nenner.
+
+?+ Welche Aussagen zu den Formen von Spill-over treffen zu?
+* Funktional: Integration in einem Sektor erzeugt Externalitäten, die Integration in einem anderen erfordern
+- Geografisch: Supranationale Organe nutzen ihre Kompetenzen, um mehr Integration zu fördern
+* Politisch: Interessengruppen richten Erwartungen und Loyalität auf die supranationale Ebene
+- Spill-over führt gemäss Neofunktionalismus zu einer negativen Feedback-Schlaufe
+* Geografisch: Die Integration weniger Staaten schafft Externalitäten für andere, die dann beitreten wollen
+> Der Neofunktionalismus unterscheidet funktionalen, politischen, institutionellen und geografischen Spill-over, die zusammen eine positive Feedback-Schlaufe ergeben. Dass Organe ihre Kompetenzen nutzen, ist institutioneller Spill-over.
+
+?+ Woraus entsteht gemäss LI die Verhandlungsmacht eines Staates? Welche Aussagen treffen zu?
+- Aus der Unterstützung durch Kommission und EuGH
+* Aus Outside-Options und alternativen Koalitionen (threat of exclusion)
+- Aus der Mobilisierung der öffentlichen Meinung gegen die Integration
+* Aus Issue-Linkage und Side-Payments
+- Aus der Möglichkeit, kleinere Staaten mit qualifizierter Mehrheit zu überstimmen
+> Macht entsteht aus Präferenzintensität, Outside-Options, alternativen Koalitionen, Issue-Linkage und Side-Payments. Verhandelt wird einstimmig, supranationale Akteure und die Öffentlichkeit spielen im LI keine zentrale Rolle.
+
+?+ Unter welchen Bedingungen delegieren oder poolen Regierungen gemäss LI Kompetenzen an supranationale Organe? Welche Aussagen treffen zu?
+* Wenn die Kooperationsgewinne gross sind
+- Wenn die Politisierung hoch und nationale Identitäten exklusiv sind
+* Wenn Unsicherheit über künftige Entscheidungen besteht
+* Wenn das politische Risiko für die Regierungen gering ist
+- Wenn die Bürger ihre Loyalität auf die supranationale Ebene übertragen haben
+> Delegation dient im dritten Schritt (Institutionenwahl) dazu, glaubwürdige Verpflichtungen (credible commitments) zu sichern. Politisierung ist ein postfunktionalistischer, Loyalitätstransfer ein neofunktionalistischer Begriff.
+
+?+ Welche Kritikpunkte am liberalen Intergouvernementalismus nennt der Kurs? Welche Aussagen treffen zu?
 - Er überschätzt die Rolle von Identität und Politisierung
-- Er ignoriert die Rolle der nationalen Regierungen völlig
-> Der LI ist schwach beim alltäglichen Policy-Making, bei den Core State Powers und beim Lock-in (Pierson 1996), bleibt aber eine «Baseline Theory».
+* Er erklärt vor allem «high politics» (Vertragsverhandlungen) statt alltägliches Policy-Making
+- Er bestreitet, dass Regierungen die wichtigsten Akteure sind
+* Er unterschätzt supranationale Akteure wie EuGH und EP
+> Weitere Kritik: Schwäche bei core state powers und Vernachlässigung der Dynamik über Zeit (Lock-in, Pierson 1996). Trotzdem gilt der LI als «baseline theory».
 
-? Was sagt der Postfunktionalismus bei hoher Politisierung voraus?
-* Stagnation oder differenzierte Integration
-- Immer mehr Integration dank Spillover
-- Integration auf dem kleinsten gemeinsamen Nenner
-- Automatischen Austritt euroskeptischer Staaten
-> Für Hooghe und Marks erzeugen Identität und Politisierung ein negatives Feedback, das die Integration bremst.
+?+ Welche Faktoren verstärken gemäss Postfunktionalismus den «constraining dissensus»? Welche Aussagen treffen zu?
+* Die Integration von core state powers
+- Die Dominanz von Eliten und Interessengruppen in wenig sichtbaren Entscheidungen
+* Exklusive nationale Identitäten
+- Die Bildung nationaler Präferenzen durch Wirtschaftsverbände
+* Die Stärke euroskeptischer Parteien und Referenden
+> Politisierung entsteht, wenn Integration sichtbar wird und Identität mobilisiert. Elitengeprägte Entscheidungen kennzeichnen den früheren «permissive consensus», Wirtschaftsverbände den LI.
 
-? Was geschieht gemäss der Synthese von Leuffen et al. (2022) bei geringer Politisierung?
-* Die Integration wird durch supranationale Durchsetzung, QMV und Veto des EP stabilisiert und durch Spillover vorangetrieben
-- Die Integration stockt, weil die Regierungen das Interesse verlieren
-- Es entsteht vor allem differenzierte Integration aus identitären Gründen
-- Die Entscheidungen gehen ausschliesslich an den Europäischen Rat mit Einstimmigkeit über
-> Interdependenz und Präferenzkonvergenz treiben die Integration an; erst bei hoher Politisierung kommt es zu Stagnation oder Differenzierung.
-
-? Welcher Autor veröffentlichte «The Uniting of Europe» (1958), das Gründungswerk des Neofunktionalismus?
-= Ernst Haas | Haas
-> Haas beschreibt Integration als Prozess kleiner Schritte, der ein neues politisches System schafft.
-
-? Welcher Autor entwickelte den liberalen Intergouvernementalismus («The Choice for Europe», 1998)?
-= Andrew Moravcsik | Moravcsik
-> Für Moravcsik ist Integration eine Serie rationaler Entscheidungen nationaler Regierungen.
-
-? Wie heisst der von Hooghe und Marks beschriebene Übergang vom stillschweigenden Konsens zum Dissens, der die Regierungen einschränkt?
-= constraining dissensus | einschränkender Dissens
-> Vom «permissive consensus» ging man zum «constraining dissensus» über: Ein Teil der Bevölkerung sieht die Integration als Bedrohung der Identität.
-
-? Wie heisst die Stagnationsphase der 1960er-70er Jahre, die den Neofunktionalismus in die Krise stürzte?
-= Eurosklerose | Eurosclerosis
-> Französisches Veto gegen den UK-Beitritt, Politik des leeren Stuhls (1965), Luxemburger Kompromiss (1966) und Scheitern des Werner-Plans.
-
-? Erkläre das «community-scale dilemma» des Postfunktionalismus.
-~ öffentliche Güter, Effizienz im Grossen, kleine Gemeinschaften, Identität, Politisierung
-> Öffentliche Güter lassen sich effizient im grossen Massstab bereitstellen, die Menschen fühlen sich aber kleinen Gemeinschaften verbunden; wird die Integration sichtbar, wird Identität mobilisiert und bremst die Integration.
+?+ Welche Akteure stehen im Zentrum des liberalen Intergouvernementalismus? Welche Aussagen treffen zu?
+- Die Kommission und der EuGH
+* Die nationalen Regierungen
+- Die Öffentlichkeit und die Parteien
+- Transnationale Gruppen wie Firmen und NGOs
+> Für Moravcsik ist Integration eine Serie rationaler Entscheidungen nationaler Regierungen, und sie stärkt die Mitgliedstaaten. Kommission, EuGH und transnationale Gruppen gehören zum Neofunktionalismus, Öffentlichkeit und Parteien zum Postfunktionalismus.
 
 ? Wende die drei Integrationstheorien auf das Verhältnis Schweiz-EU an.
-~ Spillover, über 120 Abkommen, FlaM, Ausgleichszahlung, nationale Identität, Nein zum EWR
-> NF: Die Interdependenz erzeugt Druck für immer mehr Abkommen (über 120). LI: Die Schweiz verhandelt sektoriell gemäss den Interessen von Exportwirtschaft und Gewerkschaften (FlaM); die EU hat mehr Macht (Guillotine, Kohäsionsbeitrag als Side-Payment). PF: Direkte Demokratie und nationale Identität politisieren Europa (Nein zum EWR 1992, SVP) und führen zu Differenzierung statt Beitritt. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
+~ Spill-over, sektorale Interessen, asymmetrische Interdependenz, direkte Demokratie, nationale Identität
+> NF: Hohe wirtschaftliche Interdependenz erzeugt Spill-over-Druck zu immer mehr Abkommen. LI: Die Schweiz verhandelt sektoral nach den Interessen von Exportwirtschaft und Gewerkschaften (FlaM); die asymmetrische Interdependenz gibt der EU mehr Macht (Guillotine, Kohäsionsbeitrag als Side-Payment). PF: Direkte Demokratie und starke nationale Identität politisieren die Europafrage (EWR-Nein) und führen zu Differenzierung statt Beitritt. (Eigene Antwort der Zusammenfassung.)
 
 ? Vergleiche Neofunktionalismus, liberalen Intergouvernementalismus und Postfunktionalismus hinsichtlich Akteuren, Dynamik und erwartetem Ergebnis.
-~ supranationale Akteure, nationale Regierungen, öffentliche Meinung, positives Feedback, kleinster gemeinsamer Nenner, Stagnation
-> NF: supranationale Akteure, positives Feedback, immer mehr Integration. LI: Regierungen, keine Eigendynamik, Integration auf dem kleinsten gemeinsamen Nenner. PF: öffentliche Meinung und Parteien, negatives Feedback, Stagnation oder Differenzierung.
+~ supranationale Akteure, nationale Regierungen, Öffentlichkeit, positives Feedback, negatives Feedback
+> NF: Kommission, EuGH und transnationale Gruppen, Eigendynamik mit positivem Feedback, immer mehr Integration. LI: nationale Regierungen, keine Eigendynamik, Integration auf dem kleinsten gemeinsamen Nenner. PF: Öffentlichkeit und Parteien, negatives Feedback, Stagnation oder Differenzierung bei hoher Politisierung.
+
+? Erkläre das «community-scale dilemma» und den Übergang vom «permissive consensus» zum «constraining dissensus».
+~ öffentliche Güter, kleine Gemeinschaften, Identität, Politisierung, Spielraum der Regierungen
+> Öffentliche Güter lassen sich in grossen Räumen effizient bereitstellen, die Menschen fühlen sich aber kleinen Gemeinschaften verbunden. Früher war Integration unpolitisiert und von Eliten getragen (permissive consensus); heute sehen Teile der Bevölkerung sie als Gefahr für Identität und Souveränität, euroskeptische Parteien politisieren sie, und dies schränkt den Spielraum der Regierungen ein (constraining dissensus).
 
 ## Kapitel 6: Die Zukunft der EU: Krisen, Parteien, öffentliche Meinung
-? Was besagt die These des «Failing Forward» (Jones, Kelemen und Meunier 2016)?
-* Unvollständige Institutionen verursachen Krisen, auf die mit neuen, wiederum unvollständigen Integrationsschritten reagiert wird
-- Krisen führen immer zur Desintegration der EU
-- Jede Krise wird mit einer umfassenden Vertragsreform gelöst
-- Die EU scheitert, weil nach jeder Krise Staaten austreten
-> Die These kombiniert LI (kleinster gemeinsamer Nenner in kritischen Momenten) und NF (negative Spillover erzeugen Druck), z.B. Währungsunion ohne Fiskalunion.
 
-? Welche Krise ist gemäss Schimmelfennig (2024) ein Beispiel für einen «Polity Attack»?
-* Der Brexit
+? Ist es richtig, dass die «Failing Forward»-These (Jones, Kelemen & Meunier 2016) LI und NF kombiniert: LI an kritischen Weggabelungen, NF für den Weg dazwischen?
+* Ja
+- Nein
+> Ja. An kritischen Weggabelungen einigen sich die Regierungen auf den kleinsten gemeinsamen Nenner (LI); dazwischen erzeugen negative Spill-overs neuen Krisendruck (NF).
+
+? Ist es richtig, dass gemäss Schimmelfennig (2024) Polity Failures zur Abgrenzung gegenüber Gegnern führen und Polity Attacks zum Kapazitätsausbau?
+- Ja
+* Nein
+> Nein, umgekehrt. Polity Failures (Euro, Covid, Migration) entstehen aus Kapazitätsdefiziten und führen zu Kapazitätsausbau; Polity Attacks (Russland, Brexit, Rechtsstaatlichkeit) richten sich gegen die EU als Ganzes und führen zu Abgrenzung.
+
+? Gilt die Covid-Krise im Kurs als exogene und symmetrische Krise?
+* Ja
+- Nein
+> Ja. Sie kam von aussen, traf alle Staaten ähnlich und war weniger politisiert als die Eurokrise, die asymmetrisch war.
+
+? Ist es richtig, dass die nach der Eurokrise geschaffene Bankenunion eine gemeinsame Einlagensicherung umfasst?
+- Ja
+* Nein
+> Nein. Die Bankenunion umfasst gemeinsame Aufsicht und Abwicklung, aber keine gemeinsame Einlagensicherung; sie ist ein Beispiel für eine unvollständige Institution.
+
+? Ist es richtig, dass weicher Euroskeptizismus die EU grundsätzlich ablehnt und den Austritt fordert?
+- Ja
+* Nein
+> Nein. Das ist harter Euroskeptizismus (z.B. Brexit). Weicher Euroskeptizismus kritisiert einzelne Institutionen oder Politiken, befürwortet aber die Mitgliedschaft.
+
+? Hängt die Unterstützung der EU stärker an der kulturellen Dimension (liberal-autoritär) als an der ökonomischen?
+* Ja
+- Nein
+> Ja. Auf der Links-Rechts-Achse ergibt sich ein umgekehrtes U, und die Haltung zur EU wird vor allem von der kulturellen Dimension geprägt.
+
+?+ Welche Aussagen zur «Failing Forward»-These treffen zu?
+* Heterogene Präferenzen führen zu unvollständigen Institutionen
+- Krisen werden jeweils mit einer umfassenden Vertragsreform gelöst
+* Unvollständige Institutionen sind Ursache und zugleich Lösung von Krisen
+- Langfristig stärkt dieses Muster die öffentliche Unterstützung der EU
+* Ein Beispiel ist die Währungsunion ohne Fiskalunion
+> Unvollständige Integrationsschritte sind kurzfristig zweckmässig, untergraben aber langfristig die öffentliche Unterstützung. Weitere Beispiele: Schengen ohne gemeinsamen Grenzschutz und gemeinsame Asylpolitik.
+
+?+ Welche Fälle gelten gemäss Schimmelfennig (2024) als «Polity Attacks»? Welche Aussagen treffen zu?
 - Die Eurokrise
+* Der Brexit
 - Die Covid-Pandemie
-- Die Migrationskrise 2015
-> Polity Attacks treffen Identität, Werte und Verfassungsprinzipien der EU und führen zur Abgrenzung gegenüber den Gegnern (Russland, Brexit, Rechtsstaatlichkeit); Polity Failures (Euro, Covid, Migration) führen zum Kapazitätsaufbau.
+* Der Angriff Russlands
+- Die Schengen-/Migrationskrise
+> Polity Attacks richten sich gegen Identität, Grundwerte und Verfassungsprinzipien der EU (Russland, Brexit, Rechtsstaatlichkeit). Euro, Covid und Migration sind Polity Failures, die zu Kapazitätsausbau führten.
 
-? Wie wird die Covid-Krise im Kurs klassifiziert?
-* Exogen und symmetrisch
-- Endogen und asymmetrisch
-- Exogen und asymmetrisch
-- Endogen und symmetrisch
-> Covid kam von aussen, traf alle ähnlich und war weniger politisiert; die Eurokrise war asymmetrisch (gemäss plausibelster Antwort endogen, das Material markiert dies aber als unsicher).
+?+ Welche Instrumente gehörten zur Antwort der EU auf die Covid-Krise? Welche Aussagen treffen zu?
+* SURE (schuldenfinanzierte Unterstützung der Kurzarbeit)
+- Eine gemeinsame Einlagensicherung
+* NextGenerationEU
+- Der Fiskalpakt
+* Das Programm PEPP der EZB
+> Bei Covid lernte die EU aus der Eurokrise und setzte auf gemeinsame Schulden (SURE, NextGenerationEU) sowie EZB-PEPP und eine ESM-Kreditlinie. Der Fiskalpakt gehörte zur Antwort auf die Eurokrise; eine gemeinsame Einlagensicherung gibt es nicht.
 
-? Welches Instrument war NICHT Teil der Antwort auf die Covid-Krise?
-* Die gemeinsame Einlagensicherung
-- NextGenerationEU, finanziert durch gemeinsame Schulden
-- SURE für Kurzarbeit
-- Das PEPP-Programm der EZB
-> Die gemeinsame Einlagensicherung fehlt in der aus der Eurokrise entstandenen Bankenunion noch immer.
+?+ Welche Aussagen zur Schengen-/Migrationskrise treffen zu?
+* Sie war asymmetrisch, weil die Staaten an den Aussengrenzen stärker betroffen waren
+- Frontex und EUAA waren zu Beginn starke Agenturen mit grossen eigenen Kapazitäten
+* Die Dublin-Regeln weisen die Zuständigkeit dem Ersteinreisestaat zu, ohne Umverteilung
+- Der Migrationspakt verpflichtet alle Staaten zur Aufnahme von Asylsuchenden, ohne andere Möglichkeiten
+> Die Agenturen waren schwach und wurden ausgebaut (Frontex). Der Migrationspakt sieht «flexible Solidarität» vor: Übernahme von Personen, Geld oder andere Beiträge.
 
-? Was unterscheidet weichen Euroskeptizismus vom harten?
-* Er kritisiert einzelne Institutionen oder Politiken, unterstützt aber die Mitgliedschaft
-- Er lehnt die EU grundsätzlich ab und fordert den Austritt
-- Er betrifft nur radikal linke Parteien
-- Er beschränkt sich auf die Kritik an der Geldpolitik der EZB
-> Harter Euroskeptizismus fordert den Austritt (Brexit); weicher kritisiert spezifische Politiken (oft linke Kritik an der «neoliberalen» EU).
-
-? Was beschreibt der «umgekehrt U-förmige» Zusammenhang beim Euroskeptizismus?
-* Parteien der Mitte sind am proeuropäischsten, jene an den Rändern (radikale Linke und Rechte) am euroskeptischsten
+?+ Was beschreibt das «umgekehrte U» beim Euroskeptizismus? Welche Aussagen treffen zu?
 - Die Unterstützung der EU steigt linear von links nach rechts
 - Die Parteien an den Rändern sind am proeuropäischsten
-- Die Unterstützung der EU hängt vor allem von der wirtschaftlichen Dimension ab
-> Die Unterstützung der EU hängt stärker von der kulturellen (liberal-autoritären) als von der wirtschaftlichen Dimension ab.
+* Die Parteien der Mitte sind am proeuropäischsten, radikale Linke und radikale Rechte am euroskeptischsten
+- Nur die radikale Rechte ist euroskeptisch, die radikale Linke proeuropäisch
+> Euroskeptizismus findet sich an beiden Rändern (linke Kritik an der «neoliberalen» EU, rechter Souveränismus); die Mitte ist am proeuropäischsten.
 
-? Welches Prinzip verteidigte die EU27 in den Brexit-Verhandlungen?
-* Die Unteilbarkeit der vier Freiheiten: kein «Rosinenpicken»
-- Die Möglichkeit des Binnenmarktzugangs ohne Personenfreizügigkeit
-- Den EWR-Beitritt des Vereinigten Königreichs als Kompromiss
-- Den Verbleib des Vereinigten Königreichs in der Zollunion
-> Die EU27 blieb geschlossen; das Handelsabkommen seit 2021 sieht Freihandel ohne Personenfreizügigkeit vor, und der Brexit hatte eher abschreckende Wirkung als Ansteckungswirkung.
+?+ Welche Aussagen zum Brexit treffen zu?
+- Der Brexit hatte einen Ansteckungseffekt: weitere Staaten leiteten den Austritt ein
+* Er gilt als Polity Attack par excellence
+* Die EU27 blieb geschlossen und betrachtete die vier Grundfreiheiten als untrennbar
+- Das Vereinigte Königreich blieb nach dem Austritt im Binnenmarkt, aber ohne Stimmrecht
+* Das Handels- und Kooperationsabkommen sieht Freihandel, aber keine Personenfreizügigkeit vor
+> Die EU liess kein «Rosinenpicken» zu. Der Brexit wirkte eher abschreckend als ansteckend und trug dazu bei, dass sich die öffentliche Unterstützung der EU erholte.
 
-? Welcher Artikel des EUV regelt den Austritt eines Mitgliedstaats und wurde für den Brexit genutzt?
-= 50 | Artikel 50 | Art. 50 EUV
-> Das Vereinigte Königreich trat am 31.1.2020 gestützt auf Art. 50 EUV nach dem Referendum von 2016 aus.
+? Erkläre die «Failing Forward»-These und illustriere sie mit einem Beispiel.
+~ kleinster gemeinsamer Nenner, unvollständige Institutionen, negative Spill-overs, Währungsunion ohne Fiskalunion
+> Wegen heterogener Präferenzen einigen sich die Regierungen an kritischen Weggabelungen nur auf den kleinsten gemeinsamen Nenner (LI), wodurch unvollständige Institutionen entstehen. Diese erzeugen über negative Spill-overs neue Krisen (NF), auf die wieder mit unvollständigen Reformen reagiert wird. Beispiel: Die Währungsunion ohne Fiskalunion führte zur Eurokrise, worauf ESM und eine Bankenunion ohne gemeinsame Einlagensicherung folgten.
 
-? Wie heisst der schuldenfinanzierte Aufbaufonds über 750 Milliarden Euro, der nach Covid geschaffen wurde?
-= NextGenerationEU | NextGenEU | NGEU | Next Generation EU
-> NGEU wies die Mittel vor allem dem Süden und Osten zu.
+? Vergleiche die Antwort der EU auf die Eurokrise mit jener auf die Covid-Krise.
+~ intergouvernemental, ESM, Bankenunion, gemeinsame Schulden, NextGenerationEU
+> Die Eurokrise (asymmetrisch, stark politisiert) wurde intergouvernemental bewältigt: ESM, EZB-Massnahmen, Fiskalpakt und eine unvollständige Bankenunion; Fiskalföderalismus lehnte der Norden als «toxisch» ab. Bei Covid (exogen, symmetrisch, weniger politisiert) lernte die EU daraus und schuf schuldenfinanzierte Instrumente wie SURE und NextGenerationEU, vor allem zugunsten von Süd und Ost.
 
-? Welches Abkommen von 2024 reformierte Asyl und Migration mit Grenzverfahren und «flexibler Solidarität»?
-= Migrationspakt | Migrations- und Asylpakt | Pact on Migration and Asylum
-> Es sieht Verfahren an den Aussengrenzen, Verteilschlüssel und flexible Solidarität (Aufnahme, Geld oder andere Beiträge) vor.
-
-? Welche drei Grundkonflikte (Ferrera, Kriesi und Schelkle 2024) haben die Krisen seit 2008 ausgelöst?
-~ Souveränität, Solidarität, Identität
-> Konflikte darüber, wer entscheidet (Souveränität), wer was erhält (Solidarität) und wer wir sind (Identität); die EU hat dank der «paradoxen Stärke eines schwachen Zentrums» überlebt.
-
-? Erkläre, warum die Migrationskrise 2015 als asymmetrisch gilt und wie die EU reagiert hat.
-~ Aussengrenzstaaten, Dublin Ersteinreise, keine Umverteilung, Stärkung Frontex, Pakt 2024
-> Die Staaten an den Aussengrenzen waren stärker betroffen, weil Dublin die Zuständigkeit dem Ersteinreisestaat ohne Umverteilung zuweist und die Agenturen schwach waren. Die EU hat Frontex gestärkt und den Pakt 2024 mit Grenzverfahren und flexibler Solidarität verabschiedet.
-
-? Vergleiche die Antwort auf die Eurokrise mit jener auf die Covid-Krise.
-~ intergouvernemental, ESM, Bankenunion, Lernen, gemeinsame Schulden, NextGenerationEU
-> Die Eurokrise erhielt eine intergouvernementale Antwort mit ESM, EZB, Fiskalpakt und unvollständiger Bankenunion, während der Fiskalföderalismus vom Norden abgelehnt wurde. Bei Covid führte die EU, aus der Eurokrise lernend, durch gemeinsame Schulden finanzierte Instrumente wie SURE und NextGenerationEU ein.
+? Unterscheide harten und weichen Euroskeptizismus und erkläre, wie sich euroskeptische Parteien entwickelt haben.
+~ Austritt, Kritik an Politiken, Mitgliedschaft, gemässigt, sleeping giant
+> Harter Euroskeptizismus lehnt die EU grundsätzlich ab und fordert den Austritt; weicher kritisiert einzelne Institutionen oder Politiken, unterstützt aber die Mitgliedschaft. Rechte euroskeptische Parteien in Westeuropa haben sich etabliert und gemässigt: Sie haben Austrittsforderungen aufgegeben und wollen die EU von innen verändern («Sovereignism»). Die Politisierung bleibt aber ein «sleeping giant», der jederzeit erwachen kann.
 
 ## Kapitel 7: Geschichte des Verhältnisses Schweiz-EU
-? Was sieht die Guillotine-Klausel der Bilateralen I vor?
-* Kündigt die Schweiz eines der sieben Abkommen, fallen alle dahin
-- Der Gerichtshof kann die Abkommen bei Verletzungen aufheben
-- Jedes Abkommen läuft nach zehn Jahren automatisch aus
-- Die EU kann bei einem negativen Referendum jedes Abkommen aussetzen
-> Die Guillotine verknüpft die sieben Abkommen rechtlich und verhindert, dass die Schweiz einzelne Abkommen herauslöst; zudem gibt es eine «Mini-Guillotine» zwischen Schengen und Dublin.
 
-? Welche Aussage zum Freihandelsabkommen von 1972 ist korrekt?
-* Es hat keine Zollunion geschaffen: Die Schweiz behält Zollkontrollen und kann eigene Abkommen schliessen
-- Es hat die Schweiz in die Zollunion der EWG integriert
-- Es umfasste die Personenfreizügigkeit
-- Es sah die dynamische Übernahme von EWG-Recht vor
-> Das FHA ist die Grundlage des Warenhandels (zollfreie Industrieprodukte), aber ein klassischer völkerrechtlicher Vertrag ohne Zollunion.
+? Ist es richtig, dass die Guillotine-Klausel die Verträge der Bilateralen I rechtlich verknüpft, sodass bei der Kündigung eines Abkommens durch die Schweiz alle dahinfallen?
+* Ja
+- Nein
+> Ja. Die EU hat die Verträge der Bilateralen I so verknüpft, dass die Schweiz nicht einzelne Abkommen (etwa die Personenfreizügigkeit) herauslösen kann.
 
-? Welches dieser Abkommen gehörte NICHT zu den Bilateralen I?
-* Schengen/Dublin
-- Personenfreizügigkeit
-- Land- und Luftverkehr
-- Technische Handelshemmnisse
-> Die sieben Abkommen der Bilateralen I umfassten Personenfreizügigkeit, Land- und Luftverkehr, Landwirtschaft, Forschung, technische Handelshemmnisse und öffentliches Beschaffungswesen; Schengen/Dublin kam mit den Bilateralen II.
+? Ist es richtig, dass das Freihandelsabkommen von 1972 eine Zollunion zwischen der Schweiz und der EWG geschaffen hat?
+- Ja
+* Nein
+> Nein. Das FHA ist ein klassischer völkerrechtlicher Vertrag ohne Zollunion: Die Zollkontrollen bleiben und die Schweiz kann eigene Freihandelsabkommen schliessen.
 
-? Was wollte die Schweiz bei den Bilateralen II (2004/05) erreichen und was wollte die EU?
-* Die Schweiz wollte Schengen/Dublin, die EU die Zinsbesteuerung und die Betrugsbekämpfung im Zollbereich
-- Die Schweiz wollte das Stromabkommen, die EU die Personenfreizügigkeit
-- Die Schweiz wollte den EWR-Beitritt, die EU ein Rahmenabkommen
-- Die Schweiz wollte Horizon, die EU den verbindlichen Kohäsionsbeitrag
-> Die Bilateralen II umfassten neun Dossiers; als Gegenleistung zahlte die Schweiz die «Kohäsionsmilliarde».
+? Gehörte die Assoziierung an Schengen/Dublin zu den Bilateralen I?
+- Ja
+* Nein
+> Nein. Schengen/Dublin war ein Anliegen der Schweiz in den Bilateralen II; die Bilateralen I umfassten u.a. Personenfreizügigkeit, Land- und Luftverkehr, Landwirtschaft und Forschung.
 
-? Welches Thema gehörte NICHT zu den Streitpunkten des institutionellen Abkommens (InstA)?
-* Die Einführung des Euro
-- Die Unionsbürgerrichtlinie
-- Die flankierenden Massnahmen (FlaM)
-- Die Rolle des EuGH
-> Die Streitpunkte waren Unionsbürgerrichtlinie, FlaM, staatliche Beihilfen und Rolle des EuGH (plus Kündigungsklausel); der Bundesrat brach die Verhandlungen 2021 ab.
+? Ist es richtig, dass der EWR der Schweiz Zugang zum Binnenmarkt gebracht hätte, jedoch ohne Mitentscheidung über das EU-Recht?
+* Ja
+- Nein
+> Ja. Der EWR bedeutet Binnenmarkt ohne Mitentscheidung; in der hitzigen Debatte ging es um Lohnschutz, Demokratie, Souveränität und Neutralität.
 
-? Welche Alternative zum bilateralen Weg bietet vollen Binnenmarktzugang, aber mit Rechtsübernahme ohne Mitsprache?
-* Der EWR-Beitritt
-- Ein umfassendes Freihandelsabkommen wie jenes des Vereinigten Königreichs
-- Der autonome Nachvollzug
-- Die Beibehaltung des Status quo ohne Aktualisierungen
-> Der EWR gibt vollen Binnenmarktzugang ohne Mitentscheidung; ein umfassendes FHA gibt weniger Zugang und keine Personenfreizügigkeit; nichts zu tun führt zur Erosion der Abkommen.
+? Ist es richtig, dass die Verhandlungen über das institutionelle Rahmenabkommen (InstA) von der EU einseitig abgebrochen wurden?
+- Ja
+* Nein
+> Nein. Der Bundesrat hat die Verhandlungen über das InstA einseitig abgebrochen.
 
-? Wie verändert sich die Streitbeilegung in den Bilateralen III hinsichtlich der Stellung des EuGH?
-* Ein paritätisches Schiedsgericht entscheidet; der EuGH wird nur beigezogen, wenn EU-Recht direkt betroffen und seine Auslegung notwendig und relevant ist
-- Der EuGH entscheidet verbindlich über alle bilateralen Streitigkeiten
-- Die Streitigkeiten werden vom Schweizer Bundesgericht entschieden
-- Es gibt keinen Streitbeilegungsmechanismus
-> Keine Rolle des EuGH bei der Auslegung des bilateralen Rechts; den konkreten Fall entscheidet das Schiedsgericht.
+? Ist es richtig, dass Ausgleichsmassnahmen der EU in den Bilateralen III nur erlaubt sind, wenn die Schweiz einen Entscheid des Schiedsgerichts missachtet, und dass sie verhältnismässig sein müssen?
+* Ja
+- Nein
+> Ja. Zudem betreffen sie nur Marktzugangsabkommen (nicht z.B. die Forschung), und eine Suspendierung von Abkommen ist nicht mehr vorgesehen.
 
-? In welchem Jahr lehnte das Schweizer Volk den Europäischen Wirtschaftsraum ab (EWR-Nein)?
-= 1992
-> Am 6.12.1992 wurde der EWR mit 49,7% Ja und einer ablehnenden Ständemehrheit (7:16) verworfen.
+?+ Welche der folgenden Abkommen gehörten zu den Bilateralen I? (Mehrere Antworten möglich)
+- Schengen/Dublin
+* Personenfreizügigkeit
+* Land- und Luftverkehr
+- Stromabkommen
+* Forschung
+> Die Bilateralen I umfassten Personenfreizügigkeit, Land- und Luftverkehr, Landwirtschaft, Forschung, technische Handelshemmnisse und öffentliches Beschaffungswesen. Schengen/Dublin kam mit den Bilateralen II, das Stromabkommen ist ein neues Abkommen der Bilateralen III.
 
-? Wie heissen die Massnahmen von 2004 zum Schutz der Schweizer Löhne?
-= flankierende Massnahmen | FlaM
-> Die FlaM waren der «Preis» für die Zustimmung der Gewerkschaften zur Personenfreizügigkeit.
+?+ Welche Aussagen zu den Bilateralen II treffen zu?
+* Die Schweiz wollte die Assoziierung an Schengen/Dublin
+- Die EU verlangte im Gegenzug die Personenfreizügigkeit
+* Die EU wollte die Zinsbesteuerung und die Bekämpfung des Zollbetrugs
+- Die Schweiz wollte vor allem ein Stromabkommen
+* Als Gegenleistung leistete die Schweiz die «Kohäsionsmilliarde»
+> Bei den Bilateralen II hatten beide Seiten eigene Anliegen: die Schweiz Schengen/Dublin, die EU Zinsbesteuerung und Zollbetrug. Die Personenfreizügigkeit gehörte bereits zu den Bilateralen I.
 
-? Welche Freihandelsorganisation der «äusseren Sieben» wurde 1960 mit der Schweiz gegründet?
-= EFTA | Europäische Freihandelsassoziation
-> Die EFTA umfasste DK, N, A, P, S, UK und CH.
+?+ Welche Themen gehörten zu den Streitpunkten beim institutionellen Rahmenabkommen (InstA)? (Mehrere Antworten möglich)
+- Die Einführung des Euro in der Schweiz
+* Die Unionsbürgerrichtlinie
+- Die Übernahme der gemeinsamen Zollunion
+* Die Rolle des EuGH
+> Streitpunkte waren Unionsbürgerrichtlinie, flankierende Massnahmen (FlaM), staatliche Beihilfen und die Rolle des EuGH. Euro und Zollunion standen nie zur Debatte.
 
-? Welches Schweizer Organ brach 2021 die Verhandlungen über das InstA einseitig ab?
-= Bundesrat
-> Der Bundesrat brach die Verhandlungen am 26. Mai 2021 ab.
+?+ Welche Aussagen zur Streitbeilegung in den Bilateralen III treffen zu?
+- Der EuGH entscheidet verbindlich über alle Streitigkeiten zu den bilateralen Abkommen
+* Ein paritätisch besetztes Schiedsgericht entscheidet
+- Das Schweizer Bundesgericht entscheidet über Streitigkeiten letztinstanzlich
+* Der EuGH muss nur beigezogen werden, wenn EU-Recht direkt betroffen und seine Auslegung notwendig und relevant ist
+- Die EU kann bei jedem Streit die Abkommen suspendieren
+> Das paritätische Schiedsgericht entscheidet den Fall; der EuGH hat keine Rolle bei der Auslegung des bilateralen Rechts. Eine Suspendierung ist nicht mehr vorgesehen, nur verhältnismässige Ausgleichsmassnahmen.
 
-? Beschreibe die Interdependenz zwischen der Schweiz und der EU und die daraus entstehende Spannung.
-~ wichtigster Handelspartner, Grenzregionen, wirtschaftliche Integration, umstrittene politische Integration, bilateraler Weg
-> Die EU ist der wichtigste Handelspartner der Schweiz und die Schweiz der viertwichtigste der EU; die Grenzregionen sind Drehscheiben der Integration. Die wirtschaftliche Integration ist eng, die politische aber stark umstritten, weshalb die Schweiz seit 1992 den bilateralen Weg geht.
+?+ Welche Aussagen zu den Alternativen zum bilateralen Weg treffen zu?
+* Ein EWR-Beitritt brächte vollen Binnenmarktzugang, aber Rechtsübernahme ohne Mitsprache
+- Ein umfassendes Freihandelsabkommen (wie jenes des UK) brächte mehr Marktzugang als der bilaterale Weg
+* Ein umfassendes Freihandelsabkommen enthielte keine Personenfreizügigkeit
+- Ein EWR-Beitritt gäbe der Schweiz volles Mitentscheidungsrecht im Rat
+* Nichtstun führt zur Erosion der bestehenden Abkommen
+> Der EWR maximiert den Marktzugang ohne Mitsprache, das umfassende FHA bietet weniger Marktzugang und keine Personenfreizügigkeit, und Nichtstun lässt die Abkommen erodieren.
 
-? Warum ist die EU gemäss Wasserfallen (2023) gegenüber dem selektiven Schweizer Modell weniger offen geworden?
-~ Osterweiterung, gesamter Acquis, Brexit, Integrität Binnenmarkt
-> Die neuen Mitglieder aus dem Osten mussten den gesamten Acquis übernehmen und verstehen das selektive Schweizer Modell kaum; der Brexit hat die EU-Position zur Integrität des Binnenmarkts verhärtet.
+?+ Welche Aussagen zur Interdependenz zwischen der Schweiz und der EU treffen zu?
+- Die Schweiz ist die wichtigste Handelspartnerin der EU
+- Die politische Integration ist in der Schweiz weitgehend unbestritten
+* Die EU ist die wichtigste Handelspartnerin der Schweiz
+- Grenzregionen spielen für die wirtschaftliche Integration kaum eine Rolle
+> Nur eine Aussage stimmt: Die EU ist die wichtigste Handelspartnerin der Schweiz (umgekehrt ist die Schweiz für die EU nicht die wichtigste). Grenzregionen sind zentrale Umschlagplätze, und die politische Integration ist in der Schweiz hoch umstritten.
 
-? Erkläre die wichtigsten Unterschiede zwischen den Bilateralen III und dem institutionellen Rahmenabkommen.
-~ Paketansatz, Protokolle, keine Super-Guillotine, dynamische Rechtsübernahme, Ausgleichsmassnahmen
-> Die Bilateralen III sind ein breiteres Paket mit neuen Abkommen; die institutionellen Regeln stehen in Protokollen der einzelnen Abkommen ohne Super-Guillotine. Die Rechtsübernahme ist dynamisch und nicht automatisch, und die Ausgleichsmassnahmen sind begrenzt und verhältnismässig.
+? Erkläre die wichtigsten Unterschiede zwischen den Bilateralen III und dem gescheiterten institutionellen Rahmenabkommen.
+~ Paketansatz, keine Super-Guillotine, dynamische Rechtsübernahme, Schiedsgericht, verhältnismässige Ausgleichsmassnahmen
+> Die Bilateralen III sind ein breiteres Paket mit neuen Abkommen (Strom, Gesundheit, Lebensmittelsicherheit); die institutionellen Regeln stecken in den einzelnen Binnenmarktabkommen, ohne «Super-Guillotine». Die Rechtsübernahme ist dynamisch statt automatisch und läuft über Schweizer Verfahren inkl. Referendum. Streitigkeiten entscheidet ein paritätisches Schiedsgericht, und Ausgleichsmassnahmen sind nur bei Missachtung eines Schiedsentscheids erlaubt und müssen verhältnismässig sein.
+
+? Warum ist die EU gemäss Wasserfallen (2023) gegenüber dem selektiven Schweizer Modell weniger offen geworden, und wie hat sich die Debatte in der Schweiz verändert?
+~ Osterweiterung, gesamter Acquis, Brexit, Integrität Binnenmarkt, Politisierung Personenfreizügigkeit
+> Durch die Osterweiterung kamen Mitglieder hinzu, die den ganzen Acquis übernehmen mussten und wenig Verständnis für das selektive Schweizer Modell haben. Der Brexit verhärtete die EU-Haltung zur Integrität des Binnenmarkts. In der Schweiz stärkte die Politisierung der Personenfreizügigkeit die Nationalkonservativen (Souveränität) und die Gewerkschaften (Lohnschutz).
+
+? Vergleiche den bilateralen Weg mit den Alternativen EWR-Beitritt und umfassendes Freihandelsabkommen. Welche Abwägung steht dahinter?
+~ Marktzugang, Mitsprache, Souveränität, Personenfreizügigkeit, Erosion
+> Der EWR böte vollen Binnenmarktzugang, verlangt aber Rechtsübernahme ohne Mitsprache, was nach dem EWR-Nein als Souveränitätsverlust gilt. Ein umfassendes Freihandelsabkommen wahrt mehr Autonomie, bringt aber weniger Marktzugang und keine Personenfreizügigkeit. Der bilaterale Weg sucht dazwischen sektoralen Marktzugang ohne Mitgliedschaft; ohne Weiterentwicklung droht jedoch die Erosion der Abkommen.
 
 ## Kapitel 8: Binnenmarkt und Aussenhandel
-? Was versteht man unter negativer Integration?
-* Den Abbau von Schranken, etwa durch die gegenseitige Anerkennung nach Cassis de Dijon
-- Die Harmonisierung von Regeln auf europäischer Ebene
-- Den Ausschluss von Staaten, die EU-Recht verletzen
-- Die Reduktion der EU-Zuständigkeiten zugunsten der Staaten
-> Positive Integration schafft dagegen gemeinsame Regeln und Harmonisierung.
 
-? Was beschreibt der «Brussels Effect» (Anu Bradford)?
-* Die EU exportiert ihre Regeln allein über den Markt in die Welt
-- Die EU setzt ihre Regeln über verbindliche völkerrechtliche Verträge durch
-- Unternehmen verlassen die EU, um der Regulierung zu entgehen
-- Die Brüsseler Bürokratie bremst das Wachstum der Unternehmen
-> Unternehmen wenden EU-Recht weltweit an, weil einheitliche Regeln weniger kosten (de facto), und andere Staaten übernehmen es (de jure), z.B. die DSGVO.
+? Ist es richtig, dass negative Integration den Abbau von Schranken bezeichnet, etwa durch die gegenseitige Anerkennung nach Cassis de Dijon?
+* Ja
+- Nein
+> Ja. Negative Integration baut Schranken ab; positive Integration schafft dagegen gemeinsame Regeln (Harmonisierung).
 
-? Was ist KEINE Voraussetzung des Brussels Effect?
-* Die WTO-Mitgliedschaft aller Handelspartner
-- Ein grosser und reicher Markt
-- Der politische Wille zu hohen Standards
-- Behörden, die die Regeln durchsetzen können
-> Bradford nennt Markt, politischen Willen und institutionelle Kapazität.
+? Wendet die EU das Cassis-de-Dijon-Prinzip gegenüber Schweizer Produkten an, so wie die Schweiz es gegenüber EU-Produkten tut?
+- Ja
+* Nein
+> Nein. Die Schweiz wendet das Prinzip einseitig an (über das THG); die EU wendet es gegenüber der Schweiz nicht an.
 
-? Wie wird in der gemeinsamen Handelspolitik der EU ein Handelsabkommen abgeschlossen?
-* Der Rat stimmt mit QMV zu (in einigen Bereichen einstimmig) und das EP mit einfacher Mehrheit
-- Der Europäische Rat entscheidet einstimmig ohne das EP
-- Die Kommission schliesst das Abkommen allein ohne Zustimmung ab
-- Jedes Abkommen erfordert immer die Ratifikation durch alle nationalen Parlamente
-> Nur gemischte Abkommen (z.B. CETA mit Investitionsschutz) erfordern auch die nationale Ratifikation; die Handelspolitik ist ausschliessliche EU-Zuständigkeit.
+? Ist die gemeinsame Aussenhandelspolitik eine ausschliessliche Zuständigkeit der EU?
+* Ja
+- Nein
+> Ja. Die Kommission verhandelt für die EU; nur gemischte Abkommen (z.B. mit Investitionsschutz) brauchen zusätzlich nationale Ratifizierung.
 
-? Welche Aussage zum Cassis-de-Dijon-Prinzip im Verhältnis Schweiz-EU ist korrekt?
-* Die Schweiz wendet es seit 2010 einseitig an, die EU wendet es gegenüber der Schweiz nicht an
-- Es gilt gegenseitig auf Basis des Freihandelsabkommens von 1972
-- Es wurde 2002 mit den Bilateralen I eingeführt
-- Es wird weder von der Schweiz noch von der EU angewandt
-> Die Schweiz wendet es seit 2010 über das THG einseitig an.
+? Ist es richtig, dass in der EU-Handelspolitik der Rat die Verhandlungen mit Drittstaaten führt, während die Kommission sie bloss überwacht?
+- Ja
+* Nein
+> Nein, es ist umgekehrt: Die Kommission verhandelt, die Mitgliedstaaten und das EP (INTA-Ausschuss) überwachen. Der Rat erteilt vorher das Mandat.
 
-? Was regelt das Abkommen über die gegenseitige Anerkennung (MRA, technische Handelshemmnisse)?
-* Die gegenseitige Anerkennung von Konformitätsbewertungen für rund 2/3 des Handels mit Industriegütern
-- Die Abschaffung der Zölle auf alle Agrarprodukte
-- Die Anerkennung von Berufsdiplomen
-- Den freien Kapitalverkehr
-> Das MRA muss bei jedem neuen EU-Recht aktualisiert werden; Medizinprodukte werden seit 2021 nicht mehr aktualisiert.
+? Ist es richtig, dass das Freihandelsabkommen Schweiz-EU von 1972 unmittelbar anwendbar ist und eine dynamische Rechtsangleichung vorsieht?
+- Ja
+* Nein
+> Nein. Das FHA ist klassisch völkerrechtlich, ohne unmittelbare Anwendbarkeit und ohne dynamische Rechtsangleichung; es wird über einen Gemischten Ausschuss verwaltet.
 
-? Woher stammt gemäss Meunier und Nicolaidis (2006) die Handelsmacht der EU?
-* Aus der Grösse des Binnenmarkts und dem Sprechen «mit einer Stimme»
-- Aus ihrer gemeinsamen Armee und der GASP
-- Aus dem Euro als Weltreservewährung
-- Aus der WTO-Mitgliedschaft jedes Mitgliedstaats
-> Strukturelle Macht (Markt) plus institutionelle Verhandlungsmacht; Grenzen: heterogene Präferenzen und Politisierung (CETA, TTIP).
+? Ist es richtig, dass beim «de facto» Brussels Effect Unternehmen EU-Recht weltweit anwenden, weil einheitliche Regeln für sie billiger sind?
+* Ja
+- Nein
+> Ja. Beim «de jure» Brussels Effect übernehmen dagegen andere Staaten EU-Regeln in ihr Recht; Beispiel ist die DSGVO.
 
-? Wie heisst die Schweizer Politik der freiwilligen Anpassung des eigenen Rechts an das EU-Recht seit 1992?
-= autonomer Nachvollzug | Nachvollzug
-> Die Schweiz passt ihr Recht ohne Verpflichtung und ohne Mitsprache an.
+?+ Welche Voraussetzungen nennt Anu Bradford für den Brussels Effect? Welche Aussagen treffen zu?
+* Ein grosser und reicher Markt
+- Die WTO-Mitgliedschaft aller Handelspartner
+* Der politische Wille zu hohen Standards
+- Eine gemeinsame Armee der EU
+* Durchsetzungsfähige Behörden
+> Bradford nennt Marktgrösse, politischen Willen zu hohen Standards und institutionelle Durchsetzungskapazität. Der Effekt wirkt allein über den Markt, nicht über Verträge oder militärische Macht.
 
-? Welcher Artikel des AEUV definiert den Binnenmarkt als Raum ohne Binnengrenzen?
-= 26 | Artikel 26 | Art. 26 AEUV
-> Art. 26 AEUV: freier Verkehr von Waren, Personen, Dienstleistungen und Kapital.
+?+ Welche Aussagen zur Handelsmacht der EU nach Meunier und Nicolaidis treffen zu?
+- Sie beruht vor allem auf dem Euro als Weltreservewährung
+* Sie beruht auf struktureller Macht durch die Grösse des Binnenmarkts
+* Sie beruht auf institutioneller Verhandlungsmacht, weil die EU «mit einer Stimme» spricht
+- Sie beruht auf der militärischen Stärke der GASP
+* Heterogene Präferenzen und Politisierung (z.B. CETA, TTIP) schränken sie ein
+> Die Handelsmacht kombiniert Marktgrösse und das Sprechen mit einer Stimme; ihre Grenzen sind unterschiedliche Präferenzen der Mitgliedstaaten und die Politisierung von Abkommen.
 
-? Welches Abkommen von 2009 zwischen der Schweiz und der EU vereinfacht die Zollkontrollen und schafft einen gemeinsamen Zollsicherheitsraum?
-= Zollabkommen | Zollerleichterungs- und Zollsicherheitsabkommen
-> Neues EU-Recht in diesem Bereich muss zeitnah übernommen werden.
+?+ Welche Aussagen zum Ablauf eines EU-Handelsabkommens treffen zu?
+- Der Europäische Rat erteilt das Verhandlungsmandat einstimmig
+* Die Kommission entwirft das Mandat, der Rat beschliesst es mit qualifizierter Mehrheit
+- Das Europäische Parlament hat beim Abschluss kein Zustimmungsrecht
+* Beim Abschluss stimmt das EP mit einfacher Mehrheit zu
+* Gemischte Abkommen wie CETA brauchen zusätzlich eine nationale Ratifizierung
+> Ablauf: Mandat (Kommission entwirft, Rat mit QMV), Verhandlungen (Kommission, überwacht von Mitgliedstaaten und EP), Abschluss (Rat mit QMV, in einigen Bereichen einstimmig, und EP mit einfacher Mehrheit).
 
-? Wie heisst die Unterscheidung zwischen marktschaffenden und marktkorrigierenden Politiken?
-= market-making vs market-correcting | market-making | market-correcting | marktschaffend vs marktkorrigierend
-> Der Binnenmarkt ist vor allem market-making, mit Re-Regulierung statt Deregulierung.
+?+ Welche Aussagen zum Kapitalverkehr zwischen der Schweiz und der EU treffen zu?
+- Er ist in einem eigenen Kapitalverkehrsabkommen der Bilateralen I geregelt
+* Er ist ohne Abkommen faktisch frei, weil die EU Beschränkungen auch gegenüber Drittstaaten verbietet
+- Das Freizügigkeitsabkommen garantiert Schweizer Banken den vollen Finanzmarktzugang
+- Er ist im Freihandelsabkommen von 1972 umfassend geregelt
+> Nur eine Aussage stimmt: Es gibt kein Abkommen, der Kapitalverkehr ist aber faktisch frei. Der Finanzmarktzugang hängt dagegen von Äquivalenzentscheiden der EU ab (Streit um die Börsenäquivalenz).
 
-? Vergleiche den EU-Binnenmarkt mit den Handelsbeziehungen Schweiz-EU.
-~ vier Freiheiten, völkerrechtlicher Bilateralismus, Warenhandel, keine Zollunion, Teilzugang
-> Der Binnenmarkt ist der supranationale Kern der EU mit vier Freiheiten und Zollunion. Die Schweiz nimmt nur über völkerrechtliche Verträge teil, vor allem beim Warenhandel, mit punktueller Regelübernahme und ohne Zollunion.
+?+ Welche Aussagen zu den Handelsbeziehungen Schweiz-EU treffen zu?
+* Sie beruhen auf völkerrechtlichem Bilateralismus mit Fokus auf den Warenverkehr
+- Die Schweiz übernimmt die vier Grundfreiheiten des Binnenmarkts umfassend
+* Mit dem «autonomen Nachvollzug» passt die Schweiz ihr Recht freiwillig an das EU-Recht an
+- Die Schweiz ist Teil der Zollunion der EU
+* Das Abkommen über technische Handelshemmnisse (MRA) muss bei neuem EU-Recht aufdatiert werden, sonst erodiert es
+> Die Schweiz übernimmt Binnenmarktregeln nur punktuell und ohne Zollunion. Das MRA zeigt das Erosionsrisiko: Bei den Medizinprodukten wurde es nicht mehr aufdatiert.
+
+?+ Welche Aussagen zum EU-Binnenmarkt treffen zu?
+* Er umfasst den freien Verkehr von Waren, Personen, Dienstleistungen und Kapital
+- Binnenmarktpolitik ist vor allem (re)distributive Politik
+* Positive Integration bedeutet gemeinsame Regeln und Harmonisierung
+- Der Binnenmarkt beruht auf De-Regulierung statt Re-Regulierung
+> Der Binnenmarkt beruht auf den vier Freiheiten und ist vor allem regulatorische (market-making) Politik: Re-Regulierung auf EU-Ebene statt blosser De-Regulierung.
+
+? Vergleiche den EU-Binnenmarkt mit der Teilnahme der Schweiz am Binnenmarkt.
+~ vier Freiheiten, völkerrechtliche Verträge, Warenverkehr, keine Zollunion, autonomer Nachvollzug
+> Der Binnenmarkt ist der supranationale Kern der EU mit den vier Freiheiten, Zollunion und Rechtsangleichung. Die Schweiz nimmt nur über völkerrechtliche Verträge teil, vor allem beim Warenverkehr (FHA, MRA, Landwirtschafts- und Zollabkommen), ohne Zollunion und mit punktueller Regelübernahme. Zusätzlich passt sie ihr Recht im autonomen Nachvollzug freiwillig, aber ohne Mitsprache an.
 
 ? Diskutiere Vor- und Nachteile des Schweizer Handelsbilateralismus.
-~ Souveränität, eigene Abkommen, Agrarschutz, unvollständiger Zugang, Rechtsunsicherheit, Abhängigkeit
-> Vorteile: Souveränität, eigene Handelspolitik und Abkommen, Agrarschutz, kein Beitrag zum EU-Haushalt. Nachteile: unvollständiger Zugang (Kontrollen, Dienstleistungen, Finanzen), Rechtsunsicherheit wegen ausbleibender Aktualisierungen, Übernahme ohne Mitsprache und asymmetrische Abhängigkeit. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
+~ Souveränität, eigene Freihandelsabkommen, kein voller Marktzugang, Rechtsunsicherheit, ohne Mitsprache
+> Vorteile sind Souveränität, eine eigene Handelspolitik mit eigenen Freihandelsabkommen, Agrarschutz, keine Zahlungen ins EU-Budget und selektiver Zugang. Nachteile sind der fehlende volle Marktzugang (Grenzkontrollen, eingeschränkte Dienstleistungen und Finanzmarkt), Rechtsunsicherheit durch Erosion nicht aufdatierter Abkommen (z.B. Medizinprodukte), autonomer Nachvollzug ohne Mitsprache und asymmetrische Abhängigkeit von der EU.
 
-? Erkläre, wie der Schweizer Finanzmarktzugang und der freie Kapitalverkehr ohne spezifisches Abkommen funktionieren.
-~ kein Abkommen, Kapital faktisch frei, Äquivalenzentscheide, Börsenäquivalenz
-> Es gibt kein Kapitalverkehrsabkommen, der Verkehr ist aber faktisch frei, weil die EU Beschränkungen auch gegenüber Drittstaaten verbietet. Der Finanzmarktzugang hängt von Äquivalenzentscheiden der EU ab, wie der Streit um die Börsenäquivalenz 2019 zeigte.
+? Erkläre den Brussels Effect und wende ihn auf die Schweiz an.
+~ Marktmacht, de facto, de jure, autonomer Nachvollzug
+> Die EU exportiert ihre Regeln allein über die Grösse ihres Marktes: de facto wenden Firmen EU-Recht weltweit an, weil einheitliche Regeln billiger sind; de jure übernehmen andere Staaten EU-Regeln. Für die Schweiz mit ihrem engen Handel mit der EU wirkt das doppelt: Exportfirmen richten sich nach EU-Standards, und der Staat passt sein Recht im autonomen Nachvollzug an, ohne bei der Ausarbeitung mitzuentscheiden.
 
 ## Kapitel 9: Personenfreizügigkeit und Migration
-? Wann entsteht gemäss Unionsbürgerrichtlinie (2004/38/EG) das Daueraufenthaltsrecht?
-* Nach 5 Jahren Aufenthalt
-- Nach 3 Monaten Aufenthalt
-- Nach 10 Jahren Aufenthalt
-- Nur mit dem Erwerb der nationalen Staatsbürgerschaft
-> Bis 3 Monate ist der Aufenthalt frei, darüber hinaus braucht es Arbeit, Studium oder eigene Mittel mit Krankenversicherung, nach 5 Jahren entsteht das Daueraufenthaltsrecht.
 
-? Was entschied der Gerichtshof im Urteil Dano (2014)?
-* Langfristig wirtschaftlich inaktive Personen haben keinen Anspruch auf beitragsunabhängige Sozialhilfe
-- Die Unionsbürgerschaft garantiert Gleichbehandlung unabhängig vom wirtschaftlichen Status
+? Ist es richtig, dass die Personenfreizügigkeit schon in den Römischen Verträgen enthalten und ursprünglich ökonomisch motiviert war?
+* Ja
+- Nein
+> Ja. Sie begann als Arbeitnehmerfreizügigkeit (Faktormobilität) und wurde erst mit der Unionsbürgerschaft zu einem Bürgerrecht.
+
+? Gilt die Unionsbürgerrichtlinie im heutigen Freizügigkeitsabkommen (FZA) zwischen der Schweiz und der EU?
+- Ja
+* Nein
+> Nein. Das FZA ist weitgehend dem EU-Recht nachgebildet, die Unionsbürgerrichtlinie gilt aber nicht; deshalb gibt es kein Daueraufenthaltsrecht nach fünf Jahren. Erst die Bilateralen III übernehmen sie teilweise.
+
+? Ist es richtig, dass im Dublin-System in der Regel der Staat für ein Asylgesuch zuständig ist, den die asylsuchende Person selbst wählt?
+- Ja
+* Nein
+> Nein. Zuständig ist genau ein Staat, in der Regel der Ersteinreisestaat (oder der Visa-Staat oder der Staat naher Verwandter).
+
+? Ist es richtig, dass das Gemeinsame Europäische Asylsystem (GEAS) für die Schweiz nicht gilt?
+* Ja
+- Nein
+> Ja. Die Schweiz ist an Schengen und Dublin assoziiert, die GEAS-Richtlinien zu Verfahren, Aufnahme und Schutzanspruch gelten für sie aber nicht.
+
+? Ist es richtig, dass die Rechtsprechung des EuGH zur Freizügigkeit zuerst restriktiv war und später expansiv wurde?
+- Ja
+* Nein
+> Nein, umgekehrt: zuerst expansiv (Martinez Sala, Grzelczyk), später restriktiv (Dano, Alimanovic, García-Nieto), wohl unter dem Einfluss öffentlicher Kritik.
+
+? Sind Schengen und Dublin für die Schweiz durch eine «Mini-Guillotine» miteinander gekoppelt?
+* Ja
+- Nein
+> Ja. Fällt eines der beiden Abkommen weg, fällt auch das andere, analog zur Guillotine der Bilateralen I.
+
+?+ Welche Aussagen zur Unionsbürgerrichtlinie treffen zu?
+* Ein kurzer Aufenthalt (bis 3 Monate) ist voraussetzungslos
+- Die Gleichbehandlung gilt ab Beginn ausnahmslos, auch bei der Sozialhilfe
+* Für einen längeren Aufenthalt braucht es Erwerbstätigkeit, Studium oder eigene Mittel mit Krankenversicherung
+- Eine Ausschaffung ist auch aus wirtschaftlichen Gründen ohne Einzelfallprüfung möglich
+* Familienangehörige haben ebenfalls ein Aufenthaltsrecht
+> Die Richtlinie verknüpft Arbeitnehmerfreizügigkeit und Unionsbürgerschaft. Ausnahmen von der Gleichbehandlung gibt es bei Sozialhilfe und Studienbeihilfen; Ausschaffungen sind nur aus Gründen der öffentlichen Ordnung und Sicherheit möglich, mit Verhältnismässigkeit und Einzelfallprüfung.
+
+?+ Welche Aussagen zur Unionsbürgerschaft treffen zu?
+- Sie ersetzt die nationale Staatsbürgerschaft
+* Sie tritt zur nationalen Staatsbürgerschaft hinzu
+* Sie gibt das Wahlrecht bei Europa- und Kommunalwahlen am Wohnort
+- Sie gibt das Wahlrecht bei nationalen Parlamentswahlen am Wohnort
+* Sie umfasst den konsularischen Schutz
+> Die mit Maastricht eingeführte Unionsbürgerschaft ergänzt die nationale: Freizügigkeit, Wahlrecht bei EP- und Kommunalwahlen am Wohnort und konsularischer Schutz, aber kein Wahlrecht auf nationaler Ebene.
+
+?+ Welche Aussagen zum Freizügigkeitsabkommen Schweiz-EU (FZA) treffen zu?
+* Die Niederlassungsfreiheit gilt nur für natürliche Personen
+- Das FZA weicht stark vom EU-Recht ab und lehnt sich nicht an dieses an
+* Die Dienstleistungsfreiheit ist zeitlich beschränkt (90 Tage pro Jahr)
+- Die Unionsbürgerrichtlinie gilt vollständig
+> Das FZA ist weitgehend dem EU-Recht nachgebildet (der EuGH behandelt die Schweiz insoweit «wie einen Mitgliedstaat»), hat aber Einschränkungen bei Niederlassung und Dienstleistungen und übernimmt die Unionsbürgerrichtlinie nicht.
+
+?+ Welche Aussage gibt das Urteil Dano des EuGH korrekt wieder?
+- Gleichbehandlung folgt aus der Unionsbürgerschaft, unabhängig vom ökonomischen Status
+* Langfristig ökonomisch Inaktive haben keinen Anspruch auf beitragsfreie Sozialhilfe
 - Die Freizügigkeit gilt auch für Drittstaatsangehörige
 - Die Staaten dürfen Unionsbürger nie ausweisen
-> Nach einer expansiven Phase (Martinez Sala, Grzelczyk) wurde die Rechtsprechung restriktiv (Dano, Alimanovic, García-Nieto), vermutlich wegen öffentlicher Kritik.
+> Nur eine Aussage stimmt. Dano steht für die restriktive Phase; die erste Option beschreibt dagegen die frühere expansive Rechtsprechung (Martinez Sala, Grzelczyk).
 
-? Welche Einschränkung gilt im Freizügigkeitsabkommen Schweiz-EU (FZA)?
-* Die Dienstleistungserbringung ist auf 90 Tage pro Jahr beschränkt
-- Unionsbürger dürfen in der Schweiz nicht ohne Sonderbewilligung arbeiten
-- Die Freizügigkeit gilt nur für qualifizierte Arbeitskräfte
-- Die Unionsbürgerrichtlinie gilt vollständig
-> Zudem gilt die Niederlassungsfreiheit nur für natürliche Personen, und die Unionsbürgerrichtlinie ist nicht anwendbar.
+?+ Welche Aussagen zur Schweiz und Schengen/Dublin treffen zu?
+* Als Binnenland ist die Schweiz eine potenzielle Profiteurin von Dublin
+- Die EU nahm die Schweiz nach dem EWR-Nein sofort in Schengen/Dublin auf
+* Man fürchtete, ohne Dublin zum «Eldorado» für untergetauchte Asylsuchende zu werden
+- Die Schweiz wendet den Europäischen Haftbefehl an
+* Bei der Abstimmung war die SVP dagegen, SP und Grüne dafür
+> Die Schweiz wollte seit den 1990ern mitmachen, die EU lehnte nach dem EWR-Nein ab; die Assoziierung kam erst mit den Bilateralen II. Den Europäischen Haftbefehl wendet die Schweiz nicht an.
 
-? Welcher Staat ist gemäss Dublin-System in der Regel für ein Asylgesuch zuständig?
-* Der Ersteinreisestaat
-- Der vom Gesuchsteller gewählte Staat
-- Der Staat mit der tiefsten Flüchtlingsquote
-- Der dem Herkunftsland nächstgelegene Staat
-> Alternativ der Staat, der das Visum ausgestellt hat, oder jener der engen Verwandten; das Problem ist die ungleiche Belastung der Staaten an den Aussengrenzen.
+?+ Welche Aussagen zur Personenfreizügigkeit in den Bilateralen III treffen zu?
+* Die Schweiz kann die Schutzklausel bei hoher Zuwanderung einseitig aktivieren
+- Die flankierenden Massnahmen (FlaM) werden vollständig abgeschafft
+* Genehmigt das Schiedsgericht die Schutzklausel, bleiben Gegenmassnahmen auf das FZA beschränkt
+- Die Unionsbürgerrichtlinie wird ohne Ausnahmen übernommen
+- Nur die EU kann die Schutzklausel aktivieren
+> Die Schutzklausel ist einseitig durch die Schweiz anrufbar; ohne Genehmigung durch das Schiedsgericht sind EU-Gegenmassnahmen in allen bilateralen Abkommen möglich. Die FlaM werden nur etwas abgeschwächt, und die Unionsbürgerrichtlinie wird mit Ausnahmen übernommen (Ausschaffungspraxis, Nichterwerbstätige nur mit eigenen Mitteln).
 
-? Warum profitiert die Schweiz von Dublin?
-* Als Binnenland, umgeben von Dublin-Staaten, ist sie selten Ersteinreisestaat
-- Weil sie für jeden Gesuchsteller EU-Gelder erhält
-- Weil sie nicht an die Ersteinreiseregel gebunden ist
-- Weil sie alle Gesuche an der Grenze ablehnen kann
-> Ohne Dublin befürchtete man, zum «Asylreserveland» zu werden.
+? Warum wird die Personenfreizügigkeit in der Schweiz trotz überwiegend positiver wirtschaftlicher Effekte kritisch gesehen?
+~ diffuser Nutzen, lokale Kosten, nationale Identität, Politisierung SVP, direkte Demokratie
+> Der Nutzen ist gesamtwirtschaftlich und diffus, die Kosten sind dagegen lokal sichtbar (Verkehr, Mieten, Konkurrenz in Grenzregionen). Kulturelle und identitäre Erklärungen (Postfunktionalismus, nationale Identität) wiegen schwerer als ökonomische. Parteien wie die SVP politisieren das Thema und nutzen die direkte Demokratie.
 
-? Was sieht die Schutzklausel der Bilateralen III vor?
-* Die Schweiz kann sie bei starker Zuwanderung einseitig aktivieren; billigt das Schiedsgericht sie, bleiben Gegenmassnahmen auf das FZA beschränkt
-- Die Schweiz kann ohne Verfahren dauerhafte Kontingente einführen
-- Die EU entscheidet allein, wann die Schweiz die Zuwanderung beschränken darf
-- Die Klausel setzt automatisch alle bilateralen Abkommen aus
-> Billigt das Schiedsgericht sie nicht, kann die EU Gegenmassnahmen in allen bilateralen Abkommen ergreifen.
+? Erkläre die Rolle der Gewerkschaften und der flankierenden Massnahmen in der politischen Entwicklung der Personenfreizügigkeit in der Schweiz.
+~ Lohndumping, Gewerkschaften, FlaM, Pro-Bilaterale-Koalition, Referendum
+> Beim EWR 1992 war die Angst vor sinkenden Löhnen das stärkste Nein-Argument; die Gewerkschaften unterlagen mit ihrer Forderung nach Ausgleichsmassnahmen. Bei den Bilateralen I wurden deshalb FlaM, Ventilklausel und schrittweiser Übergang eingeführt, was eine pragmatische Pro-Bilaterale-Koalition aus Bundesrat, Parteien und Sozialpartnern ermöglichte. Bei jeder Ausdehnung drohte ein Referendum, und die Gewerkschaften erhielten zusätzliche FlaM; das InstA brach mit diesem Muster, weil es den Lohnschutz abschwächte.
 
-? Wie haben sich die FlaM mit den Bilateralen III verändert?
-* Leicht abgeschwächt: Kaution nur für verdächtige Unternehmen, 8-Tage-Regel auf 4 Arbeitstage reduziert
-- Vollständig abgeschafft
-- Mit einem nationalen Mindestlohn stark ausgebaut
-- Unverändert geblieben
-> Die 90-Tage-Grenze bleibt; für den Lohnschutz gilt eine «Non-Regressionsklausel».
-
-? Welche 2004 gegründete EU-Agentur unterstützt die Staaten bei der Kontrolle der Schengen-Aussengrenzen?
-= Frontex
-> Frontex unterstützt Aussengrenzkontrolle, Rückführungen und Seenotrettung, mit zunehmender «Versicherheitlichung».
-
-? In welchem Jahr stimmte das Schweizer Volk der Assoziierung an Schengen/Dublin zu (54,6% Ja)?
-= 2005
-> Die Assoziierung trat 2008 in Kraft; die SVP war dagegen, SP und Grüne dafür.
-
-? Wie heisst das Gemeinsame Europäische Asylsystem, das für die Schweiz nicht gilt?
-= GEAS | Gemeinsames Europäisches Asylsystem | CEAS
-> Das GEAS umfasst Richtlinien zu Verfahren, Aufnahme und Schutz.
-
-? Mit welchem Vertrag wurde die Unionsbürgerschaft (Art. 20 AEUV) eingeführt?
-= Maastricht | Vertrag von Maastricht
-> Die Unionsbürgerschaft tritt zur nationalen hinzu: Freizügigkeit, Wahlrecht bei Europa- und Kommunalwahlen, konsularischer Schutz.
-
-? Warum wird die Personenfreizügigkeit in der Schweiz trotz positiver wirtschaftlicher Effekte kritisch gesehen?
-~ sichtbare lokale Kosten, diffuser Nutzen, nationale Identität, Politisierung SVP, direkte Demokratie
-> Der Nutzen ist diffus, die Kosten sind lokal und sichtbar (Verkehr, Mieten, Konkurrenz in Grenzregionen). Kulturelle und identitäre Faktoren wiegen schwerer als wirtschaftliche, und die SVP politisiert das Thema über die direkte Demokratie (eigene Antwort des Materials).
-
-? Erkläre die politische Entwicklung der Personenfreizügigkeit in der Schweiz vom EWR bis zu den Bilateralen I.
-~ Angst Lohndumping, Niederlage 1992, Ventilklausel, FlaM, pro-bilaterale Koalition
-> 1992 trug die Skepsis von rechts und links (Lohndumping) zum EWR-Nein bei. Mit den Bilateralen I wurden Ventilklausel, schrittweiser Übergang und FlaM eingeführt, wodurch eine pragmatische pro-bilaterale Koalition aus Bundesrat, SP, CVP, FDP und Sozialpartnern entstand.
-
-? Erkläre, wie die Schweizer Assoziierung an Schengen/Dublin und die dynamische Rechtsübernahme funktionieren.
-~ Mini-Guillotine, Frist zwei Jahre, über 360 Weiterentwicklungen, Referendum, Ende Abkommen
-> Schengen und Dublin sind durch eine Mini-Guillotine verbunden; die Schweiz übernimmt Weiterentwicklungen innert 2 Jahren (über 360 seit 2004) mit Referendumsmöglichkeit (z.B. Waffenrichtlinie 2019). Heute führt eine Ablehnung ohne Einigung innert 90 Tagen zum Ende des Abkommens; mit den Bilateralen III sind hingegen verhältnismässige Ausgleichsmassnahmen vorgesehen.
+? Erkläre das Dublin-System und warum die Schweiz daran teilnehmen wollte.
+~ Ersteinreisestaat, ungleiche Belastung, Binnenland, Asylreserveland
+> Im Dublin-System ist genau ein Staat für ein Asylgesuch zuständig, in der Regel der Ersteinreisestaat; Rücküberstellungen sind möglich. Das führt zu einer ungleichen Belastung der Staaten an den Aussengrenzen. Die Schweiz als Binnenland ist selten Ersteinreisestaat und profitiert daher; ohne Dublin fürchtete sie, zum «Asylreserveland» zu werden.
 
 ## Kapitel 10: Haushalt, Kohäsion, Solidarität
-? Wie wird der Mehrjährige Finanzrahmen (MFR) verabschiedet?
-* Die Kommission schlägt vor, der Rat entscheidet einstimmig, das EP stimmt mit einfacher Mehrheit zu
-- Der Rat entscheidet mit QMV, mit dem EP im Mitentscheidungsverfahren
-- Der Europäische Rat entscheidet allein mit Mehrheit
-- Das EP entscheidet allein auf Vorschlag der Kommission
-> Es ist ein besonderes Gesetzgebungsverfahren (Art. 312 AEUV); die eigentlichen Verhandlungen finden im Europäischen Rat statt, während die Jahreshaushalte dem ordentlichen Verfahren folgen.
 
-? Was ist die wichtigste Einnahmequelle des EU-Haushalts?
-* Die auf dem Bruttonationaleinkommen (BNE) basierenden Beiträge der Mitgliedstaaten
-- Die Mehrwertsteuer-Eigenmittel
-- Die Zölle (traditionelle Eigenmittel)
-- Die Plastikabgabe
-> Die BNE-Beiträge sind der grösste Teil; für fünf Nettozahler (DK, D, NL, A, S) gibt es Rabatte.
+? Ist es richtig, dass beim Mehrjährigen Finanzrahmen (MFR) der Rat einstimmig entscheidet und das EP mit einfacher Mehrheit zustimmen muss?
+* Ja
+- Nein
+> Ja: Der MFR folgt einem besonderen Gesetzgebungsverfahren. Die Kommission schlägt vor, der Rat entscheidet einstimmig, das EP stimmt zu; die eigentlichen Verhandlungen laufen im Europäischen Rat.
 
-? Wie gross ist der EU-Haushalt ungefähr im Verhältnis zum BIP der EU?
-* Rund 1% des BIP
-- Rund 11% des BIP
-- Rund 5% des BIP
-- Rund 25% des BIP
-> Der EU-Haushalt ist klein (rund 1%), während etwa der deutsche Haushalt rund 11% entspricht.
+? Ist es richtig, dass auch die Jahreshaushalte innerhalb des MFR vom Rat einstimmig beschlossen werden?
+- Ja
+* Nein
+> Nein: Einstimmigkeit gilt für den MFR. Die Jahreshaushalte innerhalb des MFR werden im ordentlichen Gesetzgebungsverfahren beschlossen.
 
-? Was beschreibt Freudlsperger (2025) mit dem Konzept der «Reinsurance Polity»?
-* Die EU als Rückversicherung der Staaten in transnationalen Krisen, mit permanenten Reserven wie rescEU, Frontex und HERA
-- Die EU als Bundesstaat, der die Bürger direkt versichert
-- Die EU als Binnenmarkt für Versicherungen
-- Die Übertragung der nationalen Renten auf die EU
-> Die Staaten bleiben Erstversicherer der Bürger; die EU-Unterstützung richtet sich an die Staaten und geht über die regulative Polity hinaus, ohne zum Bundesstaat zu werden.
+? Ist es richtig, dass die Mehrwertsteuer-Eigenmittel die grösste Einnahmequelle des EU-Haushalts sind?
+- Ja
+* Nein
+> Nein: Den grössten Teil machen die BNE-Beiträge der Mitgliedstaaten aus (mit Rabatten für einige Nettozahler). Mehrwertsteuer-Eigenmittel, Zölle und Plastikabgabe sind kleiner.
 
-? Welche Aussage zur Schweizer Kohäsionsmilliarde ist korrekt?
-* Sie ist eine autonome Schweizer Massnahme mit bilateral vereinbarten Projekten, nicht Teil der EU-Kohäsionspolitik
-- Sie ist ein direkt in den EU-Haushalt eingezahlter Beitrag
-- Sie wurde vom Rat der EU mit qualifizierter Mehrheit beschlossen
-- Sie wird von der Europäischen Kommission wie die Strukturfonds verwaltet
-> Der erste Beitrag (2007-2017) wurde 2006 in einem Referendum angenommen; auch nach den Bilateralen III fliesst das Geld nicht an die EU.
+? Wurden neue Eigenmittel wie Einnahmen aus dem Emissionshandel oder dem CO2-Grenzausgleich (CBAM) bereits beschlossen?
+- Ja
+* Nein
+> Nein: Die Folien sprechen von der «ewigen Suche nach neuen Eigenmitteln». Es gibt Vorschläge (EHS, CBAM, Elektroschrott, Tabaksteuer, Unternehmensbeitrag), aber bisher keine Entscheidungen.
 
-? Was geschah mit der Schweizer Beteiligung an Horizon Europe nach dem Abbruch des InstA 2021?
-* Die Schweiz wurde von Horizon Europe ausgeschlossen
-- Die Schweiz erhielt die volle Beteiligung
-- Die Schweiz wurde von Erasmus+, aber nicht von Horizon ausgeschlossen
-- Nichts änderte sich, weil das Forschungsabkommen unter die Guillotine fällt
-> Das Forschungsabkommen fällt nicht unter die Guillotine; mit den Bilateralen III ist die volle Beteiligung an Horizon und Erasmus+ vorgesehen.
+? Ist es richtig, dass die Schweizer «Kohäsionsmilliarde» eine autonome Massnahme der Schweiz ist, deren Projekte bilateral vereinbart werden?
+* Ja
+- Nein
+> Ja: Der Beitrag ist nicht Teil der EU-Kohäsionspolitik und fliesst nicht in den EU-Haushalt; die Projekte in den neuen Mitgliedstaaten werden bilateral vereinbart.
 
-? Gemäss der eigenen Antwort der Zusammenfassung (nicht auf den Folien): Welche Theorie erklärt den höheren und verbindlichen Kohäsionsbeitrag nach den Bilateralen III am besten?
-* Der liberale Intergouvernementalismus: Side-Payment in einer Verhandlung mit asymmetrischer Interdependenz
-- Der Postfunktionalismus, der eine höhere Zahlungsbereitschaft vorhersagt
-- Der Neofunktionalismus, der die Verhandlungslogik gut erklärt
-- Der europäische Fiskalföderalismus
-> Die Exportwirtschaft will sicheren Marktzugang, die EU hat mehr Macht und die Verbindlichkeit schafft ein Credible Commitment (eigene Antwort); der PF würde Widerstand vorhersagen.
+? Wurde die Schweiz nach dem Abbruch der Verhandlungen über das InstA vom Forschungsprogramm Horizon Europe ausgeschlossen?
+* Ja
+- Nein
+> Ja: Nach dem Abbruch des InstA folgte der Ausschluss aus Horizon Europe (das Forschungsabkommen fällt nicht unter die Guillotine). Mit den Bilateralen III ist die Vollteilnahme an Horizon und Erasmus+ vorgesehen.
 
-? Welcher Fonds ist der grösste der EU-Kohäsionspolitik?
-= EFRE | Europäischer Fonds für regionale Entwicklung
-> Der EFRE kofinanziert Projekte je nach Entwicklungsstand der Regionen.
+?+ Welche der folgenden Einnahmen gehören zu den Eigenmitteln des EU-Haushalts? Welche Aussagen treffen zu?
+- Eine EU-weite Einkommenssteuer der Bürgerinnen und Bürger
+* Die BNE-Beiträge der Mitgliedstaaten
+* Die traditionellen Eigenmittel (Zölle)
+- Der Kohäsionsbeitrag der Schweiz
+* Die Mehrwertsteuer-Eigenmittel
+> Eigenmittel sind BNE-Beiträge, Mehrwertsteuer-Eigenmittel, Zölle, Plastikabgabe und Sonstiges. Eine EU-Steuer der Bürger gibt es nicht, und der Schweizer Beitrag fliesst nicht in den EU-Haushalt.
 
-? Für wie viele Jahre gilt ein Mehrjähriger Finanzrahmen?
-= 7 | sieben
-> Der aktuelle MFR umfasst den Zeitraum 2021-2027.
+?+ Zum Verfahren beim Mehrjährigen Finanzrahmen: Welche Aussagen treffen zu?
+- Der Rat entscheidet mit qualifizierter Mehrheit
+* Die Kommission macht den Vorschlag
+- Das EP kann den MFR im ordentlichen Gesetzgebungsverfahren abändern
+* Die eigentlichen Verhandlungen finden im Europäischen Rat statt
+> Der MFR ist ein besonderes Gesetzgebungsverfahren: Vorschlag der Kommission, Einstimmigkeit im Rat, Zustimmung des EP. Das ordentliche Verfahren gilt nur für die Jahreshaushalte.
 
-? Welcher Artikel des AEUV definiert den wirtschaftlichen, sozialen und territorialen Zusammenhalt?
-= 174 | Artikel 174 | Art. 174 AEUV
-> Ziel ist die Verringerung der Unterschiede zwischen den Regionen: territoriale Solidarität.
+?+ Welche Neuerungen brachte der MFR 2021–2027? Welche Aussagen treffen zu?
+* NextGenEU, finanziert über Schulden, deren Zinsen künftige Haushalte tragen müssen
+- Den CO2-Grenzausgleich (CBAM) als beschlossenes neues Eigenmittel
+* Den Rechtsstaatsmechanismus
+- Die Abschaffung aller Rabatte für Nettozahler
+* Die Brexit Adjustment Reserve
+> Neu waren NextGenEU, der Rechtsstaatsmechanismus und die Brexit Adjustment Reserve (später eine Revision für die Ukraine). CBAM ist nur ein Vorschlag, und Rabatte für Nettozahler gibt es weiterhin.
 
-? Wie heisst der Mechanismus von 2020, der die Kürzung von EU-Mitteln bei Verstössen gegen die Rechtsstaatlichkeit ermöglicht?
-= Rechtsstaatsmechanismus | Konditionalitätsverordnung | Konditionalitätsmechanismus
-> Der Rat entscheidet mit QMV; er ist eine der Neuerungen des MFR 2021-2027.
+?+ Zur Kohäsionspolitik der EU: Welche Aussagen treffen zu?
+* Sie verfolgt territoriale Solidarität, indem sie die Unterschiede zwischen den Regionen verringert
+- Der Just Transition Fund unterstützt vor allem Agrarregionen
+* Der EFRE ist der grösste Topf und kofinanziert je nach Entwicklungsstand der Region
+- Der EFRE finanziert alle Regionen mit demselben Kofinanzierungssatz
+* Der Kohäsionsfonds finanziert Umwelt und Verkehrsnetze in Staaten mit unterdurchschnittlichem BNE pro Kopf
+> Ziel ist wirtschaftlicher, sozialer und territorialer Zusammenhalt. Der EFRE staffelt die Kofinanzierung nach Entwicklungsstand; der Just Transition Fund zielt auf Regionen im Kohleausstieg oder Industrieumbau.
 
-? Beschreibe die Neuerungen des MFR 2021-2027.
-~ NextGenEU, gemeinsame Schulden, Rechtsstaatsmechanismus, Brexit Adjustment Reserve, Revision Ukraine
-> Der MFR 2021-2027 umfasst NextGenEU (Schulden, deren Zinsen künftige Haushalte belasten), den Rechtsstaatsmechanismus, die Brexit Adjustment Reserve und eine erste Revision 2024 für die Ukraine.
+?+ Zum Schweizer Kohäsionsbeitrag nach den Bilateralen III: Welche Aussagen treffen zu?
+- Das Geld fliesst neu direkt in den EU-Haushalt
+- Die Mittel werden von der Kommission wie die Strukturfonds verwaltet
+* Das Geld wird weiterhin direkt über bilaterale Umsetzungsabkommen vergeben
+- Der Beitrag bleibt eine freiwillige Leistung ohne Verpflichtung
+- Eine Suspendierung des Beitrags ist ausgeschlossen
+> Nur die dritte Aussage stimmt: Der Beitrag wird verbindlich (Beitragsabkommen), aber weiterhin direkt und bilateral vergeben; bei schweren Verstössen ist eine Suspendierung möglich.
+
+?+ Was kennzeichnet die EU als «Reinsurance Polity» gemäss Freudlsperger (2025)? Welche Aussagen treffen zu?
+* Die Staaten bleiben die Erstversicherer ihrer Bürger gegen Risiken
+- Die EU versichert die Bürger direkt, ohne Umweg über die Staaten
+* Bei transnationalen Krisen stellt die EU stehende Reserven bereit, z.B. rescEU oder das ständige Frontex-Korps
+- Die EU wird damit zum Bundesstaat
+* Die EU geht damit über die regulatorische Polity hinaus
+> Die EU wirkt als Rückversicherung: Ihre Unterstützung richtet sich an Staaten, nicht direkt an Bürger. Das geht über die regulatorische Polity hinaus, führt aber nicht zum Bundesstaat.
+
+? Welche Integrationstheorie erklärt am besten, dass die Schweiz mit den Bilateralen III einen höheren und verbindlichen Kohäsionsbeitrag akzeptiert? Begründe und grenze von den anderen Theorien ab.
+~ Liberaler Intergouvernementalismus, Side-Payment, asymmetrische Interdependenz, Marktzugang, credible commitment
+> Am besten der liberale Intergouvernementalismus: Der Beitrag ist ein Side-Payment in einer Verhandlung mit asymmetrischer Interdependenz, in der die Exportwirtschaft gesicherten Marktzugang will und die EU die stärkere Position hat. Die Verbindlichkeit schafft ein credible commitment. Der Neofunktionalismus erklärt den Druck aus der Interdependenz, nicht aber die Verhandlungslogik; der Postfunktionalismus liesse eher Widerstand wegen Souveränitätsverlust erwarten (eigene Antwort der Zusammenfassung).
 
 ? Erkläre die Entwicklung des Schweizer Kohäsionsbeitrags vom ersten Beitrag bis zu den Bilateralen III.
-~ Osthilfegesetz, Nichtdiskriminierungsklausel, Freigabe 2021, verbindlicher Beitrag, direkte Auszahlung
-> Der erste Beitrag (2007-2017) stützte sich auf das Osthilfegesetz. Der zweite wurde durch eine Nichtdiskriminierungsklausel blockiert und 2021 freigegeben. Mit den Bilateralen III wird er verbindlich (2030-2036, 350 Mio. CHF pro Jahr) und weiterhin direkt in die Projekte ausbezahlt.
+~ autonome Massnahme, Nichtdiskriminierungsklausel, Druckmittel, verbindlich, direkte Vergabe
+> Der erste Beitrag war eine autonome Massnahme der Schweiz mit bilateral vereinbarten Projekten. Der zweite wurde mit einer Nichtdiskriminierungsklausel als Druckmittel verknüpft (z.B. wegen der Börsenäquivalenz), während die EU ihre Gegenleistung im Marktzugang sah; später wurde er freigegeben. Mit den Bilateralen III wird der Beitrag verbindlich und höher, bleibt aber direkt und bilateral vergeben.
 
 ? Erhöhen EU-Subventionen die Unterstützung für die EU? Begründe.
-~ kein automatischer Zusammenhang, Ungarn, Polen, Mittel und Backsliding
-> Ein Zusammenhang besteht, ist aber nicht automatisch (eigene Antwort): Ungarn und Polen haben viele EU-Mittel erhalten, die gemäss Kelemen sogar Regierungen im Backsliding stabilisiert haben.
+~ nicht automatisch, Ungarn, Polen, Backsliding
+> Ein Zusammenhang besteht, ist aber nicht automatisch (eigene Antwort der Zusammenfassung). Ungarn und Polen erhielten viel EU-Geld und wurden trotzdem EU-kritisch regiert; gemäss Kelemen stützten EU-Subventionen sogar das Wachstum und damit Regierungen im Democratic Backsliding.
 
 ## Kapitel 11: Innenpolitischer Diskurs in der Schweiz
-? Welche Faktoren erklären gemäss Good und Wasserfallen (2026) den Schweizer Euroskeptizismus besonders stark?
-* Nationale Identität und Rechtspositionierung
-- Einkommen und Bildung
-- Individuelle wirtschaftliche Kosten und Nutzen
-- Direkte Erfahrung mit Grenzgängern
-> In der Schweiz spielen utilitaristische Faktoren keine Rolle; das Land ähnelt dem Vereinigten Königreich, nicht Norwegen und Island.
 
-? Was bedeutet es, dass die EU ein Keilthema («Wedge Issue») ist?
-* Das Thema spaltet die Wählerschaft der etablierten Parteien, die daher ihre Position verwischen, während Herausforderer es politisieren
-- Das Thema vereint alle Parteien in einer gemeinsamen Position
-- Das Thema interessiert nur linke Parteien
-- Das Thema wird ausschliesslich von der Regierung entschieden
-> In der Schweiz politisiert die SVP das Thema und profitiert davon, die CVP/Mitte leidet, die SP rettet sich mit den FlaM.
+? Sagen gemäss Good & Wasserfallen (2026) nationale Identität und rechte Positionierung den Euroskeptizismus in der Schweiz stärker voraus als in anderen Ländern?
+* Ja
+- Nein
+> Ja: In der Schweiz wirken nationale Identität und rechte Positionierung besonders stark, utilitaristische Faktoren dagegen nicht.
 
-? Was zeigen Lauener und Bernhard (2026) zum «Elite-Citizen Gap» in der Schweiz?
-* Politiker sind proeuropäischer und polarisierter als ihre Wähler; die SVP-Elite ist ablehnender als ihre Wähler
-- Die Wähler sind in allen Parteien proeuropäischer als die Politiker
-- Es gibt keine Unterschiede zwischen Elite und Wählern
-- Die Wähler sind polarisierter als die Politiker
-> Gemäss den Autoren ist die Elitenpolarisierung der eigentliche Treiber.
+? Ist es richtig, dass die Schweiz in den Erklärungsfaktoren des Euroskeptizismus den EWR-Staaten Norwegen und Island ähnelt?
+- Ja
+* Nein
+> Nein: Gemäss Good & Wasserfallen ähnelt die Schweiz dem Vereinigten Königreich, nicht Norwegen oder Island.
 
-? Warum ist die Unterstützung für die EU in der Schweiz gemäss Benchmarking (De Vries) tiefer?
-* Weil das Vertrauen in das eigene politische System (interner Benchmark) hoch ist
-- Weil der wirtschaftliche Nutzen der EU null ist
-- Weil die Schweiz die Erfahrungen anderer Staaten nie beobachtet hat
-- Weil die EU die Schweizer Referenden verboten hat
-> Die Unterstützung hängt vom Vergleich zwischen Status quo und bester Alternative ab; ein externer Benchmark ist z.B. der Brexit.
+? Ist es richtig, dass gemäss Lauener & Bernhard (2026) die Wähler beim Europathema polarisierter sind als die Politiker?
+- Ja
+* Nein
+> Nein: Umgekehrt. Die Politiker sind insgesamt pro-europäischer, aber auch polarisierter als ihre Wähler; die Autoren sehen in der Elitenpolarisierung den eigentlichen Treiber.
 
-? Welches Element gehört NICHT zur im Kurs verwendeten Definition von Politisierung?
-* Die Abnahme der Zahl beteiligter Akteure
-- Die zunehmende Salienz
-- Die Polarisierung
-- Die Beteiligung von mehr Akteuren
-> Politisierung = Salienz + Polarisierung + mehr Akteure; sie erfordert Gelegenheitsstrukturen wie politische Unternehmer, Krisen, Kampagnen und Referenden.
+? Ist es richtig, dass traditionelle Volksparteien das Europathema politisieren, während Herausforderer es möglichst klein halten?
+- Ja
+* Nein
+> Nein: Umgekehrt. Weil ihre Wählerschaft gespalten ist, halten Volksparteien das Thema klein und verschleiern ihre Position (position blurring); Herausforderer politisieren es, um Wähler zu gewinnen.
 
-? Was versteht man unter «unheiligen Allianzen», etwa bei der Frontex-Abstimmung?
-* Rechts und links lehnen gemeinsam ein europäisches Projekt aus unterschiedlichen Gründen ab (Souveränität gegenüber Lohnschutz und Rechten)
-- Parteien der Mitte und Regierung verbünden sich gegen NGOs
-- Die EU verbündet sich mit den Kantonen gegen den Bund
-- Gewerkschaften verbünden sich mit Arbeitgeberverbänden für den Beitritt
-> Die Mehrheiten für den bilateralen Weg sind daher fragil und erfordern Kompromisse wie die FlaM.
+? Fördert die direkte Demokratie gemäss Kurs die Politisierung des Europathemas?
+* Ja
+- Nein
+> Ja: Politisierung braucht Gelegenheitsstrukturen wie politische Unternehmer, Krisen, Wahlkämpfe und Referenden; die direkte Demokratie liefert solche Gelegenheiten.
 
-? Welche Erklärung der EU-Unterstützung ist «utilitaristisch»?
-* Eine Kosten-Nutzen-Rechnung, egotropisch oder soziotropisch
+? Ist es richtig, dass «Cueing» bedeutet, dass Wähler bei geringer Aufmerksamkeit für ein Thema der Position ihrer Partei folgen?
+* Ja
+- Nein
+> Ja: Weil das Europathema wenig Aufmerksamkeit erhält, haben Eliten grossen Einfluss; die Wähler orientieren sich an den Cues ihrer Partei.
+
+?+ Woraus besteht Politisierung gemäss der im Kurs verwendeten Definition? Welche Aussagen treffen zu?
+* Steigende Salienz
+- Sinkende Wahlbeteiligung
+* Polarisierung
+- Konsens unter den Eliten
+* Mehr beteiligte Akteure
+> Politisierung = steigende Salienz + Polarisierung + mehr Akteure. Sie braucht Gelegenheitsstrukturen wie politische Unternehmer, Krisen, Wahlkämpfe und Referenden.
+
+?+ Welche Erklärungen der EU-Unterstützung sind «utilitaristisch»? Welche Aussagen treffen zu?
 - Die exklusive nationale Identität
+* Eine Kosten-Nutzen-Abwägung, etwa zwischen Exportsektor und «Globalisierungsverlierern»
 - Die Ideologie auf der kulturellen Dimension
-- Das Vertrauen in die politischen Eliten
-> Höheres Einkommen und höhere Bildung gehen mit mehr Unterstützung einher; politisch-kulturelle Erklärungen setzen auf Identität und Ideologie.
+* Eine egotropische (eigener Nutzen) oder soziotropische (Nutzen fürs Land) Bewertung
+> Utilitaristische Erklärungen beruhen auf Kosten und Nutzen; höheres Einkommen und höhere Bildung gehen mit mehr Unterstützung einher. Identität und kulturelle Ideologie sind politisch-kulturelle Erklärungen (Postfunktionalismus).
 
-? Welche Schweizer Partei politisiert das Europathema am stärksten und profitiert davon?
-= SVP | Schweizerische Volkspartei
-> Die SVP stellte sich gegen den EWR und gewann Wahlen, hatte aber bei EU-Abstimmungen selten Erfolg (ausser bei der Masseneinwanderungsinitiative).
+?+ Die EU als «Wedge Issue» (Keilthema) im Schweizer Parteienwettbewerb: Welche Aussagen treffen zu?
+* Etablierte Parteien verschleiern ihre Position (position blurring)
+- Die CVP (Mitte) profitiert am meisten von der Politisierung
+* Herausforderer politisieren das Thema, um Wähler zu gewinnen
+- Die Wählerschaft der traditionellen Volksparteien ist beim Europathema geschlossen
+* Die SP rettet sich mit den FlaM, d.h. mit dem Lohnschutz als Bedingung
+> Ein Keilthema spaltet die Wählerschaft der Volksparteien. In der Schweiz politisiert die SVP und profitiert, die CVP (Mitte) leidet, die SP rettet sich mit den FlaM.
 
-? Wie heisst die Strategie, mit der etablierte Parteien ihre Position zu einem spaltenden Thema verwischen?
-= position blurring | Positionsverwischung
-> Die etablierten Parteien halten das Thema tief, um ihre Wählerschaft nicht zu spalten.
+?+ Zum «Elite-Citizen Gap» in der Schweiz gemäss Lauener & Bernhard (2026): Welche Aussagen treffen zu?
+* Politiker sind insgesamt pro-europäischer als ihre Wähler
+- Wähler von SP, FDP, Mitte, Grünen und GLP sind EU-freundlicher als ihre Kandidierenden
+* Die Polarisierung ist unter Politikern grösser als unter Wählern
+- Eine Vertrauenslücke zwischen Eliten und Bürgern gibt es nur in der Schweiz
+* SVP-Wähler sind weniger EU-ablehnend als SVP-Kandidierende
+> Die Eliten sind pro-europäischer (ausser bei der SVP, deren Kandidierende ablehnender sind als ihre Wähler) und polarisierter. Die Vertrauenslücke zwischen Eliten und Bürgern gegenüber internationalen Organisationen gibt es auch international.
 
-? Wie heisst der Mechanismus, durch den Wähler den Empfehlungen ihrer Partei folgen?
-= Cueing | Partei-Cues
-> Geringe Aufmerksamkeit für das Thema verschafft den Eliten grossen Einfluss.
+?+ Zum Benchmarking nach De Vries: Welche Aussagen treffen zu?
+- Benchmarking vergleicht die EU mit dem Schweizer Föderalismus
+* Der Brexit ist ein Beispiel für eine externe Benchmark
+- Ein hohes Vertrauen ins eigene politische System erhöht die EU-Unterstützung
+- Die interne Benchmark beruht auf den Erfahrungen anderer Staaten
+> Nur die zweite Aussage stimmt. Die Unterstützung hängt vom Vergleich zwischen Status quo und bester Alternative ab; intern zählt das Vertrauen ins eigene System (in der Schweiz hoch, daher weniger Unterstützung), extern die Erfahrung anderer Staaten wie beim Brexit.
 
-? Erkläre die zwei Arten von Benchmarking gemäss De Vries und wende sie auf die Schweiz an.
-~ Status quo, beste Alternative, interner Benchmark, Systemvertrauen, externer Benchmark, Brexit
-> Die Unterstützung der EU hängt vom Vergleich zwischen Status quo und bester Alternative ab. Intern senkt das hohe Vertrauen in das Schweizer System die Unterstützung; extern hat der Brexit die Grenzen des Rosinenpickens gezeigt, und die Schweizer Stimmberechtigten haben daraus gelernt (Malet und Walter 2024).
+?+ Bilaterale Beziehungen als Trade-off: Welche Aussagen treffen zu?
+* Kooperation bringt wirtschaftliche Vorteile, verlangt aber Kompromisse bei Zuwanderung und Lohnschutz
+- «Cross-Pressure» bezeichnet den Druck der EU auf den Bundesrat
+* Unentschlossene und «cross-pressured» Wähler sind das Ziel der Mobilisierung
+- Framing bedeutet, alle Aspekte einer Vorlage gleich zu gewichten
+- Partei-Cues spielen bei unentschlossenen Wählern keine Rolle
+> Der Trade-off erzeugt Cross-Pressures bei den Wählern selbst. Entscheidend für die Mobilisierung sind Partei-Cues und Framing, also das selektive Betonen eines Aspekts.
 
-? Warum sind die bilateralen Beziehungen für die Schweizer Stimmberechtigten ein «Trade-off»?
-~ wirtschaftliche Vorteile, Zuwanderung, Lohnschutz, Cross-Pressure, Framing
-> Die Zusammenarbeit bringt wirtschaftliche Vorteile, erfordert aber Kompromisse bei Zuwanderung und Löhnen, was Cross-Pressure erzeugt. Die Unentschlossenen sind Ziel der Mobilisierung, wobei Partei-Cues und Framing zählen.
+? Erkläre das Benchmarking nach De Vries und wende es auf die Schweiz an.
+~ Status quo, beste Alternative, interne Benchmark, externe Benchmark, Brexit
+> Die Unterstützung für die EU hängt vom Vergleich zwischen dem Status quo und der besten Alternative ab. Intern senkt das hohe Vertrauen in das eigene politische System die Unterstützung für die EU in der Schweiz. Extern zeigt der Brexit die Grenzen des Rosinenpickens; gemäss Malet & Walter lernten Schweizer Wähler daraus und schätzten die Entschlossenheit der EU höher ein.
 
-? Wie begünstigt die direkte Demokratie die Politisierung des Europathemas in der Schweiz?
-~ Referenden, Gelegenheitsstruktur, politische Unternehmer, SVP, fragile Mehrheiten
-> Referenden bieten politischen Unternehmern wie der SVP Gelegenheitsstrukturen, um Identität und Souveränität zu mobilisieren; die Mehrheiten für den bilateralen Weg bleiben fragil und erfordern Kompromisse wie die FlaM.
+? Warum ist die EU für Schweizer Parteien ein «Wedge Issue»? Erläutere die Strategien der Parteien.
+~ gespaltene Wählerschaft, position blurring, Herausforderer, SVP, FlaM
+> Die Wählerschaft der traditionellen Volksparteien ist beim Europathema gespalten, deshalb halten diese das Thema klein und verwischen ihre Position. Herausforderer politisieren es: Die SVP legte sich mit dem EWR auf eine Anti-EU-Linie fest und gewann Wahlen, während die CVP (Mitte) Stammwähler verlor. Die SP steckte im Dilemma zwischen Beitrittsziel und Gewerkschaftsbasis und rettete sich mit den FlaM.
+
+? Warum sind Mehrheiten für den bilateralen Weg in der Schweiz fragil? Erkläre mit den Begriffen Politisierung und «unheilige Allianzen».
+~ direkte Demokratie, Politisierung, unheilige Allianzen, Souveränität, Lohnschutz
+> Die direkte Demokratie bietet mit Referenden Gelegenheitsstrukturen, in denen politische Unternehmer wie die SVP das Thema politisieren. Europafragen verbinden Souveränität (rechts) mit Lohnschutz, Asyl- und Menschenrechten (links), sodass beide Pole aus unterschiedlichen Gründen ablehnen können, etwa bei der Frontex-Vorlage. Deshalb brauchen Mehrheiten Kompromisse wie die FlaM (teilweise eigene Antwort der Zusammenfassung).
 
 ## Kapitel 12: Die Zukunft des Verhältnisses Schweiz-EU: Bilaterale III
-? Was bedeutet dynamische Rechtsübernahme in den Bilateralen III?
-* Die Schweiz übernimmt jede Aktualisierung aktiv im ordentlichen Gesetzgebungsverfahren, einschliesslich Referendum
-- Neues EU-Recht gilt automatisch in der Schweiz
-- Die Schweiz übernimmt EU-Recht nur freiwillig ohne Verpflichtung
-- Der EuGH entscheidet, welche Normen die Schweiz übernehmen muss
-> Die Übernahme ist dynamisch, aber nicht automatisch; bei Ablehnung wird das Schiedsverfahren eröffnet, gegebenenfalls mit begrenzten Ausgleichsmassnahmen.
 
-? Wie ist das in den Bilateralen III vorgesehene Schiedsgericht zusammengesetzt?
-* Drei Richter: einer aus der Schweiz, einer aus der EU und ein gemeinsam bestimmter Präsident
-- Fünf Richter des EuGH
-- Drei von der Europäischen Kommission ernannte Richter
-- Ein Einzelrichter des Schweizer Bundesgerichts
-> Zuerst findet der Dialog im Gemischten Ausschuss statt; ohne Einigung entscheidet das Schiedsgericht.
+? Ist es richtig, dass neues EU-Recht im Bereich der Binnenmarktabkommen mit den Bilateralen III automatisch in der Schweiz gilt?
+- Ja
+* Nein
+> Nein: Die Rechtsübernahme ist dynamisch, nicht automatisch. Die Schweiz beschliesst jede Aufdatierung aktiv im normalen Gesetzgebungsverfahren, inklusive Referendum; bei Verweigerung folgen Schiedsverfahren und ggf. begrenzte Ausgleichsmassnahmen.
 
-? Welche Aussage zu den Ausgleichsmassnahmen ist korrekt?
-* Sie müssen verhältnismässig und fallbezogen sein und sind nur möglich, wenn ein Schiedsurteil nicht befolgt wird
-- Sie sind Strafsanktionen, die in allen Abkommen angewandt werden können
-- Sie können in einfachen Bussen bestehen
-- Sie können von der EU jederzeit ohne Verfahren ergriffen werden
-> Sie sind keine Sanktionen, sondern stellen das vertragliche Gleichgewicht wieder her; Gegenmassnahmen in anderen Abkommen sind ausgeschlossen, was das Ende des «Tit for Tat» markiert (Horizon, Börsenäquivalenz).
+? Ist es richtig, dass der EuGH EU-Rechtsbegriffe nur nach Anrufung durch das Schiedsgericht auslegt, während das Schiedsgericht den Einzelfall entscheidet?
+* Ja
+- Nein
+> Ja: Das ist das «Zwei-Pfeiler-Modell» der Rechtsauslegung. Den Streit entscheidet ein Schiedsgericht, in dem auch die Schweiz vertreten ist.
 
-? Für welches Abkommen gilt die dynamische Rechtsübernahme NICHT?
-* Den Agrarteil des Landwirtschaftsabkommens
-- Das Freizügigkeitsabkommen
-- Das neue Stromabkommen
-- Das Lebensmittelsicherheitsabkommen
-> Die dynamische Rechtsübernahme gilt für die Binnenmarktabkommen (Personenfreizügigkeit, Luft- und Landverkehr, MRA, Strom, Lebensmittelsicherheit, teilweise Gesundheit), nicht für den Agrarteil.
+? Gibt es mit den Bilateralen III eine «Super-Guillotine», die alle Abkommen miteinander verknüpft?
+- Ja
+* Nein
+> Nein: Statt eines horizontalen Rahmenabkommens gibt es einen vertikalen Ansatz mit Protokollen in den einzelnen Abkommen. Die bestehende Guillotine der Bilateralen I und die «Mini-Guillotine» Schengen-Dublin bleiben aber.
 
-? Was bedeutet «Decision-Shaping» für die Schweiz?
-* Beteiligung an Ausschüssen und Expertengruppen der Kommission, ohne Stimmrecht und nicht im Rat oder im EP
-- Stimmrecht im Rat der EU bei Binnenmarktfragen
-- Beobachtersitz im Europäischen Parlament
-- Vetorecht gegen neues, für die Schweiz relevantes EU-Recht
-> Ein erfolgreiches Beispiel ist die Ausnahme in der Waffenrichtlinie, die es erlaubt, die Ordonnanzwaffe zu Hause aufzubewahren.
+? Ist es richtig, dass die Schweiz beim «Decision-Shaping» im Rat der EU mitwirkt, allerdings ohne Stimmrecht?
+- Ja
+* Nein
+> Nein: Die Schweiz wirkt in vorbereitenden Ausschüssen und Expertengruppen der Kommission mit, nicht im Rat oder im EP, und ohne Stimmrecht. Erfolgsbeispiel: die Ausnahme für Armeewaffen in der Waffenrichtlinie.
 
-? Welches Referendum erfordert das Volks- und Ständemehr (doppeltes Mehr)?
-* Das obligatorische Referendum
-- Das fakultative Referendum
-- Die kantonale Volksinitiative
-- Das Konsultativreferendum
-> Das obligatorische Referendum (Art. 140 BV) gilt z.B. für den Beitritt zu supranationalen Gemeinschaften; das fakultative erfordert 50'000 Unterschriften und nur das Volksmehr. Für das Paket schlägt der Bundesrat das fakultative vor.
+? Ist es richtig, dass das obligatorische Referendum das Volks- und das Ständemehr (doppeltes Mehr) verlangt?
+* Ja
+- Nein
+> Ja: Das doppelte Mehr erschwert die Annahme. Das fakultative Referendum verlangt nur das Volksmehr und findet nur statt, wenn genügend Unterschriften gesammelt werden.
 
-? Welche Aussage zum neuen Gesundheitsabkommen ist korrekt?
-* Es ist kein Binnenmarktabkommen, die Schweiz akzeptiert aber dennoch die dynamische Rechtsübernahme
-- Es ist ein Binnenmarktabkommen mit voller Beteiligung am Arzneimittelmarkt
-- Es sieht keinerlei Übernahme von EU-Recht vor
-- Es unterliegt der Super-Guillotine
-> Das Abkommen sieht die Beteiligung am Frühwarnsystem, am Health Security Committee und am ECDC vor.
+? Kann die Schweiz die Schutzklausel im Freizügigkeitsabkommen nach den Bilateralen III eigenständig anrufen?
+* Ja
+- Nein
+> Ja: Die Schutzklausel ist von der Schweiz eigenständig anrufbar. Weitere Anpassungen betreffen u.a. den Daueraufenthalt, den Familiennachzug und gleiche Studiengebühren.
 
-? Wie heisst das Auslegungsmodell, in dem die Schweiz und die EU jeweils auf ihrem eigenen Gebiet überwachen?
-= Zwei-Pfeiler-Modell | Zwei Pfeiler
-> Es gibt keine supranationale Überwachung; der EuGH legt Begriffe des EU-Rechts nur auf Ersuchen des Schiedsgerichts aus.
+?+ Zu den Ausgleichsmassnahmen in den Bilateralen III: Welche Aussagen treffen zu?
+* Sie müssen verhältnismässig sein
+- Sie können in anderen Abkommen als dem Streitfall ergriffen werden
+* Sie müssen sachlich an den Streitfall geknüpft sein
+- Sie können in einfachen Geldbussen bestehen
+* Sie sind nur möglich, wenn die unterliegende Seite den Schiedsspruch nicht umsetzt
+> Ausgleichsmassnahmen sind keine Sanktionen, sondern stellen das Vertragsgleichgewicht wieder her. Gegenmassnahmen in anderen Abkommen sind ausgeschlossen (Ende des «tit for tat» wie bei Horizon oder der Börsenäquivalenz).
 
-? Welches Abkommen der Bilateralen III wünschte sich die Schweiz bereits seit 2008?
-= Stromabkommen | Elektrizitätsabkommen
-> Es sieht die Beteiligung am EU-Strommarkt vor; der Knackpunkt war die Liberalisierung des Strommarkts.
+?+ Für welche Abkommen gilt die dynamische Rechtsübernahme? Welche Aussagen treffen zu?
+* Das Freizügigkeitsabkommen
+- Der Agrarteil des Landwirtschaftsabkommens
+* Das neue Stromabkommen
+- Ein Finanzdienstleistungsabkommen
+* Das Abkommen über Lebensmittelsicherheit
+> Sie gilt für die Binnenmarktabkommen (Personenfreizügigkeit, Luft- und Landverkehr, MRA, neu Strom, Lebensmittelsicherheit, Gesundheit partiell), nicht für den Agrarteil. Ein Finanzdienstleistungsabkommen gibt es nicht.
 
-? In welchem Jahr ist die Volksabstimmung über die Bilateralen III vorgesehen?
-= 2028
-> Der Bundesrat hat das Paket im März 2026 dem Parlament überwiesen.
+?+ Recap zur differenzierten Integration: Welche Aussagen treffen auf die konstitutionelle DI (sovereignty DI) zu?
+- Sie entsteht vor allem bei Erweiterungsrunden (widening)
+* Ihr Motiv sind Souveränität und Identität
+- Sie ist meist temporär
+* Typischer Fall sind Vertragsänderungen wie Maastricht, oft nach Referenden
+* Sie ist meist permanent
+> Konstitutionelle DI betrifft das deepening und ist meist permanent. Die instrumentelle DI (capacity DI) entsteht bei Erweiterungen wie dem «big bang», folgt Effizienz-, Verteilungs- und Kapazitätsmotiven und ist meist temporär.
 
-? Wie heisst der Ausschuss, in dem bei einer Streitigkeit der erste Dialog stattfindet?
-= Gemischter Ausschuss
-> Erst wenn der Dialog scheitert, wird das Schiedsgericht angerufen.
+?+ Zur Rechtsauslegung im «Zwei-Pfeiler-Modell»: Welche Aussagen treffen zu?
+- Die Kommission überwacht die Einhaltung auch auf Schweizer Gebiet
+- Der EuGH entscheidet den Einzelfall verbindlich
+* Neues, gemeinsames Abkommensrecht («sui generis») legt allein das Schiedsgericht aus
+- Es gibt eine überstaatliche Überwachungsbehörde wie innerhalb der EU
+- Die Schweizer Regierung kann den EuGH direkt anrufen
+> Nur die dritte Aussage stimmt. Schweiz und EU überwachen die Einhaltung je auf ihrem Gebiet; der EuGH legt EU-Rechtsbegriffe nur nach Anrufung durch das Schiedsgericht aus, den Einzelfall entscheidet das Schiedsgericht.
 
-? Diskutiere Vor- und Nachteile des bilateralen Wegs im Vergleich zum EU-Beitritt.
-~ Marktzugang, Souveränität, direkte Demokratie, kein Stimmrecht, Abhängigkeit, Komplexität
-> Vorteile: Binnenmarktzugang in Schlüsselsektoren, Souveränität und Referendum bei jeder Übernahme, kein Euro, Ausnahmen wie Lohnschutz und Schutzklausel. Nachteile: Übernahme ohne Stimmrecht (nur Decision-Shaping), Abhängigkeit vom guten Willen der EU, komplexes Geflecht und Zahlungen ohne Mitsprache. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
+?+ Zum neuen Stromabkommen: Welche Aussagen treffen zu?
+* Die Schweiz nimmt am Strombinnenmarkt teil
+- Der grenzüberschreitende Stromhandel darf in Krisen eingeschränkt werden
+* Endkunden können den Anbieter frei wählen, die Grundversorgung mit regulierten Preisen bleibt
+- Eigene Stromreserven der Schweiz sind verboten
+* Öffentliche Versorger müssen nicht privatisiert werden
+> Hürde war die Strommarktliberalisierung. Der Grenzverkehr ist auch in Krisen nicht einschränkbar; eigene Reserven bleiben erlaubt und sind von der Rechtsübernahme ausgenommen.
 
-? Beurteile die Aussage der SVP, wonach die Bilateralen III das «Ende der Schweiz, wie wir sie kennen» bedeuten.
-~ keine automatische Übernahme, Referenden möglich, EuGH entscheidet nicht, begrenzte Ausgleichsmassnahmen, realer aber begrenzter Verlust
-> Die Übernahme ist dynamisch, aber nicht automatisch, Referenden bleiben möglich, der EuGH entscheidet den Streit nicht und die Ausgleichsmassnahmen sind begrenzt. Der Souveränitätsverlust ist real (Druck und keine Mitentscheidung), aber begrenzt. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
+?+ Zu Landwirtschaft, Gesundheit und staatlichen Beihilfen: Welche Aussagen treffen zu?
+* Der Agrarteil hat ein eigenes Regime ohne dynamische Rechtsübernahme
+- Das Gesundheitsabkommen ist ein Binnenmarktabkommen
+* Das Abkommen über Lebensmittelsicherheit folgt dem Binnenmarktregime mit dynamischer Rechtsübernahme
+- Die Beihilferegeln erfassen auch den inländischen öffentlichen Verkehr
+> Die Landwirtschaft wird aufgespalten; Ausnahmen schützen hohe Schweizer Standards. Das Gesundheitsabkommen ist kein Binnenmarktabkommen, die Schweiz akzeptiert aber dynamische Rechtsübernahme. Beihilferegeln gelten für Luftverkehr, Landverkehr und Strom, nicht für den inländischen öffentlichen Verkehr.
 
-? Welche Folgen hätte eine Ablehnung der Bilateralen III?
-~ Erosion Abkommen, keine Aktualisierungen, kein Stromabkommen, Unsicherheit Forschung, Tit for Tat
-> Die bestehenden Binnenmarktabkommen würden ohne Aktualisierungen erodieren; es gäbe keine Abkommen zu Strom und Gesundheit, Unsicherheit bei den Forschungsprogrammen, und die politischen Gegenmassnahmen im Sinne des «Tit for Tat» würden weitergehen. (Eigene Antwort der Zusammenfassung, nicht auf den Folien.)
+? Diskutiere Vor- und Nachteile des bilateralen Wegs (Bilaterale III) im Vergleich zu einer EU-Mitgliedschaft.
+~ Marktzugang, Souveränität, kein Stimmrecht, Abhängigkeit, Decision-Shaping
+> Vorteile: Binnenmarktzugang in Schlüsselsektoren ohne Mitgliedschaft, Souveränität und direkte Demokratie (Referendum über jede Rechtsübernahme), kein Euro, eigene Handels-, Agrar- und Währungspolitik sowie Ausnahmen wie Lohnschutz und Schutzklausel. Nachteile: Rechtsübernahme ohne Stimmrecht (nur Decision-Shaping), Abhängigkeit vom Goodwill der EU bei ungleichen Machtverhältnissen, ein komplexes sektorielles Vertragsgeflecht und Zahlungen ohne Mitsprache bei der Kohäsionspolitik (eigene Antwort der Zusammenfassung).
+
+? Beurteile die Aussage der SVP, die Bilateralen III bedeuteten das «Ende der Schweiz, wie wir sie kennen».
+~ dynamisch nicht automatisch, Referendum, Schiedsgericht, begrenzte Ausgleichsmassnahmen
+> Die Rechtsübernahme ist dynamisch, nicht automatisch, und Referenden bleiben möglich. Den Streitfall entscheidet ein Schiedsgericht, in dem auch die Schweiz vertreten ist, nicht der EuGH, und Ausgleichsmassnahmen sind verhältnismässig und auf den Streitfall begrenzt; sie verrechtlichen die bisherige Machtpolitik, was eher dem schwächeren Partner nützt. Der Souveränitätsverlust ist also real (Druck, keine Mitbestimmung), aber begrenzt (eigene Antwort der Zusammenfassung).
+
+? Soll das Paket Bilaterale III dem obligatorischen oder dem fakultativen Referendum unterstellt werden? Erläutere die beiden Verfahren und die Argumente.
+~ doppeltes Mehr, Volksmehr, supranationale Gemeinschaft, politisch motiviert, EWR
+> Das obligatorische Referendum verlangt Volks- und Ständemehr (doppeltes Mehr) und ist u.a. beim Beitritt zu supranationalen Gemeinschaften Pflicht; das fakultative verlangt nur das Volksmehr und kommt nur mit genügend Unterschriften zustande. Der Bundesrat beantragt das fakultative Referendum, entscheiden muss das Parlament. Die Wahl ist auch politisch motiviert: Der EWR wurde obligatorisch vorgelegt, obwohl der Bundesrat die Supranationalität verneinte, während Bilaterale I und II und Schengen trotz dynamischer Rechtsangleichung fakultativ waren.

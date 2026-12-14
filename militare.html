@@ -59,7 +59,7 @@ h1{display:flex;align-items:end;color:var(--gold);text-shadow:3px 3px 0 #000,0 0
 :root[data-theme=light] h1{color:#7a3f10;text-shadow:2px 2px 0 #e9c58a}
 .cab{background:linear-gradient(#3a2414,#24150b);border:4px solid #0d0703;border-radius:10px;padding:10px;box-shadow:0 0 0 4px #7a4f2a,0 0 0 8px #0d0703,0 18px 40px #000a;position:relative}
 .cab::before,.cab::after{content:"";position:absolute;top:-6px;width:14px;height:14px;background:radial-gradient(circle at 35% 35%,#f0d590,#a87a30 60%,#5a3a10);border:2px solid #0d0703;border-radius:50%}.cab::before{left:-6px}.cab::after{right:-6px}
-.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "GameFont",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}#btnPause{font-size:12px;letter-spacing:-2px}.hbtns{margin-left:auto;display:flex;gap:6px;flex:none}.hbtns .mus{margin-left:0}@media(hover:none){.hk{display:none}}
+.mus{margin-left:auto;min-height:0;padding:0 10px;font:700 16px "GameFont",monospace;line-height:1.6}.mus.off{opacity:.45;text-decoration:line-through}#btnPause{display:inline-flex;align-items:center;justify-content:center}#btnPause[hidden]{display:none}.pz{display:block;width:11px;height:13px;border-left:4px solid currentColor;border-right:4px solid currentColor;box-sizing:border-box}.hbtns{margin-left:auto;display:flex;gap:6px;flex:none}.hbtns .mus{margin-left:0}@media(hover:none){.hk{display:none}}
 .hud{display:flex;flex-wrap:wrap;gap:4px 18px;font:700 17px "GameFont",monospace;color:#fff;padding:2px 6px 8px}
 .hud b{color:var(--gold)}
 .screen{position:relative;aspect-ratio:16/9;width:100%;background:#2a1a0e;border-radius:6px;overflow:hidden}
@@ -80,6 +80,8 @@ button.ghost{background:var(--panel);color:var(--ink)}
 button:disabled{opacity:.5;cursor:default}
 .choices button{background:var(--bg);color:var(--ink);text-align:left;font:400 16px "Atkinson Hyperlegible",sans-serif;display:flex;gap:10px}
 .choices button .k{font:700 16px "GameFont";color:var(--gold)}
+.choices.dual{grid-template-columns:1fr 1fr}.choices.dual button{justify-content:center;font-weight:700}.mhint{margin:0 0 8px;font-size:14px}
+.choices button.pick{outline:3px solid var(--gold);outline-offset:-3px;background:#4a3612}.choices button.pick .k::after{content:' ✓'}
 .choices button.good{background:#2f5a24;color:#fff}.choices button.bad{background:#6b2018;color:#fff}
 input,textarea,select{font:16px "Atkinson Hyperlegible",sans-serif;width:100%;padding:10px 12px;border:2px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
 textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vertical}
@@ -160,7 +162,7 @@ body::before{background:radial-gradient(circle at 50% 50%,#9aa0a8 0 2px,#1a1d16 
   </div>
 
   <div class="cab">
-    <div class="hud"><span><span data-t="hHearts"></span> <b id="hHearts">♥♥♥</b></span><span><span data-t="hPoints"></span> <b id="hScore">0</b></span><span>Combo <b id="hCombo">x1</b></span><span id="hGoalW"><span data-t="hGoal"></span> <b id="hGoal">–</b></span><span><span data-t="hCoins"></span> <b id="hShells">0</b></span><span class="hbtns"><button id="btnPause" class="mus" aria-label="Pausa" hidden>❚❚</button><button id="btnMusic" class="mus" aria-label="Musica">♪</button></span></div>
+    <div class="hud"><span><span data-t="hHearts"></span> <b id="hHearts">♥♥♥</b></span><span><span data-t="hPoints"></span> <b id="hScore">0</b></span><span>Combo <b id="hCombo">x1</b></span><span id="hGoalW"><span data-t="hGoal"></span> <b id="hGoal">–</b></span><span><span data-t="hCoins"></span> <b id="hShells">0</b></span><span class="hbtns"><button id="btnPause" class="mus" aria-label="Pausa" hidden><i class="pz"></i></button><button id="btnMusic" class="mus" aria-label="Musica">♪</button></span></div>
     <div class="screen" id="screen">
       <canvas id="cv" width="640" height="360"></canvas>
 
@@ -267,7 +269,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
  notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
  foot:'Progressi, monete e mazzo restano salvati in questo browser. Le domande sbagliate tornano più spesso finché non le impari.',
- legend:'<span><code>#</code> nome della materia &nbsp; <code>##</code> titolo del capitolo</span><span><code>?</code> domanda &nbsp; <code>*</code> risposta giusta &nbsp; <code>-</code> risposta sbagliata</span><span><code>=</code> risposta di una parola (alternative separate da |)</span><span><code>~</code> risposta aperta: concetti chiave separati da virgola</span><span><code>&gt;</code> spiegazione mostrata dopo la risposta · riga vuota tra le domande</span>',
+ legend:'<span><code>#</code> nome della materia &nbsp; <code>##</code> titolo del capitolo</span><span><code>?</code> domanda &nbsp; <code>*</code> risposta giusta &nbsp; <code>-</code> risposta sbagliata</span><span><code>?+</code> domanda con più risposte giuste (più righe <code>*</code>) &nbsp; <code>* Sì</code> / <code>- No</code> domanda sì/no</span><span><code>=</code> risposta di una parola (alternative separate da |)</span><span><code>~</code> risposta aperta: concetti chiave separati da virgola</span><span><code>&gt;</code> spiegazione mostrata dopo la risposta · riga vuota tra le domande</span>',
  bossAtk:(b,h)=>`${b} attacca! (${h} colpi per batterlo)`,mon:{mc:'Uno slime ti sfida!',short:'Un pipistrello ti sfida!',long:'Uno scheletro ti sfida!'},
  phLong:'Scrivi la tua risposta… (Ctrl+Invio per inviare)',phShort:'Una parola o un termine',answer:'Rispondi',dunno:'Non lo so',checking:'Correggo…',
  kw:(h,n,m)=>`Concetti trovati: ${h}/${n}${m.length?'. Mancavano: '+m.join(', '):''}.`,good:(p,s)=>`Giusto! +${p} punti, +${s} ${s>1?'monete':'moneta'}`,timeout:'Tempo scaduto!',wrong:'Sbagliato.',lostHeart:'Perdi un cuore.',rightAns:'Risposta giusta:',
@@ -276,11 +278,11 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
  card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
  qs:n=>n+' domande',defeated:'sconfitto',mixed:'Ripasso misto',mixedSub:'domande da tutti i capitoli',coins:n=>'Monete: '+n,cost:c=>c+' monete',
- hat:'Cappello',weapon:'Arma',sex:'Sesso',body:'Corporatura',outfit:'Vestito della classe',hairSt:'Acconciatura',beard:'Barba',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',tryH:'Anteprima',buyBtn:c=>'Compra per '+c,cancelBtn:'Annulla',tryMsg:'Ecco come ti starebbe. Vuoi comprarlo?',
+ hat:'Cappello',weapon:'Arma',sex:'Sesso',body:'Corporatura',outfit:'Vestito della classe',hairSt:'Acconciatura',beard:'Barba',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',multiHint:'Più risposte possono essere giuste: seleziona tutte quelle corrette e conferma.',confirm:'Conferma',tryH:'Anteprima',buyBtn:c=>'Compra per '+c,cancelBtn:'Annulla',tryMsg:'Ecco come ti starebbe. Vuoi comprarlo?',
  saved:(c,q,n)=>`Salvato: ${c} capitoli, ${q} domande. La trovi tra le campagne come "${n}".`,noneValid:'Nessuna domanda valida trovata.',sure:'Sicuro? Tocca di nuovo',resetDone:'Progressi e stelle azzerati (monete e vestiti restano).',
  loaded:f=>`Caricato "${f}".`,copied:'Prompt copiato: incollalo in una chat con Claude, poi copia il risultato nel mazzo e premi Salva.',copyFail:'Copia non riuscita: il prompt è nel riquadro, selezionalo e copialo.',notesHere:'(incolla qui i tuoi appunti)',
  genShort:'Incolla almeno qualche paragrafo di appunti.',genReading:'Claude sta leggendo i tuoi appunti…',genWriting:n=>`Sto scrivendo le domande… (${n})`,genAdded:(n,c)=>`Aggiunte ${n} domande in ${c} capitoli. Controllale a destra, poi gioca la campagna.`,
- genRate:'Troppe richieste: riprova tra un minuto.',genNA:'Generazione non disponibile qui: usa "Copia prompt per la chat".',genFail:m=>`Generazione non riuscita (${m}). Riprova o usa il prompt.`,noQ:'nessuna domanda riconosciuta',challenge:x=>x+' ti sfida!',monLegend:(a,b,c)=>`Mostri: ${a} (risposta multipla), ${b} (una parola), ${c} (risposta aperta).`,
+ genRate:'Troppe richieste: riprova tra un minuto.',genNA:'Generazione non disponibile qui: usa "Copia prompt per la chat".',genFail:m=>`Generazione non riuscita (${m}). Riprova o usa il prompt.`,noQ:'nessuna domanda riconosciuta',challenge:x=>x+' ti sfida!',monLegend:(a,b,c,yn)=>`Mostri: ${a} (risposta multipla), ${b} (${yn?'sì/no':'una parola'}), ${c} (risposta aperta).`,
  cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',musOn:'Musica attiva (clic per spegnere)',musOff:'Musica spenta (clic per accendere)',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
@@ -289,7 +291,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
  notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
  foot:'Fortschritt, Münzen und Fragenstapel bleiben in diesem Browser gespeichert. Falsch beantwortete Fragen kommen öfter, bis du sie kannst.',
- legend:'<span><code>#</code> Name des Fachs &nbsp; <code>##</code> Kapiteltitel</span><span><code>?</code> Frage &nbsp; <code>*</code> richtige Antwort &nbsp; <code>-</code> falsche Antwort</span><span><code>=</code> Ein-Wort-Antwort (Alternativen mit | trennen)</span><span><code>~</code> offene Antwort: Schlüsselbegriffe mit Komma getrennt</span><span><code>&gt;</code> Erklärung nach der Antwort · Leerzeile zwischen den Fragen</span>',
+ legend:'<span><code>#</code> Name des Fachs &nbsp; <code>##</code> Kapiteltitel</span><span><code>?</code> Frage &nbsp; <code>*</code> richtige Antwort &nbsp; <code>-</code> falsche Antwort</span><span><code>?+</code> Frage mit mehreren richtigen Antworten (mehrere <code>*</code>-Zeilen) &nbsp; <code>* Ja</code> / <code>- Nein</code> Ja/Nein-Frage</span><span><code>=</code> Ein-Wort-Antwort (Alternativen mit | trennen)</span><span><code>~</code> offene Antwort: Schlüsselbegriffe mit Komma getrennt</span><span><code>&gt;</code> Erklärung nach der Antwort · Leerzeile zwischen den Fragen</span>',
  bossAtk:(b,h)=>`${b} greift an! (${h} Treffer nötig)`,mon:{mc:'Ein Schleim fordert dich heraus!',short:'Eine Fledermaus fordert dich heraus!',long:'Ein Skelett fordert dich heraus!'},
  phLong:'Schreibe deine Antwort… (Strg+Enter zum Senden)',phShort:'Ein Wort oder Fachbegriff',answer:'Antworten',dunno:'Weiss ich nicht',checking:'Wird korrigiert…',
  kw:(h,n,m)=>`Gefundene Begriffe: ${h}/${n}${m.length?'. Es fehlten: '+m.join(', '):''}.`,good:(p,s)=>`Richtig! +${p} Punkte, +${s} ${s>1?'Münzen':'Münze'}`,timeout:'Zeit abgelaufen!',wrong:'Falsch.',lostHeart:'Du verlierst ein Herz.',rightAns:'Richtige Antwort:',
@@ -298,11 +300,11 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
  card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
  qs:n=>n+' Fragen',defeated:'besiegt',mixed:'Gemischte Wiederholung',mixedSub:'Fragen aus allen Kapiteln',coins:n=>'Münzen: '+n,cost:c=>c+' Münzen',
- hat:'Hut',weapon:'Waffe',sex:'Geschlecht',body:'Statur',outfit:'Klassen-Outfit',hairSt:'Frisur',beard:'Bart',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',tryH:'Vorschau',buyBtn:c=>'Kaufen für '+c,cancelBtn:'Abbrechen',tryMsg:'So würde es dir stehen. Möchtest du es kaufen?',
+ hat:'Hut',weapon:'Waffe',sex:'Geschlecht',body:'Statur',outfit:'Klassen-Outfit',hairSt:'Frisur',beard:'Bart',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',multiHint:'Mehrere Antworten können richtig sein: Wähle alle richtigen aus und bestätige.',confirm:'Bestätigen',tryH:'Vorschau',buyBtn:c=>'Kaufen für '+c,cancelBtn:'Abbrechen',tryMsg:'So würde es dir stehen. Möchtest du es kaufen?',
  saved:(c,q,n)=>`Gespeichert: ${c} Kapitel, ${q} Fragen. Du findest sie bei den Kampagnen als «${n}».`,noneValid:'Keine gültigen Fragen gefunden.',sure:'Sicher? Nochmal tippen',resetDone:'Fortschritt und Sterne zurückgesetzt (Münzen und Kleidung bleiben).',
  loaded:f=>`«${f}» geladen.`,copied:'Prompt kopiert: Füge ihn in einen Chat mit Claude ein, kopiere das Ergebnis in den Stapel und klicke auf Speichern.',copyFail:'Kopieren fehlgeschlagen: Der Prompt steht im Feld, markiere und kopiere ihn.',notesHere:'(hier deine Notizen einfügen)',
  genShort:'Füge mindestens ein paar Absätze Notizen ein.',genReading:'Claude liest deine Notizen…',genWriting:n=>`Fragen werden geschrieben… (${n})`,genAdded:(n,c)=>`${n} Fragen in ${c} Kapiteln hinzugefügt. Prüfe sie rechts und spiele dann die Kampagne.`,
- genRate:'Zu viele Anfragen: Versuch es in einer Minute nochmal.',genNA:'Erstellen ist hier nicht verfügbar: Nutze «Prompt für den Chat kopieren».',genFail:m=>`Erstellen fehlgeschlagen (${m}). Versuch es nochmal oder nutze den Prompt.`,noQ:'keine Fragen erkannt',challenge:x=>x+' fordert dich heraus!',monLegend:(a,b,c)=>`Monster: ${a} (Multiple Choice), ${b} (ein Wort), ${c} (offene Antwort).`,
+ genRate:'Zu viele Anfragen: Versuch es in einer Minute nochmal.',genNA:'Erstellen ist hier nicht verfügbar: Nutze «Prompt für den Chat kopieren».',genFail:m=>`Erstellen fehlgeschlagen (${m}). Versuch es nochmal oder nutze den Prompt.`,noQ:'keine Fragen erkannt',challenge:x=>x+' fordert dich heraus!',monLegend:(a,b,c,yn)=>`Monster: ${a} (Multiple Choice), ${b} (${yn?'Ja/Nein':'ein Wort'}), ${c} (offene Antwort).`,
  cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',musOn:'Musik an (klicken zum Ausschalten)',musOff:'Musik aus (klicken zum Einschalten)',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
@@ -311,7 +313,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
  notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
  foot:'Progression, pièces et paquet restent enregistrés dans ce navigateur. Les questions ratées reviennent plus souvent jusqu’à ce que tu les saches.',
- legend:'<span><code>#</code> nom de la matière &nbsp; <code>##</code> titre du chapitre</span><span><code>?</code> question &nbsp; <code>*</code> bonne réponse &nbsp; <code>-</code> mauvaise réponse</span><span><code>=</code> réponse en un mot (alternatives séparées par |)</span><span><code>~</code> réponse ouverte : concepts clés séparés par des virgules</span><span><code>&gt;</code> explication affichée après la réponse · ligne vide entre les questions</span>',
+ legend:'<span><code>#</code> nom de la matière &nbsp; <code>##</code> titre du chapitre</span><span><code>?</code> question &nbsp; <code>*</code> bonne réponse &nbsp; <code>-</code> mauvaise réponse</span><span><code>?+</code> question à plusieurs bonnes réponses (plusieurs lignes <code>*</code>) &nbsp; <code>* Oui</code> / <code>- Non</code> question oui/non</span><span><code>=</code> réponse en un mot (alternatives séparées par |)</span><span><code>~</code> réponse ouverte : concepts clés séparés par des virgules</span><span><code>&gt;</code> explication affichée après la réponse · ligne vide entre les questions</span>',
  bossAtk:(b,h)=>`${b} attaque ! (${h} coups pour le battre)`,mon:{mc:'Un slime te défie !',short:'Une chauve-souris te défie !',long:'Un squelette te défie !'},
  phLong:'Écris ta réponse… (Ctrl+Entrée pour envoyer)',phShort:'Un mot ou un terme',answer:'Répondre',dunno:'Je ne sais pas',checking:'Correction…',
  kw:(h,n,m)=>`Concepts trouvés : ${h}/${n}${m.length?'. Il manquait : '+m.join(', '):''}.`,good:(p,s)=>`Juste ! +${p} points, +${s} ${s>1?'pièces':'pièce'}`,timeout:'Temps écoulé !',wrong:'Faux.',lostHeart:'Tu perds un cœur.',rightAns:'Bonne réponse :',
@@ -320,11 +322,11 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
  card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
  qs:n=>n+' questions',defeated:'vaincu',mixed:'Révision mixte',mixedSub:'questions de tous les chapitres',coins:n=>'Pièces : '+n,cost:c=>c+' pièces',
- hat:'Chapeau',weapon:'Arme',sex:'Sexe',body:'Corpulence',outfit:'Tenue de classe',hairSt:'Coiffure',beard:'Barbe',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',tryH:'Aperçu',buyBtn:c=>'Acheter pour '+c,cancelBtn:'Annuler',tryMsg:'Voici le résultat. Tu veux l’acheter ?',
+ hat:'Chapeau',weapon:'Arme',sex:'Sexe',body:'Corpulence',outfit:'Tenue de classe',hairSt:'Coiffure',beard:'Barbe',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',multiHint:'Plusieurs réponses peuvent être justes : sélectionne toutes les bonnes et valide.',confirm:'Valider',tryH:'Aperçu',buyBtn:c=>'Acheter pour '+c,cancelBtn:'Annuler',tryMsg:'Voici le résultat. Tu veux l’acheter ?',
  saved:(c,q,n)=>`Enregistré : ${c} chapitres, ${q} questions. Tu la trouves dans les campagnes sous « ${n} ».`,noneValid:'Aucune question valide trouvée.',sure:'Sûr ? Touche encore',resetDone:'Progression et étoiles réinitialisées (pièces et tenues conservées).',
  loaded:f=>`« ${f} » chargé.`,copied:'Prompt copié : colle-le dans un chat avec Claude, puis copie le résultat dans le paquet et clique sur Enregistrer.',copyFail:'Copie impossible : le prompt est dans le champ, sélectionne-le et copie-le.',notesHere:'(colle tes notes ici)',
  genShort:'Colle au moins quelques paragraphes de notes.',genReading:'Claude lit tes notes…',genWriting:n=>`Écriture des questions… (${n})`,genAdded:(n,c)=>`${n} questions ajoutées en ${c} chapitres. Vérifie-les à droite, puis joue la campagne.`,
- genRate:'Trop de demandes : réessaie dans une minute.',genNA:'Création indisponible ici : utilise « Copier le prompt pour le chat ».',genFail:m=>`Création échouée (${m}). Réessaie ou utilise le prompt.`,noQ:'aucune question reconnue',challenge:x=>x+' te défie !',monLegend:(a,b,c)=>`Monstres : ${a} (QCM), ${b} (un mot), ${c} (réponse ouverte).`,
+ genRate:'Trop de demandes : réessaie dans une minute.',genNA:'Création indisponible ici : utilise « Copier le prompt pour le chat ».',genFail:m=>`Création échouée (${m}). Réessaie ou utilise le prompt.`,noQ:'aucune question reconnue',challenge:x=>x+' te défie !',monLegend:(a,b,c,yn)=>`Monstres : ${a} (QCM), ${b} (${yn?'oui/non':'un mot'}), ${c} (réponse ouverte).`,
  cls:'Classe',race:'Peuple',scales:'Écailles',healed:'Le paladin récupère un cœur !',timer:'Temps de réponse',musOn:'Musique activée (clic pour couper)',musOff:'Musique coupée (clic pour activer)',mode:'Mode',modeOpts:['Normal','Entraînement (sans game over)'],noLoss:'Aucun cœur perdu (entraînement).',tOpts:['Pas de minuteur','Court','Normal','Long','Très long'],
  perk:{mage:'Mage : +30 % de temps pour répondre.',knight:'Chevalier : commence avec 4 cœurs au lieu de 3.',paladin:'Paladin : toutes les 5 bonnes réponses d\u2019affilée, il récupère un cœur.',barb:'Barbare : +50 % de points.',archer:'Archer : se déplace plus vite et esquive mieux.',rogue:'Voleur : pièces doublées.'}}};
 const tr=k=>T[lang][k]??T.it[k];
@@ -516,16 +518,17 @@ function applyLang(){
 function parse(txt,defName){
   const res={name:defName||'Materia',chapters:[]};let ch=null,cur=null;
   const getCh=()=>{if(!ch){ch={title:tr('deckH'),qs:[]};res.chapters.push(ch)}return ch};
-  const push=()=>{if(cur&&cur.q){cur.type=cur.correct&&cur.wrong.length?'mc':cur.ans.length?'short':cur.keys.length?'long':null;if(cur.type){cur.id=hash(cur.q);getCh().qs.push(cur)}}cur=null};
+  const push=()=>{if(cur&&cur.q){if(cur.cor.length){cur.multi=cur.multi||cur.cor.length>1;cur.correct=cur.cor.join(' · ');cur.dual=!cur.multi&&cur.opts.length===2}
+    cur.type=cur.cor.length&&(cur.wrong.length||cur.multi)?'mc':cur.ans.length?'short':cur.keys.length?'long':null;if(cur.type){cur.id=hash(cur.q);getCh().qs.push(cur)}}cur=null};
   for(const raw of txt.split(/\r?\n/)){
     const l=raw.trim();if(!l)continue;
     if(l.startsWith('##')){push();ch={title:l.replace(/^##\s*/,'').trim(),qs:[]};res.chapters.push(ch);continue}
     if(l[0]==='#'){push();const m=l.match(/^#\s*(?:materia\s*:\s*)?(.+)$/i);if(m)res.name=m[1].trim();continue}
     const t=l[0],v=l.slice(1).trim();
-    if(t==='?'){push();cur={q:v,correct:'',wrong:[],ans:[],keys:[],exp:''};continue}
+    if(t==='?'){push();const multi=v[0]==='+';cur={q:multi?v.slice(1).trim():v,correct:'',cor:[],opts:[],multi,wrong:[],ans:[],keys:[],exp:''};continue}
     if(!cur)continue;
-    if(t==='*')cur.correct=v;
-    else if(t==='-')cur.wrong.push(v);
+    if(t==='*'){cur.cor.push(v);cur.opts.push(v)}
+    else if(t==='-'){cur.wrong.push(v);cur.opts.push(v)}
     else if(t==='=')cur.ans=v.split('|').map(s=>s.trim()).filter(Boolean);
     else if(t==='~')cur.keys=v.split(',').map(s=>s.trim()).filter(Boolean);
     else if(t==='>')cur.exp=(cur.exp?cur.exp+' ':'')+v;
@@ -2134,7 +2137,7 @@ function MILDECO({R,b,rnd,top,torch,line,barrel,crate,fl,wl}){
 const MILT={
  it:{intro:'Ogni materia è una campagna, ogni capitolo una nuova zona con il suo boss. Muoviti con WASD, le frecce o il dito: i nemici che ti raggiungono ti interrogano.',hGoal:'Nemici',
   homeH:'Il bunker: scegli la tua campagna',homeP:'Ogni ordine sulla bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.',btnLook:'Equipaggia il soldato',
-  lookH:"L'armeria: equipaggia il tuo soldato",mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi i nemici e poi il boss. ${d}/${n} boss sconfitti.`,monLegend:(a,b,c)=>`Nemici: ${a} (risposta multipla), ${b} (una parola), ${c} (risposta aperta).`,
+  lookH:"L'armeria: equipaggia il tuo soldato",mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi i nemici e poi il boss. ${d}/${n} boss sconfitti.`,monLegend:(a,b,c,yn)=>`Nemici: ${a} (risposta multipla), ${b} (${yn?'sì/no':'una parola'}), ${c} (risposta aperta).`,
   mc:'Una sagoma da tiro ti sfida!',short:'Un drone ti sfida!',long:'Un soldato rosso ti sfida!',hat:'Copricapo',outfit:'Uniforme',cls:'Funzione',healed:'Recuperi un cuore!',
   perk:{fant:'Fanteria: resistente, parte con 4 cuori invece di 3.',mech:'Truppe meccanizzate: protette dalla corazza, partono con 4 cuori.',genio:'Genio: costruisce ripari, parte con 4 cuori.',
    art:'Artiglieria: colpi potenti, +50% di punti.',dca:'Difesa contraerea: non sbaglia un bersaglio, +50% di punti.',avi:'Forze aeree: si muove più veloce e schiva meglio.',
@@ -2142,7 +2145,7 @@ const MILT={
    log:'Logistica: sa procurarsi tutto, monete doppie.',pm:'Polizia militare: sequestra il doppio, monete doppie.',cond:'Aiuto alla condotta: comunicazioni rapide, +30% di tempo per rispondere.',cyber:'Cyber: analizza tutto, +30% di tempo per rispondere.'}},
  de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neues Gebiet mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Gegner, die dich erreichen, fragen dich ab.',hGoal:'Gegner',
   homeH:'Der Bunker: Wähle deine Kampagne',homeP:'Jeder Befehl am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Einsatz mit einem Boss am Ende.',btnLook:'Soldat ausrüsten',
-  lookH:'Das Zeughaus: Rüste deinen Soldaten aus',mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Gegner und dann den Boss. ${d}/${n} Bosse besiegt.`,monLegend:(a,b,c)=>`Gegner: ${a} (Multiple Choice), ${b} (ein Wort), ${c} (offene Antwort).`,
+  lookH:'Das Zeughaus: Rüste deinen Soldaten aus',mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Gegner und dann den Boss. ${d}/${n} Bosse besiegt.`,monLegend:(a,b,c,yn)=>`Gegner: ${a} (Multiple Choice), ${b} (${yn?'Ja/Nein':'ein Wort'}), ${c} (offene Antwort).`,
   mc:'Eine Zielscheibe fordert dich heraus!',short:'Eine Drohne fordert dich heraus!',long:'Ein roter Soldat fordert dich heraus!',hat:'Kopfbedeckung',outfit:'Uniform',cls:'Funktion',healed:'Du erhältst ein Herz zurück!',
   perk:{fant:'Infanterie: zäh, startet mit 4 statt 3 Herzen.',mech:'Mechanisierte Truppen: gepanzert, starten mit 4 Herzen.',genio:'Genie: baut Deckungen, startet mit 4 Herzen.',
    art:'Artillerie: starke Treffer, +50 % Punkte.',dca:'Fliegerabwehr: trifft jedes Ziel, +50 % Punkte.',avi:'Luftwaffe: bewegt sich schneller und weicht besser aus.',
@@ -2150,7 +2153,7 @@ const MILT={
    log:'Logistik: organisiert alles, doppelte Münzen.',pm:'Militärpolizei: beschlagnahmt doppelt, doppelte Münzen.',cond:'Führungsunterstützung: schnelle Verbindungen, +30 % Zeit zum Antworten.',cyber:'Cyber: analysiert alles, +30 % Zeit zum Antworten.'}},
  fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle zone avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les ennemis qui t’atteignent t’interrogent.',hGoal:'Ennemis',
   homeH:'Le bunker : choisis ta campagne',homeP:'Chaque ordre du tableau est une campagne, une par matière. Chaque chapitre est une mission avec un boss à la fin.',btnLook:'Équiper le soldat',
-  lookH:'L’arsenal : équipe ton soldat',mapInfo:(d,n)=>`Choisis un chapitre. Bats les ennemis, puis le boss. ${d}/${n} boss vaincus.`,monLegend:(a,b,c)=>`Ennemis : ${a} (QCM), ${b} (un mot), ${c} (réponse ouverte).`,
+  lookH:'L’arsenal : équipe ton soldat',mapInfo:(d,n)=>`Choisis un chapitre. Bats les ennemis, puis le boss. ${d}/${n} boss vaincus.`,monLegend:(a,b,c,yn)=>`Ennemis : ${a} (QCM), ${b} (${yn?'oui/non':'un mot'}), ${c} (réponse ouverte).`,
   mc:'Une cible te défie !',short:'Un drone te défie !',long:'Un soldat rouge te défie !',hat:'Couvre-chef',outfit:'Uniforme',cls:'Fonction',healed:'Tu récupères un cœur !',
   perk:{fant:'Infanterie : résistante, commence avec 4 cœurs au lieu de 3.',mech:'Troupes mécanisées : blindées, commencent avec 4 cœurs.',genio:'Génie : construit des abris, commence avec 4 cœurs.',
    art:'Artillerie : coups puissants, +50 % de points.',dca:'DCA : ne rate aucune cible, +50 % de points.',avi:'Forces aériennes : se déplacent plus vite et esquivent mieux.',
@@ -2861,7 +2864,7 @@ function draw(t){cx.setTransform(2,0,0,2,0,0);cx.imageSmoothingEnabled=false;
   if(D&&D.game){drawDuel(t);return}
   if(!S||S.state==='menu'){if(room.tavern){spr(IMG.sub,W/2,H/2+14,2,Math.sin(t*2)*2);drawFx(t);return}spr(IMG.sub,W/2,H/2+4,2,Math.sin(t*2)*2);spr(IMG[monSet.mc],W/2-70,H/2+20,2,-Math.abs(Math.sin(t*3))*3);spr(IMG[monSet.short],W/2+70,H/2-24,2,Math.sin(t*6)*3,true);spr(IMG[monSet.long],W/2+46,H/2+30,2,0,true);drawFx(t);return}
   for(const g of S.pearls)milTag(g,t);
-  const items=S.mons.map(m=>({y:m.y,f:()=>spr(IMG[monSet[m.q.type]],m.x,m.y,1.5,Math.sin(m.ph)*2,m.x>S.p.x)}));
+  const items=S.mons.map(m=>({y:m.y,f:()=>spr(IMG[monSet[monKey(m.q)]],m.x,m.y,1.5,Math.sin(m.ph)*2,m.x>S.p.x)}));
   if(S.boss&&S.boss.hp>0){const B=S.boss;items.push({y:B.y,f:()=>{if(B.hit&&(t*20|0)%2)return;spr(IMG[S.bossDef.img],B.x,B.y,2,Math.sin(B.ph*2)*2,B.x>S.p.x);
     const w=40;cx.fillStyle='#000';cx.fillRect(Math.round(B.x-w/2)-1,Math.round(B.y-30),w+2,5);cx.fillStyle='#ff5d5d';cx.fillRect(Math.round(B.x-w/2),Math.round(B.y-29),Math.round(w*B.hp/S.bossHp),3)}})}
   items.push({y:S.p.y,f:()=>spr(IMG.sub,S.p.x,S.p.y,1.5,S.state==='play'?Math.sin(t*6):0)});
@@ -2877,19 +2880,28 @@ requestAnimationFrame(loop);
 let cur=null,isBoss=false,answered=false,tLeft=0,tMax=0,quizT=0;
 // un tocco che arriva appena compare la domanda (il dito era ancora sullo schermo per muoversi) non deve scegliere una risposta
 const qReady=()=>performance.now()-quizT>450;
+/* scelta: singola, sì/no (ordine fisso) o più risposte giuste da spuntare e confermare */
+const monKey=q=>q.dual?'short':q.type;// sì/no usa il mostro delle risposte brevi
+const corOf=q=>q.cor&&q.cor.length?q.cor:[q.correct];
+function mcUI(body,q,busy,done){
+  const cor=corOf(q),opts=q.dual&&q.opts?q.opts.slice():shuffle(q.opts&&q.opts.length?q.opts:[q.correct,...(q.wrong||[])]);
+  body.innerHTML=(q.multi?`<p class="mute mhint">${esc(tr('multiHint'))}</p>`:'')+`<div class="choices${q.dual?' dual':''}">`+opts.map((o,i)=>`<button data-o="${esc(o)}"${q.multi?' aria-pressed="false"':''}><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>'+(q.multi?`<div class="row"><button id="btnMulti">${esc(tr('confirm'))}</button></div>`:'');
+  const bs=[...body.querySelectorAll('.choices button')],reveal=()=>bs.forEach(x=>{if(cor.includes(x.dataset.o))x.classList.add('good')});
+  if(!q.multi)bs.forEach(b=>b.onclick=()=>{if(busy()||!qReady())return;const ok=cor.includes(b.dataset.o);reveal();if(!ok)b.classList.add('bad');done(ok)});
+  else{bs.forEach(b=>b.onclick=()=>{if(busy())return;const on=b.classList.toggle('pick');b.setAttribute('aria-pressed',on)});
+    $('btnMulti').onclick=()=>{if(busy()||!qReady())return;const sel=bs.filter(b=>b.classList.contains('pick')).map(b=>b.dataset.o);if(!sel.length)return;
+      const ok=sel.length===cor.length&&sel.every(o=>cor.includes(o));reveal();bs.forEach(b=>{if(b.classList.contains('pick')&&!cor.includes(b.dataset.o))b.classList.add('bad')});$('btnMulti').disabled=true;done(ok)}}
+  bs[0].focus()}
+const revealMC=q=>{const cor=corOf(q);$('qBody').querySelectorAll('.choices button').forEach(x=>{if(cor.includes(x.dataset.o))x.classList.add('good')});const m=$('btnMulti');if(m)m.disabled=true};
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
 function ask(target,boss){
   $('qDhp').hidden=true;quizT=performance.now();  S.state='quiz';isBoss=!!boss;answered=false;const q=boss?pickQ(true):target.q;cur={t:target,q};
-  $('qMon').textContent=boss?tr('bossAtk')(nm(S.bossDef.name),target.hp):tr('challenge')(monName(monSet[q.type],0));
+  $('qMon').textContent=boss?tr('bossAtk')(nm(S.bossDef.name),target.hp):tr('challenge')(monName(monSet[monKey(q)],0));
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
-  tMax=tLeft=timerMul?Math.round(({mc:25,short:35,long:100}[q.type]+(boss?10:0))*timerMul*(perkOf(look)==='mage'?1.3:1)):0;$('tbar').hidden=!timerMul;$('tfill').style.width='100%';
+  tMax=tLeft=timerMul?Math.round((({mc:25,short:35,long:100}[q.type])+(q.multi?20:0)+(boss?10:0))*timerMul*(perkOf(look)==='mage'?1.3:1)):0;$('tbar').hidden=!timerMul;$('tfill').style.width='100%';
   const body=$('qBody');
   if(q.type==='mc'){
-    const opts=shuffle([q.correct,...q.wrong]);
-    body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
-    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(answered||!qReady())return;const ok=b.dataset.o===q.correct;
-      body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');resolve(ok)});
-    body.querySelector('button').focus();
+    mcUI(body,q,()=>answered,ok=>resolve(ok));
   }else{
     const long=q.type==='long';
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
@@ -2899,7 +2911,7 @@ function ask(target,boss){
   }
   show('ovQuiz')}
 function tick(dt){if(!tMax||answered)return;tLeft-=dt;const f=Math.max(0,tLeft/tMax);const el=$('tfill');el.style.width=(f*100)+'%';el.style.background=f<.25?'var(--red)':f<.5?'var(--gold)':'var(--ok)';
-  if(tLeft<=0){const q=cur.q;if(q.type==='mc')$('qBody').querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});resolve(false,'@timeout')}}
+  if(tLeft<=0){const q=cur.q;if(q.type==='mc')revealMC(q);resolve(false,'@timeout')}}
 async function check(){
   if(answered)return;const q=cur.q,v=$('ans').value.trim();if(!v)return;
   if(q.type==='short'){const n=norm(v);resolve(q.ans.some(a=>fuzzyEq(v,a)));return}
@@ -2918,7 +2930,7 @@ function keyCheck(v,keys){const n=norm(v);const hit=[],miss=[];
 function resolve(ok,note){
   if(answered===true)return;answered=true;const q=cur.q;const s=stats[q.id]||{r:0,w:0};ok?s.r++:s.w++;stats[q.id]=s;
   S.answered++;let html='';
-  if(ok){S.right++;const pts=Math.round((isBoss?300:MON[q.type].pts)*S.combo*(perkOf(look)==='barb'?1.5:1));S.score+=pts;S.combo=Math.min(5,S.combo+1);const sh=(S.combo>3?2:1)*(perkOf(look)==='rogue'?2:1);S.shells+=sh;wallet.shells+=sh;S.streak++;
+  if(ok){S.right++;const pts=Math.round((isBoss?300:MON[q.type].pts*(q.multi?1.5:1))*S.combo*(perkOf(look)==='barb'?1.5:1));S.score+=pts;S.combo=Math.min(5,S.combo+1);const sh=(S.combo>3?2:1)*(perkOf(look)==='rogue'?2:1);S.shells+=sh;wallet.shells+=sh;S.streak++;
     html=`<strong>${esc(tr('good')(pts,sh))}</strong>`;if(perkOf(look)==='paladin'&&S.streak%5===0&&S.hearts<3){S.hearts++;html+=`<br>${esc(tr('healed'))}`}}
   else{if(S.easy)S.errs++;else S.hearts--;S.combo=1;S.streak=0;const right=q.type==='mc'?q.correct:q.type==='short'?q.ans.join(' / '):q.keys.join(', ');
     html=`<strong>${esc(note==='@timeout'?tr('timeout'):tr('wrong'))} ${esc(S.easy?tr('noLoss'):tr('lostHeart'))}</strong><br>${esc(tr('rightAns'))} ${esc(right)}`;S.miss.push(q)}
@@ -3045,7 +3057,7 @@ function dSend(m){if(!D)return;m.from=DUEL_ID;dMsg(m);try{D.ch.send({type:'broad
 function dStart(){if(!D||!dIsHost())return;const pl=D.players.slice(0,DUEL.max);const sel=dSelVal()||D.sel;if(pl.length<2||!sel||!CAMPS[sel.camp])return;
   const c=CAMPS[sel.camp],pool=sel.ch<0?c.chapters.flatMap(x=>x.qs):c.chapters[sel.ch].qs;
   const coop=D.mode==='coop';
-  const qs=shuffle(pool).slice(0,Math.min(coop?COOP.pool:DUEL.n,pool.length)).map(q=>({id:q.id,type:q.type,q:q.q,correct:q.correct,wrong:q.wrong,ans:q.ans,keys:q.keys,exp:q.exp}));
+  const qs=shuffle(pool).slice(0,Math.min(coop?COOP.pool:DUEL.n,pool.length)).map(q=>({id:q.id,type:q.type,q:q.q,correct:q.correct,cor:q.cor,opts:q.opts,multi:q.multi,dual:q.dual,wrong:q.wrong,ans:q.ans,keys:q.keys,exp:q.exp}));
   dSend({t:'start',mode:coop?'coop':'duel',bossHp:pl.length*COOP.boss,gid:Math.random().toString(36).slice(2,9),camp:sel.camp,ch:sel.ch,label:sel.label,qs,pl:pl.map(p=>({id:p.id,name:p.name,look:p.look}))})}
 function dMsg(m){if(!D||!m||typeof m!=='object')return;
   if(m.t==='start'){if(Array.isArray(m.pl)&&m.pl.some(p=>p.id===DUEL_ID)&&Array.isArray(m.qs)&&m.qs.length)dBegin(m);return}
@@ -3072,13 +3084,9 @@ function dAsk(){if(!D||!D.game)return;const g=D.game;if(g.over)return;
   const q=g.mode==='coop'?g.myQ[g.qi%g.myQ.length]:g.qs[g.qi];D.phase='quiz';D.banner='';D.cur={q,answered:false};quizT=performance.now();
   $('qMon').textContent=g.mode==='coop'?dt('qHeadC')(g.qi+1):dt('qHead')(g.qi+1,g.n);dHud();
   $('qText').textContent=q.q;$('qFb').className='fb';$('qNext').hidden=true;
-  tMax=tLeft=DUEL.time[q.type]||30;$('tbar').hidden=false;$('tfill').style.width='100%';
+  tMax=tLeft=(DUEL.time[q.type]||30)+(q.multi?15:0);$('tbar').hidden=false;$('tfill').style.width='100%';
   const body=$('qBody');
-  if(q.type==='mc'){const opts=shuffle([q.correct,...(q.wrong||[])]);
-    body.innerHTML='<div class="choices">'+opts.map((o,i)=>`<button data-o="${esc(o)}"><span class="k">${i+1}</span><span>${esc(o)}</span></button>`).join('')+'</div>';
-    body.querySelectorAll('button').forEach(b=>b.onclick=()=>{if(!D||!D.cur||D.cur.answered||!qReady())return;const ok=b.dataset.o===q.correct;
-      body.querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});if(!ok)b.classList.add('bad');dResolve(ok)});
-    body.querySelector('button').focus()}
+  if(q.type==='mc')mcUI(body,q,()=>!D||!D.cur||D.cur.answered,ok=>dResolve(ok));
   else{const long=q.type==='long';
     body.innerHTML=(long?'<textarea id="ans" style="min-height:110px;font-family:inherit;font-size:16px" placeholder="'+esc(tr('phLong'))+'"></textarea>':'<input id="ans" autocomplete="off" placeholder="'+esc(tr('phShort'))+'">')+'<div class="row"><button id="btnAns">'+esc(tr('answer'))+'</button><button class="ghost" id="btnSkip">'+esc(tr('dunno'))+'</button></div>';
     const a=$('ans');a.focus();a.addEventListener('keydown',e=>{if(e.key==='Enter'){e.stopPropagation();if(!long||e.ctrlKey||e.metaKey){e.preventDefault();dCheck()}}});
@@ -3088,7 +3096,7 @@ function dCheck(){if(!D||!D.cur||D.cur.answered)return;const q=D.cur.q,v=$('ans'
   if(q.type==='short'){dResolve((q.ans||[]).some(a=>fuzzyEq(v,a)));return}
   const kw=keyCheck(v,q.keys||[]);dResolve(kw.ok,tr('kw')(kw.hit.length,(q.keys||[]).length,kw.miss))}
 function dTick(dt_){if(!tMax||!D.cur||D.cur.answered)return;tLeft-=dt_;const f=Math.max(0,tLeft/tMax);const el=$('tfill');el.style.width=(f*100)+'%';el.style.background=f<.25?'var(--red)':f<.5?'var(--gold)':'var(--ok)';
-  if(tLeft<=0){const q=D.cur.q;if(q.type==='mc')$('qBody').querySelectorAll('button').forEach(x=>{if(x.dataset.o===q.correct)x.classList.add('good')});dResolve(false,'@timeout')}}
+  if(tLeft<=0){const q=D.cur.q;if(q.type==='mc')revealMC(q);dResolve(false,'@timeout')}}
 function dTarget(){const g=D.game;const op=g.ids.filter(id=>id!==DUEL_ID&&g.hp[id]>0&&!g.left[id]);if(!op.length)return null;
   const top=Math.max(...op.map(id=>g.hp[id]));const c=op.filter(id=>g.hp[id]===top);return c[Math.random()*c.length|0]}
 function dResolve(ok,note){if(!D||!D.cur||D.cur.answered)return;D.cur.answered=true;const g=D.game,q=D.cur.q;
@@ -3220,7 +3228,7 @@ function renderHome(){if(D)leaveRoom();dPeek(false);dHudMode(false);music.play('
 const starHtml=n=>'★'.repeat(n)+`<span style="opacity:.25">${'★'.repeat(3-n)}</span>`;
 function openMap(id){music.play('lounge');
   S=null;hud();camp=CAMPS[id];const P=prog[id]||{};scene(id,0);
-  $('mapTitle').textContent=camp.name;$('mapInfo').textContent=tr('mapInfo')(campDone(id),camp.chapters.length)+' '+tr('monLegend')(monName(monSet.mc,1),monName(monSet.short,1),monName(monSet.long,1));
+  $('mapTitle').textContent=camp.name;$('mapInfo').textContent=tr('mapInfo')(campDone(id),camp.chapters.length)+' '+tr('monLegend')(monName(monSet.mc,1),monName(monSet.short,1),monName(monSet.long,1),camp.chapters.some(c=>c.qs.some(q=>q.dual))&&!camp.chapters.some(c=>c.qs.some(q=>q.type==='short')));
   const rows=camp.chapters.map((c,i)=>{const p=P[i];const st=starHtml(p?p.stars:0);
     return `<button class="ch ghost" data-i="${i}"><span class="n">${i+1}</span><span><strong>${esc(c.title)}</strong><br><span class="mute">${esc(nm(roomOf(id,i).n))} · ${esc(tr('qs')(c.qs.length))} · Boss: ${esc(nm(bossFor(id,i).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${st}</span></button>`});
   if(camp.chapters.length>1){const p=P.mix;rows.push(`<button class="ch ghost" data-i="-1"><span class="n">∞</span><span><strong>${esc(tr('mixed'))}</strong><br><span class="mute">${esc(nm(roomOf(id,-1).n))} · ${esc(tr('mixedSub'))} · Boss: ${esc(nm(bossFor(id,-1).name))}${p&&p.boss?' · '+esc(tr('defeated')):''}</span></span><span class="st">${starHtml(p?p.stars:0)}</span></button>`)}
