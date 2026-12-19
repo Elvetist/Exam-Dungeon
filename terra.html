@@ -560,7 +560,7 @@ function fuzzyEq(v,ans){
   return false}
 
 /* ---------- stato salvato ---------- */
-const BUILTIN=[{id:'bwl',name:'BWL I',s:1},{id:'eu',name:'Europäische Integration',s:1},{id:'welt',name:'Weltpolitik seit 1945',s:1},{id:'strat',name:'Strategische Studien',s:2},{id:'konf',name:'Konfliktforschung',s:2}];
+const BUILTIN=[{id:'bwl',name:'BWL I',s:1},{id:'eu',name:'Europäische Integration',s:1},{id:'welt',name:'Weltpolitik seit 1945',s:1},{id:'strat',name:'Strategische Studien I',s:2},{id:'konf',name:'Konfliktforschung I',s:2}];
 /* stagioni: la 1 si gioca qui (fantasy) o in militare.html, la 2 in terra.html (Terra di Mezzo). PAGE = questa pagina, SEASON = la stagione che contiene */
 const PAGE='terra.html',SEASON=2,SEASON_PAGE={2:'terra.html'};const SEASONS=[1,2];const season=SEASON;
 const goSeason=n=>{store.set('ab_season',n);location.href=n===1?store.get('ab_s1page','./'):SEASON_PAGE[n]};

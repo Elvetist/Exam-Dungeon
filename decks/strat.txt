@@ -1,0 +1,1104 @@
+# Materia: Strategische Studien I
+## Capitolo 1: Storia dei concetti: strategia, operazione, tattica (V1)
+
+? Chi definisce la strategia come «dottrina dell'uso dei combattimenti per lo scopo della guerra» (Lehre vom Gebrauch der Gefechte zum Zweck des Krieges)?
+- Jomini
+* Clausewitz
+- Moltke
+- Liddell Hart
+> Clausewitz (1832): la tattica è la dottrina dell'uso delle forze armate nel combattimento, la strategia quella dell'uso dei combattimenti per lo scopo della guerra. Definizione gerarchica di tipo scopo-mezzo.
+
+? Che cosa dice la formula di Lykke (1984)?
+- Strategia = mezzi × volontà
+- Strategia = Diplomatic, Informational, Military, Economic
+* Strategia = ends + ways + means
+- Strategia = ends + ways + risks
+> Lykke: strategia = obiettivi (ends: che cosa?) + modi/metodi (ways: come?) + mezzi (means: con che cosa?). DIME sono gli strumenti del potere statale; R = M × W è la formula della resistenza di Bartholomees.
+
+? Secondo Däniker, che cosa si vince con le operazioni?
+- Il combattimento (Gefecht)
+- La guerra
+* La campagna (Feldzug)
+- La pace
+> Däniker (1996): «Con la tattica si vince il combattimento, con le operazioni una campagna e con la strategia una guerra.»
+
+? Da quando il termine «strategia» è in uso corrente?
+- Dall'antichità greca, usato quanto «tattica»
+- Dal Medioevo
+- Solo dopo la Seconda guerra mondiale
+* Dalla fine del XVIII secolo
+> Strategós (comandante) è un termine antico, ma nell'antichità era corrente solo «tattica»; «strategia» entra nell'uso solo alla fine del XVIII secolo. Il livello operativo si inserisce nel XX secolo.
+
+?+ Quali sono i tre cluster delle dimensioni della strategia secondo Gray?
+* People and Politics
+- Ends, Ways and Means
+* Preparation for War
+- Technology and Doctrine
+* War proper
+> Gray distingue 17 dimensioni in tre cluster: People and Politics, Preparation for War, War proper. Tecnologia e dottrina sono singole dimensioni del cluster Preparation for War.
+
+?+ Quali sono problemi metodologici di base dell'analisi strategica (V1)?
+* L'interazione con l'avversario
+- La gerarchia fissa delle 17 dimensioni di Gray
+* La distinzione tra dichiarazione e azione
+- La disponibilità di dati esatti sul passato
+> I cinque problemi: base informativa (niente dati esatti per il passato, solo ipotesi per il futuro), variabilità delle componenti, interazione con l'avversario, dichiarazione vs. azione, metro del successo (dipende da osservatore e momento).
+
+?+ Quale affermazione sulle 17 dimensioni di Gray è corretta?
+- Serve l'eccellenza in tutte le dimensioni
+* Non esiste una gerarchia fissa tra le dimensioni
+- Un miglioramento drastico in un'area garantisce il successo strategico
+- Le dimensioni valgono solo per la guerra moderna
+> Le dimensioni sono senza tempo ma il loro peso varia da conflitto a conflitto, quindi niente gerarchia. L'eccellenza ovunque non serve (compensazione), ma una debolezza catastrofica in una categoria è fatale.
+
+? Quale autore definisce la strategia come «un sistema di espedienti» (System von Aushülfen)?
+= Moltke|Helmuth von Moltke|von Moltke
+> Moltke (1871): la strategia è più di una scienza, è il trasferimento del sapere alla vita pratica, l'arte di agire sotto la pressione di condizioni difficili.
+
+? Quale autore definisce la grand strategy come «policy in execution»?
+= Liddell Hart|Basil Liddell Hart|Liddell-Hart|B. H. Liddell Hart
+> Liddell Hart: la grand strategy orienta tutte le risorse di una nazione verso lo scopo politico della guerra; strategy = «the art of distributing and applying military means to fulfil the ends of policy».
+
+? Con quale immagine Gray descrive la strategia che collega il combattimento tattico allo scopo politico?
+= strategy bridge|ponte strategico|Brücke|Strategiebrücke|pont stratégique|bridge
+> Per Gray la strategia è dove «policy meets the battlespace»: il ponte (strategy bridge) tra il mondo del combattimento tattico e lo scopo politico.
+
+? Spiega il concetto di strategia (Strategie) secondo Clausewitz e distinguilo dalla tattica (Taktik).
+~ uso dei combattimenti, scopo della guerra, tattica = forze armate nel combattimento, punto tempo e forze, gerarchia scopo-mezzo
+> Per Clausewitz la tattica è la dottrina dell'uso delle forze armate nel combattimento, la strategia quella dell'uso dei combattimenti per lo scopo della guerra. La strategia stabilisce punto, tempo e forze del combattimento e sfrutta il suo risultato. La distinzione è gerarchica (scopo-mezzo), non più geografica come in Jomini. Così la strategia collega l'azione militare al fine politico della guerra.
+
+? Spiega il concetto «ends, ways, means» di Lykke e il ruolo di DIME.
+~ ends obiettivi, ways metodi, means mezzi, triangolo, DIME strumenti del potere statale
+> Lykke (1984) definisce la strategia come ends + ways + means: obiettivi (che cosa?), metodi/vie (come?) e mezzi (con che cosa?), collegati come un triangolo. Sulla slide il triangolo è inserito tra minacce/rischi e interessi, nella cultura strategica. DIME (Diplomatic, Informational, Military, Economic) indica gli strumenti del potere statale su cui si distribuiscono gli obiettivi.
+
+? Confronta la definizione di strategia di Jomini con quella di Clausewitz.
+~ Jomini punto più importante, guerre sur la carte, separazione geografica, Clausewitz gerarchica, uso dei combattimenti
+> Jomini definisce la strategia come l'arte di portare la maggior parte delle forze sul punto più importante del teatro di guerra, «l'art de faire la guerre sur la carte», mentre la tattica è il combattimento sul terreno: una distinzione geografico-spaziale. Clausewitz invece distingue in modo gerarchico: la tattica usa le forze nel combattimento, la strategia usa i combattimenti per lo scopo della guerra. Storicamente si passa così dalla separazione geografica a quella gerarchica. Nel XX secolo si aggiunge il livello operativo.
+
+? Spiega il concetto delle 17 dimensioni della strategia di Colin Gray.
+~ tre cluster, nessuna gerarchia, compensazione possibile, debolezza catastrofica fatale, master strategist
+> Gray vede guerra e strategia come fenomeno olistico con 17 dimensioni in tre cluster (People and Politics, Preparation for War, War proper), dominate dal master strategist. Le dimensioni sono senza tempo, ma il loro effetto varia da conflitto a conflitto, quindi non c'è gerarchia. Non serve eccellere in tutte, perché le debolezze si possono compensare. Una debolezza catastrofica in una sola categoria però è fatale.
+
+? Descrivi l'evoluzione storica del concetto di strategia dall'antichità a oggi.
+~ strategós comandante, fine XVIII secolo, separazione geografica poi gerarchica, livello operativo nel XX secolo, strategia alla guida politica, anni '60 economia
+> Strategós significa comandante; nell'antichità si usava però soprattutto «tattica», e «strategia» entra nell'uso solo alla fine del XVIII secolo. La distinzione tra strategia e tattica è prima geografica (Jomini), poi gerarchica (Clausewitz); nel XX secolo si inserisce il livello operativo. Da metà Novecento la strategia è attribuita alla guida politica, mentre i militari curano operazioni e tattica. Negli anni '60 il termine viene ripreso dall'economia e oggi è usato in modo spesso arbitrario.
+
+## Capitolo 2: Cause della guerra, vittoria e fine della guerra (V2)
+
+? Quali sono i tre motivi che secondo Tucidide spinsero Atene ad agire?
+- Potenza, ricchezza, religione
+* Fear, honour, interest (paura, onore, interesse)
+- Odio, caso, intelletto
+- Interesse, ideologia, prestigio
+> Tucidide (libro I): Atene agì per i tre motivi più forti, fear, honour and interest. Odio, caso e intelletto sono invece i tre poli della trinità di Clausewitz.
+
+? Che cosa fu per Tucidide la vera causa (Ursache) della guerra del Peloponneso?
+- La guerra civile a Epidamno
+- Il decreto di Megara
+* La crescita della potenza di Atene e la paura che suscitò a Sparta
+- Il conflitto per Potidea
+> «The growth of the power of Athens, and the alarm which this inspired in Lacedaemon, made war inevitable.» Epidamno, Potidea e il decreto di Megara sono solo inneschi (Kriegsgründe/Auslöser).
+
+? Nella trinità di Clausewitz, a chi è associato il «gioco delle probabilità e del caso»?
+- Al popolo
+- Al governo
+- Agli alleati
+* Al comandante e all'esercito
+> Popolo: odio e inimicizia, cieco istinto naturale. Comandante/esercito: gioco delle probabilità e del caso, libera attività dell'anima. Governo: intelletto, guerra come strumento politico.
+
+? Secondo la formula R = M × W di Bartholomees, che cosa succede se la volontà (W) è pari a zero?
+* La resistenza è zero
+- La resistenza è uguale ai mezzi disponibili
+- La resistenza si dimezza
+- La resistenza diventa massima
+> Resistenza (Resistance) = mezzi (Means) × volontà (Will): è il «prodotto di due fattori inseparabili» di Clausewitz. Se un fattore è zero, la resistenza è zero.
+
+?+ Quali stati finali appartengono al modello originale di Lee (senza l'aggiunta di McDonnell)?
+* Bitter end
+* Rational calculation
+- Managed problem
+* Internal political shift
+- Negotiated stalemate
+> Lee: bitter end, rational calculation, internal political shift, imploding Clausewitzian triangle. Il managed problem è l'aggiunta di McDonnell. Critica: il modello è orientato al risultato e marginalizza lo stallo.
+
+?+ Quali caratteristiche ha la vittoria strategica secondo Bartholomees?
+* È riconosciuta (acknowledged)
+- È una condizione binaria: o vittoria o sconfitta
+* È sostenibile (sustainable)
+- È un fatto oggettivo, indipendente dalla percezione
+- Si ottiene solo con l'annientamento dell'avversario
+> Vittoria strategica: «a positive assessment of the postwar political situation in terms of achievement and decisiveness that is acknowledged, sustainable, and resolves underlying political issues». La vittoria è una valutazione, non un fatto, e tra vittoria e sconfitta c'è un continuum.
+
+?+ Quale esempio delle slide illustra il «managed problem» (McDonnell)?
+- Roma contro Cartagine
+* Corea del Sud e Corea del Nord
+- Regime change in Iraq e Libia
+- Sudan, Haiti, Mauritania
+- Talebani contro USA prima del 2021
+> Managed problem: il rischio è accettato perché non immediatamente minaccioso (esempi: Israele e Gaza prima di ottobre 2023, Corea del Sud e del Nord). Roma–Cartagine = bitter end, Iraq/Libia = internal political shift, Sudan/Haiti = imploding triangle, Talebani = rational calculation.
+
+? Con quale animale Clausewitz paragona la guerra, che in ogni caso cambia un po' la sua natura?
+= Chamäleon|camaleonte|caméléon|Chamaeleon|chameleon
+> La guerra è «ein wahres Chamäleon» perché cambia la sua natura in ogni caso concreto; nell'insieme dei suoi fenomeni è una «wunderliche Dreifaltigkeit».
+
+? Quale autore afferma che la vittoria è «an assessment, not a fact or condition»?
+= Bartholomees|J. Boone Bartholomees|Boone Bartholomees
+> Bartholomees (2008, Theory of Victory): conta la percezione finale della situazione, non i fatti. Il successo tattico non produce automaticamente risultati strategici.
+
+? Quale autrice distingue un'interpretazione «stretta» e una «ampia» della strategia di Clausewitz?
+= Heuser|Beatrice Heuser
+> Heuser (2007): stretta = battaglia decisiva (quella usata da Clausewitz stesso e dai suoi allievi Moltke e Foch); ampia = tutti i mezzi per gli scopi della politica, dialettica di due volontà.
+
+? Spiega il concetto della trinità di Clausewitz (wunderliche Dreifaltigkeit).
+~ popolo odio e inimicizia, comandante ed esercito caso e probabilità, governo intelletto e politica, camaleonte
+> Per Clausewitz la guerra è un camaleonte che cambia natura in ogni caso, e nell'insieme una «strana trinità». Il primo polo è la violenza originaria, odio e inimicizia, legata al popolo. Il secondo è il gioco delle probabilità e del caso, legato al comandante e all'esercito. Il terzo è la subordinazione come strumento politico, l'intelletto, legato al governo.
+
+? Spiega la differenza tra cause della guerra (Kriegsursachen) e inneschi (Kriegsgründe/Auslöser) usando Tucidide.
+~ cause tensioni profonde, inneschi fattori immediati, crescita di Atene e paura di Sparta, Epidamno Potidea Megara
+> Le cause sono le tensioni profonde, spesso tenute nascoste; gli inneschi sono i fattori immediati che fanno traboccare il vaso. Per Tucidide la vera causa fu la crescita della potenza di Atene e la paura che suscitò a Sparta. Gli inneschi furono la guerra civile a Epidamno, Potidea e il decreto di Megara. Confonderli è un errore tipico.
+
+? Spiega il concetto di vittoria secondo Bartholomees.
+~ assessment non fatto, continuum, achievement e decisiveness, tre livelli, vittoria strategica politica, R = M × W
+> Per Bartholomees la vittoria è una valutazione (assessment), non un fatto: conta la percezione. Vittoria e sconfitta sono poli di un continuum, misurato con le scale successo, decisiveness e achievement, a tre livelli (tattico, operativo, strategico). A livello strategico vincere è una condizione politica: l'avversario accetta la sconfitta, e un successo tattico non garantisce la vittoria strategica. La resistenza dell'avversario è R = M × W.
+
+? Confronta l'interpretazione «stretta» e quella «ampia» di Clausewitz secondo Heuser.
+~ battaglia decisiva, Moltke e Foch, strumento della politica, obiettivi limitati, cambiare la mind dell'avversario
+> L'interpretazione stretta, che Clausewitz stesso usava, vede la battaglia decisiva come l'essenza della strategia; i suoi primi allievi (Moltke, Foch) si concentrarono su battaglia e annientamento. Quella ampia, dagli scritti tardi, vede la guerra come strumento della politica, anche con obiettivi limitati e tutti i mezzi, in una dialettica di volontà. Clausewitz passa dal baricentro fisico a quello metafisico (opinione pubblica, volontà). Una vittoria duratura deve cambiare la mind dell'avversario, non solo la volontà: vincere non è convincere (Unamuno).
+
+? Perché vittoria e fine della guerra non coincidono? Spiega con Reiter e Lee.
+~ victory ≠ conflict termination, Reiter sette modi, stallo, negoziato ed esaurimento, Lee marginalizza lo stallo
+> Una guerra può finire senza che nessuno vinca. Reiter elenca sette modi di finire: vittoria di una parte, negoziato, stallo, intervento internazionale decisivo, esaurimento, fusione con un'altra guerra, distruzione totale reciproca. Solo il primo è una vittoria nel senso pieno. Il modello di Lee è criticato perché orientato al risultato e marginalizza esiti come lo stallo.
+
+## Capitolo 3: L'approccio indiretto (V3)
+
+? Qual è l'obiettivo dell'approccio indiretto di Liddell Hart?
+- L'annientamento (Vernichtung) dell'avversario
+* La paralisi (Paralyse) fisica e psicologica dell'avversario
+- Il logoramento con attacchi frontali
+- L'occupazione della capitale nemica
+> Approccio diretto: annientamento tramite attacco frontale e concentrazione contro la forza. Approccio indiretto: paralisi tramite dislocazione, cercando i punti deboli dell'avversario.
+
+? Quale esperienza spinse Liddell Hart a sviluppare l'approccio indiretto?
+- La guerra franco-prussiana del 1870/71
+- La guerra civile spagnola
+* La battaglia della Somme nella Prima guerra mondiale
+- La campagna di Francia del 1940
+> Volontario nella Prima guerra mondiale, Liddell Hart vide la Somme e fu disgustato dal massacro inconcludente lungo fronti irrigiditi. Strategy: The Indirect Approach uscì per la prima volta nel 1929.
+
+? Quale caso studia Schwartz (2017) per mostrare che la sorpresa può ritorcersi contro chi la cerca?
+- Operation Desert Storm 1991
+- Inchon 1950
+* Midway 1942
+- Lipsia 1813
+> A Midway il Giappone voleva sorprendere la flotta USA con un piano complesso (diversione sulle Aleutine, forze disperse, segretezza), ma gli USA avevano decifrato il codice JN25. Il Giappone perse 4 portaerei, gli USA la Yorktown.
+
+? Che cosa richiede in particolare l'approccio indiretto che allunga la guerra (kriegsverlängernd)?
+- Superiorità informativa e sincronizzazione
+- Joint Force e munizioni di precisione
+* Sostegno (anche passivo) della popolazione e un rifugio
+- Superiorità numerica e materiale
+> L'approccio che allunga la guerra punta a sovraestensione ed esaurimento con la guerriglia (Mao, Che) e richiede popolazione come base di reclutamento e un rifugio. Superiorità informativa, sincronizzazione e Joint Force servono all'approccio che accorcia la guerra.
+
+?+ Con quali mezzi si ottiene la dislocazione (Dislokation) secondo l'approccio indiretto?
+* Dispersione
+* Ritmo (Tempo)
+- Concentrazione frontale delle forze
+* Inganno
+- Logoramento sistematico
+> Dislocazione tramite dispersione, movimento, ritmo, sorpresa e inganno. Concentrazione frontale e logoramento sono tipici dell'approccio diretto.
+
+?+ Quali sono critiche di Schwartz (2017) all'approccio indiretto?
+* Presuppone buone informazioni, rare nella nebbia della guerra
+- Costa più vite umane dell'approccio diretto
+* Anche se la sorpresa riesce, la vittoria non è garantita
+- Funziona solo per le grandi potenze
+> Le tre critiche: 1) richiede buone informazioni; 2) i metodi per creare sorpresa riducono l'efficacia (paura di essere scoperti, deviazioni, forze distratte, segretezza che impedisce il coordinamento); 3) la sorpresa non garantisce la vittoria.
+
+?+ Quale affermazione corrisponde alla tesi di Scheipers et al. (2016) sulla guerra ibrida (hybrid warfare)?
+* È solo la variante più recente di una lunga storia di approcci indiretti
+- È un fenomeno completamente nuovo senza precedenti storici
+- È coerente perché unisce i due rami dell'approccio indiretto
+- Riguarda solo mezzi militari convenzionali
+> Per Scheipers la guerra ibrida combina dimensioni (militare, economica, informazione, cyber), tattiche regolari e irregolari, attori statali e non statali. Unisce due rami forse inconciliabili (accorciare e allungare la guerra) ed è quindi forse incoerente.
+
+? Come si chiama l'asse psicologica dell'approccio indiretto (accanto alla line of least resistance fisica)?
+= line of least expectation|least expectation|linea della minima attesa|Linie der geringsten Erwartung|ligne de moindre attente
+> Krause: il nucleo di Liddell Hart è la line of least resistance (fisica) più la line of least expectation (psicologica).
+
+? Quale dottrina dell'US Army si richiamò esplicitamente a Liddell Hart, con Desert Storm come esempio modello?
+= AirLand Battle|Air Land Battle|AirLand
+> Fine anni '70: disputa tra «Maneuverists» e «Attritionists» nell'US Army su come compensare la superiorità numerica del Patto di Varsavia. Ne nacque la dottrina AirLand Battle. Via maestra: combinazione flessibile di diretto e indiretto.
+
+? Quale stratega cinese antico è considerato il «padre» dell'approccio indiretto?
+= Sun Tzu|Sun Tsu|Sunzi|Sun Zi
+> Sun Tzu: pianificazione razionale, flessibilità, superiorità informativa, inganno, combinazione di metodi «ortodossi» e «non ortodossi», economia delle forze, fine rapida della guerra. Liddell Hart è detto il «Sun Tzu britannico».
+
+? Spiega gli elementi principali dell'approccio indiretto di Liddell Hart usando i concetti Dislokation, Paralyse e Indirect Approach.
+~ rompere l'equilibrio prima dell'attacco, line of least expectation e least resistance, dislocazione fisica e psicologica, paralisi invece dell'annientamento, punti deboli invece della forza
+> Indirect approach: invece di attaccare frontalmente la forza nemica, si rompe il suo equilibrio prima dell'attacco, seguendo la linea della minima attesa e della minima resistenza e cercando i punti deboli. La dislocazione è il mezzo: fisica (minacciare retrovie, rifornimenti, linee di ritirata) e psicologica (sensazione di essere in trappola), ottenuta con dispersione, movimento, ritmo, sorpresa e inganno. La paralisi è il risultato: l'avversario non è più capace di agire, la sua resistenza crolla e capitola o perde facilmente la battaglia. È il contrario dell'annientamento dell'approccio diretto.
+
+? Confronta l'approccio diretto con quello indiretto.
+~ annientamento vs paralisi, attacco frontale vs dislocazione, forza vs debolezza, combinazione come via maestra
+> L'approccio diretto mira all'annientamento dell'avversario con attacco frontale e concentrazione delle forze contro la sua forza o il suo Schwerpunkt. L'approccio indiretto mira alla paralisi con la dislocazione (dispersione, movimento, ritmo, sorpresa, inganno) e cerca i punti deboli. L'indiretto risparmia risorse e compensa l'inferiorità, ma la sorpresa non si può forzare ed è limitata nel tempo. Secondo la slide la via maestra è una combinazione flessibile dei due.
+
+? Confronta l'approccio indiretto che accorcia la guerra con quello che la allunga.
+~ paralisi strategica e manovra, superiorità informativa, sovraestensione ed esaurimento, guerriglia Mao e Che, popolazione e rifugio
+> L'approccio che accorcia la guerra vuole «vincere senza battaglia» con la paralisi strategica: sorpresa, attacchi ai punti vulnerabili, guerra di manovra con Joint Force e armi di precisione; richiede superiorità informativa e sincronizzazione. Quello che la allunga punta a sovraestensione ed esaurimento con la guerriglia (Mao, Che) contro unità isolate, con passaggio graduale alla guerra convenzionale. Richiede il sostegno della popolazione e un rifugio. Rischi: Friktion nel primo, dipendenze esterne e perdita di controllo nel secondo.
+
+? Spiega il concetto di guerra ibrida (hybrid warfare) secondo Scheipers et al.
+~ combinazione di dimensioni, tattiche regolari e irregolari, attori statali e non statali, variante più recente degli approcci indiretti, forse incoerente
+> La guerra ibrida combina diverse dimensioni (militare, economica, informazione, cyber), tattiche regolari e irregolari e attori statali e non statali, per ottenere sorpresa e minore attribuibilità. Per Scheipers non è nuova, ma solo l'ultima variante di approcci indiretti come la guerra popolare di Clausewitz, il bombardamento strategico, Mao e AirLand Battle. Unisce però due rami forse inconciliabili, quello che accorcia e quello che allunga la guerra. Per questo il concetto è forse incoerente, e resta aperto cosa significhi «vincere».
+
+? Applica le critiche di Schwartz all'approccio indiretto al caso di Midway 1942.
+~ piano complesso con diversione sulle Aleutine, dispersione delle forze, segretezza verso Nagumo, codice JN25 decifrato, quattro portaerei perse
+> Il Giappone voleva sorprendere la flotta USA con un piano complesso: diversione sulle Aleutine, forze disperse su circa 300 miglia, segretezza tale che Yamamoto non informò pienamente Nagumo. Ciò ridusse l'efficacia e il coordinamento (seconda critica). Gli USA avevano decifrato il codice JN25, quindi le informazioni giapponesi erano insufficienti e la sorpresa fallì (prima critica). Il Giappone perse 4 portaerei, gli USA la Yorktown; i limiti di Schwartz sono circolarità e selezione dei casi.
+
+## Capitolo 4: Jomini e Clausewitz (V4)
+
+? Nell'immagine di Swain (da Isaiah Berlin), chi è il riccio (Igel)?
+- Jomini
+- Liddell Hart
+* Clausewitz
+- Moltke
+> Trappola tipica: per Swain Clausewitz è il riccio (conosce «una grande cosa», una visione complessiva della natura della guerra) e Jomini la volpe (conosce molte cose, molte regole pratiche).
+
+? Nell'«échiquier stratégique» di Jomini, quanti lati controlla ciascuna parte all'inizio?
+- Uno
+* Due
+- Tre
+- Quattro
+> Il teatro di guerra è come una scacchiera quadrata: all'inizio ogni parte controlla due lati; l'obiettivo è controllarne tre o quattro tagliando le linee di comunicazione dell'avversario.
+
+? Quale metodo usa Jomini per costruire la sua teoria?
+* Induzione dalle campagne (Federico II, Leuthen; Napoleone)
+- Deduzione, poi confronto con la realtà storica
+- Modellizzazione matematica alla Lanchester
+- Dialettica hegeliana della volontà
+> Jomini procede per induzione dalle campagne di Federico (Leuthen) e Napoleone («dieci campagne bastano»). Clausewitz deduce e poi verifica con la storia.
+
+? Quale battaglia illustra il pericolo della linea interna?
+- Jena e Auerstedt 1806
+- Gettysburg 1863
+- Leuthen (Federico II)
+* Lipsia 1813
+> Linea interna: operare tra avversari separati per batterli uno dopo l'altro (Napoleone; esempio Gettysburg 1863). Pericolo: a Lipsia 1813 Napoleone fu accerchiato. Moltke preferì la linea esterna (azione concentrica di armate separate).
+
+?+ Quali elementi fanno parte dello schema di base di Jomini del teatro di guerra?
+* Base delle operazioni
+* Linee di comunicazione
+- Centro di gravità (Schwerpunkt)
+* Punti di rifugio
+- Attrito (Friktion)
+> Schema di Jomini: base, oggetto, fronte, linee di operazione, linee di comunicazione, ostacoli naturali/artificiali, punti di rifugio. Schwerpunkt e Friktion sono concetti di Clausewitz.
+
+?+ Quali affermazioni corrispondono alla valutazione di Calhoun (2011)?
+* Solo Clausewitz soddisfa tutti e tre i criteri di una buona teoria
+- Jomini non è considerato una teoria
+* Ironicamente Jomini è durato più a lungo
+- Clausewitz appartiene all'Illuminismo
+- Per Calhoun la dialettica di Clausewitz è senza dubbio hegeliana
+> Criteri: astrattezza, intersoggettività, rilevanza empirica. Entrambi contano come teoria, ma solo Clausewitz li soddisfa tutti; Jomini è durato di più (principi nelle dottrine). Jomini = Illuminismo, Clausewitz = Romanticismo tedesco; l'interpretazione hegeliana è controversa (Azar Gat).
+
+?+ Che cosa hanno in comune Jomini e Clausewitz secondo il Kurzreferat?
+- Il caso è al centro della teoria
+- La politica e la guerra sono separabili
+* Rifiutano entrambi la vittoria senza spargimento di sangue
+- Entrambi scrivono un manuale con regole fisse
+> Entrambi rifiutano la vittoria incruenta e contrastano così con l'approccio indiretto. Per il resto sono «due opere di natura diversa, non due varianti della stessa teoria».
+
+? In quale punto Jomini vuole concentrare la massa delle forze?
+= point décisif|punto decisivo|entscheidender Punkt|point decisif|decisive point
+> Principio fondamentale di Jomini: concentrare la massa delle forze sul punto decisivo, contro parti dell'avversario, al momento giusto e con energia.
+
+? Come si intitola l'opera principale di Clausewitz, pubblicata postuma nel 1832–34?
+= Vom Kriege|Della guerra|De la guerre|On War|Vom Krieg
+> Vom Kriege uscì postumo; Clausewitz morì nel 1831. Una nota del 10 luglio 1827 distingue due tipi di guerra (abbattimento vs. obiettivi limitati) e prevedeva una revisione.
+
+? Quale autore, dopo la Prima guerra mondiale, rilanciò la reputazione di Jomini e le sue linee di operazione con il proprio approccio indiretto?
+= Liddell Hart|Basil Liddell Hart|Liddell-Hart|B. H. Liddell Hart
+> Dopo la Prima guerra mondiale Liddell Hart fece crescere la reputazione di Jomini, rilanciandone le linee di operazione con il suo approccio indiretto, e presentò a torto Clausewitz come fonte della «suicidal obsession with the Great Battle».
+
+? Confronta Jomini e Clausewitz (scopo della teoria, metodo, caso, politica).
+~ manuale vs formazione del giudizio, induzione vs deduzione, caso fuori vs al centro, politica separabile vs continuità, Illuminismo vs Romanticismo
+> Jomini chiede come si fa la guerra e scrive un manuale con regole e principi eterni (point décisif, concentrazione); Clausewitz chiede che cosa sia la guerra e vuole formare il giudizio. Jomini procede per induzione dall'Illuminismo, Clausewitz per deduzione verificata dalla storia, nel Romanticismo tedesco (Scharnhorst). Per Jomini il caso sta fuori dalla teoria, per Clausewitz al centro (Friktion, trinità, genio). Per Jomini politica e condotta delle operazioni sono separabili, per Clausewitz la guerra è strumento della politica; Jomini è insegnabile ma rischia la ricetta rigida, Clausewitz è profondo ma difficile da operazionalizzare.
+
+? Spiega il concetto della linea interna (innere Linie) di Jomini.
+~ tra avversari separati, batterli uno dopo l'altro, Napoleone, pericolo di accerchiamento a Lipsia 1813, Moltke linea esterna
+> La linea interna significa operare tra avversari separati per batterli uno dopo l'altro con superiorità locale, come faceva Napoleone. Un esempio è la campagna di Gettysburg 1863. Il pericolo è l'accerchiamento, come per Napoleone a Lipsia 1813. Moltke contrappose la linea esterna, cioè l'azione concentrica di armate separate; Clausewitz chiamò le linee interne un «principio unilaterale».
+
+? Spiega il concetto dell'«échiquier stratégique» di Jomini.
+~ scacchiera quadrata, due lati all'inizio, tre o quattro lati, tagliare le linee di comunicazione
+> Nel Précis Jomini paragona il teatro di guerra a una scacchiera quadrata. All'inizio ogni parte controlla due lati. Lo scopo è controllarne tre o perfino quattro, tagliando le linee di comunicazione dell'avversario. L'immagine mostra il pensiero geometrico-matematico tipico dell'Illuminismo.
+
+? Spiega l'immagine del riccio e della volpe usata da Swain per Clausewitz e Jomini.
+~ Isaiah Berlin, riccio una grande cosa Clausewitz, volpe molte regole Jomini, trappola dell'inversione
+> Swain riprende l'immagine di Isaiah Berlin: il riccio conosce una sola grande cosa, la volpe molte cose. Clausewitz è il riccio, con una grande visione complessiva della natura della guerra. Jomini è la volpe, con molte regole e principi pratici. Intuitivamente si penserebbe il contrario, quindi è una trappola tipica.
+
+? Perché Jomini ha avuto più influenza pratica di Clausewitz, pur soddisfacendo meno criteri di teoria secondo Calhoun?
+~ principi nelle dottrine moderne, influenza negli USA, insegnabile e pratico, rilancio da parte di Liddell Hart, rischio della ricetta rigida
+> Secondo Calhoun solo Clausewitz soddisfa astrattezza, intersoggettività e rilevanza empirica, ma ironicamente Jomini è durato di più. I suoi principi sono entrati nelle dottrine degli eserciti moderni, soprattutto negli USA (esercito, aviazione, marina, logistica). La sua teoria è insegnabile e pratica, mentre Clausewitz è difficile da operazionalizzare. Dopo la Prima guerra mondiale Liddell Hart rilanciò Jomini; il rischio resta la ricetta rigida.
+
+## Capitolo 5: Attrito, centro di gravità, punto culminante (V5)
+
+? Che cosa raccomanda Boyd (OODA) riguardo all'attrito (Friktion)?
+- Eliminarlo del tutto con la tecnologia
+* Minimizzare l'attrito proprio e aumentare quello dell'avversario
+- Accettarlo passivamente come destino
+- Aumentarlo da entrambe le parti per accelerare la decisione
+> Boyd collega la Friktion al ciclo OODA: ridurla dalla propria parte e amplificarla presso l'avversario. Clausewitz: «Tutto in guerra è molto semplice, ma la cosa più semplice è difficile.»
+
+? Che cos'è il centro di gravità (Schwerpunkt) per Clausewitz?
+- Il punto debole dell'avversario
+- La propria concentrazione di forze contro i punti deboli nemici
+* Un centro di forza e di movimento dell'avversario da cui dipende il tutto
+- Il risultato di un'analisi dei fattori critici (JP 5-0)
+> Trappola: in Clausewitz (VIII/4) lo Schwerpunkt è un centro di forza dell'avversario, contro cui va diretto l'urto concentrato di tutte le forze. Nella tradizione tedesca divenne la propria concentrazione contro i punti deboli; la Critical-Factors-Analyse è la dottrina USA.
+
+? Secondo Vego, che cosa fa il difensore rispetto al punto culminante dell'attaccante?
+- Lo ritarda con pause operative
+* Lo accelera (ad es. Inchon 1950)
+- Lo ignora, perché riguarda solo l'attaccante
+- Lo evita concentrando tutto su più obiettivi
+> L'attaccante ritarda la propria culminazione (protezione delle forze, ritmo, riserve, pause operative, giusta sequenza degli obiettivi); il difensore la accelera, come a Inchon 1950.
+
+? Qual è il «paradosso della tecnologia» secondo Gardner (2024)?
+- La tecnologia elimina del tutto l'attrito
+- La tecnologia aumenta soprattutto l'attrito dovuto ai limiti umani
+* La tecnologia riduce l'attrito da limiti umani e incertezza informativa, ma aumenta la non linearità
+- La tecnologia non ha alcun effetto sull'attrito
+> Gardner usa la tassonomia di Watts: la tecnologia riduce l'attrito da limiti umani e informativi, ma aumenta paradossalmente non linearità e nuove dipendenze (automation bias): meno uomo, più attrito.
+
+?+ Quali sono le tre categorie della tassonomia dell'attrito di Watts?
+* Limiti fisici e cognitivi dell'uomo
+* Incertezza informativa
+* Non linearità
+- Inferiorità numerica
+- Condizioni geografiche
+> Watts: (1) limiti fisici e cognitivi, (2) incertezza dell'informazione, (3) non linearità (piccole cause, grandi effetti).
+
+?+ Quali sono cause della culminazione secondo Vego (2000)?
+* Perseguire più obiettivi contemporaneamente
+- Il tempo, che favorisce l'attaccante
+* La logistica
+- Le pause operative
+- La giusta sequenza degli obiettivi
+> Cause: più obiettivi (Hitler 1942: Caucaso e Stalingrado), terreno, distanza, tempo (favorisce la difesa), logoramento, informazioni, logistica (Rommel 1942), errori di valutazione. Pause operative e sequenza degli obiettivi sono contromisure dell'attaccante.
+
+?+ Quale caratteristica appartiene alla guerra assoluta (absoluter Krieg) di Clausewitz?
+* Le interazioni che spingono all'estremo (Wechselwirkungen zum Äussersten)
+- I principi moderatori (ermässigende Prinzipien)
+- L'essere plasmata da scopo politico e attrito
+- Il non essere mai un atto isolato né un colpo unico
+> La guerra assoluta è un costrutto teorico con interazioni all'estremo (massimo uso della forza, rendere il nemico inerme, massimo sforzo). La guerra reale ha principi moderatori ed è plasmata da politica e attrito.
+
+? Quale concetto di Clausewitz indica ciò che distingue la guerra reale da quella sulla carta?
+= Friktion|attrito|friction|frizione
+> Friktion in senso ampio (tutto l'imprevisto) o stretto (psicologico). L'Esercito svizzero parla invece di «Umsetzungsrisiken».
+
+? Come si chiama il concetto: «un centro di forza e di movimento da cui dipende il tutto», contro cui dirigere l'urto concentrato di tutte le forze?
+= Schwerpunkt|centro di gravità|center of gravity|centre de gravité|centro di gravita|COG
+> Clausewitz VIII/4. Possibili Schwerpunkte: forza principale, capitale, forze dell'alleato, unità di interesse nelle alleanze, nelle insurrezioni capo e opinione pubblica.
+
+? Quale autore ha elaborato la tassonomia dell'attrito in tre categorie usata da Gardner?
+= Watts|Barry Watts|Barry D. Watts
+> La tassonomia di Watts rende analizzabile il concetto vago di attrito: limiti fisici e cognitivi, incertezza informativa, non linearità.
+
+? Spiega il concetto di attrito (Friktion) di Clausewitz.
+~ guerra reale vs guerra sulla carta, senso ampio e stretto, Watts tre categorie, tecnologia e paradosso
+> L'attrito è l'unico concetto che corrisponde a ciò che distingue la guerra reale da quella sulla carta: «tutto è semplice, ma la cosa più semplice è difficile». In senso ampio comprende tutto l'imprevisto, in senso stretto è psicologico. Watts lo divide in limiti fisici e cognitivi, incertezza informativa e non linearità. Secondo Gardner la tecnologia riduce le prime due fonti ma aumenta la non linearità e crea nuove dipendenze.
+
+? Spiega il concetto di punto culminante (Kulminationspunkt).
+~ forza basta ancora per difendersi, contraccolpo più forte dell'urto, attacco vittoria difesa, Napoleone in Russia 1812, cause secondo Vego
+> Per Clausewitz (VII/5) la maggior parte degli attacchi porta solo fino a un punto in cui le forze bastano ancora per tenersi sulla difensiva e attendere la pace. Oltre questo punto segue il rovesciamento, il contraccolpo, di solito più violento dell'urto. Esistono culminazioni dell'attacco, della vittoria e della difesa; esempio classico è la campagna di Russia di Napoleone 1812. Vego indica cause come più obiettivi, logistica, distanza, logoramento ed errori di valutazione, a tutti i livelli.
+
+? Confronta lo Schwerpunkt di Clausewitz con la tradizione tedesca e il Center of Gravity statunitense.
+~ centro di forza dell'avversario, propria concentrazione contro i punti deboli, Auftragstaktik, FM 100-5 del 1986, analisi dei fattori critici
+> In Clausewitz lo Schwerpunkt è un centro di forza e movimento dell'avversario, da cui dipende il tutto, da colpire con tutte le forze e al più presto. La tradizione tedesca (Schlieffen, Beck) lo spostò al livello operativo-tattico: concentrazione delle proprie forze contro i punti deboli nemici, con crescente importanza dell'Auftragstaktik. Negli USA il COG compare in FM 100-5 (1986), all'inizio in modo disomogeneo (forza o debolezza? uno o più?). Più tardi la dottrina (JP 5-0) lo unifica con l'analisi dei fattori critici e l'avversario visto come sistema.
+
+? Spiega la differenza tra guerra assoluta e guerra reale in Clausewitz.
+~ interazioni all'estremo, principi moderatori, politica e attrito, costrutto teorico vs realtà
+> La guerra assoluta è la natura teorica della guerra: interazioni all'estremo spingono a massimo uso della forza e massimo sforzo per rendere il nemico inerme. La guerra reale è la sua forma concreta, frenata da principi moderatori: la guerra non è un atto isolato, non è un colpo unico senza durata e il suo risultato non è mai assoluto. È plasmata dallo scopo politico e dall'attrito. La distinzione riflette la dicotomia teoria-realtà.
+
+? Applica la tesi di Gardner: la tecnologia moderna riduce l'attrito?
+~ riduce limiti umani e informativi, aumenta non linearità, automation bias Patriot 2003, Kunduz 2015, forze meno capaci di gestire l'attrito
+> Gardner riconosce che la tecnologia riduce l'attrito dovuto ai limiti umani e all'incertezza informativa, per esempio con un migliore quadro della situazione. Paradossalmente però aumenta la non linearità e crea nuove dipendenze e incertezze. Esempi: automation bias del sistema Patriot in Iraq 2003 (abbattimento di un aereo alleato) e Kunduz 2015 (un AC-130 colpisce l'ospedale di Medici Senza Frontiere dopo un guasto del computer di bordo). Chi si affida alla tecnologia diventa meno capace di gestire l'attrito; critica: l'attrito non è misurabile.
+
+## Capitolo 6: Simulazione, gioco di guerra e ricerca operativa (V6)
+
+? Quale definizione corrisponde al gioco di guerra (Kriegsspiel) secondo la lezione?
+* Una simulazione militare con partecipanti che interpretano ruoli e prendono decisioni che influenzano lo svolgimento del gioco
+- Un modello matematico che calcola l'esito di uno scontro senza giocatori
+- Un'esercitazione sul campo con truppe reali
+- Un'analisi statistica di battaglie passate
+> Il Kriegsspiel si distingue da modelli analitici ed esercitazioni sul campo per ruoli e decisioni dei partecipanti. Spettro: esercitazioni sul campo – sulla carta – Kriegsspiele – simulazioni al computer – modelli analitici.
+
+? Chi introdusse dado, carte dello stato maggiore 1:8000 e un direttore di gioco (Spielleiter)?
+- Hellwig
+- Venturini
+* Reisswitz (figlio)
+- Müffling
+> Hellwig (1780): pedina = unità; Venturini (1798): 3600 caselle su una regione reale; Reisswitz jun.: dado (Friktion, caso), carte 1:8000, direttore. Müffling assistette alla dimostrazione del 1824.
+
+? Dove decise di corazzare i bombardieri il Bomber Command, grazie all'Operations Research?
+- Dove i bombardieri rientrati erano più colpiti
+* Dove i bombardieri rientrati non erano colpiti
+- In modo uniforme su tutta la fusoliera
+- Solo sui serbatoi di carburante
+> Si vedevano solo i bombardieri tornati: le zone colpite erano evidentemente sopravvivibili, quindi andavano corazzate le zone non colpite.
+
+? A chi è attribuita (in parafrasi) la frase «wargames are worthless, but wargaming is indispensable»?
+- Nimitz
+* Eisenhower
+- Müffling
+- Moltke
+> Eisenhower (parafrasato, CSIS 2023): il risultato di una singola iterazione non è predittivo, ma il processo del gioco è indispensabile.
+
+?+ Quali sono vantaggi del Kriegsspiel secondo la lezione?
+* Formazione dei quadri e dei comandanti
+- Previsione esatta dell'esito di una guerra
+* Mettersi nei panni dell'avversario (Red Teaming)
+- Regole semplici e tempi di gioco brevi
+- Indipendenza dal direttore del gioco
+> Vantaggi: formazione, valutazione e selezione, preparazione a compiti precisi, Red Teaming, carattere sperimentale. Svantaggi: regole complicate, gioco lungo, dipendenza dal direttore, non esatto, riflette i pregiudizi dei creatori.
+
+?+ Quali sono esempi di Operations Research nella Prima guerra mondiale?
+* L'introduzione del convoglio
+* Vimy Ridge 1917 (83 % dell'artiglieria tedesca fuori combattimento)
+* La contraerea di Hill contro gli Zeppelin
+- Il flusso di bombardieri (Bomberstrom)
+- I Sigma War Games
+> Prima guerra mondiale: V. A. Hill (statistica contro i raid degli Zeppelin), convoglio, Vimy Ridge 1917 (misurazione luce e suono). Il Bomberstrom è della Seconda guerra mondiale, i Sigma War Games del Vietnam.
+
+?+ Qual è il problema centrale della ricerca con simulazioni secondo Sabin?
+* La storia offre un solo «tentativo»
+- Le fonti storiche sono affidabili, quindi superflue
+- I giochi sono oracoli che predicono il futuro
+- La simulazione è solo un modello senza decisioni
+> Per Sabin la simulazione = modello matematico + decisioni dei giocatori; le fonti storiche sono soggette a errori (Stalingrado, 76ª divisione). Un gioco è «uno strumento di ricerca, non un oracolo».
+
+? Che cosa disse Müffling nel 1824 del Kriegsspiel: «Das ist ja kein Spiel in gewöhnlicher Art, das ist eine …»?
+= Kriegsschule|scuola di guerra|école de guerre|Kriegs-Schule
+> Dopo la dimostrazione davanti al re, il capo di stato maggiore Müffling lo definì una scuola di guerra; nel 1828 ogni reggimento ebbe una versione.
+
+? Come si chiama la serie segreta di giochi di guerra sul Vietnam che contraddiceva il «graduated pressure» di Johnson?
+= Sigma|Sigma War Games|Sigma-Spiele|jeux Sigma
+> I Sigma War Games (anni '60) «had no effect on American policy», eppure furono «eerily prophetic» (McMaster 2003).
+
+? Secondo Nimitz (1960), nulla nella guerra col Giappone fu una sorpresa grazie ai giochi del Naval War College, tranne che cosa?
+= Kamikaze|kamikaze|i kamikaze|die Kamikaze|les kamikazes
+> War Plan Orange: il Naval War College aveva simulato la guerra con il Giappone. Nimitz: nulla fu una sorpresa «except the Kamikaze».
+
+? Spiega il concetto di Operations Research (OR) con esempi.
+~ metodi scientifici, modello con caso e rischio, prevedere e confrontare decisioni alternative, convoglio Vimy e Bomberstrom
+> L'OR applica i metodi della scienza a problemi complessi di grandi sistemi di uomini, macchine, materiali e denaro. Sviluppa un modello scientifico del sistema che include caso e rischio, per prevedere e confrontare l'esito di decisioni alternative. Esempi: convoglio e Vimy Ridge 1917 nella Prima guerra mondiale, il Bomberstrom contro la linea Kammhuber e la corazzatura dei bombardieri nella Seconda. Sviluppi successivi: leggi di Lanchester e TNDM.
+
+? Spiega il concetto di Kriegsspiel e la sua evoluzione storica.
+~ ruoli e decisioni, Chaturanga Hellwig Venturini, Reisswitz dado carte e direttore, Müffling 1824 Kriegsschule, diffusione dopo il 1870/71
+> Il Kriegsspiel è una simulazione militare con partecipanti che interpretano ruoli e prendono decisioni che influenzano il gioco. Dal Chaturanga indiano (VI sec.) si passa a Hellwig (1780, pedina = unità) e Venturini (1798, 3600 caselle su una regione reale). Reisswitz introduce dado, carte 1:8000 e direttore; nel 1824 Müffling lo chiama «Kriegsschule». Dopo il 1870/71 la superiorità prussiana spinse la diffusione in Francia, Russia, Italia, Gran Bretagna e USA.
+
+? Confronta Kriegsspiel e Operations Research: che cosa li distingue e quali sono i limiti?
+~ ruoli e decisioni umane, metodi quantitativi, formazione e Red Teaming, ottimizzazione delle decisioni, dipendenza dal direttore e pregiudizi
+> Il Kriegsspiel si basa su partecipanti che interpretano ruoli e decidono; la sua forza è la formazione, il Red Teaming e la sperimentazione di idee nuove. L'OR usa metodi analitici, soprattutto quantitativi, per ottimizzare decisioni concrete (convoglio, Bomberstrom). Il Kriegsspiel dipende dal direttore, non è esatto e riflette i pregiudizi dei suoi creatori. Entrambi semplificano la complessità e la Friktion; il trend va verso informatizzazione e IA, in stretta collaborazione tra militari e civili.
+
+? Spiega la legge quadratica di Lanchester e la sua critica.
+~ potenza proporzionale a N² per valore unitario, 1000 contro 500 perdite circa 134, troppo semplificante, Dupuy QJM con 73 variabili
+> La legge quadratica di Lanchester afferma che la potenza di combattimento è proporzionale a N² per il valore di combattimento di ogni unità. In uno scontro 1000 contro 500 unità equivalenti restano √(1000² – 500²) ≈ 866 unità, quindi il vincitore perde solo circa 134. La critica è che semplifica troppo, ignorando terreno, morale e comando. Dupuy propose il Quantified Judgment Model con 73 variabili.
+
+? Valuta l'approccio di Sabin alla simulazione come strumento di ricerca storica.
+~ modello più decisioni, un solo tentativo storico, fonti fallibili e Stalingrado, storia controfattuale, strumento non oracolo, circolarità
+> Per Sabin una simulazione unisce un modello matematico e le decisioni dei giocatori, e permette domande controfattuali («che cosa sarebbe successo se…?»). La storia offre un solo «tentativo» e le fonti sono fallibili: i designer scoprirono che la 76ª divisione tedesca non partecipò alla battaglia urbana di Stalingrado. Positivo: conta l'uomo e il caso (Clausewitz invece di Bülow), probabile non significa inevitabile. Critiche: circolarità (il gioco è calibrato sull'esito storico) e Sabin non è neutrale perché progetta giochi; resta «uno strumento di ricerca, non un oracolo».
+
+## Capitolo 7: Alleanze ed equilibrio di potenza (V7)
+
+? Come definiscono Rynning & Schmitt (2018) un'alleanza (Allianz)?
+* Associazione formale o informale di Stati per l'impiego (minacciato) della forza militare contro attori esterni all'alleanza
+- Qualsiasi relazione formale o informale di cooperazione per la sicurezza tra Stati sovrani
+- Un sistema che garantisce la sicurezza dei membri tra di loro
+- Un accordo economico con clausole di difesa
+> Rynning & Schmitt: definizione stretta, forza militare rivolta verso l'esterno. Walt (1987) è molto più ampio: ogni cooperazione per la sicurezza. La sicurezza tra membri è la sicurezza collettiva (ONU).
+
+? L'ingresso in guerra dell'Italia a fianco della Germania nel giugno 1940 è un esempio di…
+- Balancing
+* Bandwagoning
+- Tethering
+- Sicurezza collettiva
+> Bandwagoning: unirsi alla potenza più forte o minacciosa invece di opporsi, per sopravvivere o per una parte del bottino (Schweller).
+
+? Che cosa indica l'«entrapment» nel dilemma di sicurezza dell'alleanza di Snyder (1984)?
+- I piccoli temono di essere lasciati soli (Cecoslovacchia 1938)
+- Più forte è l'alleanza, più insicuro è il sistema
+* I grandi temono di essere trascinati in conflitti altrui (Germania 1914)
+- Alcuni membri approfittano senza contribuire (free riding)
+> Impegno troppo debole → abandonment (i piccoli temono l'abbandono, Cecoslovacchia 1938); troppo forte → entrapment (i grandi temono di essere trascinati, Germania 1914). Il paradosso è di Weitsman.
+
+? Il fatto che l'Europa occidentale si sia alleata contro l'URSS e non contro gli USA più potenti conferma quale teoria?
+- Balance of Power (Waltz)
+- Power Transition (Organski)
+* Balance of Threat (Walt)
+- Bandwagoning per il bottino (Schweller)
+> Trappola tipica: misurando la sola potenza si sarebbe dovuto bilanciare contro gli USA. Conta la minaccia (potenza, vicinanza, capacità offensiva, intenzioni), quindi Walt, non Waltz.
+
+?+ Quali fattori determinano la minaccia secondo la Balance of Threat di Walt?
+* Potenza
+* Vicinanza geografica
+* Capacità offensiva
+- Regime democratico
+- Identità culturale condivisa
+> Walt: minaccia = potenza, vicinanza, capacità offensiva, intenzioni. Identità condivisa è la spiegazione costruttivista delle alleanze.
+
+?+ Quali sono svantaggi delle alleanze secondo la lezione?
+* Free riding
+- Interoperabilità
+* Perdita di sovranità e libertà decisionale
+- Condivisione degli oneri (burden sharing)
+- Maggiore legittimità
+> Svantaggi: perdita di sovranità, free riding, dilemma della sicurezza (contro-alleanze), paradosso dell'alleanza (Weitsman). Interoperabilità, burden sharing e legittimità sono vantaggi.
+
+?+ Quale forma di cooperazione per la sicurezza è rivolta verso l'interno (sicurezza dei membri tra di loro)?
+* Sicurezza collettiva (ONU, Società delle Nazioni)
+- Alleanza (ANZUS)
+- Coalizione (Iraq 2003)
+- Partenariato strategico (USA–India)
+> Trappola: alleanza ≠ sicurezza collettiva. L'alleanza è diretta contro terzi (esterno), la sicurezza collettiva verso l'interno. Le due domande: contro chi? quanto vincolante?
+
+? Quale autrice ha formulato il paradosso dell'alleanza: «più forte è l'alleanza, più insicuro è il sistema»?
+= Weitsman|Patricia Weitsman
+> Weitsman (2004): il paradosso dell'alleanza è tra i costi delle alleanze, accanto a perdita di sovranità, free riding e dilemma della sicurezza.
+
+? Come si chiama il concetto di Allison (2017) secondo cui l'ascesa di una potenza e la paura di quella dominante portano alla guerra (Atene/Sparta, oggi USA/Cina?)?
+= trappola di Tucidide|Thukydides-Falle|Thucydides trap|piège de Thucydide|Thukydidesfalle|Thucydides's Trap
+> Allison si collega a Tucidide; Organski (1958, Power Transition) sostiene che il pericolo nasce quando uno sfidante insoddisfatto raggiunge la potenza dominante, quindi l'equilibrio non è sempre pacifico.
+
+? Come si chiama la logica di formare un'alleanza per vincolare e controllare un rivale (ad es. Grecia e Turchia nella NATO)?
+= Tethering|tethering|vincolamento|Einbinden|Einbindung|arrimage
+> Tethering: più trasparenza e informazione, costi più alti della defezione. Grecia e Turchia sono entrambe nella NATO dal 1952.
+
+? Spiega i concetti di balancing, bandwagoning e tethering.
+~ balancing contro la potenza più forte o minacciosa, Waltz potenza e Walt minaccia, bandwagoning unirsi al più forte Italia 1940, tethering vincolare un rivale Grecia e Turchia
+> Il balancing è l'unione contro la potenza più forte (Balance of Power, Waltz) o più minacciosa (Balance of Threat, Walt: potenza, vicinanza, capacità offensiva, intenzioni); esempio: Europa occidentale contro l'URSS. Il bandwagoning è unirsi alla potenza più forte invece di opporsi, per sopravvivere o per il bottino (Italia 1940). Il tethering è formare un'alleanza per vincolare e controllare un rivale, con più trasparenza e costi di defezione più alti (Grecia e Turchia nella NATO). Sono tre risposte diverse alla domanda perché gli Stati si alleano.
+
+? Spiega il dilemma di sicurezza dell'alleanza (Allianz-Sicherheitsdilemma) di Snyder.
+~ vincolatività dell'impegno, abandonment dei piccoli, Cecoslovacchia 1938, entrapment dei grandi, Germania 1914
+> Per Snyder (1984) il problema centrale è quanto vincolante sia l'impegno di assistenza. Se è troppo debole, i piccoli temono l'abandonment, cioè di essere lasciati soli (Cecoslovacchia 1938, Arabia Saudita dopo Abqaiq 2019). Se è troppo forte, i grandi temono l'entrapment, cioè di essere trascinati in conflitti altrui (Germania 1914). Per questo molti trattati usano formulazioni vaghe, come la clausola «für erforderlich erachtet» dell'art. 5 NATO.
+
+? Confronta le quattro prospettive delle Relazioni internazionali sulle alleanze.
+~ realismo minaccia e temporanea, liberalismo guadagni di cooperazione e a lungo termine, costruttivismo identità e duratura, marxismo protezione delle élite e strutturale
+> Per il realismo (Waltz, Walt) le alleanze proteggono da minacce esterne, nascono da paura e ricerca di equilibrio e sono temporanee: si sciolgono quando la minaccia scompare. Per il liberalismo (Keohane) portano guadagni di cooperazione e stabilità tramite istituzioni ed economia e durano a lungo. Per il costruttivismo (Deutsch) nascono da un'identità sociale condivisa e durano finché esiste. Per il marxismo (Lenin, Cox) proteggono le élite economiche e sono strutturali, dettate dagli interessi economici.
+
+? Le alleanze rendono la guerra più o meno probabile? Discuti.
+~ dilemma della sicurezza e contro-alleanze, rigidità, più interventi e guerre più grandi, deterrenza tramite equilibrio, frenano alleati rischiosi, power transition
+> Argomenti per il sì: il dilemma della sicurezza produce contro-alleanze e polarizzazione, la rigidità antepone la coesione alla soluzione dei conflitti, e ci sono più interventi e guerre più grandi (Levy, Oren). Argomenti per il no: l'equilibrio dissuade (Waltz 1979) e le alleanze frenano gli alleati rischiosi (Gelpi, Pressman). Inoltre la Power Transition (Organski) mette in dubbio che l'equilibrio sia pacifico: il pericolo nasce quando uno sfidante insoddisfatto raggiunge la potenza dominante. La risposta dipende quindi dal contesto.
+
+? Distingui l'alleanza dalla sicurezza collettiva e dalla coalizione, e confronta le definizioni di Walt e di Rynning & Schmitt.
+~ Rynning e Schmitt forza militare verso l'esterno, Walt ogni cooperazione per la sicurezza, sicurezza collettiva verso l'interno ONU, coalizione ad hoc, contro chi e quanto vincolante
+> Walt (1987) chiama alleanza qualsiasi cooperazione formale o informale per la sicurezza tra Stati sovrani, una definizione molto ampia. Rynning & Schmitt la limitano all'impiego (minacciato) della forza militare contro attori esterni. La sicurezza collettiva (ONU, Società delle Nazioni) è invece rivolta verso l'interno, alla sicurezza dei membri tra loro. La coalizione è ad hoc e limitata a un obiettivo o avversario (Iraq 2003). Le forme si classificano con due domande: contro chi è rivolta e quanto è vincolante.
+
+## Capitolo 8: Sorpresa, inganno e mimetizzazione (V8)
+
+? Che cosa distingue la dissimulazione (Dissimulation) dalla simulazione (Simulation) nell'inganno militare?
+- La dissimulazione crea una falsa realtà (M-Type), la simulazione nasconde quella vera (A-Type)
+* La dissimulazione nasconde la realtà (A-Type, ambiguity), la simulazione crea una falsa «realtà» (M-Type, misleading)
+- La dissimulazione è solo tecnologica, la simulazione solo fisica
+- La dissimulazione riguarda la tattica, la simulazione la strategia
+> Dissimulazione = velare la realtà (A-Type, ambiguity); simulazione = creare una falsa realtà (M-Type, misleading). Scambiarle è una trappola tipica.
+
+? Secondo la JP 3-13.4, che cos'è una «Feint»?
+- Mostrare forze senza contatto con il nemico
+- Presentare informazioni false
+* Un attacco simulato o diversivo con contatto con il nemico
+- Mostrare forze o sistemi inesistenti
+> La Feint ha contatto con il nemico; la Demonstration mostra forze senza contatto, la Ruse presenta informazioni false, il Display mostra forze inesistenti.
+
+? Che cosa afferma il paradosso del rischio (Risikoparadox)?
+- Più un'azione è sicura, maggiori sono le possibilità di sorpresa
+- La sorpresa riesce solo a chi è numericamente superiore
+- Ogni allarme riuscito fa apparire l'allarme come falso
+* Più un'azione appare rischiosa e senza speranza, maggiori sono le possibilità di sorpresa
+> Proprio ciò che sembra troppo rischioso non viene atteso dal nemico: per questo la sorpresa è attraente per gli attori più deboli.
+
+? Per Clausewitz (Vom Kriege III/9), dove riesce più spesso la sorpresa (Überraschung)?
+* Nella tattica, perché tempi e spazi sono più piccoli
+- Nella strategia, perché vi si decide la guerra
+- Nella politica, quando uno Stato sorprende l'altro con una guerra
+- In ugual misura a tutti i livelli
+> Per Clausewitz la sorpresa è molto più frequente nella tattica; più ci si avvicina alla politica, più è difficile: è «estremamente raro» che uno Stato sorprenda l'altro con una guerra.
+
+?+ Quali scuole sulle cause del fallimento dell'intelligence (ND-Versagen) sono abbinate correttamente?
+* Traditional school: distorsioni cognitive
+- Reformist school: nessun segnale disponibile
+* Contrarian school: nessun segnale disponibile, la sorpresa non era prevedibile
+- Contrarian school: deficit burocratici
+* Reformist school: deficit burocratici
+> Traditional = distorsioni cognitive (percezione, preconcetti); reformist = deficit burocratici (organizzazione, trasmissione); contrarian = non c'erano segnali.
+
+?+ Quali tesi appartengono a Kass & London (2013)?
+* Sorpresa, inganno e negazione sono fenomeni psicologici (prisma della percezione)
+* «Warning time is wasted time, unless action is taken»
+- La sorpresa strategica è estremamente rara e quasi irrealizzabile
+* Più dati non significano un quadro della situazione migliore
+- L'astuzia è costosa e serve solo come ultimo aiuto del più debole
+> Le due opzioni sbagliate sono tesi di Clausewitz; per Kass & London la sorpresa strategica è il caso storico normale e l'inganno è economico (Fortitude).
+
+?+ Quali sono, secondo Clausewitz, i due fattori della sorpresa?
+- Superiorità numerica
+* Segreto (Geheimnis)
+- Superiorità tecnologica
+* Rapidità (Schnelligkeit)
+> «Geheimnis und Schnelligkeit sind die beiden Faktoren dieses Produktes» (III/9). La superiorità relativa è invece un effetto della sorpresa, non un suo fattore.
+
+? Quale autore definisce l'astuzia (List) come «un gioco di prestigio con le azioni» (Taschenspielerei mit Handlungen)?
+= Clausewitz|Carl von Clausewitz|von Clausewitz
+> Clausewitz, Vom Kriege III/10: come il motto di spirito è un gioco di prestigio con idee, l'astuzia lo è con le azioni; in strategia è poco efficace perché le azioni simulate costano forze.
+
+? Quale operazione di inganno prima del D-Day 1944 usò meno dell'1 % dei mezzi, secondo Kass & London?
+= Fortitude|Operation Fortitude|Operazione Fortitude|Opération Fortitude
+> Per Kass & London l'Operazione Fortitude mostra che l'inganno conviene: con meno dell'1 % dei mezzi ingannò i tedeschi sul luogo dello sbarco.
+
+? Quale autore definisce l'intelligence come processo, prodotti, protezione (controspionaggio) e operazioni?
+= Lowenthal|Mark Lowenthal|Mark M. Lowenthal
+> Lowenthal (2019): «Intelligence is the process ..., the products of that process, the safeguarding ... by counterintelligence activities, and the carrying out of operations».
+
+? Spiega i concetti di sorpresa (Überraschung) e inganno (Täuschung) e perché sono un moltiplicatore di forza.
+~ moltiplicatore di forza, paralisi, processo per l'iniziatore evento per la vittima, dissimulazione e simulazione, rafforzare percezioni esistenti, conoscenza del nemico
+> La sorpresa è uno spettro: per l'iniziatore un lungo processo, per chi la subisce un evento improvviso (categorie when, where, what, how, with). Crea una superiorità numerica temporanea (moltiplicatore di forza) e nel migliore dei casi la paralisi, con meno perdite. L'inganno mira a una percezione falsa del nemico, tramite dissimulazione (nascondere, A-Type) o simulazione (falsa realtà, M-Type). È un fenomeno cognitivo: richiede una deception story e una conoscenza approfondita del nemico, ed è più facile rafforzare percezioni esistenti che cambiarle.
+
+? Spiega le quattro forme di inganno della JP 3-13.4: Feint, Demonstration, Ruse e Display.
+~ Feint con contatto, Demonstration senza contatto, Ruse informazioni false, Display forze inesistenti
+> Feint: attacco simulato o diversivo con contatto con il nemico. Demonstration: mostrare forze senza contatto con il nemico. Ruse: presentare deliberatamente informazioni false. Display: mostrare forze o sistemi che non esistono (es. cannoni di legno già nella guerra civile americana). Trappola tipica: confondere Feint (con contatto) e Demonstration (senza contatto).
+
+? Confronta Clausewitz e Kass & London sulla sorpresa e sull'inganno.
+~ comandante contro organizzazione, sorpresa strategica rara contro caso normale, astuzia costosa contro inganno economico, carattere contro sistema di allerta, incertezza come stato normale
+> Clausewitz analizza il singolo comandante: la sorpresa strategica è rara e si blocca nella frizione, l'astuzia è costosa e ultimo aiuto del più debole, la risposta è il carattere («come la roccia su cui si infrange l'onda»). Kass & London analizzano organizzazione e Stato: la sorpresa strategica è il caso storico normale, causata dal prisma della percezione; l'inganno è economico (Fortitude <1 %); la risposta è un sistema (allerta, decisione, azione). In comune: l'incertezza è lo stato normale e la psicologia conta più della quantità di dati.
+
+? Applica le cause del fallimento dell'intelligence all'attacco di Hamas del 7 ottobre 2023.
+~ assunti israeliani errati, segretezza di Hamas, rafforzamento della percezione, condizionamento, fiducia nella tecnologia, allarmi ignorati
+> Israele presumeva che Hamas fosse occupata ad amministrare Gaza e dissuasa, con Iran e Hezbollah come priorità (distorsione cognitiva, traditional school). Hamas mantenne una rigida segretezza, rafforzò questa percezione e forse usò il condizionamento (provocazioni seguite da calma). Nel ciclo d'intelligence: lacune HUMINT/COMINT, sottovalutazione di potenziale e intenzioni, fiducia nella superiorità tecnologica e allarmi ignorati o non trasmessi (deficit burocratici, reformist school). Risultato: poche ore o minuti di preallarme.
+
+? Spiega la catena di allerta (Warnkette) di Kass & London e perché «warning time is wasted time».
+~ indicatori, analisi, allerta, decisione, azione, decision superiority
+> La catena va da indicatori ad analisi, allerta, decisione e infine azione. Un'allerta senza decisione e azione è inutile: «Warning time is wasted time, unless action is taken». Kass & London parlano di decision superiority, cioè dominio informativo più azione risoluta. Tecnologia e intelligence attenuano i limiti della percezione umana ma non li eliminano; l'umiltà è una virtù, «hubris kills» (Hooker a Chancellorsville 1863).
+
+## Capitolo 9: Cultura e tecnologia (V9)
+
+? Chi ha introdotto nel 1977 il concetto di cultura strategica (strategische Kultur), in uno studio RAND sulla cultura strategica sovietica?
+- Alastair Iain Johnston
+- Colin Gray
+* Jack L. Snyder
+- Dmitry Adamsky
+> Jack L. Snyder 1977, «The Soviet Strategic Culture: Implications for Limited Nuclear Operations» (RAND per la US Air Force). Johnston (1995) e Adamsky (2023) hanno dato definizioni successive.
+
+? Quale rapporto ha la cultura strategica con le spiegazioni (neo)realiste, secondo le assunzioni del corso?
+- Le sostituisce completamente
+* Le integra, non le sostituisce
+- Le contraddice e le rende superflue
+- Non ha alcun rapporto con esse
+> La cultura strategica integra le spiegazioni (neo)realiste. Lantis & Howlett la vedono, in uno dei tre approcci, come variabile secondaria accanto alla pressione sistemica.
+
+? Che cosa critica Stephen Biddle nella teoria della Revolution in Military Affairs (RMA)?
+- Che la tecnologia civile non conti
+- Che i droni siano troppo costosi
+- Che la cultura strategica sia misurabile
+* Che la guerra si sviluppi in modo evolutivo, senza «armi miracolose»
+> L'RMA sostiene che nuove armi, sincronizzate con nuova dottrina, strategia e organizzazione, rivoluzionino la guerra; Biddle ne sottolinea invece il carattere evolutivo.
+
+? Che cosa distingue un'arma loitering (Loitering Weapon) da un drone?
+- È più lenta e richiede sempre un pilota
+* È una munizione che vola da sola nella zona, cerca, sceglie e segue il bersaglio, senza bisogno di un osservatore
+- Serve solo alla ricognizione
+- Può essere impiegata solo da Stati con forze aeree
+> Le loitering weapons sono munizioni ad alta permanenza; non serve un osservatore: «High-Tech-CAS per i poveri».
+
+?+ Quali dei seguenti elementi sono fonti politiche della cultura strategica?
+- Geografia
+* Esperienze storiche
+- Religione
+* Sistema politico
+- Clima
+> Fonti politiche: esperienze storiche, sistema politico, organizzazione delle forze armate, tradizione politica. Geografia e clima sono fonti materiali, la religione è una fonte ideale.
+
+?+ Quali sono i tre tratti dell'era attuale secondo Cohen (2019)?
+* Qualità prima della massa
+* Specializzazione
+* Ruolo centrale della tecnologia commerciale/civile
+- Ritorno degli eserciti di massa
+- Fine della tecnologia a doppio uso
+> Cohen: qualità prima della massa (fine degli eserciti di massa, Iraq 1991), specializzazione e ruolo centrale della tecnologia civile.
+
+?+ In quali circostanze cambia la cultura strategica?
+* In modo incrementale su lungo periodo
+* Rapidamente dopo uno shock strategico o un cambiamento geopolitico
+* Con adattamenti all'interno della cultura esistente dopo un fallimento operativo
+- Ad ogni cambio di governo
+- Automaticamente con ogni nuova tecnologia
+> La cultura strategica non è immutabile, ma cambia solo in circostanze specifiche: incrementale, rapido dopo uno shock, adattamento dopo un fallimento operativo.
+
+? Come si chiama il livello di autonomia in cui l'essere umano sorveglia un sistema d'arma e può intervenire?
+= on-the-loop|on the loop|human-on-the-loop
+> In-the-loop: decide l'essere umano; on-the-loop: l'umano sorveglia e può intervenire; out-of-the-loop: nessun intervento umano.
+
+? Quale carro armato israeliano cita Cohen come esempio di stile nazionale centrato sulla protezione dell'equipaggio, in contrasto con l'Abrams?
+= Merkava|Merkawa
+> M1A2 Abrams: veloce, deserto, potenza di fuoco e mobilità; Merkava: più lento, alture del Golan, protezione dell'equipaggio.
+
+? In quale conflitto del 2020 la superiorità dei droni fu decisiva per la vittoria dell'Azerbaigian?
+= Nagorno-Karabakh|Bergkarabach|Karabakh|Nagorno Karabakh|Haut-Karabakh
+> Nel Nagorno-Karabakh 2020 i droni, economici, semplici e con sensore e shooter nella stessa piattaforma, furono decisivi.
+
+? Spiega il concetto di cultura strategica (strategische Kultur) secondo Adamsky.
+~ valori norme credenze condivisi, narrazioni, identità collettiva, modus operandi, comunità strategica, guerra e pace
+> Secondo Adamsky (2023) la cultura strategica è un insieme di valori, norme, credenze, assunti e narrazioni condivisi (scritti, orali, formali e informali) che plasmano e talvolta determinano l'identità collettiva, gli istinti e il modus operandi di una comunità strategica nelle questioni di guerra e pace. Integra il realismo senza sostituirlo. Le fonti sono materiali, politiche e ideali. Sfida: l'etnocentrismo nell'analisi.
+
+? Spiega il concetto di Revolution in Military Affairs (RMA) e la critica a esso.
+~ nuove armi, sincronizzazione con dottrina e organizzazione, cambiamento rivoluzionario, Biddle evolutivo, precisione solo contro avversari inferiori
+> L'RMA afferma che nuove armi, in sincronia con nuova dottrina, strategia e organizzazione, cambiano la guerra in modo rivoluzionario. Stephen Biddle critica: la guerra evolve, non ci sono armi miracolose. Cohen nota che la precisione dal 1991 è stata testata solo contro avversari inferiori. La ricerca attuale mette sempre più in dubbio l'RMA come approccio dominante.
+
+? Applica il concetto di cultura strategica a Russia, Giappone e Stati Uniti.
+~ Russia accerchiamento, ritorno all'approccio collaudato dopo il 2022, Giappone antimilitarista, ripensamento dopo l'11 settembre, USA tecnologia e precisione invece della massa
+> Russia: percezione di minaccia (stabilità politica, accerchiamento) dalla storia, basi materiali (risorse, capitale umano) e ritorno all'approccio collaudato dopo il fallimento iniziale del 2022. Giappone: antimilitarista come conseguenza della Seconda guerra mondiale, ripensamento dopo l'11 settembre, il programma nucleare nordcoreano e le ambizioni cinesi. USA: interessi globali, superiorità tecnologica e precisione invece della massa, unilateralismo e prelazione dopo l'11 settembre.
+
+? Da dove viene la tecnologia militare secondo Cohen? Spiega le quattro spiegazioni.
+~ industria civile, form follows function, form follows failure, spiegazioni non razionali
+> Cohen propone quattro spiegazioni, nessuna sufficiente da sola: frutti dell'industria civile; form follows function (la missione la richiede); form follows failure (Petroski: fallimento della tecnica esistente); spiegazioni non razionali (ad es. piloti contrari agli UAV). Gli stili nazionali (Abrams contro Merkava) mostrano che anche la cultura influisce sulla tecnologia.
+
+? Confronta l'influenza della cultura strategica e della tecnologia sulla strategia.
+~ cultura storia e valori, difficile da misurare, tecnologia decisiva l'integrazione, RMA contro evoluzione, nessuna spiega da sola, capacità di adattamento
+> La cultura (storia, valori, istituzioni) plasma le decisioni, cambia raramente ed è difficile da misurare. La tecnologia conta soprattutto per la sua integrazione (Cohen); il dibattito è tra RMA e evoluzione (Biddle), con dual-use e droni. Cultura e tecnologia si influenzano (stili nazionali Abrams/Merkava). Né la tecnica né la cultura spiegano da sole la strategia; centrale è la capacità di adattamento.
+
+## Capitolo 10: Guerra terrestre (V10)
+
+? Nella campagna d'occidente del 1940, quanti carri armati avevano gli Alleati e la Germania?
+- Germania 4204, Alleati 2439
+* Alleati 4204, Germania 2439
+- Alleati e Germania circa 3000 ciascuno
+- Alleati 2439, Germania 3578
+> I tedeschi erano numericamente inferiori in carri (2439 contro 4204), cannoni e aerei: vinsero grazie a organizzazione, comando, radio, mobilità e sorpresa, non alla massa (Frieser, «Blitzkrieg-Legende»).
+
+? Che cosa significa «opacità» (Opazität) tra le proprietà della terra secondo Tuck?
+- La terra non è un mezzo uniforme
+- Il movimento è più lento e logorante
+* Il terreno blocca osservazione e campi di tiro e può attenuare la potenza di fuoco nemica
+- La terra è modificabile dall'azione umana
+> Le opzioni sbagliate descrivono variabilità, resistenza e modificabilità. Esempi di opacità: Ardenne 1940/1944, Malesia 1941.
+
+? Quale critica comune viene mossa a Fuller, Liddell Hart e Miksche?
+- Sopravvalutavano la fanteria
+- Ignoravano i carri armati
+* Sottovalutavano il ruolo dell'aviazione (Luftwaffe)
+- Rifiutavano la guerra di movimento
+> Tutti e tre sottovalutarono l'arma aerea; a Fuller si rimprovera anche di esagerare carri e shock, a Liddell Hart di aver copiato l'idea di paralisi da Fuller.
+
+? Contro che cosa dovevano dirigersi i carri armati nel «Plan 1919» di Fuller?
+- Contro la fanteria nemica in trincea
+* Rapidamente e in profondità contro i centri di comando («Brain»)
+- Contro le città per spezzare il morale civile
+- Contro la flotta nemica nei porti
+> Fuller (memo «Attack by Paralyzation», 1918): carri in massa contro quartier generali, logistica e C2, per provocare shock, panico e crollo di logistica e morale.
+
+?+ Quali sono le quattro proprietà della sfera operativa terrestre secondo Tuck? (scegli quelle corrette)
+* Variabilità (Variabilität)
+* Resistenza (Widerstand)
+- Trasparenza
+- Uniformità
+* Modificabilità (Veränderlichkeit)
+> Le quattro proprietà sono variabilità, opacità, resistenza e modificabilità. «Trasparenza» e «uniformità» sono il contrario di opacità e variabilità.
+
+?+ Quale fase appartiene alla teoria del Blitzkrieg di Miksche?
+- Bombardamento strategico delle città
+* Movimento a tenaglia (Zangenbewegung)
+- Guerra di logoramento statica
+- Assedio delle fortezze
+> Fasi di Miksche («Flächen- und Lückentaktik»): infiltrazione motorizzata, ricerca dei punti deboli e concentrazione, movimento a tenaglia, aggiramento con attacchi laterali.
+
+?+ Quali innovazioni della rivoluzione del campo di battaglia nella Prima guerra mondiale sono datate correttamente?
+* Carri armati dal 1916
+* Truppe d'assalto (Stosstruppen) dal 1915
+- Carri armati dal 1912
+* Armi chimiche dal 1914
+- Difesa elastica in profondità dal 1918
+> Armi chimiche dal 1914, truppe d'assalto dal 1915, carri e «difesa flessibile di superficie» dal 1916.
+
+? Quale autore scrisse: «Attaccare i nervi di un esercito, e attraverso di essi la volontà del suo comandante, è più redditizio che fare a pezzi i corpi dei suoi uomini»?
+= Fuller|J. F. C. Fuller|John Frederick Charles Fuller
+> J. F. C. Fuller, primo ufficiale di stato maggiore del Royal Tank Corps, pioniere della guerra di movimento basata sui carri.
+
+? Quale autore analizzò e rese popolare nel 1942 il termine «Blitzkrieg»?
+= Miksche|F. O. Miksche|Ferdinand Otto Miksche
+> F. O. Miksche, «Blitzkrieg» (1942); il termine ufficiale era «Flächen- und Lückentaktik».
+
+? Come si chiamava il piano tedesco della campagna d'occidente del 1940?
+= Sichelschnitt|Sichelschnittplan|colpo di falce|coup de faucille
+> Sichelschnittplan: avanzata sorprendente di unità meccanizzate, aggiramento, accerchiamento e distruzione in battaglie di accerchiamento (Kesselschlachten) da parte della fanteria.
+
+? Spiega le quattro proprietà della terra come sfera operativa secondo Tuck e perché la terra resta strategicamente dominante.
+~ variabilità, opacità, resistenza, modificabilità, territorio, controllo su persone e risorse
+> Variabilità: la terra non è un mezzo uniforme (geografia, vegetazione, densità di popolazione). Opacità: il terreno blocca osservazione e tiro e attenua la potenza di fuoco. Resistenza: movimento più lento e logorante, il terreno incanala le operazioni. Modificabilità: l'uomo può cambiarla (fortificazioni, infrastrutture). La terra domina perché i massimi interessi di sicurezza sono legati al territorio e il suo controllo dà controllo su risorse psicologiche, simboliche e culturali.
+
+? Spiega il concetto di Blitzkrieg secondo Miksche e applicalo alla campagna del 1940.
+~ infiltrazione motorizzata, punti deboli e concentrazione, tenaglia, aggiramento laterale, Sichelschnitt, inferiorità numerica tedesca
+> Miksche descrive quattro fasi: infiltrazione motorizzata (comando per obiettivi), ricerca dei punti deboli e concentrazione per la superiorità locale, movimento a tenaglia, aggiramento con attacchi laterali. Nel 1940 il piano Sichelschnitt sfruttò sorpresa e mobilità attraverso le Ardenne. I tedeschi avevano meno carri (2439 contro 4204), ma il Panzer IV era superiore per mobilità, autonomia, radio e integrazione nelle divisioni corazzate. Decisero organizzazione, comando e sorpresa, non la massa.
+
+? Spiega il concetto di attacco per paralisi (Attack by Paralyzation) di Fuller.
+~ Plan 1919, carri in massa, centri di comando Brain, shock e panico, nervi e volontà del comandante, ignora l'aviazione
+> Nel memo del 1918 e nel Plan 1919 Fuller voleva che carri impiegati in massa penetrassero rapidamente e in profondità fino ai comandi (il «Brain»), invece di combattere la fanteria. L'obiettivo erano quartier generali, logistica e C2, per provocare shock, panico e collasso di logistica e morale. «Attaccare i nervi di un esercito» e la volontà del comandante. Critica: esagera carri e shock e ignora l'aviazione.
+
+? Confronta Fuller e Liddell Hart come teorici della guerra di movimento.
+~ Fuller paralisi dei comandi, carri in massa, Liddell Hart approccio indiretto, punto più debole, dislocazione, idea di paralisi copiata da Fuller
+> Fuller è il precursore della guerra di movimento con carri e dell'attacco indiretto a C2, logistica e morale (Plan 1919). Liddell Hart chiede anch'egli la guerra di manovra contro i fronti irrigiditi, cercando in modo indiretto il punto più debole e dislocando il nemico per vincere (quasi) senza combattere: il «Sun Tzu del XX secolo». Critica: Liddell Hart ha copiato da Fuller l'idea di paralisi; entrambi sottovalutano l'aviazione.
+
+? Spiega i concetti di Landpower, logoramento (Attrition) e manovra (Manöver).
+~ Landpower più ampio delle forze terrestri, controllo su terra risorse e persone, logoramento perdite umane e materiali, statico Prima guerra mondiale, manovra movimento
+> Landpower è più ampio delle sole forze terrestri: per la US Army è la capacità, con minaccia, forza o occupazione, di ottenere, mantenere e sfruttare il controllo su terra, risorse e persone. Il logoramento (Attrition) logora il nemico con perdite umane e materiali, in modo statico come nella Prima guerra mondiale. La manovra cerca invece il successo con movimento, velocità e attacco ai punti deboli (Fuller, Liddell Hart, Blitzkrieg).
+
+## Capitolo 11: Guerra navale (V11)
+
+? Che cosa distingue il controllo del mare (Sea Control) dalla negazione del mare (Sea Denial)?
+* Sea Control significa usare un'area di mare per un certo tempo per i propri scopi (e se necessario negarla); Sea Denial significa solo impedirne l'uso al nemico
+- Sea Control è permanente e totale, Sea Denial è temporaneo
+- Sea Denial è la strategia delle grandi potenze, Sea Control quella dei deboli
+- Sono sinonimi nella dottrina britannica BR1806
+> Sea Control (BR1806, 2004) è limitato nel tempo e nello spazio; Sea Denial nega l'uso al nemico senza averlo per sé: strategia del più debole (Jeune École, sottomarini, A2AD).
+
+? Che cosa indica il concetto di «fleet-in-being»?
+- Una flotta che cerca sempre la battaglia decisiva
+- Una flotta mercantile armata
+* Una flotta che agisce senza combattere, evitando la battaglia decisiva e vincolando risorse nemiche
+- La flotta di riserva in tempo di pace
+> Concetto di Torrington (XVII sec.): la flotta non deve combattere per essere efficace; esempio la corazzata Tirpitz nell'Altafjord 1942–44.
+
+? Qual era il fine (ends) della Jeune École?
+- Il Sea Power come status di potenza mondiale
+- Il comando del mare tramite il controllo delle comunicazioni
+* Negare il mare al nemico (sea denial) con mezzi asimmetrici
+- La battaglia decisiva con corazzate
+> Jeune École: guerra al commercio con siluri, mine e piccole unità economiche; per attori con mezzi limitati; poi principio della guerra sottomarina tedesca.
+
+? Come vedeva Mahan la guerra al commercio (Handelskrieg)?
+- Come il mezzo principale per vincere una guerra navale
+* Come non decisiva per la guerra
+- Come compito esclusivo delle corazzate
+- Come la base della sua teoria del Sea Power
+> Per Mahan decisiva era la concentrazione della flotta e la distruzione della flotta nemica; la guerra al commercio non decideva la guerra.
+
+?+ Quali elementi appartengono alla teoria di Mahan?
+* Concentrazione della flotta e offensiva strategica
+* Battaglia decisiva («seek out and destroy»)
+- Difensiva strategica con offensiva operativa
+* Blue Water Navy, soprattutto corazzate
+- Siluri e mine contro le navi mercantili
+> «Difensiva strategica con offensiva operativa» è Corbett, «siluri e mine» è la Jeune École.
+
+?+ Quali affermazioni su Corbett sono corrette?
+* Command of the Sea = controllo delle comunicazioni marittime (SLOCs)
+- Era un avversario radicale di Mahan e rifiutava la distruzione della flotta
+* Flotta ed esercito vanno inseriti in un unico piano di guerra
+- Puntava sulla concentrazione permanente di tutte le corazzate
+> Corbett mitiga Mahan senza esserne avversario: d'accordo in principio, ma il contesto conta e il rischio dell'offensiva va ponderato.
+
+?+ Che cosa significano i due elementi del concetto A2AD?
+- Anti-Access: distruzione della flotta nemica in porto
+* Anti-Access: negare o ritardare l'accesso all'area d'impiego
+- Area Denial: occupazione permanente di una zona costiera
+* Area Denial: limitare la libertà d'azione nell'area d'impiego
+- Area Denial: blocco del commercio mondiale
+> A2AD = Anti-Access (accesso all'area) + Area Denial (libertà d'azione nell'area); è una forma di sea denial.
+
+? Quale stratega navale vedeva il comando del mare nel controllo delle comunicazioni marittime?
+= Corbett|Julian Corbett|Sir Julian Corbett
+> Julian Corbett (1854–1922): Command of the Sea = controllo delle SLOCs tramite basi e convogli.
+
+? Come si chiama l'opera di Mahan del 1890 che studia la lotta per il mare di Spagna, Paesi Bassi, Francia e Gran Bretagna?
+= The Influence of Sea Power upon History|Influence of Sea Power upon History|The Influence of Sea Power|Influence of Sea Power
+> Il libro di saggistica americano più influente del XIX secolo; influenzò Roosevelt, Churchill, Guglielmo II e Tirpitz e portò alla corsa agli armamenti navali.
+
+? Come si chiamano, in inglese, le vie di comunicazione marittime al centro del controllo del mare?
+= SLOCs|SLOC|Sea Lines of Communication|Sea Lines of Communications
+> Le Sea Lines of Communication (stretti, canali) sono al centro di Sea Control e della teoria di Corbett.
+
+? Spiega il concetto di Sea Control e distinguilo dalla Sea Denial.
+~ libertà d'azione, area di mare per un periodo, negarne l'uso al nemico, SLOCs, Sea Denial solo negare, strategia del più debole
+> Secondo BR1806 Sea Control è la condizione in cui si ha libertà d'azione di usare un'area di mare per i propri scopi per un certo periodo e, se necessario, di negarne l'uso al nemico; al centro stanno le SLOCs. È limitato nel tempo e nello spazio. La Sea Denial invece nega solo l'uso al nemico senza poterlo usare per sé: è la strategia del più debole (Jeune École, sottomarini, A2AD).
+
+? Spiega il concetto di Sea Power in Mahan.
+~ capacità di guerra navale, concentrazione e battaglia decisiva, status e grand strategy, commercio pacifico, colonie e basi, circolo commercio benessere flotta
+> Mahan intende il Sea Power in due sensi: come capacità di guerra navale («military strength afloat»: concentrazione, offensiva, battaglia decisiva, blocchi dei porti) e come status/grand strategy («peaceful and extensive commerce»: produzione, trasporto, colonie, mercati). Ne risulta un circolo di commercio, benessere e flotta. Mezzi: Blue Water Navy con corazzate, marina mercantile, basi, colonie.
+
+? Confronta Mahan, Corbett e la Jeune École (ends, ways, means).
+~ Mahan Sea Power e battaglia decisiva, Corbett Command of the Sea e SLOCs, difensiva strategica, Jeune École sea denial, siluri e mine, attori deboli
+> Mahan: fine il Sea Power; vie concentrazione, offensiva, battaglia decisiva; mezzi corazzate; per grandi potenze navali. Corbett: fine il Command of the Sea come controllo delle comunicazioni; vie basi e convogli, difensiva strategica con offensiva operativa, dispersione, flotta ed esercito insieme; mezzi incrociatori, fregate; per potenze con fini limitati. Jeune École: fine sea denial; via asimmetrica contro il commercio; mezzi siluri, mine, piccole unità; per attori deboli.
+
+? Spiega lo spettro delle missioni delle marine dopo la Guerra fredda e le sfide attuali.
+~ ruolo diplomatico, ruolo di polizia marittima, ruolo militare, A2AD, dominio US Navy in discussione, sistemi senza equipaggio
+> Secondo l'Australian Maritime Doctrine 2010: ruolo diplomatico («showing the flag», diplomazia delle cannoniere), ruolo di polizia (protezione delle rotte, sovranità, risorse) e ruolo militare (proiezione di potenza a terra, sea control, sea denial, ricognizione). Il mare copre il 70 % della superficie terrestre e porta l'80 % del commercio. Sfide: A2AD, dominio della US Navy messo in discussione (Cina), tendenza ai sistemi senza equipaggio; la Jeune École guadagna importanza.
+
+? Secondo Maurer (2023), in che senso Corbett «mitiga» Mahan? Spiega.
+~ d'accordo sulla distruzione della flotta, il contesto conta, ponderare il rischio dell'offensiva, giudizio ragionato, flotta ed esercito in un piano
+> Corbett non è un avversario di Mahan: concorda che distruggere la flotta nemica sia di solito la soluzione migliore. Ma per lui il contesto conta e il rischio dell'offensiva va ponderato: «the maxim of seeking out must not be permitted to displace well-reasoned judgment». La guerra navale è parte della strategia complessiva, con flotta ed esercito in un unico piano di guerra.
+
+## Capitolo 12: Guerra aerea (V12)
+
+? Quale ripartizione della forza aerea chiedeva Mitchell?
+- 60 % bombardieri, 20 % caccia, 20 % aerei d'attacco al suolo
+- Il numero massimo di bombardieri, caccia solo in proporzione al nemico
+* 60 % caccia, 20 % bombardieri, 20 % aerei d'attacco al suolo
+- 50 % caccia, 50 % bombardieri
+> Mitchell: 60/20/20 con prevalenza di caccia. Il «massimo numero di bombardieri» è invece la richiesta di Douhet.
+
+? Secondo Douhet, dove va distrutta per prima l'aviazione nemica?
+* Al suolo
+- In aria, in combattimento aereo
+- Nelle fabbriche di aerei, dopo aver spezzato il morale
+- Non va distrutta: basta difendersi con la contraerea
+> Douhet: prima distruggere l'aviazione nemica al suolo, poi bombardare per spezzare il morale civile. Mitchell: distruggerla in aria, poi colpire il potenziale bellico.
+
+? Che cosa concluse Robert Pape sull'efficacia dei bombardamenti strategici?
+- Il punishment contro la popolazione è la forma più efficace
+- La decapitation dei vertici decide di regola la guerra
+* Punishment e decapitation funzionano poco; più efficace è il denial contro la capacità militare
+- I bombardamenti strategici sono sempre decisivi
+> Pape: bombardamenti strategici perlopiù inefficaci; il denial colpisce la capacità militare di raggiungere gli obiettivi; il supporto aereo di precisione dà un contributo limitato (Iraq 1991, Kosovo 1999, Iraq 2003).
+
+? In quale guerra avvenne il primo impiego militare di aerei?
+- Prima guerra mondiale, 1914
+* Guerra italo-turca, 1911/12
+- Guerra russo-giapponese, 1904/05
+- Guerre balcaniche, 1913
+> Primo impiego militare di aerei nella guerra italo-turca 1911/12; nella Prima guerra mondiale li usavano tutte le principali parti.
+
+?+ Quali sono, dall'interno verso l'esterno, i primi due anelli dei «Five Rings» di Warden?
+* Leadership/C2
+* Infrastruttura critica (energia, petrolio/gas)
+- Truppe sul campo
+- Popolazione
+- Industria degli armamenti
+> Anelli dall'interno: (1) leadership/C2, (2) infrastruttura critica, (3) infrastruttura (ponti, strade, ferrovie), (4) popolazione, (5) truppe sul campo.
+
+?+ Quali posizioni condividevano Douhet e Mitchell?
+* La superiorità aerea decide vittoria e sconfitta
+* Serve un'aviazione indipendente
+- Le forze navali sono obsolete
+- Il morale della popolazione civile è il bersaglio principale
+* La difesa contro le flotte di bombardieri è impossibile
+> In comune: superiorità aerea decisiva, guerra aerea offensiva, difesa impossibile, aviazione indipendente. Solo Mitchell riteneva obsolete le marine; solo Douhet puntava sul morale civile.
+
+?+ Che cosa comprende l'«Afghan Model»?
+* Potenza aerea (Air Power)
+* Forze speciali
+* Alleati locali
+- Grandi contingenti di truppe terrestri occidentali
+> Air Power + forze speciali + alleati locali: Afghanistan 2001, Libia 2011, Siria/Iraq dal 2014, con un bilancio altalenante.
+
+? Quale teorico definì il comando dell'aria come «impedire al nemico di volare mantenendo per sé la capacità di volare»?
+= Douhet|Giulio Douhet
+> Giulio Douhet, 1921: «To have command of the air means to be in a position to prevent the enemy from flying while retaining the ability to fly oneself.»
+
+? Quale architetto della campagna aerea del 1991 sviluppò il modello dei «Five Rings»?
+= Warden|John Warden|John A. Warden
+> John Warden: il nemico come sistema, attacco parallelo invece che seriale, per ottenere la paralisi strategica.
+
+? Con quale sigla si indica l'appoggio aereo ravvicinato (Luftnahunterstützung)?
+= CAS|Close Air Support
+> Tipi d'impiego: CAS (Close Air Support), (B)AI ((Battlefield) Air Interdiction) e Strategic Attack (bombardamento strategico).
+
+? Confronta Douhet e Mitchell.
+~ al suolo contro in aria, morale civile contro potenziale bellico, massimo bombardieri contro 60/20/20, sostituisce contro integra, aviazione indipendente
+> Douhet distrugge l'aviazione nemica al suolo, poi bombarda per spezzare il morale civile (anche bombe incendiarie e gas), vuole il massimo di bombardieri e vede terra e mare solo in difesa: l'aviazione sostituisce le altre forme di guerra (rivoluzionario, Sloan). Mitchell la distrugge in aria, poi colpisce il potenziale bellico (industria), vuole 60/20/20, ritiene il supporto aereo necessario all'esercito e la marina obsoleta: l'aviazione integra («everything begins and ends on the ground»). In comune: aviazione indipendente e difesa impossibile, smentite nella Seconda guerra mondiale.
+
+? Spiega il modello dei «Five Rings» di Warden e la paralisi strategica.
+~ nemico come sistema, cinque anelli, leadership al centro, attacco parallelo, paralisi strategica, Golfo 1991
+> Warden vede il nemico come un sistema di cinque anelli concentrici: leadership/C2, infrastruttura critica, infrastruttura, popolazione, truppe sul campo. Con l'attacco parallelo (simultaneo invece che seriale), reso possibile da munizioni di precisione, si colpisce soprattutto il centro per ottenere la paralisi strategica. Fu architetto della campagna aerea del 1991. Pape critica: i bombardamenti strategici sono perlopiù inefficaci, conta il denial.
+
+? Spiega il concetto di comando dell'aria (command of the air) e i tre tipi d'impiego del potere aereo.
+~ impedire al nemico di volare, volare noi stessi, CAS, Air Interdiction, Strategic Attack, ruolo di supporto o indipendente
+> Per Douhet comandare l'aria significa impedire al nemico di volare mantenendo la propria capacità di volare. Tipi d'impiego: CAS (appoggio aereo ravvicinato alle truppe), (B)AI (interdizione del campo di battaglia) e Strategic Attack (bombardamento strategico). La questione centrale è se il potere aereo abbia un ruolo di supporto o indipendente, strategico o tattico-operativo. La USAF 2015 include aria, spazio e cyberspazio.
+
+? Valuta le previsioni di Douhet e Mitchell alla luce della Seconda guerra mondiale e delle guerre recenti.
+~ difesa aerea efficace, morale non spezzato, non decisivo da solo, efficace nella cooperazione interforze, droni non sostituiscono, evolutivo non rivoluzionario
+> Nella Seconda guerra mondiale (bombardamenti notturni RAF, attacchi diurni USAAF) le previsioni risultarono in gran parte errate: la difesa aerea funzionava, il morale non si spezzò, la guerra aerea non decise da sola. L'effetto dei bombardamenti strategici fu sopravvalutato, la difesa aerea sottovalutata. L'Air Power è efficace e indispensabile in combinazione, ma raramente decide da solo; in Ucraina nessuna parte ha la superiorità aerea duratura. I droni non sono ancora un sostituto degli aerei da combattimento; lo sviluppo è evolutivo.
+
+? Spiega il ruolo dei droni nella guerra aerea attuale: rivoluzione o no?
+~ diffusione tra Stati e attori non statali, Nagorno-Karabakh e Ucraina, ambiente non permissivo, saturazione della difesa aerea, nessun sostituto degli aerei da combattimento, antiterrorismo a basso rischio
+> I droni da combattimento si diffondono tra Stati e attori non statali; dopo Nagorno-Karabakh e Ucraina c'è molto hype. Ma in un ambiente non permissivo sono impiegabili solo in modo limitato (Bayraktar TB-2). I droni d'attacco possono saturare la difesa aerea; nell'antiterrorismo riducono il rischio, ma serve coordinamento con le forze terrestri. Conclusione del corso: non sono ancora un sostituto degli aerei da combattimento; la prossima generazione (Loyal Wingman) è in sviluppo.
+
+## Capitolo 13: Strategia nucleare e armi di distruzione di massa (V13)
+
+? Che cosa afferma il teorema di Healey?
+* Basta il 5 % di credibilità della rappresaglia americana per dissuadere i russi, ma ne serve il 95 % per rassicurare gli europei
+- Basta il 5 % di credibilità per rassicurare gli europei, ma ne serve il 95 % per dissuadere i russi
+- Il 95 % delle armi nucleari serve alla deterrenza, il 5 % all'impiego
+- Una capacità di secondo colpo del 5 % basta per la stabilità
+> Il teorema di Healey illustra il problema della deterrenza estesa: rassicurare gli alleati è molto più difficile che dissuadere l'avversario.
+
+? Chi annunciò nel 1954 la dottrina della Massive Retaliation?
+- Kissinger
+- Osgood
+* Dulles
+- Schelling
+> John Foster Dulles, 12.1.1954: rappresaglia «at places and with means of its own choosing». Kissinger e Osgood sono legati a Limited War e Flexible Response, Schelling alla «threat that leaves something to chance».
+
+? Quale componente della triade nucleare è considerata la spina dorsale del secondo colpo, perché difficile da localizzare?
+- I bombardieri strategici
+- I missili intercontinentali (ICBM)
+* I sottomarini
+- I missili da crociera tattici
+> Sottomarini: difficili da localizzare e ad alta capacità; svantaggi: lenti, comunicazione subacquea difficile, costosi.
+
+? Quale critica principale fu rivolta alla Massive Retaliation?
+- Era troppo costosa in armi convenzionali
+* Era poco credibile, perché il prezzo era troppo alto per conflitti limitati
+- Rinunciava alla capacità di secondo colpo
+- Escludeva la deterrenza estesa agli alleati
+> Adatta solo alla guerra illimitata, quindi poco credibile; da qui Limited War e Flexible Response (Kissinger, Osgood).
+
+?+ Quali vantaggi e svantaggi della triade nucleare sono abbinati correttamente?
+* Bombardieri: richiamabili dopo il decollo, ma abbattibili
+- ICBM: mobili e difficili da colpire, ma lenti
+* ICBM: velocissimi e difficili da intercettare, ma immobili nei silos
+- Sottomarini: facili da localizzare, ma con comunicazioni eccellenti
+> Bombardieri: rapidamente disponibili e richiamabili, ma abbattibili; ICBM: veloci, difficili da intercettare, ma immobili; sottomarini: difficili da localizzare, ma comunicazione difficile.
+
+?+ Quali sono, secondo il corso, le funzioni effettive delle armi nucleari nel seconda era nucleare?
+* Deterrenza
+* Stabilizzazione del regime
+* Prestigio e influenza
+- Vincere rapidamente guerre convenzionali
+- Sostituire le forze armate convenzionali
+> Funzioni effettive: deterrenza, stabilizzazione del regime, prestigio/influenza e prevenzione della proliferazione all'interno delle alleanze. Funzioni dichiarate: deterrenza, libertà d'azione.
+
+?+ Quali affermazioni su Kort (2010) e sulle armi chimiche e biologiche sono corrette?
+* Le armi di distruzione di massa sono nucleari, chimiche e biologiche
+- Le armi chimiche e biologiche sono considerate di «1° livello» per il loro effetto letale sicuro
+* Contro armi chimiche e biologiche aiuta la protezione (maschere, vaccinazione)
+- Il TNP (NPT) del 1968 è stato firmato da tutti gli Stati senza lacune
+> Nucleari = «1° livello»; chimiche/biologiche = «2° livello», dipendenti da meteo e impiego. NPT 1968 con 189 Stati, ma con lacune (Iran, Corea del Nord).
+
+? Quale autore scrisse nel 1946 che lo scopo principale dell'apparato militare non doveva più essere vincere le guerre, ma evitarle?
+= Brodie|Bernard Brodie
+> Bernard Brodie, «The Absolute Weapon» (1946): «From now on, its chief purpose must be to avert them.»
+
+? Quale autore formulò la «threat that leaves something to chance» (deterrenza mediante irrazionalità)?
+= Schelling|Thomas Schelling|Thomas C. Schelling
+> Schelling (1966): la decisione non è completamente nelle mani di chi minaccia. Freedman (1989) critica: «C'est magnifique … mais ce n'est pas la stratégie.»
+
+? Come si chiamava la bomba al plutonio a implosione (21 kt) sganciata su Nagasaki il 9.8.1945?
+= Fat Man|Fatman
+> «Fat Man» (plutonio, implosione, 21 kt, Nagasaki); «Little Boy» (uranio, principio a cannone, 15 kt, Hiroshima 6.8.1945).
+
+? Spiega il concetto di deterrenza (Abschreckung), distinguendo deterrenza estesa, by denial e by punishment.
+~ minaccia di un danno, convincere a non usare la forza, deterrenza estesa per un alleato, by denial negare il successo, by punishment costi insostenibili, Healey
+> La deterrenza convince un avversario a non usare la forza minacciando un danno potenziale. La deterrenza estesa lo convince a non usarla contro un alleato (problema: teorema di Healey 5 %/95 %). Deterrence by denial nega al nemico il successo; deterrence by punishment minaccia costi insostenibili. Brodie 1946: lo scopo militare diventa evitare le guerre.
+
+? Spiega il concetto di capacità di secondo colpo (Second Strike Capability) e il ruolo della triade nucleare.
+~ difesa illusoria, rappresaglia credibile, sopravvivenza e affidabilità, stabilità, bombardieri ICBM sottomarini, paradosso
+> Poiché la difesa contro un attacco nucleare è illusoria, serve una minaccia credibile di rappresaglia. Una capacità di secondo colpo sopravvivibile e affidabile garantisce stabilità (paradosso: la vulnerabilità reciproca stabilizza). Mezzo: la triade di bombardieri (richiamabili, abbattibili), ICBM (veloci, immobili) e sottomarini (difficili da localizzare, comunicazione difficile), che si compensano a vicenda.
+
+? Confronta la Massive Retaliation e la Flexible Response.
+~ Dulles 1954, rappresaglia massiccia a scelta propria, tutto o niente, poco credibile, Kissinger e Osgood, guerra limitata
+> Massive Retaliation (Dulles 1954): deterrenza con la minaccia di rappresaglia massiccia «at places and with means of its own choosing», «more basic security at less cost»; richiede secondo colpo e credibilità, ma è tutto o niente e quindi poco credibile per conflitti limitati. Flexible Response / Limited War (Kissinger, Osgood): rendere possibile una guerra limitata, anche con armi nucleari tattiche; Osgood: il containment richiede prontezza alla guerra convenzionale limitata. Critica: «It takes two to keep a war limited».
+
+? In che cosa la strategia nucleare si distingue dalle concezioni strategiche convenzionali? Spiega con i paradossi nucleari.
+~ evitare la guerra invece di vincerla, scienza ipotetica, deterrenza centrale, secondo colpo garantito stabilizza, irrazionalità aumenta credibilità, comunicazione delle intenzioni
+> Per Brodie lo scopo non è più vincere ma evitare le guerre. La strategia nucleare è una «scienza altamente ipotetica (per fortuna!)» basata su assunti teorici, con la deterrenza al centro e l'interazione e la comunicazione delle intenzioni come elementi decisivi. Paradossi: la capacità di secondo colpo garantita crea stabilità; l'irrazionalità aumenta la credibilità (Schelling); la deterrenza estesa (Healey). Domanda aperta: resiste il tabù nucleare nel seconda era nucleare?
+
+? Distingui le armi nucleari dalle armi chimiche e biologiche secondo Kort (2010).
+~ nucleari onda d'urto calore radiazioni, 1° livello, chimiche e biologiche 2° livello, dipendenti da meteo, effetto ritardato, protezione possibile
+> Le armi nucleari (fissione o fusione) agiscono con onda d'urto, calore e radiazioni: «1° livello», con effetto letale sicuro e vettori precisi. Le armi chimiche (tossicità: agenti nervini, vescicanti, soffocanti) e biologiche (patogeni, tossine, spesso effetto ritardato) sono di «2° livello», dipendenti da meteo e impiego, e contro di esse aiuta la protezione (maschere, vaccinazione). Un agente da solo non è ancora un'arma: serve un vettore. B e C sono ampiamente messe al bando e producono meno teoria.

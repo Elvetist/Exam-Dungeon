@@ -1,0 +1,1127 @@
+# Materia: Konfliktforschung I
+## Capitolo 1: Concetti e dati (W2)
+
+? Come definisce il corso la violenza politica (politische Gewalt)?
+- Ogni forma di danno, compresa la violenza strutturale (strukturelle Gewalt) come la povertà
+* Danno fisico diretto inflitto a persone da altre persone per scopi politici
+- Qualsiasi uso della forza che causi almeno 25 morti all'anno
+- Soltanto la violenza armata tra governi di Stati sovrani
+> La violenza politica è un danno fisico diretto a scopi politici. La violenza strutturale (p. es. povertà prodotta dalle strutture) è esplicitamente esclusa dalla definizione.
+
+? Secondo l'UCDP, da quale soglia un conflitto armato diventa una guerra (Krieg)?
+- 25 morti in combattimento (Gefechtstote) all'anno
+- 100 morti in combattimento all'anno
+- 500 morti in combattimento all'anno
+* 1000 morti in combattimento all'anno
+- 10 000 morti in combattimento all'anno
+> Conflitto da 25, guerra da 1000 morti in combattimento per anno solare. Un conflitto statale con 2000 morti è quindi una guerra (Probeprüfung).
+
+? Chi è considerato il pioniere della ricerca quantitativa sulla guerra?
+- J. David Singer
+- Carl von Clausewitz
+* Lewis Fry Richardson
+- Charles Tilly
+> Lewis Fry Richardson (1881–1953) è il pioniere della ricerca quantitativa sulla guerra. Singer ha fondato il progetto Correlates of War (COW).
+
+? Che cos'è un conflitto intrastatale internazionalizzato (internationalisiert innerstaatlich) secondo l'UCDP?
+- Un conflitto tra due Stati in cui intervengono anche organizzazioni internazionali
+- Un conflitto tra due gruppi armati non statali di Paesi diversi
+- Una guerra coloniale contro un territorio fuori dal sistema degli Stati
+* Un conflitto tra governo e ribelli in cui truppe di uno Stato terzo combattono da una parte
+> Internazionalizzato significa intrastatale più truppe straniere. Le guerre coloniali sono invece conflitti extrasistemici.
+
+? Quale dataset fornisce dati geocodificati su eventi di violenza politica e anche su proteste, dal 1997?
+- COW (Correlates of War)
+* ACLED
+- EPR (Ethnic Power Relations)
+- V-Dem
+> ACLED (Armed Conflict Location & Event Data) registra combattimenti, esplosioni, violenza contro civili, proteste e sommosse. COW usa la soglia 1000 e i MID, EPR misura l'accesso al potere dei gruppi etnici.
+
+? Quale affermazione sulle tendenze 2025 (Davies et al. 2026) è corretta?
+- I conflitti non statali hanno raggiunto un nuovo record
+- I conflitti interstatali sono scesi da 8 a 4
+- Il numero di morti è stato il più alto mai registrato dal 1946
+- La violenza unilaterale è diminuita grazie alla fine della guerra in Sudan
+* La violenza unilaterale (einseitige Gewalt) si è quintuplicata, soprattutto in Sudan
+> Nel 2025 la violenza unilaterale passa da 14 300 a 76 500 morti (Sudan, RSF). I conflitti interstatali raddoppiano da 4 a 8, i non statali calano; i 244 600 morti sono il secondo valore più alto dal 1994.
+
+?+ Quali affermazioni sull'UCDP sono corrette? (Probeprüfung)
+* L'UCDP distingue conflitti statali, conflitti non statali e violenza unilaterale
+- Esistono conflitti «interstatali internazionalizzati»
+* Un conflitto statale con 2000 morti in combattimento è una guerra
+- I conflitti statali non richiedono un oggetto del contendere (Streitgegenstand)
+- Nei conflitti non statali una delle parti può essere il governo
+> Corrette: tre tipi e 2000 morti = guerra. Non esistono conflitti interstatali internazionalizzati, i conflitti statali richiedono un'incompatibilità (governo e/o territorio) e nei conflitti non statali nessuna parte è il governo.
+
+?+ Quali metodi appartengono alla ricerca quantitativa?
+- Interviste
+* Statistica su grandi dataset
+- Metodi etnografici
+* Simulazioni al computer
+- Confronto di pochi casi selezionati
+> Quantitativi: grandi dataset, statistica, sondaggi, esperimenti, simulazioni. Qualitativi: studi di caso, confronto di casi selezionati, metodi etnografici, interviste.
+
+?+ Quali sono le tre dimensioni della guerra secondo la definizione del corso?
+* Intensità
+- Arbitrarietà (Willkürlichkeit) della violenza
+* Organizzazione della violenza
+* Partecipazione di attori politici
+- Durata di almeno cinque anni
+> Guerra = violenza organizzata tra attori politici, con le dimensioni intensità, organizzazione e attori politici. «Willkürlichkeit» è un errore noto dei riassunti degli studenti.
+
+?+ Quali gruppi protegge la Convenzione ONU sul genocidio?
+* Gruppi nazionali
+- Gruppi politici
+* Gruppi religiosi
+- Classi sociali
+* Gruppi razziali
+> Genocidio: intenzione di distruggere in tutto o in parte un gruppo nazionale, etnico, razziale o religioso in quanto tale. Gruppi politici e classi sociali non sono nella definizione.
+
+?+ Quali sono sottotipi dei conflitti statali (staatlich bedingte Konflikte) secondo l'UCDP?
+* Extrasistemici
+- Interstatali internazionalizzati
+- Comunali (kommunal)
+* Intrastatali
+> Sottotipi: extrasistemico, interstatale, intrastatale, intrastatale internazionalizzato. Il conflitto comunale è un sottotipo del conflitto non statale.
+
+?+ Quali affermazioni sulla violenza unilaterale (OSV) secondo l'UCDP sono corrette?
+* L'autore è un governo o un gruppo formalmente organizzato che colpisce intenzionalmente civili
+- Anche i danni collaterali di un combattimento contano come violenza unilaterale
+* Il genocidio è un sottotipo della violenza unilaterale
+- La soglia è di 1000 morti all'anno
+- Solo i governi possono commettere violenza unilaterale
+> OSV = uso intenzionale della forza da parte di un governo o di un gruppo formalmente organizzato contro civili, con almeno 25 morti all'anno. Il genocidio ne è un sottotipo; i danni collaterali non contano.
+
+? Spiega i tre tipi principali di violenza organizzata secondo l'UCDP, con criteri ed esempi.
+~ conflitto statale con governo e incompatibilità, conflitto non statale senza governo, violenza unilaterale contro civili, soglia 25 morti, guerra da 1000 morti
+> L'UCDP distingue il conflitto statale (almeno una parte è un governo, incompatibilità su governo e/o territorio, p. es. Tigray), il conflitto non statale (due gruppi organizzati, nessuno è il governo, p. es. violenza comunale in Gujarat) e la violenza unilaterale (governo o gruppo organizzato contro civili, p. es. genocidio). Per tutti vale la soglia di 25 morti all'anno. Un conflitto statale con almeno 1000 morti in combattimento all'anno è una guerra.
+
+? Definisci violenza politica e guerra e spiega che cosa resta escluso dalla definizione.
+~ danno fisico diretto, scopi politici, violenza strutturale esclusa, guerra come violenza organizzata tra attori politici, Clausewitz guerra come politica
+> La violenza politica è un danno fisico diretto inflitto da persone a persone per scopi politici; la violenza strutturale (p. es. povertà) non vi rientra. La guerra è violenza organizzata tra attori politici, definita da intensità, organizzazione e partecipazione di attori politici. Con Clausewitz la guerra è la continuazione della politica con altri mezzi, quindi un fenomeno politico.
+
+? Confronta i principali dataset usati nel corso (UCDP, COW, ACLED, EPR).
+~ UCDP soglia 25 morti, COW soglia 1000 e MID, ACLED geocodificato con proteste, EPR accesso al potere dei gruppi etnici
+> L'UCDP (Uppsala) registra conflitti statali, non statali e violenza unilaterale a partire da 25 morti. Il COW di Singer usa la soglia di 1000 morti e raccoglie anche le Militarized Interstate Disputes. ACLED offre dati geocodificati su eventi, comprese proteste e sommosse, dal 1997. L'EPR misura l'accesso al potere statale e gli insediamenti dei gruppi etnici dal 1946.
+
+## Capitolo 2: La guerra nel sistema degli Stati (W3)
+
+? Secondo Tilly («War made the state and states made war»), attraverso quale meccanismo si condizionano a vicenda costruzione dello Stato e guerra?
+- Commercio e urbanizzazione
+* Tassazione (Besteuerung)
+- Diffusione del nazionalismo
+- Matrimoni dinastici
+> Per Tilly (1990) la guerra esterna richiede risorse che lo Stato ottiene con la tassazione; ne segue il passaggio dal governo indiretto a quello diretto con eserciti permanenti.
+
+? Chi ha definito lo Stato come la comunità che rivendica con successo il monopolio della violenza fisica legittima (Monopol legitimer physischer Gewaltsamkeit)?
+- Charles Tilly
+- Otto Hintze
+- Hendrik Spruyt
+* Max Weber
+> È la definizione di Max Weber (1918). Spruyt ha definito il feudalesimo come sistema decentralizzato basato su legami personali.
+
+? In quale periodo si colloca la rivoluzione militare (fanteria, armi da fuoco, fortificazioni)?
+- 1200–1386
+* 1500–1650
+- 1648–1789
+- 1789–1815
+> La rivoluzione militare va dal 1500 al 1650. La battaglia di Sempach (1386) è un esempio precoce di fanteria che sconfigge i cavalieri.
+
+? Quale affermazione sulla pace di Vestfalia del 1648 è corretta?
+- Ha fondato il sistema pienamente moderno di Stati nazionali sovrani
+- Ha introdotto la levée en masse
+* Ha chiuso la Guerra dei Trent'anni e rafforzato le pretese territoriali, ma non era ancora un sistema moderno di Stati nazionali
+- Ha abolito gli eserciti permanenti in Europa
+> Vestfalia stabilizza l'ordine tra Stati e rafforza il dominio territoriale, ma non crea ancora un sistema moderno di Stati nazionali sovrani: è una trappola tipica.
+
+? Quali due forze plasmano la costituzione dello Stato secondo Hintze?
+- Solo i rapporti di produzione economici
+- La tecnologia e la demografia
+* La pressione esterna (posizione nel sistema degli Stati) e l'articolazione sociale interna
+- Le idee dell'Illuminismo e la religione
+> Per Hintze «ogni costituzione statale è in origine costituzione di guerra». Contano pressione esterna e struttura sociale interna: Hintze non è un materialista puramente economico.
+
+? Che cosa sostiene Jason Lyall in «Divided Armies»?
+* Le società diseguali producono eserciti meno capaci di combattere
+- Gli eserciti di mercenari sono più coesi degli eserciti nazionali
+- La guerra rende le società automaticamente più eguali
+- Gli Stati piccoli sopravvivono meglio in tempo di guerra
+> Secondo Lyall la disuguaglianza crea sfiducia, morale debole e problemi di coordinamento; inclusione e parità di trattamento favoriscono coesione e rendimento in battaglia.
+
+?+ Quali caratteristiche ha il feudalesimo (Feudalismus) secondo le slide?
+* Potere frammentato
+* Potere personale
+- Eserciti permanenti statali
+* Forze armate di proprietà privata
+- Monopolio statale della forza
+> Il feudalesimo (Spruyt) è decentralizzato e basato su legami personali, con forze armate private. Eserciti permanenti e monopolio della forza arrivano solo con lo Stato territoriale.
+
+?+ Quali affermazioni sul confronto di Hintze tra Inghilterra e continente sono corrette?
+* L'Inghilterra, potenza marittima, aveva milizia, Parlamento e autogoverno
+* Sul continente assolutismo e militarismo sono legati
+- L'Inghilterra aveva un grande esercito di terra permanente che sosteneva l'assolutismo
+- La Prussia era una potenza marittima con forte Parlamento
+- Hintze ritiene sufficiente l'opposizione di Spencer tra società militare e industriale
+> «Assolutismo e militarismo sono legati sul continente come milizia e autogoverno in Inghilterra». Hintze critica Spencer come troppo semplice.
+
+?+ Quali risultati riporta Cederman et al. 2023 («War Did Make the State»)?
+* L'Europa diventa territorialmente più concentrata
+- L'espansione della Prussia fu soprattutto dinastica e commerciale
+* In guerra gli Stati piccoli sono particolarmente a rischio
+- Gli Stati piccoli sono a rischio in pace quanto in guerra
+- La spiegazione economica viene confermata, quella bellicista respinta
+> Lo studio conferma la tesi bellicista: concentrazione territoriale, espansione prussiana guidata soprattutto dalla guerra e rischio di «morte» per gli Stati piccoli in guerra, non in pace.
+
+?+ Che cosa cambia con la Rivoluzione francese e la levée en masse?
+* Il successo della grande armée dipende da dimensione e lealtà
+- Clausewitz descrive guerre di gabinetto più limitate
+* La gravità delle guerre interstatali aumenta dopo il 1789
+- La legittimazione dinastica dello Stato si rafforza
+- Gli eserciti mercenari tornano decisivi
+> Con il 1789 la nazione diventa titolare della sovranità e il popolo partecipa alla guerra. Clausewitz analizza la nuova guerra illimitata; «Testing Clausewitz» (2011) mostra che le guerre diventano più gravi.
+
+?+ Quali sono le tre varianti del nazionalismo secondo la definizione basata sul potere?
+* Monistico (congruenza tra nazione e Stato)
+* Di condivisione del potere (machtteilend)
+- Cosmopolita
+* Dominante (dominio su altre nazioni)
+- Dinastico
+> Il nazionalismo rivendica il potere statale per una nazione e/o la sua unificazione. Le varianti rispondono alla domanda «quale potere statale?»: monistico, di condivisione, dominante.
+
+?+ Quale affermazione sulla Prussia nel testo di Hintze è corretta?
+- La Prussia era una potenza marittima con milizia
+* Il sistema cantonale del 1733 è un precursore del servizio militare obbligatorio
+- La Landwehr prussiana fu il primo esercito permanente d'Europa
+- Il conflitto costituzionale prussiano avvenne nel 1789–1815
+> Il sistema cantonale (1733) anticipa la leva generale, che presuppone la liberazione dei contadini. Primo esercito permanente: le compagnie d'ordinanza di Carlo VII; conflitto costituzionale 1862–66.
+
+? Descrivi le tre fasi del sistema europeo degli Stati e il ruolo della guerra in ciascuna.
+~ feudalesimo con forze armate private, rivoluzione militare, Stato territoriale con eserciti permanenti, Stato nazionale e levée en masse, Tilly tassazione
+> Nel feudalesimo il potere è frammentato e personale e le forze armate sono private. La rivoluzione militare (1500–1650) porta centralizzazione, professionalizzazione ed eserciti permanenti nello Stato territoriale; per Tilly guerra e Stato si rafforzano tramite la tassazione. Con la Rivoluzione francese nasce lo Stato nazionale: la levée en masse mobilita il popolo e le guerre diventano più gravi. Sintesi: la guerra ha fatto gli Stati, il nazionalismo ha mobilitato le società.
+
+? Esponi la tesi di Hintze in «Staatsverfassung und Heeresverfassung» e il confronto Inghilterra–continente.
+~ costituzione come costituzione di guerra, pressione esterna, articolazione sociale interna, Inghilterra potenza marittima milizia autogoverno, continente esercito permanente assolutismo
+> Per Hintze ogni costituzione statale è in origine costituzione dell'esercito, plasmata dalla pressione esterna e dall'articolazione sociale interna. L'Inghilterra insulare si affida alla flotta e può avere milizia, Parlamento e autogoverno. Le potenze terrestri del continente come la Prussia hanno bisogno di eserciti permanenti, legati all'assolutismo. La catena è: posizione esterna e geografia → forma dell'esercito → forma dello Stato.
+
+? Confronta la spiegazione bellicista e quella economica della formazione degli Stati e il test di Cederman et al. 2023.
+~ guerra porta guadagni e perdite territoriali, commercio e urbanizzazione rafforzano unità piccole, concentrazione territoriale dell'Europa, espansione prussiana guidata dalla guerra, Stati piccoli a rischio in guerra
+> La spiegazione bellicista dice che la guerra produce guadagni e perdite territoriali, così gli Stati grandi si espandono e i piccoli scompaiono. Quella economica sostiene che urbanizzazione e commercio mantengono competitive le piccole unità. Cederman et al. 2023 trovano con dati sui confini e sulle guerre che l'Europa si concentra, che la Prussia si espande soprattutto con la guerra e che gli Stati piccoli sono a rischio in guerra. La tesi bellicista è quindi confermata.
+
+## Capitolo 3: Guerre interstatali (W4)
+
+? Che cosa significa «anarchia» (Anarchie) per i neorealisti?
+- Caos e assenza di ogni ordine
+- L'esistenza di un governo mondiale debole
+* L'assenza di istituzioni che facciano rispettare il diritto nella politica mondiale
+- L'assenza di Stati sovrani
+> Anarchia significa che non esiste un'istanza superiore che risolva i conflitti facendo rispettare il diritto; non significa caos (Probeprüfung).
+
+? A quale livello di analisi appartiene la teoria della diversione (Ablenkungstheorie, «scapegoating»)?
+- 1st image (individuo)
+* 2nd image (Stato/società)
+- 3rd image (sistema internazionale)
+- A nessun livello: è una teoria dei giochi
+> Secondo Levy e il Tutorat W4 i leader usano la guerra per distogliere l'attenzione dai problemi interni (rally around the flag): è una spiegazione a livello di Stato e società.
+
+? Come concilia Levy le teorie del balance of power e quelle egemoniche?
+- Distinguendo tra democrazie e autocrazie
+* Distinguendo tra potenze terrestri e potenze marittime
+- Distinguendo tra guerre nucleari e convenzionali
+- Distinguendo tra sistemi bipolari e multipolari
+> Levy & Thompson: i contrappesi si formano contro le potenze terrestri continentali, non contro gli egemoni marittimi.
+
+? Quale esempio cita Levy per una guerra preventiva dovuta a un problema di credibilità (Glaubwürdigkeitsproblem)?
+- Gerusalemme
+- Kargil 1999
+* Israele–Osirak 1981
+- Vietnam
+> Con lo spostamento futuro del potere la parte che diventerà più forte non può promettere credibilmente di limitarsi: si colpisce finché la finestra è aperta. Gerusalemme è l'esempio di indivisibilità.
+
+? Che cosa distingue il dilemma del prigioniero (Gefangenendilemma) dal deadlock nel dilemma della sicurezza?
+- Nel dilemma del prigioniero la cooperazione reciproca è l'equilibrio
+- Nel deadlock entrambi preferiscono la non violenza reciproca alla violenza reciproca
+* Nel dilemma del prigioniero la non violenza reciproca (3–3) sarebbe migliore, ma l'equilibrio è violenza/violenza (2–2)
+- Nel dilemma del prigioniero la violenza non è mai una strategia razionale
+> Nel deadlock la violenza è dominante e violenza/violenza (3–3) è preferita. Nel dilemma del prigioniero la razionalità individuale porta all'equilibrio peggiore 2–2.
+
+? Come si spiega la distribuzione delle dimensioni delle guerre interstatali (COW 1820–1997)?
+- Segue una distribuzione normale attorno a una media
+* Segue una legge di potenza, spiegata con la criticità auto-organizzata (Cederman 2001)
+- Le guerre grandi sono più frequenti di quelle piccole
+- Ogni guerra mondiale ha cause completamente diverse da quelle piccole
+> log P(S>s) = 1.27 – 0.41 log s: poche guerre enormi e molte piccole nascono dalla stessa dinamica, come nel mucchio di sabbia di Per Bak.
+
+?+ Quali affermazioni su Levy 2013 sono corrette?
+* Levy vuole integrare i diversi livelli di analisi
+- Levy chiede di analizzare i tre livelli in modo isolato
+* La pace democratica diadica è quasi l'unica regolarità simile a una legge
+- Levy si concentra chiaramente sul livello individuale
+- Secondo Levy Waltz spiega le singole guerre
+> Levy trova poche regolarità simili a leggi (eccezione: pace democratica diadica) e chiede di integrare più livelli e più metodi.
+
+?+ Quali teorie appartengono al 1st image (individuo)?
+* Percezione errata (Jervis)
+- Teoria imperialista marxista-leninista
+* Teoria del prospetto (Prospekttheorie)
+- Guerre egemoniche (Gilpin)
+- Teoria della diversione
+> Il 1st image cerca le cause nell'essere umano: teorie psicologiche (Jervis, prospetto), etologia, psicoanalisi. Marxismo-leninismo e diversione sono 2nd image, Gilpin 3rd image.
+
+?+ Quali affermazioni sul neorealismo di Waltz sono corrette?
+* Spiega lo stato generale di guerra nei sistemi anarchici, non le singole guerre
+- È una teoria riduzionista centrata sui leader
+* La distribuzione del potere (Stärkeverhältnisse) è decisiva nella struttura del sistema
+- Dimostra che i sistemi bipolari sono sicuramente più stabili
+> Sistema = unità + struttura; decisiva è la distribuzione del potere. Waltz non spiega le singole guerre; bipolare vs. multipolare resta un dibattito aperto.
+
+?+ Quali affermazioni su balance of power e teorie egemoniche sono corrette?
+* Per il balance of power il rischio di guerra è maggiore con risorse diseguali
+* Per le teorie egemoniche il rischio è maggiore quando il potere si eguaglia
+* Gilpin («War and Change») è un autore delle teorie egemoniche
+- Organski & Kugler (Power Transition) sono teorici del balance of power
+- Mearsheimer è un teorico della stabilità egemonica
+> BoP: guerra con potere diseguale; egemoniche e power transition (Organski & Kugler): guerra quando lo sfidante raggiunge l'egemone. Mearsheimer è un realista offensivo.
+
+?+ Quali sono, secondo Fearon (1995), i meccanismi per cui anche attori razionali e unitari che sopportano i costi arrivano alla guerra?
+* Informazione privata e bluff
+- I decisori non sono razionali
+* Problemi di credibilità (commitment problems)
+- I leader traggono profitto dalla guerra senza sopportarne i costi
+* Indivisibilità del bene conteso
+> Irrazionalità e leader che non pagano i costi sono le prime due spiegazioni di Fearon; nel modello dell'attore razionale unitario restano informazione privata, credibilità e indivisibilità.
+
+?+ Che cos'è una guerra per procura (Stellvertreterkrieg)?
+- Una guerra in cui truppe di uno Stato terzo combattono direttamente al fianco del governo
+* Potenze esterne sostengono attori locali per i propri obiettivi, senza assumere tutta la conduzione della guerra
+- Una guerra combattuta solo tra potenze nucleari
+- Una guerra civile senza alcun coinvolgimento esterno
+> Esempio: Vietnam. Se truppe straniere combattono direttamente si tratta di una guerra civile internazionalizzata, non di una guerra per procura.
+
+? Spiega i tre livelli di analisi di Waltz con esempi e applicali alla guerra in Ucraina del 2022.
+~ 1st image individuo percezione errata, 2nd image Stato e regime, 3rd image sistema anarchia e potere, Ucraina allargamento NATO, i livelli si completano
+> Il 1st image cerca le cause nell'individuo (Jervis, prospetto), il 2nd image nello Stato e nella società (pace democratica, marxismo-leninismo, diversione), il 3rd image nel sistema internazionale (anarchia, distribuzione del potere, Waltz, Gilpin). Per l'Ucraina: 3rd image = allargamento della NATO e spostamento del potere, 2nd image = sicurezza del regime autocratico, 1st image = visione del mondo e calcolo errato di Putin. I livelli non sono in concorrenza ma si completano.
+
+? Spiega il modello di contrattazione (bargaining model) di Fearon e il paradosso della guerra.
+~ guerra costosa, esiste sempre un accordo preferibile, informazione privata e bluff, problema di credibilità e guerra preventiva, indivisibilità
+> Due governi si contendono un bene; poiché la guerra costa, esiste sempre una spartizione che entrambi preferirebbero alla guerra. Perché allora la guerra? Con attori razionali unitari: informazione privata e incentivo a bluffare, problemi di credibilità con spostamenti futuri del potere (guerra preventiva, Osirak 1981) e beni indivisibili (Gerusalemme). Inoltre i leader possono essere irrazionali o non pagare i costi della guerra.
+
+? Spiega il dilemma della sicurezza e la sua rappresentazione con la teoria dei giochi.
+~ Herz, la sicurezza di uno rende insicuri gli altri, deadlock violenza dominante, dilemma del prigioniero 3–3 migliore, equilibrio 2–2
+> Il dilemma della sicurezza (John Herz) dice che ciò che uno Stato fa per la propria sicurezza rende insicuri gli altri. Nel deadlock la violenza è dominante e violenza reciproca (3–3) è preferita. Nel dilemma del prigioniero entrambi starebbero meglio con la non violenza reciproca (3–3), ma la razionalità individuale porta all'equilibrio violenza/violenza (2–2). Così può nascere una spirale non voluta.
+
+## Capitolo 4: Guerre civili (W5)
+
+? Come interpretano Collier & Hoeffler un basso PIL pro capite?
+- Come segno di scarsa capacità statale
+* Come bassi costi opportunità (Opportunitätskosten) della ribellione
+- Come prova di forti rimostranze (Grievances)
+- Come indicatore di esclusione politica
+> Per Collier & Hoeffler (greed) un PIL basso rende la ribellione poco costosa per i combattenti; Fearon & Laitin leggono lo stesso indicatore come debolezza dello Stato.
+
+? Che cosa si intende per disuguaglianza orizzontale (horizontale Ungleichheit, Frances Stewart)?
+- Disuguaglianza di reddito tra individui o famiglie, misurata con il Gini
+* Disuguaglianza tra gruppi definiti culturalmente in potere politico, risorse, servizi o riconoscimento
+- Disuguaglianza tra regioni ricche di petrolio e regioni povere
+- Disuguaglianza tra Stati nel sistema internazionale
+> La disuguaglianza verticale riguarda individui e famiglie. Le Grievances del corso si basano sulla disuguaglianza orizzontale tra gruppi, non su quella verticale.
+
+? Quale risultato riporta Cederman, Weidmann & Gleditsch 2011 sulla disuguaglianza economica (low_ratio)?
+- L'effetto è uguale per gruppi inclusi ed esclusi
+- I gruppi più ricchi del Paese hanno il rischio più alto
+* L'effetto è condizionato: forte per i gruppi esclusi, quasi nullo per quelli inclusi
+- La disuguaglianza economica non ha alcun effetto sul conflitto
+> low_ratio = G/g se il gruppo è più povero del Paese. Più il gruppo è povero rispetto al Paese, più alto è il rischio, ma solo per i gruppi esclusi.
+
+? Quale problema identifica Walter (1997) nella fine delle guerre civili?
+- I ribelli sono sempre più forti del governo
+* Problema di impegno credibile: i ribelli devono disarmare, quindi servono terze parti come garanti
+- Le risorse naturali rendono impossibile ogni accordo
+- Le Nazioni Unite non possono intervenire nelle guerre civili
+> Disarmando, i ribelli perdono la capacità di difendersi; senza garanzie esterne non possono fidarsi delle promesse del governo.
+
+? Secondo Hegre et al. (citati in Cederman & Vogt 2017) quali regimi sono più esposti alle guerre civili?
+- Democrazie consolidate
+- Autocrazie stabili
+* Anocrazie (regimi misti)
+- Monarchie costituzionali
+> Le anocrazie, a metà tra democrazia e autocrazia, sono le più a rischio di scoppio di una guerra civile.
+
+? Quale tipo di guerra civile tende a durare particolarmente a lungo secondo Fearon (2004)?
+- Colpi di Stato
+- Rivoluzioni post-comuniste
+- Guerre di decolonizzazione
+* Conflitti «sons of the soil» tra minoranze periferiche e migranti della maggioranza sostenuti dallo Stato
+> Brevi sono colpi di Stato, rivoluzioni post-comuniste e decolonizzazione; lunghi sono i conflitti con contrabbando e quelli «sons of the soil».
+
+?+ Che cosa hanno in comune Collier & Hoeffler e Fearon & Laitin?
+* Razionalismo (niente emozioni o ideologie)
+- Attenzione centrale ai gruppi etnici
+* Opposizione alle spiegazioni basate sulle Grievances
+- Le ideologie come causa principale
+* Materialismo (risorse naturali)
+> Entrambi sono razionalisti, individualisti e materialisti, analizzano Paesi e respingono le Grievances. Differiscono nell'interpretare gli indicatori (profitto dei ribelli vs. debolezza dello Stato).
+
+?+ Quali indicatori appartengono alla logica delle opportunità (Fearon & Laitin)?
+* Terreno montuoso
+* Petrolio che indebolisce lo Stato
+- Donazioni della diaspora
+- Bassa scolarizzazione secondaria dei giovani uomini
+- Disuguaglianza orizzontale
+> Opportunità = debolezza dello Stato (petrolio, istituzioni deboli, montagne). Diaspora e scolarizzazione sono indicatori greed di Collier & Hoeffler; la disuguaglianza orizzontale è grievance.
+
+?+ Quali risultati dell'EPR sono corretti?
+* L'esclusione dal potere aumenta chiaramente la probabilità di conflitto
+* Il declassamento (Herabstufung) aumenta fortemente il rischio
+- L'inclusione di tutti i gruppi aumenta il rischio
+- La disuguaglianza verticale è il fattore principale
+> Cederman et al. 2013: esclusione e soprattutto perdita di potere (esempi: curdi in Turchia, Aceh) aumentano il rischio di guerra civile.
+
+?+ Quali elementi possono far parte di un accordo di pace che chiude una guerra civile?
+* Condivisione del potere
+* Autonomia territoriale
+* DDR (disarmo, smobilitazione, reintegrazione)
+- Vittoria militare
+- Partizione come prima scelta
+> Le guerre civili finiscono con vittoria militare, accordo di pace o cessate il fuoco. Gli accordi includono power sharing, autonomia, garanzie e DDR; la partizione è solo l'ultima risorsa.
+
+?+ Quale affermazione sulle forme di guerra civile è corretta?
+* Secondo Balcells & Kalyvas le guerre irregolari durano più a lungo
+- La guerra civile americana è un esempio di guerra irregolare
+- Nelle guerre irregolari i ribelli cercano battaglie aperte
+- Le FARC sono un esempio di guerra convenzionale
+> Convenzionale = capacità simmetriche e fronti riconoscibili (guerra civile americana). Irregolare = forte asimmetria e guerriglia (FARC); dura di più.
+
+?+ Quali affermazioni su Cederman & Vogt sono corrette?
+* Ordinano la letteratura per tre logiche e per fasi del conflitto
+* Sottolineano la dimensione transnazionale (rifugiati, parenti etnici oltre confine)
+- L'articolo è del 2007
+- Un modello di «closed polity» basta a spiegare la guerra civile
+- Raccomandano la partizione come soluzione principale
+> L'articolo è del 2017 (la Probeprüfung scrive per errore 2007). La guerra civile non si riduce a un modello chiuso; la partizione è solo l'ultima via.
+
+? Scegli una guerra civile (p. es. Iraq dopo l'invasione USA) e illustra almeno due delle tre logiche.
+~ Grievances esclusione dei sunniti, opportunità crollo dello Stato, greed petrolio e contrabbando, logica collegata al caso
+> In Iraq dopo il 2003 la logica delle Grievances si vede nel declassamento e nell'esclusione dei sunniti. La logica delle opportunità si vede nel crollo dell'apparato statale e dell'esercito, con forze di sicurezza deboli. La logica greed si vede nei proventi del petrolio, nel contrabbando e nelle estorsioni che finanziano le milizie. In una risposta aperta bisogna nominare la logica e documentarla con il caso.
+
+? Confronta le tre logiche dello scoppio delle guerre civili (greed, opportunities, grievances) con autori e indicatori.
+~ Collier & Hoeffler costi opportunità, Fearon & Laitin debolezza dello Stato, Gurr e Stewart disuguaglianza orizzontale, esclusione e declassamento, PIL pro capite interpretato diversamente
+> Greed (Collier & Hoeffler) vede la ribellione come affare: risorse, diaspora, bassi costi opportunità. Opportunities (Fearon & Laitin) vede la debolezza dello Stato: petrolio, montagne, istituzioni deboli. Grievances (Gurr, Stewart, Cederman) vede rimostranze collettive dovute a disuguaglianza orizzontale, esclusione e declassamento. Lo stesso PIL basso è costo opportunità per C&H e scarsa capacità statale per F&L.
+
+? Perché le guerre civili durano a lungo e come finiscono?
+~ dilemma della sicurezza etnico di Kaufmann, war-as-business, sons of the soil, problema di impegno di Walter, terze parti come garanti
+> La durata si spiega con il dilemma della sicurezza etnico (Kaufmann), con l'economia di guerra che rende il conflitto un affare, e con i conflitti «sons of the soil» (Fearon 2004); anche le guerre irregolari durano di più. Le guerre finiscono con vittoria militare, accordo di pace o cessate il fuoco. Gli accordi soffrono del problema di impegno credibile (Walter 1997), perché i ribelli devono disarmare; terze parti possono fare da garanti.
+
+## Capitolo 5: Conflitti non statali (W6)
+
+? Che cos'è un conflitto comunale (kommunaler Konflikt)?
+* Un sottotipo del conflitto non statale: gruppo etnico contro gruppo etnico, senza il governo come parte
+- Un conflitto tra governo e ribelli di un gruppo etnico
+- Violenza intenzionale di un governo contro civili di un'altra etnia
+- Un conflitto tra Comuni per questioni amministrative
+> Il conflitto non statale avviene tra attori non statali senza intervento diretto del governo da una parte; il sottotipo comunale oppone gruppi etnici.
+
+? Che cosa mostrano Bulutgil & Prasad (2023) sui conflitti comunali in India?
+- Sono causati da grandi disuguaglianze orizzontali tra i gruppi
+* Sono causati da una manipolazione deliberata da parte di élite etniche
+- Sono causati soprattutto dalla scarsità assoluta di acqua
+- Sono causati dall'intervento dell'esercito indiano
+> Trappola della Probeprüfung: la disuguaglianza tra i gruppi è proprio bassa. Le élite usano le sommosse per riportare in primo piano la frattura religiosa.
+
+? In quale anno si sono verificati gli scontri di Muzaffarnagar?
+- 2001
+- 2002
+* 2013
+- 2019
+> Muzaffarnagar: 2013, poco prima delle elezioni del 2014. La slide scrive per errore 2002, che è l'anno dei pogrom del Gujarat.
+
+? Quale fattore di violenza comunale illustra il caso Ilaje–Ijaw (Ondo, Nigeria)?
+- Scarsità assoluta di risorse
+* Risorse distribuite in modo diseguale (petrolio)
+- Sistema elettorale maggioritario
+- Istituzioni religiose locali
+> Una nuova mappa del 1997/98 attribuì la zona petrolifera degli Ijaw agli Ilaje, provocando violenza nel 1998/99; truppe federali imparziali e un compromesso la limitarono.
+
+? Quale trade-off dell'autonomia territoriale descrive Juon (2025)?
+- Più violenza statale, ma meno violenza comunale
+* Meno violenza statale (gruppo vs. governo), ma potenzialmente più violenza comunale (gruppo vs. gruppo)
+- Meno violenza di ogni tipo, ma economia più debole
+- Più secessioni, ma meno discriminazione delle minoranze locali
+> L'autonomia sposta i conflitti distributivi a livello regionale: le minoranze nazionali diventano maggioranze locali e altri gruppi diventano minoranze locali.
+
+? Quale fattore istituzionale aumenta il rischio di violenza comunale?
+- Condivisione informale del potere a livello locale
+- Istituzioni religiose locali
+* Sistemi elettorali maggioritari (Majorz)
+- Sistemi giudiziari locali funzionanti
+> Secondo Fjelde & Höglund 2016 i sistemi maggioritari sono più esposti; condivisione informale del potere, istituzioni religiose e giudiziarie locali riducono la violenza.
+
+?+ Quali dei seguenti casi sono conflitti non statali? (Probeprüfung)
+* Ribelli curdi contro l'IS in Siria (2014)
+- Insorti in Kashmir contro il governo indiano (2019)
+* Indù contro musulmani a Delhi (2022)
+- Gruppi ribelli siriani contro il governo (dal 2011)
+* Guerre tra cartelli della droga in Messico
+> Non statale = nessuna parte è il governo. Kashmir e ribelli siriani contro il governo sono conflitti statali (guerre civili).
+
+?+ Quali risultati trovano Bulutgil & Prasad nei distretti indiani (1985–2001)?
+* Le sommosse sono più probabili con alta disuguaglianza all'interno dei gruppi
+* Le sommosse sono più probabili con bassa disuguaglianza tra i gruppi
+- La logica delle Grievances è confermata
+- La logica organizzativa è confermata
+- Un'alta disuguaglianza tra i gruppi aumenta le sommosse
+> Il risultato sostiene la logica strumentale: interessi di classe trasversali minacciano coalizioni tra gruppi, e le élite rispondono con violenza.
+
+?+ Quali caratteristiche ha la violenza comunale secondo le slide?
+* Spesso è meno intensa e più episodica delle guerre civili
+* Richiede meno risorse ed è quindi più facile da organizzare
+- Il governo è sempre una delle parti
+- Nel lungo periodo è diminuita costantemente dal 1989
+> Dal 1989 la violenza comunale è aumentata molto (nel 2025 c'è un calo di breve periodo). È spesso legata a guerre civili ma può essere isolata, come in India.
+
+?+ Attraverso quali vie l'autonomia territoriale può portare a violenza comunale?
+* Discriminazione regionale delle minoranze locali da parte della maggioranza locale
+* Mobilitazione delle minoranze locali per ottenere accesso al governo regionale
+* Lotta delle minoranze locali per una nuova regione propria
+- Secessione violenta della maggioranza regionale contro lo Stato centrale
+- Ritiro della polizia federale imparziale
+> Le tre vie sono discriminazione regionale, lotta per l'accesso al governo regionale e lotta per una nuova regione. La violenza contro il centro sarebbe violenza statale, non comunale.
+
+?+ Quali affermazioni sui casi di Juon sono corrette?
+* In Etiopia il federalismo etnico del 1994 ha ridotto la violenza statale e aumentato molto quella comunale
+* In Pakistan i Mohajir persero posti di lavoro dopo che il sindhi divenne unica lingua regionale
+- In India il federalismo dal 1956 ha prodotto soprattutto molta violenza statale
+- In Nigeria il numero degli Stati federati è stato ridotto per calmare i conflitti
+> Etiopia e Pakistan (Karachi, violenza 1990) illustrano la «tirannia locale della maggioranza». In India la violenza statale è scarsa ma crescono le richieste di nuove regioni; in Nigeria gli Stati federati si moltiplicano.
+
+?+ Quale misura è proposta come possibile soluzione alla violenza comunale legata all'autonomia?
+- Modifiche dei confini come prima scelta, perché non creano problemi
+* Intervento imparziale (polizia, tribunali, mediazione)
+- Introduzione di sistemi maggioritari a livello regionale
+- Affidare la sicurezza alla maggioranza locale
+> Soluzioni: power sharing nazionale e regionale, diritti delle minoranze, intervento imparziale. Nuove regioni o confini solo con cautela, perché creano nuove minoranze.
+
+? Spiega le quattro cause della violenza comunale presentate nel corso, con esempi.
+~ risorse scarse, risorse distribuite in modo diseguale Ilaje–Ijaw, manipolazione delle élite Muzaffarnagar, istituzioni e sistema maggioritario
+> Primo, la scarsità assoluta di risorse (terra, acqua) genera competizione, migrazione e shock come siccità o guerre. Secondo, la distribuzione diseguale delle risorse crea Grievances e rafforza l'identità etnica, come nel caso Ilaje–Ijaw in Nigeria. Terzo, le élite politicizzano le linee etniche e mobilitano la violenza, come a Muzaffarnagar. Quarto, le istituzioni contano: i sistemi maggioritari aumentano il rischio, la condivisione informale del potere e le istituzioni locali lo riducono.
+
+? Esponi l'argomento di Bulutgil & Prasad (2023) sulle sommosse etniche in India.
+~ alta disuguaglianza all'interno dei gruppi, bassa disuguaglianza tra i gruppi, coalizioni trasversali di classe, élite come il BJP usano la violenza prima delle elezioni, logica strumentale
+> Bulutgil & Prasad trovano che le sommosse sono più probabili quando la disuguaglianza all'interno dei gruppi è alta e quella tra i gruppi è bassa. In questa situazione interessi di classe trasversali rendono possibili coalizioni tra indù e musulmani. Le élite etnonazionaliste (BJP) usano la violenza, spesso prima delle elezioni, per distruggere queste coalizioni e politicizzare la frattura religiosa, come a Muzaffarnagar nel 2013. Questo sostiene la logica strumentale, non quella delle Grievances.
+
+? Spiega perché l'autonomia territoriale può ridurre un tipo di violenza e aumentarne un altro.
+~ maggioranze locali con meno Grievances, minoranze locali discriminate, meno violenza statale, più violenza comunale, Etiopia
+> L'autonomia dà autogoverno ai gruppi concentrati sul territorio: le maggioranze locali controllano la regione, hanno meno Grievances e combattono meno contro lo Stato. Però le altre popolazioni diventano minoranze locali, spesso escluse e discriminate. Ne segue una violenza comunale contro la maggioranza locale o per una nuova regione propria. L'Etiopia dopo il 1994 mostra questo trade-off (Juon 2025).
+
+## Capitolo 6: La pace democratica (W7)
+
+? Perché secondo il primo articolo definitivo di Kant una costituzione repubblicana favorisce la pace?
+- Perché le repubbliche non fanno mai la guerra
+* Perché i cittadini che decidono sulla guerra dovrebbero sopportarne essi stessi i costi e quindi ci pensano bene
+- Perché le repubbliche hanno eserciti più deboli
+- Perché un governo mondiale controlla le repubbliche
+> Le repubbliche rendono la guerra meno probabile (argomento dei costi), ma non la escludono: «nessuna guerra» è un errore tipico.
+
+? Che cosa prevede il secondo articolo definitivo di Kant?
+- Uno Stato mondiale centralizzato (Völkerstaat)
+- Un'alleanza militare contro le autocrazie
+* Una federazione volontaria di repubbliche sovrane (Völkerbund), non uno Stato mondiale
+- L'abolizione della sovranità nazionale
+> Il foedus pacificum è un'unione volontaria che si estende gradualmente attorno a un popolo potente e illuminato; equivalente moderno: comunità liberale di Stati.
+
+? Che cosa comprende il diritto cosmopolitico (Weltbürgerrecht) di Kant?
+- Libertà di stabilirsi in qualsiasi Paese
+- Un diritto di soggiorno generale e temporaneo
+- Il diritto di intervenire per diffondere il commercio
+* Il diritto di visita e di ospitalità (Hospitalität), senza diritto di stabilirsi
+> Il terzo articolo dà solo un diritto di avvicinamento pacifico; Kant critica inoltre il colonialismo.
+
+? A chi si deve il «triangolo liberale» (democrazia, interdipendenza economica, organizzazioni internazionali)?
+- Doyle & Russett
+* Russett & Oneal
+- Farber & Gowa
+- Imai & Lo
+> Russett & Oneal. Doyle è associato alla tesi diadica; «Doyle e Russett» è un errore dei riassunti degli studenti.
+
+? Quale affermazione su Imai & Lo (2021) è corretta?
+* Un fattore confondente dovrebbe essere 47 volte più frequente nelle diadi democratiche; il legame è almeno cinque volte più robusto di quello fumo–cancro ai polmoni
+- Mostrano che la pace democratica scompare controllando per il commercio
+- Mostrano che la pace democratica vale solo durante la Guerra fredda
+- Un fattore confondente dovrebbe essere due volte più frequente nelle diadi democratiche
+> Imai & Lo mostrano che la relazione è molto robusta rispetto a possibili fattori confondenti.
+
+? Chi sostiene la pace territoriale, secondo cui confini stabili producono prima la pace e poi la democrazia?
+- Gartzke
+- Farber & Gowa
+* Gibler
+- Doyle
+> Spiegazioni alternative: interessi comuni nella Guerra fredda (Farber & Gowa), pace territoriale (Gibler), pace capitalista (Gartzke).
+
+?+ Quali affermazioni su tesi diadica e monadica sono corrette?
+* La tesi diadica (le democrazie consolidate quasi non si fanno guerra tra loro) è fortemente sostenuta
+* L'evidenza per la tesi monadica (le democrazie sono in generale più pacifiche) è molto più debole
+- La tesi monadica è quella empiricamente più robusta
+- Le democrazie non fanno mai guerre contro nessuno
+> Le democrazie fanno guerre contro autocrazie o intervengono (disponibilità selettiva al conflitto); la regolarità forte è solo diadica.
+
+?+ Quali meccanismi appartengono alla spiegazione istituzionale della pace democratica?
+* I cittadini e il Parlamento sopportano i costi della guerra
+* Gli attori di veto rallentano le decisioni
+* Il dibattito pubblico crea trasparenza
+- Norme di compromesso trasferite all'esterno
+- Rispetto reciproco tra democrazie
+> Spiegazione istituzionale: costi, attori di veto, trasparenza, segnali credibili, responsabilità. Compromesso e rispetto reciproco sono la spiegazione normativa.
+
+?+ Quali critiche si rivolgono alla spiegazione normativa?
+* Le democrazie hanno accettato colonialismo e dominio imperiale
+* Le norme non valgono nei confronti delle autocrazie
+- Effetto rally-round-the-flag
+- Gli esecutivi manipolano le informazioni
+> Rally-round-the-flag e manipolazione delle informazioni sono critiche alla spiegazione istituzionale.
+
+?+ Quali affermazioni sui regimi di transizione sono corrette?
+* La democratizzazione non è la stessa cosa di una democrazia consolidata
+* Debolezza istituzionale e mobilitazione nazionalista possono aumentare il rischio di conflitto
+- I regimi di transizione sono i più pacifici
+- Secondo Kant la pace è garantita appena uno Stato diventa repubblica
+> Le democrazie in transizione non godono automaticamente della pace democratica; Kant non garantisce la pace.
+
+?+ Quali affermazioni su «Per la pace perpetua» (Willaschek 2023) sono corrette?
+* Lo scritto contiene 6 articoli preliminari e 3 articoli definitivi
+* La natura garantisce la pace, tra l'altro tramite lo spirito commerciale (Handelsgeist)
+- Lo spirito commerciale porta a interventi militari
+- Per Kant la guerra è ingiusta solo per la sofferenza che causa
+- L'articolo segreto chiede che vengano ascoltati i militari
+> Per Kant la guerra è ingiusta perché nello stato di guerra i diritti non sono garantiti; l'articolo segreto chiede che si ascoltino i filosofi.
+
+?+ Che cosa sostiene Cederman (2001) sulla pace democratica?
+- La democrazia produce la pace subito e automaticamente
+* Le diadi democratiche imparano nel tempo a trattarsi come legittime, ma sono possibili passi indietro
+- Le curve di apprendimento scendono allo stesso modo per tutte le diadi
+- La pace democratica è una legge statica
+> Dalla legge statica al processo storico: la probabilità di conflitto delle diadi democratiche cala nel tempo, quella delle altre no.
+
+? Esponi i tre articoli definitivi di Kant e i loro equivalenti moderni.
+~ repubblica e costi della guerra, federazione di popoli senza Stato mondiale, diritto cosmopolitico come ospitalità, democrazia comunità liberale e commercio, nessuna garanzia di pace
+> Primo, la costituzione repubblicana: i cittadini che pagano i costi della guerra sono prudenti; equivalente moderno è la democrazia interna. Secondo, una federazione volontaria di repubbliche, non uno Stato mondiale; oggi comunità liberale di Stati e organizzazioni internazionali. Terzo, il diritto cosmopolitico come ospitalità senza diritto di stabilirsi; oggi norme liberali globali e commercio. Kant non è utopista: gli uomini sono «legno storto», la pace richiede istituzioni ed è possibile, non garantita.
+
+? Confronta la spiegazione istituzionale e quella normativa della pace democratica, con le relative critiche.
+~ costi attori di veto e trasparenza, norme di compromesso, rally-round-the-flag, colonialismo, norme non valide verso autocrazie
+> La spiegazione istituzionale dice che cittadini e Parlamento sopportano i costi della guerra, gli attori di veto rallentano le decisioni e il dibattito pubblico crea trasparenza. Critiche: mobilitazione nazionalista, rally-round-the-flag, manipolazione delle informazioni. La spiegazione normativa dice che le norme interne di compromesso e il rispetto reciproco vengono trasferiti all'esterno. Critiche: le democrazie hanno accettato il colonialismo e le norme non valgono verso le autocrazie.
+
+? L'attacco russo all'Ucraina del 2022 confuta la pace democratica? Argomenta.
+~ distinzione diadica e monadica, la Russia è un'autocrazia, nessuna contraddizione con la tesi diadica, autocratizzazione e nazionalismo
+> No, non confuta la tesi diadica: la Russia è un'autocrazia, quindi si tratta di una guerra di un'autocrazia contro una democrazia (incompleta). Ciò è compatibile con l'idea che le democrazie non si facciano guerra tra loro. Il caso mostra semmai i limiti della visione monadica. Si collega a W12 (autocratizzazione e nazionalismo irredentista portano a conflitti interstatali) e alla sicurezza del regime (W4).
+
+## Capitolo 7: Nazionalismo e guerra (W8)
+
+? Come definisce Ernest Gellner il nazionalismo?
+- Come la lealtà dei cittadini verso uno Stato qualsiasi, indipendentemente dalla nazione
+- Come l'aspirazione di ogni nazione a un impero oltre i propri confini
+* Come un principio politico secondo cui unità politica e unità nazionale devono essere congruenti (kongruent)
+- Come un sentimento culturale senza conseguenze per i confini statali
+- Come il monopolio della violenza fisica legittima di uno Stato
+> Gellner (Nations and Nationalism, p. 1): il nazionalismo è anzitutto un principio politico che vuole congruenti l'unità politica e quella nazionale. Il monopolio legittimo della violenza è invece la definizione di Stato di Weber (W3).
+
+? Qual è l'«enigma della dimensione decrescente degli Stati» (Rätsel der abnehmenden Staatsgrösse) e come lo spiega il corso?
+- La dimensione media degli Stati cresce costantemente fino a oggi, grazie ai mercati globali
+- La dimensione media cala dal 1648 in poi, a causa della pace di Vestfalia
+* La dimensione media cresce fino al 1900 circa e poi cala; la spiegazione è il nazionalismo
+- La dimensione media cala solo dopo il 1990, per effetto della globalizzazione liberale
+> Liberali e realisti si aspettavano Stati sempre più grandi (mercati, potere). In realtà la dimensione media sale fino al 1900 circa e poi scende: «è il nazionalismo!», perché le modifiche etniche dei confini spiegano il trend, quelle non etniche no.
+
+? Che cosa descrive la «Macedonian Syndrome» di Myron Weiner (1971)?
+- Il crollo di uno Stato causato dall'assimilazione forzata delle minoranze
+* Le rivendicazioni irredentiste su popoli divisi che collegano politica interna ed estera e destabilizzano intere regioni
+- La tendenza dei piccoli Stati balcanici a formare alleanze difensive contro le grandi potenze
+- Il fallimento delle missioni di peacekeeping nei Balcani
+> Weiner: l'irredentismo collega i conflitti di nazionalità interni con quelli esterni (ingerenza dei vicini). L'interpretazione «crollo dello Stato per assimilazione forzata» è un errore noto dei riassunti degli studenti.
+
+? Secondo il nazionalismo restaurativo (restaurativer Nationalismus; Cederman et al. 2024), quale configurazione porta a una guerra interstatale (H2)?
+- La sola perdita dell'autogoverno rispetto all'età dell'oro
+- La sola perdita dell'unità rispetto all'età dell'oro
+* La perdita sia del potere (autogoverno) sia dell'unità rispetto all'età dell'oro
+- La conservazione di potere e unità dall'età dell'oro fino a oggi
+> H1: perdita di potere o di unità → guerra civile; H2: perdita di potere e di unità → guerra interstatale. Esempio Polonia: età dell'oro 1620 (Confederazione polacco-lituana), divisa nel 1863 tra Russia, Prussia e Asburgo.
+
+? Che cosa mostrano Pengl et al. 2026 («The Train Wrecks of Modernization») sul nazionalismo reattivo (reaktiver Nationalismus)?
+- La ferrovia ha integrato i gruppi periferici e ridotto il separatismo
+* L'arrivo della ferrovia aumenta la mobilitazione separatista dei gruppi periferici
+- L'industrializzazione ha reso irrilevanti le identità etniche
+- Gli incidenti ferroviari hanno scatenato guerre interstatali nell'Ottocento
+- La modernizzazione riduce in modo lineare il rischio di conflitti etnici
+> Il nazionalismo reattivo mostra che la modernizzazione può provocare reazioni: l'arrivo della ferrovia accresce la mobilitazione separatista delle periferie.
+
+? Quale strategia rifiuta Cederman in «Blood for Soil» (2019)?
+- L'inclusione tramite condivisione del potere e autonomia
+- Il contenimento dei conflitti dal lato della domanda, riducendo le grievances
+- La protezione dei diritti delle minoranze
+* La partizione etnica proposta da Kaufmann
+- Il contenimento dal lato dell'offerta (armi, risorse)
+> Cederman rifiuta sia il «let them fight» di Luttwak (Give War a Chance) sia la partizione etnica di Kaufmann. Propone di contenere i conflitti dal lato dell'offerta e soprattutto della domanda, tramite inclusione.
+
+?+ Che cosa hanno trovato Cederman, Girardin & Müller-Crepon (2023, World Politics) su come il nazionalismo trasforma lo Stato?
+* Gli Stati etnicamente frammentati tendono a restringersi (secessione)
+- Gli Stati etnicamente frammentati tendono a crescere tramite assimilazione
+* Gli Stati con un gruppo dirigente frammentato su più Stati tendono a crescere (unificazione, irredentismo)
+- Sono soprattutto i cambiamenti non etnici dei confini a spiegare il trend della dimensione degli Stati
+- I confini statali in Europa sono rimasti sostanzialmente stabili dal 1816
+> Stati etnicamente frammentati si restringono, Stati con un gruppo dirigente diviso si espandono. Le modifiche etniche dei confini (unificazione, irredentismo, secessione) spiegano il trend; quelle non etniche no.
+
+?+ Quali affermazioni su nazionalismo e conflitto sono corrette secondo la Probeprüfung (Tutorat W11)?
+- Il nazionalismo porta sempre al conflitto
+* Il dominio straniero (Fremdherrschaft) aumenta il rischio di conflitto
+- La divisione di una nazione tra più Stati non aumenta il rischio di conflitto
+* Il nazionalismo influisce sull'intensità delle guerre interstatali
+- Il nazionalismo è irrilevante come causa di guerra
+> Corrette: il dominio straniero aumenta il rischio e il nazionalismo incide sull'intensità delle guerre interstatali (cfr. W3, «Testing Clausewitz»). Le trappole sono «sempre», «la divisione non conta» e «irrilevante».
+
+?+ Quali sono, secondo «Blood for Soil», meccanismi dei conflitti etnici?
+* Accesso al potere, cioè esclusione (p. es. sunniti in Iraq)
+- Odi ancestrali irrazionali tra gruppi
+* Disuguaglianza tra gruppi (p. es. ceceni, molto più poveri della media)
+* Irredentismo e rivendicazioni di unità (p. es. Milošević, Putin)
+- La diffusione della democrazia e dei diritti delle minoranze
+> Il testo cita quattro meccanismi: accesso al potere, disuguaglianza, negazione dell'autodeterminazione e irredentismo/unità, che può sfociare in guerre interstatali. Gli «odi ancestrali» sono la vecchia spiegazione irrazionale; democrazia e diritti delle minoranze sono invece pratiche inclusive che hanno ridotto i conflitti.
+
+?+ Quali risultati ha trovato lo studio «Nationality Questions and War» (Europa 1816–2019)?
+* Il dominio straniero (alien rule) aumenta il rischio di guerre civili etniche
+- Una nazione unita con proprio governo ha il rischio più alto di guerra civile
+* Il governo proprio parziale (partielle eigene Herrschaft) aumenta anche le dispute interstatali, soprattutto dopo una guerra civile precedente
+- I risultati riguardano solo le guerre interstatali, non quelle civili
+> Dominio straniero e governo proprio parziale aumentano il rischio di guerre civili etniche; il governo parziale (la «Macedonian Syndrome») collega ribellione e dispute interstatali.
+
+?+ Quali affermazioni sulla definizione estesa di nazionalismo (erweiterte Nationalismusdefinition) del corso sono corrette?
+- Il nazionalismo dominante chiede la condivisione del potere con le minoranze
+* Il nazionalismo imperiale estende la pretesa di potere oltre i confini esistenti
+- La definizione estesa limita il nazionalismo ai movimenti secessionisti
+- Il nazionalismo imperiale si limita a difendere i confini esistenti
+> Definizione estesa: il nazionalismo rivendica per una nazione il potere statale e/o l'unità in uno Stato comune. Il nazionalismo dominante legittima il dominio sugli altri gruppi; quello imperiale estende la pretesa oltre i confini esistenti.
+
+?+ Quali sono tra i quattro spostamenti teorici (vier theoretische Verschiebungen) di Cederman, Girardin, Müller-Crepon & Pengl?
+* Dalla congruenza astratta alla congruenza spaziale
+- Dal comportamento delle élite alle istituzioni formali
+* Dal modernismo astorico al modernismo restaurativo
+* Da verifiche incomplete a una verifica sistematica con dati spazio-temporali
+- Dal livello macro al livello micro della violenza
+> I quattro spostamenti: congruenza spaziale; da uno sguardo centrato sullo Stato a «come le nazioni cambiano gli Stati»; modernismo restaurativo; verifica sistematica. «Dalle élite alle istituzioni formali» viene dalla letteratura sulla condivisione del potere (W11), «macro-micro» da Balcells & Stanton (W10).
+
+? Spiega come il nazionalismo ha cambiato la carta politica d'Europa e del mondo.
+~ congruenza di Gellner, dimensione degli Stati cala dopo il 1900, Stati frammentati si restringono per secessione, Stati con gruppo dirigente diviso crescono per unificazione o irredentismo, cambiamenti etnici dei confini
+> Gellner: il nazionalismo vuole congruenti unità politica e nazionale. Contro le attese di liberali e realisti, la dimensione media degli Stati cala dopo il 1900 circa. Gli Stati etnicamente frammentati si restringono per secessione, mentre quelli con un gruppo dirigente diviso crescono per unificazione o irredentismo. Questi cambiamenti etnici dei confini (dati HEG e CShapes) spiegano il trend, quelli non etnici no.
+
+? Che cos'è il nazionalismo restaurativo e quali ipotesi ne derivano?
+~ età dell'oro glorificata, perdita di potere o unità porta a guerra civile, perdita di entrambi porta a guerra interstatale, esempio Polonia, narrazioni nazionaliste da prendere sul serio
+> Cederman et al. 2024 (The Future Is History) sostengono che le narrazioni nazionaliste vanno prese sul serio, contro le teorie moderniste. Il rischio di guerra aumenta quando una nazione si misura con un'età dell'oro glorificata. H1: perdita di autogoverno o di unità → guerra civile; H2: perdita di entrambi → guerra interstatale. Esempi: Polonia (1620, divisa nel 1863), romeni (1600, 1916); i risultati mostrano più guerre civili etniche, rivendicazioni territoriali e dispute militarizzate.
+
+? Riassumi la tesi di «Blood for Soil» (Cederman 2019) e le sue raccomandazioni.
+~ calo dei conflitti etnici per pratiche inclusive, meno esclusione dagli anni '90, meccanismi esclusione e disuguaglianza, rifiuto di Luttwak e Kaufmann, offerta e domanda, minaccia dei governi nazionalisti
+> Dopo il 1945, e soprattutto dopo la Guerra fredda, i conflitti etnici sono calati grazie a norme inclusive (condivisione del potere, autonomia, diritti delle minoranze, peacekeeping); i dati EPR mostrano meno esclusione. Meccanismi: accesso al potere, disuguaglianza, negazione dell'autodeterminazione, irredentismo. Cederman rifiuta «let them fight» (Luttwak) e la partizione (Kaufmann) e propone di agire sull'offerta e soprattutto sulla domanda (inclusione). Avverte che il ritiro degli USA e i governi nazionalisti mettono a rischio questi progressi.
+
+## Capitolo 8: Peacekeeping e nation-building (W9)
+
+? Che cosa prevede l'art. 41 della Carta dell'ONU (UN-Charta)?
+- Che gli Stati non possono essere puniti militarmente in nessun caso
+- Misure militari coercitive con forze aeree, navali o terrestri
+* Sanzioni non militari (nichtmilitärische Sanktionen), come embarghi sulle armi, congelamento di beni o divieti di viaggio
+- L'accertamento di una minaccia alla pace da parte del Consiglio di sicurezza
+- Misure provvisorie per evitare un aggravamento della situazione
+> Capitolo VII: art. 39 accertamento della minaccia, art. 40 misure provvisorie, art. 41 sanzioni non militari (oggi mirate invece che generali), art. 42 misure militari se l'art. 41 non basta. «Gli Stati non possono essere puniti militarmente» è un errore noto dei riassunti.
+
+? Quali sono i tre principi classici del peacekeeping (detto «capitolo VI½», Hammarskjöld)?
+- Mandato del capitolo VII, uso robusto della forza, imposizione del mandato
+* Consenso delle parti in conflitto, imparzialità, uso della forza solo per autodifesa o difesa del mandato
+- Sicurezza collettiva, controforza comune, respingimento dell'aggressione
+- Neutralità degli osservatori, disarmo forzato, governo transitorio dell'ONU
+> I tre principi nati con UNEF (Suez 1956) sono consenso, imparzialità e nessuna forza tranne autodifesa o difesa del mandato. L'uso robusto della forza caratterizza invece il peace enforcement (capitolo VII).
+
+? Quale documento segna l'inizio della terza generazione di peacekeeping con mandati robusti (robuste Mandate)?
+- La risoluzione su UNEF nella crisi di Suez (1956)
+- La fine del blocco nel Consiglio di sicurezza alla fine della Guerra fredda (1988)
+* Il rapporto Brahimi (Brahimi-Bericht) del 2000
+- Il rapporto sul fallimento di UNAMIR in Ruanda (1994)
+> Il rapporto Brahimi (2000) chiede mandati realistici e chiari, risorse sufficienti, regole d'ingaggio robuste e pianificazione integrata. Esempi della terza generazione: RD Congo, Kosovo, Timor Est, Sierra Leone.
+
+? Che cosa ha mostrato Beardsley (2011) sulla diffusione spaziale dei conflitti?
+- Il peacekeeping non ha alcun effetto sulla diffusione dei conflitti
+* Senza peacekeeping il rischio di contagio è circa il 70 % più alto; l'effetto si vede a partire da circa 1000 soldati
+- Il peacekeeping raddoppia il rischio di contagio perché attira i ribelli nei paesi vicini
+- Bastano pochi osservatori disarmati per fermare il contagio
+> Walter, Howard & Fortna 2021 citano Beardsley 2011: senza peacekeeping il rischio di contagio è di circa il 70 % più alto, con effetto a partire da circa 1000 soldati.
+
+? Perché un confronto ingenuo sottovaluta l'effetto del peacekeeping?
+- Perché i peacekeeper vengono inviati soprattutto nei casi più facili
+- Perché le missioni vengono valutate solo dopo il ritiro delle truppe
+* Perché i peacekeeper vengono inviati soprattutto nei casi più difficili (selezione)
+- Perché i dati sui morti civili non vengono raccolti durante le missioni
+> Le missioni vanno dove la pace è più fragile (parti di forza simile, attori frammentati, alto rischio di ricaduta). Senza tener conto di questa selezione, l'effetto sembra minore di quanto sia. «Il Ruanda mostra che il peacekeeping non funziona» è una trappola tipica.
+
+? Chi definisce il nation-building come «processo di sviluppo socio-politico» che trasforma comunità inizialmente poco legate in una società comune con uno Stato corrispondente?
+- Dobbins et al. (RAND 2008)
+* Jochen Hippler
+- Lakhdar Brahimi
+- Séverine Autesserre
+- Virginia Page Fortna
+> Hippler descrive il nation-building come formazione di uno Stato nazionale. Dobbins et al. (RAND) lo definiscono invece come uso della forza armata dopo un conflitto per promuovere una pace duratura e una transizione alla democrazia.
+
+?+ Quali affermazioni sulle generazioni di peacekeeping sono corrette?
+* La prima generazione aveva mandati limitati e si concentrava sulle guerre interstatali (p. es. UNFICYP a Cipro)
+- La terza generazione inizia con la crisi di Suez del 1956
+* La seconda generazione era multidimensionale (elezioni, disarmo, diritti umani) e conobbe fallimenti come Ruanda e Srebrenica
+- La seconda generazione si concentrava soprattutto sulle guerre interstatali
+- La prima generazione disponeva già di mandati robusti secondo il rapporto Brahimi
+> 1a generazione (1948–1988): osservatori, zone cuscinetto, guerre interstatali. 2a (1988–2000): multidimensionale, guerre civili e Stati fragili, fallimenti in Somalia, Ruanda, Bosnia. 3a (dal 2000, Brahimi): mandati robusti.
+
+?+ Quali risultati riportano Walter, Howard & Fortna (2021)?
+* Il peacekeeping riduce i morti tra civili e combattenti, soprattutto se ci sono truppe
+* Il peacekeeping riduce il rischio di ricaduta nel conflitto (Fortna: riduzione netta)
+- Gli osservatori senza truppe sono più efficaci delle truppe
+* Il peacekeeping aumenta le probabilità di accordi di pace e della loro attuazione
+- Per la pace postbellica le missioni del capitolo VI funzionano molto peggio di quelle del capitolo VII
+> La ricerca quantitativa (24 studi) è «straordinariamente» concorde: il peacekeeping funziona. Gli osservatori senza truppe tendono a non avere effetto; le missioni del capitolo VI funzionano per la pace postbellica in modo simile a quelle del capitolo VII.
+
+?+ Quali sono meccanismi attraverso cui il peacekeeping agisce?
+* Rendere più difficile e costosa l'aggressione e impedire attacchi a sorpresa
+* Attenuare il dilemma della sicurezza (Sicherheitsdilemma)
+- Sostituire il processo politico di pace
+* Ridurre incertezza e sfiducia tra le parti e rafforzare le forze moderate
+- Garantire la vittoria militare della parte più debole
+> Meccanismi militari (barriera, escalation locale contenuta, dilemma della sicurezza attenuato) e politico-economici (incentivi, fiducia, forze moderate). Secondo Fortna le missioni non sostituiscono un processo politico di pace.
+
+?+ Perché gli studi qualitativi (p. es. Autesserre) arrivano spesso a conclusioni più negative?
+* Scelgono spesso i fallimenti visibili (Ruanda, Srebrenica, Somalia)
+- Usano campioni più grandi degli studi quantitativi
+* Confrontano con una situazione ideale invece che con il caso controfattuale senza missione
+- Gli studi quantitativi ignorano che le missioni vanno nei casi difficili
+> Gli studi di caso selezionano i fallimenti visibili e misurano rispetto a un ideale. Gli studi quantitativi stimano l'effetto medio rispetto ai casi senza missione e tengono conto della selezione verso i casi difficili.
+
+?+ Quali affermazioni sul nation-building in Germania e Giappone dopo il 1945 corrispondono al materiale del corso?
+* Condizioni favorevoli erano Stati forti prima della guerra e Stati nazionali già esistenti
+- La democrazia si può esportare facilmente in qualsiasi circostanza
+- La sicurezza interna richiese soprattutto interventi militari piuttosto che di polizia
+- Il successo dipese da elezioni rapide senza occupazione alleata
+> Condizioni: Stati forti prima della guerra, personale competente, Stati nazionali esistenti, occupazione alleata. Lezioni: la democrazia si può «esportare» solo in circostanze eccezionali, la giustizia conta (Norimberga), la sicurezza interna richiede più polizia che militari.
+
+?+ Quali abbinamenti tra forma di mantenimento della pace ed esempio sono corretti?
+* Sicurezza collettiva (kollektive Sicherheit): Kuwait 1991
+- Peace enforcement: basato su consenso e imparzialità
+* Peacekeeping: Cipro (UNFICYP)
+- Peacekeeping: basato sul capitolo VII e sull'uso robusto della forza
+> Sicurezza collettiva = respingere l'aggressione (Kuwait 1991); peace enforcement = imporre il mandato con forza robusta, capitolo VII (Somalia/UNITAF, Bosnia); peacekeeping = stabilizzare la pace con consenso e imparzialità, «capitolo VI½» (Cipro).
+
+? Riassumi i risultati quantitativi sul peacekeeping, due meccanismi e il motivo per cui gli studi qualitativi divergono (Probeprüfung).
+~ meno morti, meno diffusione, meno ricadute, meccanismo militare, meccanismo politico, selezione e fallimenti visibili
+> La ricerca quantitativa (Walter, Howard & Fortna 2021) mostra che il peacekeeping riduce i morti (Hultman et al.), limita la diffusione (Beardsley) e riduce nettamente il rischio di ricaduta (Fortna). Meccanismo militare: barriera tra le parti, attenua il dilemma della sicurezza; meccanismo politico: riduce sfiducia e rafforza i moderati. Gli studi qualitativi scelgono fallimenti visibili e confrontano con un ideale; le missioni vanno nei casi più difficili, perciò confronti ingenui sottovalutano l'effetto.
+
+? Descrivi l'evoluzione del peacekeeping attraverso le tre generazioni.
+~ prima generazione osservatori interstatali, seconda generazione multidimensionale nelle guerre civili, fallimenti Ruanda Srebrenica Somalia, rapporto Brahimi 2000, mandati robusti
+> La prima generazione (1948–1988, p. es. UNTSO, UNEF, UNFICYP) aveva mandati limitati e osservava cessate il fuoco in guerre interstatali. Dopo la Guerra fredda la seconda generazione (1988–2000) divenne multidimensionale (elezioni, disarmo, polizia, diritti umani) in guerre civili, ma fallì in Somalia, Ruanda e Srebrenica. Con il rapporto Brahimi (2000) nasce la terza generazione con mandati chiari e robusti e più risorse (Timor Est, Kosovo, RD Congo). Oggi il peacekeeping si riduce: nessuna grande missione nuova dopo MINUSCA 2014.
+
+? Che cosa insegnano le esperienze di nation-building per una pace duratura?
+~ sicurezza come primo passo, pianificazione risorse e pazienza, Germania e Giappone casi eccezionali, fallimento in Afghanistan, missioni grandi più efficaci, demos importante quanto democrazia
+> La sicurezza e la stabilità sono il primo passo e la condizione per altre riforme. Servono pianificazione, risorse e un lungo orizzonte temporale; le missioni grandi hanno più successo. Germania e Giappone riuscirono in condizioni eccezionali (Stati forti, Stati nazionali esistenti, occupazione), mentre in Afghanistan, nonostante oltre 100 miliardi di dollari, il progetto fallì politicamente nel 2021. «Il demos è importante quanto la democrazia»; la decentralizzazione può aiutare.
+
+## Capitolo 9: Violenza unilaterale (W10)
+
+? Come definisce l'UCDP la violenza unilaterale (einseitige Gewalt, one-sided violence)?
+- Ogni morte civile in un conflitto armato, compresi i danni collaterali, con almeno 1000 morti
+* Uso intenzionale della violenza da parte di un governo o di un gruppo formalmente organizzato contro civili, con almeno 25 morti in un anno
+- Combattimenti tra due gruppi organizzati senza partecipazione del governo, con almeno 25 morti
+- Violenza intenzionale contro civili commessa solo da attori statali, senza soglia minima
+> UCDP: violenza intenzionale di un governo o di un gruppo formalmente organizzato contro civili, almeno 25 morti all'anno. Gli autori possono essere statali o non statali; i combattimenti tra gruppi senza governo sono conflitti non statali.
+
+? Quale dei seguenti casi è violenza unilaterale secondo l'UCDP?
+- Civili uccisi per errore come danno collaterale di un attacco aereo contro una base militare
+- Morti per fame causate da un blocco degli approvvigionamenti
+* Il massacro di Srebrenica (1995)
+- Soldati di due eserciti caduti in battaglia
+- Esecuzioni extragiudiziali di detenuti in custodia statale
+> L'OSV comprende solo violenza intenzionale e diretta contro civili: genocidio in Ruanda e pulizia etnica in ex Jugoslavia (Srebrenica) sì; danni collaterali, morti indirette (blocchi della fame, deportazione), caduti in battaglia ed esecuzioni in custodia no.
+
+? Quale approccio spiega perché, all'interno dello stesso conflitto, alcuni gruppi usano la violenza unilaterale e altri no (p. es. FARC vs. RUF)?
+- L'approccio strategico
+* L'approccio organizzativo
+- L'approccio ideologico
+- L'approccio degli odi ancestrali
+> Approccio organizzativo: senza meccanismi di sanzione e controllo interno la violenza diventa opportunistica (saccheggi, vendetta). Le FARC avevano un forte controllo, il RUF in Sierra Leone un controllo debole.
+
+? Come considerava la ricerca precedente al 1990 la violenza contro i civili, a differenza di quella attuale?
+* Come casuale (effetto collaterale dei conflitti) o irrazionale («odi antichi»); oggi è vista come intenzionale e guidata da logiche diverse
+- Come sempre strategica; oggi è vista come puramente casuale
+- Come fenomeno esclusivamente statale; oggi solo come fenomeno dei ribelli
+- Come conseguenza della democratizzazione; oggi come conseguenza della globalizzazione
+> Prima del 1990: violenza casuale o irrazionale. Oggi: violenza intenzionale, con logiche diverse (motivazioni degli attori, condizioni): strategica, organizzativa, ideologica.
+
+? Quale sequenza corrisponde alle quattro ondate del terrorismo (vier Wellen) secondo Rapoport (2003)?
+- Religiosa, anarchica, anticoloniale, di estrema sinistra
+- Anticoloniale, anarchica, religiosa, di estrema sinistra
+* Anarchica (dal 1880), anticoloniale (dal 1920), di estrema sinistra (dal 1960), religiosa
+- Anarchica (dal 1880), di estrema sinistra (dal 1920), anticoloniale (dal 1960), religiosa
+> Rapoport: anarchica (dal 1880), anticoloniale (dal 1920), di estrema sinistra (dal 1960), religiosa (la slide del corso indica circa il 2000; Rapoport stesso la fa iniziare nel 1979, con la rivoluzione iraniana).
+
+? Quale affermazione distingue correttamente il terrorismo dalla violenza unilaterale (OSV)?
+- Il terrorismo colpisce soldati, l'OSV colpisce civili
+* Il terrorismo è una strategia di comunicazione che richiede un pubblico ed è commesso da attori non statali; l'OSV è una strategia politico-militare di attori statali o non statali
+- Il terrorismo è commesso solo da Stati, l'OSV solo da ribelli
+- Non c'è alcuna differenza: i due concetti sono sinonimi nel corso
+> In comune hanno le vittime (civili). Differiscono per strategia (comunicazione con pubblico vs. strategia politico-militare) e autori (terrorismo non statale; OSV statale o non statale). Spesso si sovrappongono (11 settembre). Il terrore di Stato non è terrorismo nel senso del corso.
+
+?+ Quali abbinamenti tra tipo di violenza etnica e definizione sono corretti?
+* Etnocidio (Ethnozid): tentativo intenzionale di distruggere l'identità etnica
+* Pulizia etnica (ethnische Säuberung): rimuovere con la forza i membri di un gruppo da un territorio
+- Pulizia etnica: distruggere l'identità culturale di un gruppo senza spostarlo
+* Genocidio (Völkermord): distruggere un gruppo in tutto o in parte
+- Genocidio: espulsione di un gruppo da un territorio senza intento di distruzione
+> Tre tipi: etnocidio (identità), pulizia etnica (territorio), genocidio (esistenza del gruppo). Esempi: Bosnia 1992–95 (pulizia etnica, Srebrenica), Ruanda 1994 (genocidio contro tutsi e hutu moderati).
+
+?+ Quali sono tra i cinque livelli con cui Balcells & Stanton (2021) spiegano la violenza contro i civili?
+* Internazionale
+- Ideologico
+* Organizzativo
+* Individuale
+- Civilizzazionale
+> I cinque livelli sono internazionale, nazionale, subnazionale, organizzativo e individuale; l'obiettivo è superare la divisione tra livello macro e micro. «Ideologico» è uno dei tre approcci della lezione, non un livello.
+
+?+ Quali risultati riportano Balcells & Stanton (2021)?
+* Il sostegno estero aumenta la violenza dei ribelli contro i civili, perché dipendono meno dalla popolazione
+* I gruppi che dipendono dal sostegno civile praticano meno violenza unilaterale
+- I ribelli ricchi di risorse praticano meno violenza perché non devono saccheggiare
+- L'educazione politica dei combattenti aumenta la violenza contro i civili
+> Il sostegno estero aumenta l'OSV (a seconda del tipo di sponsor); chi dipende dal sostegno civile ne usa meno. I ribelli ricchi di risorse (Weinstein) reclutano combattenti opportunisti e usano più OSV; l'educazione politica (p. es. gruppi marxisti) la frena.
+
+?+ Quali elementi fanno parte della definizione di terrorismo usata nel corso?
+* Gli autori sono attori non statali (ma è possibile un sostegno statale)
+- Esiste una definizione universalmente riconosciuta dell'ONU
+* L'obiettivo è intimidire un pubblico per esercitare pressione su un destinatario (Adressat)
+- L'obiettivo principale è sottomettere l'esercito statale sul campo di battaglia
+> Terrorismo: violenza di attori non statali contro vittime non protette per intimidire un pubblico e così fare pressione su un destinatario affinché si arrivi a cambiamenti politici. Non esiste una definizione generalmente riconosciuta. Sconfiggere l'esercito è l'obiettivo della guerra civile convenzionale.
+
+?+ Secondo la tipologia di Daase (2002), quali affermazioni su terrorismo, guerriglia e guerra civile convenzionale sono corrette?
+* Nel terrorismo gli obiettivi sono i non combattenti; lo scopo a breve termine è l'intimidazione psicologica di un pubblico
+- La guerriglia colpisce soprattutto civili per intimidire un pubblico
+- Il terrorismo mira a breve termine a conquiste territoriali
+- Nella guerra civile convenzionale l'attore A sono cellule segrete
+> Daase: guerra convenzionale e guerriglia colpiscono obiettivi militari e mirano a guadagni territoriali (la guerriglia anche a logorare la volontà di combattere); il terrorismo, condotto da cellule segrete, colpisce non combattenti e mira all'intimidazione psicologica e al ricatto di un destinatario.
+
+?+ Quali affermazioni sull'efficacia e sulla storia del terrorismo sono corrette?
+* Secondo Abrahms (2012) è meno probabile raggiungere obiettivi politici con tattiche terroristiche
+* Secondo Fortna (2015) il terrorismo porta a meno vittorie militari e meno soluzioni negoziate
+- Gli studi comparati mostrano che il terrorismo porta di solito al successo, come nel caso dell'Irgun
+* I gruppi alternano spesso il terrorismo con altre strategie (FARC, LTTE, IS)
+- Il terrorismo è un fenomeno nato solo con l'11 settembre
+> Abrahms e Fortna: il terrorismo è poco efficace, anche se casi come l'Irgun (indipendenza di Israele 1948) sembrano dire il contrario. Il terrorismo non è nuovo (tirannicidio, «Terreur»). Molti gruppi alternano strategie.
+
+? Presenta i tre approcci che spiegano la violenza unilaterale, con un esempio ciascuno.
+~ approccio strategico controllo e base di sostegno del nemico, approccio organizzativo mancanza di controllo interno, FARC contro RUF, approccio ideologico eliminazione degli out-group, l'ideologia può anche frenare
+> Approccio strategico: la violenza serve obiettivi militari o politici, p. es. costringere i civili al sostegno o distruggere la base di sostegno del nemico. Approccio organizzativo: senza sanzioni interne e controllo i combattenti commettono violenza opportunistica; ciò spiega differenze nello stesso conflitto (FARC con forte controllo vs. RUF con controllo debole). Approccio ideologico: ideologie fasciste o etnonazionaliste mirano a eliminare gli out-group, ma l'ideologia (p. es. formazione politica marxista) può anche frenare la violenza.
+
+? Spiega la logica della violenza selettiva secondo Kalyvas (2006).
+~ violenza selettiva, controllo prevalente ma non totale, informazioni dai collaboratori, controllo totale di una parte, violenza indiscriminata della parte avversa
+> Secondo Kalyvas la violenza selettiva è più probabile nelle zone di controllo asimmetrico, dove una parte ha un controllo prevalente ma non totale: lì i collaboratori forniscono informazioni e possono essere protetti. Dove una parte controlla completamente un territorio, la parte avversa non può ottenere controllo con violenza selettiva e ricorre piuttosto alla violenza indiscriminata. Attenzione: la versione breve del Tutorat W10 omette che la violenza indiscriminata viene dall'altra parte.
+
+? Come si possono applicare i criteri del corso al caso di Gaza (dall'ottobre 2023)?
+~ criteri del terrorismo, criteri della violenza unilaterale, intenzionalità e violenza diretta, convenzione sul genocidio, la lezione non dà una risposta definitiva
+> La lezione chiede di applicare i criteri, senza dare una risposta definitiva. Per l'attacco di Hamas del 7 ottobre si verifica se si tratta di terrorismo (attore non statale, vittime civili, intimidazione di un pubblico, pressione su un destinatario). Per la reazione di Israele si verifica se è violenza unilaterale (intenzionale, diretta, contro civili, almeno 25 morti, non danni collaterali) ed eventualmente quale forma, usando anche i criteri della convenzione sul genocidio (intento di distruggere un gruppo). La distinzione tra morti in combattimento e OSV a Gaza è spesso poco chiara.
+
+## Capitolo 10: Condivisione del potere e partizione (W11)
+
+? Quale dei seguenti NON è uno dei quattro elementi della democrazia consociativa (Konkordanzdemokratie) di Lijphart (1969)?
+- Grande coalizione
+- Veto reciproco
+- Proporzionalità
+- Autonomia segmentale
+* Sistema elettorale maggioritario (Majorz)
+> Lijphart: grande coalizione, veto reciproco, proporzionalità, autonomia segmentale, come reazione alla democrazia maggioritaria. Il maggioritario appartiene al modello madisoniano.
+
+? Quale alternativa propone Donald Horowitz alla democrazia consociativa?
+- Una partizione completa dei gruppi etnici in Stati separati
+- Un veto reciproco per ogni gruppo etnico nel governo centrale
+* Incentivi elettorali (p. es. «Alternative Vote»), sistemi presidenziali e federalismo non etnico
+- Il dominio di un gruppo etnico per garantire stabilità
+> Horowitz critica il consociativismo: gli accordi tra élite sono instabili, l'istituzionalizzazione cristallizza le divisioni etniche e l'autonomia crea nuove minoranze. Propone invece incentivi contro la polarizzazione: Alternative Vote, presidenzialismo, federalismo non etnico.
+
+? Che cosa illustra l'analogia ospedale–morte nella lezione sulla condivisione del potere (Power Sharing)?
+- Che la condivisione del potere causa più violenza, come gli ospedali causano più morti
+* Che la violenza porta a più condivisione del potere (+) mentre la condivisione del potere riduce la violenza (–), quindi la semplice correlazione sottovaluta l'effetto pacificante
+- Che la condivisione del potere funziona solo dopo la fine di una guerra
+- Che la partizione è la cura migliore come un'operazione chirurgica
+> Endogeneità (Endogenität): molte morti portano più ospedali (+), ma gli ospedali riducono la mortalità (–). Allo stesso modo la condivisione del potere viene introdotta dove il conflitto minaccia; guardando solo la correlazione se ne sottovaluta l'effetto.
+
+? Quale strumento (Instrument) usano Wucherpfennig, Hunziker & Cederman per risolvere il problema dell'endogeneità?
+- La distanza dalla capitale come misura del controllo statale
+* La strategia coloniale: i britannici (dominio indiretto) includevano i gruppi periferici più spesso dei francesi
+- Le precipitazioni come shock economico esogeno
+- Il numero di missioni ONU nel paese
+> «Who Inherits the State?»: la strategia coloniale funge da strumento; con i francesi l'inclusione cala con la distanza dalla costa. Correggendo la causalità inversa, l'effetto pacificante della condivisione del potere risulta più grande della stima ingenua.
+
+? Nell'indice di coabitazione (Index des Zusammenlebens) C di Cederman et al. 2026, che cosa significa C = 0?
+- I due gruppi vivono interamente nello stesso Stato
+- I due gruppi condividono il potere in modo paritario
+* La separazione dei due gruppi è completa
+- Un gruppo domina completamente l'altro
+> C = Σ aᵢ × bᵢ (quote dei gruppi A e B nello Stato i): C = 1 se entrambi vivono interamente nello stesso Stato, C = 0 con separazione completa. Il dominio è misurato con un indice distinto (D).
+
+? Che cosa sostengono Hartzell & Hoddie sugli accordi di condivisione del potere?
+- Solo la condivisione territoriale del potere stabilizza la pace
+* Più dimensioni (politica, militare, territoriale, economica) comprende un accordo, più la pace è stabile
+- Gli accordi con molte dimensioni sono troppo complessi e falliscono più spesso
+- La condivisione del potere è stabile solo nelle democrazie consolidate dell'Europa occidentale
+> Terza generazione della letteratura: tipologia politica, militare, territoriale, economica. Hartzell & Hoddie: la condivisione multidimensionale è più stabile.
+
+?+ Quali sono tra i cinque argomenti di Cederman, Hug & Wucherpfennig?
+* La condivisione del potere riduce il rischio di conflitto
+* La pratica della condivisione del potere media l'effetto delle istituzioni formali
+- La condivisione territoriale funziona meglio da sola, senza condivisione centrale
+* La condivisione del potere pacifica sia prima sia dopo un conflitto
+- La condivisione del potere funziona solo dopo una guerra civile
+> I cinque argomenti: (1) riduce il rischio, (2) conta la pratica, (3) è endogena, (4) pacifica prima e dopo il conflitto, (5) la condivisione territoriale (TPS) funziona meglio insieme a quella centrale (ZPS).
+
+?+ Quali risultati ha ottenuto Cederman et al. 2026 («Partition, Power Sharing and Peace»)?
+- La partizione pacifica in generale, anche se incompleta
+* Solo una partizione quasi completa riduce il rischio di conflitto
+* Una partizione incompleta con dominio persistente è particolarmente pericolosa
+* La condivisione del potere riduce il dominio politico in modo più affidabile della partizione
+- L'unità di analisi sono gli Stati, non le diadi etniche
+> Unità di analisi: diadi etniche (GeoEPR + CShapes, 1946–2017). Conta quanto è completa la separazione e se finisce la subordinazione politica; la condivisione del potere entro i confini esistenti riduce il dominio senza reinsediamenti forzati.
+
+?+ Quali sono argomenti A FAVORE della partizione (Kaufmann, Posen)?
+* La violenza indurisce le identità e distrugge la fiducia
+* Le aree di insediamento misto creano dilemmi della sicurezza ed enclavi vulnerabili
+- Le minoranze restano dalla parte «sbagliata» del confine
+- La partizione premia il separatismo
+- La separazione è raramente completa
+> Pro (Kaufmann, Posen): la partizione come «ultima risorsa», perché la violenza indurisce le identità, gli insediamenti misti creano dilemmi della sicurezza e la condivisione del potere è instabile dopo guerre gravi. Minoranze dalla parte sbagliata, premio al separatismo e separazione incompleta sono argomenti contro.
+
+?+ Quali definizioni sono corrette?
+* Condivisione centrale del potere (ZPS/GPS): rappresentanti dei gruppi etnici esercitano insieme il potere esecutivo dello Stato centrale
+* Condivisione territoriale del potere (TPS): competenze trasferite a unità regionali per l'autogoverno di gruppi concentrati territorialmente
+- Il modello madisoniano si basa sull'autonomia segmentale dei gruppi
+- La ZPS consiste nel trasferire competenze ai comuni
+> ZPS = partecipazione congiunta al potere esecutivo centrale; TPS = autogoverno regionale. Il modello madisoniano punta su diritti individuali, assimilazione e fratture trasversali (cross-cutting cleavages), non sull'autonomia dei gruppi.
+
+?+ Quali critiche alla letteratura precedente formula il libro di Cederman, Hug & Wucherpfennig (cap. 2)?
+* Si concentra sulle istituzioni formali invece che sulla pratica
+* Assume che la condivisione del potere sia esogena
+* Non analizza l'interazione tra condivisione centrale e territoriale
+- È troppo quantitativa e trascura i casi europei
+- Ignora completamente i casi postbellici
+> Critiche: istituzioni formali invece della pratica, copertura selettiva (solo casi postbellici), assunzione di esogeneità, nessuna analisi dell'interazione ZPS × TPS. Quindi la letteratura si concentra fin troppo sui casi postbellici, non li ignora.
+
+?+ Quali dei seguenti sono argomenti CONTRO la condivisione del potere?
+- Riduce l'esclusione politica e le grievances
+- Offre garanzie credibili alle minoranze
+* Istituzionalizza le categorie etniche
+- Facilita la cooperazione tra le élite
+> Contro: istituzionalizza le categorie etniche, può bloccare le decisioni, rafforza i veto player etnici e gli estremisti, può favorire il separatismo regionale. A favore: meno esclusione, cooperazione tra élite, garanzie credibili, autogoverno regionale.
+
+? Partizione o condivisione del potere? Riassumi le tre fasi e il risultato di Cederman et al. 2026.
+~ indice di coabitazione, solo partizione quasi completa pacifica, indice di dominio, partizione incompleta con dominio pericolosa, condivisione del potere riduce il dominio in modo più affidabile, nessun reinsediamento forzato
+> Fase I: con l'indice di coabitazione si vede che la partizione non pacifica in generale, solo quella quasi completa. Fase II: con l'indice di dominio si vede che tra le partizioni incomplete sono pericolose quelle con dominio persistente. Fase III: ridurre il dominio con la condivisione del potere entro i confini esistenti funziona in modo più affidabile che con la partizione. La condivisione del potere sostituisce l'esclusione con l'inclusione senza reinsediamenti forzati, nuovi confini o nuove minoranze.
+
+? Spiega il problema dell'endogeneità nella ricerca sulla condivisione del potere e come viene risolto.
+~ condivisione introdotta dove minaccia il conflitto, causalità inversa, analogia ospedale-morte, strumento strategia coloniale, effetto sottovalutato
+> La condivisione del potere viene spesso introdotta proprio dove il conflitto minaccia: la violenza porta a più condivisione (+), mentre la condivisione riduce la violenza (–), come gli ospedali con la mortalità. Una semplice correlazione sottovaluta quindi l'effetto pacificante. Wucherpfennig, Hunziker & Cederman usano come strumento la strategia coloniale (i britannici includevano più spesso i gruppi periferici dei francesi). Correggendo la causalità inversa, l'effetto pacificante risulta più grande della stima ingenua.
+
+? Confronta il modello consociativo di Lijphart con l'approccio integrativo di Horowitz.
+~ quattro elementi della consociazione, garanzie per i gruppi, critica della cristallizzazione delle divisioni, incentivi elettorali Alternative Vote, federalismo non etnico
+> Lijphart (1969) propone la consociazione come reazione alla democrazia maggioritaria: grande coalizione, veto reciproco, proporzionalità e autonomia segmentale garantiscono i gruppi. Horowitz critica che gli accordi tra élite sono instabili, che istituzionalizzare l'etnicità cristallizza le divisioni e che l'autonomia crea nuove minoranze. Propone invece incentivi contro la polarizzazione: Alternative Vote, presidenzialismo e federalismo non etnico. In breve: garantire i gruppi (Lijphart) contro incentivare l'integrazione (Horowitz).
+
+## Capitolo 11: Il ritorno della geopolitica? (W12)
+
+? Qual è la tesi centrale di Cederman et al. 2026 («The Return of Nationalist Geopolitics») sui nuovi conflitti?
+- I nuovi conflitti sono causati da troppo liberalismo, come sostiene il realismo
+* Oggi ci sono più conflitti non a causa di troppo, ma di troppo poco liberalismo
+- I nuovi conflitti dipendono solo dalla redistribuzione del potere tra grandi potenze
+- Il nazionalismo non ha alcun ruolo nei conflitti attuali
+> Il liberalismo è corresponsabile (interventismo), ma la causa principale è il suo ritiro (backsliding liberale e dell'inclusione): nazionalismo ↑ → esclusione e irredentismo ↑ → conflitto ↑.
+
+? Come va classificato John Mearsheimer nel corso?
+- Come nazionalista opportunista
+- Come liberale istituzionalista
+* Come realista offensivo, critico del liberalismo (p. es. allargamento della NATO)
+- Come costruttivista
+> Mearsheimer è un realista offensivo: secondo lui il liberalismo provoca, p. es. l'allargamento della NATO a est avrebbe portato all'annessione della Crimea (2014) e alla guerra (2022). «Nazionalista opportunista» è un errore noto dei riassunti.
+
+? Che cosa prevede la teoria dei grandi spazi (Grossraumtheorie) di Carl Schmitt?
+- Un governo mondiale con un diritto cosmopolitico universale
+* Un ordine di grandi spazi con divieto di intervento per le potenze estranee allo spazio (raumfremde Mächte), ispirato alla dottrina Monroe
+- Una federazione volontaria di repubbliche secondo Kant
+- La divisione di ogni Stato multietnico in Stati nazionali omogenei
+> Schmitt, ispirato alla dottrina Monroe, propone un ordine di grandi spazi con divieto di intervento per le potenze estranee (p. es. l'Inghilterra in Europa). Ha successori in Russia e Cina; «Jalta 2.0?» indica la spartizione del mondo in sfere d'influenza.
+
+? Come si è evoluta la probabilità di esclusione dei gruppi etnici secondo i dati EPR?
+- È cresciuta costantemente dal 1946
+- È calata costantemente dal 1946 fino a oggi
+* È calata dopo la Guerra fredda e cresce di nuovo da circa il 2010
+- È rimasta stabile fino al 2022 e poi è esplosa con la guerra in Ucraina
+> L'esclusione, in calo dal 1990, cresce di nuovo da circa il 2010 («svolta dell'esclusione»). Le proiezioni controfattuali mostrano che senza questa svolta esclusione e conflitti sarebbero continuati a calare.
+
+? Secondo Cederman, D'Aguanno & Carter (2026, «Enemies of the Nation»), che cosa afferma l'ipotesi H2?
+- La perdita della democrazia comune aumenta i conflitti
+* L'indebolimento della società civile aumenta i conflitti
+- Le proteste precedenti riducono l'effetto dell'autocratizzazione
+- I parenti etnici esclusi all'estero riducono il rischio di conflitto
+> Argomento: pace democratica + autocratizzazione = conflitti interstatali. H1: perdita della democrazia comune → più conflitto; H2: indebolimento della società civile → più conflitto; H3: proteste precedenti rafforzano l'effetto; H4: parenti transfrontalieri esclusi rafforzano l'effetto.
+
+? Che cosa raccomanda il testo di Cederman et al. 2026 per contrastare il ritorno del nazionalismo?
+- Abbandonare il liberalismo e tornare alla politica di potenza
+- Accettare sfere d'influenza secondo il modello di Jalta
+* Rilanciare l'«embedded liberalism» di Ruggie e difendere le pratiche inclusive
+- Favorire la partizione dei paesi multietnici
+> Raccomandazione: rilanciare l'«embedded liberalism» di Ruggie (attenuare la disuguaglianza, regolare la finanza, gestire meglio globalizzazione e migrazione) e difendere le pratiche inclusive.
+
+?+ Quali anelli della catena empirica (V-Dem, EPR) mostra il corso?
+* La quota di governi nazionalisti cresce di nuovo dagli anni 2000
+* Le prese di potere nazionaliste aumentano l'esclusione etnopolitica
+* I gruppi esclusi con parenti etnici al potere in un altro Stato aumentano il rischio di conflitti esterni
+- La quota di governi nazionalisti ha raggiunto il massimo intorno al 2000
+- Il declassamento politico (Herabstufung) riduce il rischio di guerra civile
+> Catena: governi nazionalisti ↑ (minimo intorno al 2000, poi aumento) → esclusione ↑ (da circa il 2010) → il declassamento aumenta il rischio di guerra civile e i gruppi esclusi con parenti al potere all'estero aumentano i conflitti esterni.
+
+?+ Quali fattori che minano l'ordine internazionale liberale (LIO) sono classificati come INTERNI?
+* Deregolamentazione
+* Disuguaglianza
+* Crisi finanziaria del 2008
+- Migrazione
+- Interventi in Iraq e Afghanistan
+> Fattori interni: deregolamentazione, disuguaglianza, crisi finanziaria 2008. Fattori esterni: libero scambio, migrazione, integrazione UE, interventi (Iraq, Afghanistan). Insieme generano sfide nazionaliste.
+
+?+ Quali critiche al realismo formula il testo?
+* Tratta il nazionalismo solo come amplificatore del potere statale e trascura le nazioni etniche come attori autonomi
+- Sopravvaluta il ruolo delle nazioni etniche come attori indipendenti
+* È cieco al nazionalismo reattivo, p. es. Putin ha sottovalutato la resistenza ucraina nel 2022
+- Attribuisce la colpa dei conflitti soprattutto al nazionalismo russo
+> Il realismo vede il nazionalismo solo come rinforzo della potenza statale, non vede le nazioni etniche come attori propri ed è cieco al nazionalismo reattivo (resistenza ucraina). Per Mearsheimer la colpa è soprattutto del liberalismo occidentale.
+
+?+ Quali dei seguenti sono risultati dello studio sull'autocratizzazione (2S-DiD) presentato nel corso?
+* La perdita della democrazia comune aumenta i conflitti esterni (MIDs)
+- L'effetto è più debole quando nell'altro Stato vivono gruppi etnicamente affini
+- Le proteste precedenti attenuano l'effetto
+- L'autocratizzazione riduce i conflitti interstatali
+> Perdita della democrazia comune e calo della società civile aumentano i conflitti esterni o le MIDs; l'effetto è più forte con mobilitazione e con gruppi affini nell'altro Stato.
+
+?+ Quali affermazioni sul ruolo dell'ordine internazionale liberale (LIO) sono corrette?
+* Nel primo periodo dopo la Guerra fredda la LIO conteneva (containment) il nazionalismo etnico
+- Negli anni '90 la LIO favoriva l'esclusione etnica
+* All'inizio del XXI secolo l'eccessiva espansione della LIO ha scatenato (triggering) reazioni nazionaliste
+- La LIO non ha avuto alcun effetto sull'esclusione etnica
+> Modello causale: prima la LIO contiene il nazionalismo e agisce contro l'esclusione; poi la sua eccessiva espansione scatena reazioni nazionaliste e il nazionalismo mina la LIO, entrambe le cose aumentano esclusione e irredentismo.
+
+?+ Come può il nazionalismo minare la teoria della pace di Kant secondo la lezione?
+* L'indebolimento della società civile mina il controllo pubblico e il nazionalismo può aumentare l'accettazione dei costi della guerra
+* L'integrazione profonda può provocare reazioni nazionaliste, anche se la pace diadica resta robusta
+* Il vincolo giuridico sovranazionale può essere delegittimato come dominio di «giudici stranieri»
+- Il nazionalismo riduce l'accettazione dei costi della guerra da parte dei cittadini
+- Secondo la lezione la pace diadica tra democrazie è crollata
+> Tre articoli definitivi: (1) repubblica: società civile indebolita, più accettazione dei costi; (2) federazione di pace: la pace diadica resta robusta, ma l'integrazione può provocare reazioni, e le minacce esterne possono rafforzarla; (3) diritto cosmopolitico: delegittimato come «giudici stranieri».
+
+? Spiega la catena causale del «ritorno della geopolitica nazionalista».
+~ contenimento da parte della LIO, governi nazionalisti in aumento dagli anni 2000, esclusione in aumento dal 2010, irredentismo e parenti all'estero, conflitti interni ed esterni, troppo poco liberalismo
+> Dopo la Guerra fredda l'ordine internazionale liberale ha contenuto il nazionalismo etnico e ridotto l'esclusione. Fattori interni (disuguaglianza, crisi 2008) ed esterni (migrazione, interventi) hanno provocato reazioni nazionaliste: dagli anni 2000 cresce la quota di governi nazionalisti, che aumentano l'esclusione etnica (in risalita dal 2010 circa). Il declassamento aumenta il rischio di guerra civile; i gruppi esclusi con parenti al potere all'estero aumentano il rischio di conflitti esterni (Ucraina, Gaza, Taiwan?). Tesi: non troppo, ma troppo poco liberalismo spiega i nuovi conflitti.
+
+? Confronta la spiegazione di Mearsheimer della guerra in Ucraina con quella di Cederman.
+~ realista offensivo, allargamento della NATO, nazioni etniche trascurate, irredentismo russo, nazionalismo reattivo, resistenza ucraina
+> Mearsheimer, realista offensivo, critica il liberalismo: l'allargamento della NATO a est avrebbe provocato l'annessione della Crimea (2014) e la guerra del 2022. Cederman obietta che il realismo vede il nazionalismo solo come amplificatore del potere statale e trascura le nazioni etniche come attori. La guerra si spiega con l'irredentismo russo (il crollo dell'URSS ha separato i russi in Ucraina, Putin vuole «riunificare»). Il realismo è anche cieco al nazionalismo reattivo: Putin ha sottovalutato la resistenza ucraina.
+
+? Che cosa significa il nazionalismo imperiale per l'ordine mondiale e perché si parla di «Jalta 2.0»?
+~ nazionalismo imperiale oltre i confini, grandi spazi di Schmitt, divieto di intervento per potenze estranee, sfere d'influenza, resistenza delle nazioni sottomesse, tensione tra nazionalismo e imperialismo
+> Il nazionalismo imperiale estende la pretesa di potere della nazione dominante oltre i confini esistenti. Ricorda la teoria dei grandi spazi di Schmitt (divieto di intervento per le potenze estranee), che ha successori in Russia e Cina; «Jalta 2.0» indica la spartizione del mondo in sfere d'influenza. Ma i nazionalisti imperiali sono spesso sorpresi dalla resistenza: i progetti imperiali mobilitano il nazionalismo del centro e insieme la resistenza delle nazioni sottomesse, quindi nazionalismo e imperialismo entrano a lungo termine in tensione.
