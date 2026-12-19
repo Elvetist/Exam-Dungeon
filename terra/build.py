@@ -2,13 +2,13 @@
 """Genera la versione Terra di Mezzo (stagione 2) partendo dal gioco base.
 
 Uso:  python3 build.py [percorso del gioco base]
-Nel repository (cartella terra/): legge ../index.html e scrive ../terra.html.
+Nel repository (cartella terra/): legge ../fantasia.html e scrive ../terra.html.
 Lo strato sta in tdm-eroe.js (razze, classi, vestiti, armi), tdm-mondo.js (nemici, stanze, testi)
 e tdm-boss-*.js (un boss per capitolo). Il gioco base non viene toccato.
 """
 import sys, os, glob
 here = os.path.dirname(os.path.abspath(__file__))
-src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, '..', 'index.html')
+src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, '..', 'fantasia.html')
 s = open(src, encoding='utf-8').read()
 rd = lambda f: open(os.path.join(here, f), encoding='utf-8').read()
 hero = rd('tdm-eroe.js')
@@ -22,7 +22,7 @@ def rep(a, b, n=1):
     s = s.replace(a, b)
 
 # stagione 2: questa pagina contiene solo le campagne della seconda stagione
-rep("const PAGE='./',SEASON=1", "const PAGE='terra.html',SEASON=2")
+rep("const PAGE='fantasia.html',SEASON=1", "const PAGE='terra.html',SEASON=2")
 # eroe e oggetti comprati separati (progressi dei corsi e monete restano in comune: ab_prog, ab_coins)
 rep("store.get('ab_look'", "store.get('tdm_look'")
 rep("store.set('ab_look'", "store.set('tdm_look'")
@@ -30,8 +30,6 @@ rep("store.get('ab_wallet'", "store.get('tdm_wallet'")
 rep("store.set('ab_wallet'", "store.set('tdm_wallet'")
 rep("{shells:0,owned:['none','cap','wand']}", "{shells:0,owned:['none','rhood','rsword','rbow']}")
 rep("hat:'none',weapon:'wand',cls:'mage',race:'human'}", "hat:'rhood',weapon:'rsword',cls:'ranger',race:'human'}", 2)
-# niente scelta fantasy/militare: nella stagione 2 c'è solo la Terra di Mezzo
-rep('<div class="side"><div class="worlds"', '<div class="side"><div class="worlds" hidden')
 # stanze multigiocatore separate
 rep("channel('dex-'+code", "channel('tdm-'+code")
 # aspetto della pagina

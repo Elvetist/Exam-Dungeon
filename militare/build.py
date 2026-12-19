@@ -2,7 +2,7 @@
 """Genera la versione militare partendo dal gioco base.
 
 Uso:  python3 build.py [percorso del gioco base]
-Nel repository (cartella militare/): legge ../index.html e scrive ../militare.html.
+Nel repository (cartella militare/): legge ../fantasia.html e scrive ../militare.html.
 Altrove: legge ../aula-arena/index.html e scrive index.html accanto a questo script.
 Lo strato militare sta in mil-eroe.js (classi, uniformi, armi) e mil-mondo.js
 (nemici, boss, campagne, bunker, armeria, testi). Il gioco base non viene toccato.
@@ -10,7 +10,7 @@ Lo strato militare sta in mil-eroe.js (classi, uniformi, armi) e mil-mondo.js
 import sys, os
 here = os.path.dirname(os.path.abspath(__file__))
 in_repo = os.path.basename(here) == 'militare'
-src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, '..', 'index.html' if in_repo else os.path.join('aula-arena', 'index.html'))
+src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, '..', 'fantasia.html' if in_repo else os.path.join('aula-arena', 'index.html'))
 s = open(src, encoding='utf-8').read()
 hero = open(os.path.join(here, 'mil-eroe.js'), encoding='utf-8').read()
 world = open(os.path.join(here, 'mil-mondo.js'), encoding='utf-8').read()
@@ -29,11 +29,8 @@ rep("store.get('ab_wallet'", "store.get('mil_wallet'")
 rep("store.set('ab_wallet'", "store.set('mil_wallet'")
 rep("{shells:0,owned:['none','cap','wand']}", "{shells:0,owned:['none','beret','cap','stgw']}")
 rep("hat:'none',weapon:'wand',cls:'mage',race:'human'}", "hat:'beret',weapon:'stgw',cls:'fant',race:'human'}", 2)
-# selettore di versione: qui è attiva la militare
-rep('<button class="ghost sel" data-go="./">', '<button class="ghost" data-go="./">')
-rep('<button class="ghost" data-go="militare.html"', '<button class="ghost sel" data-go="militare.html"')
 # questa pagina appartiene alla stagione 1 come la fantasy
-rep("const PAGE='./',SEASON=1", "const PAGE='militare.html',SEASON=1")
+rep("const PAGE='fantasia.html',SEASON=1", "const PAGE='militare.html',SEASON=1")
 # stanze multigiocatore separate dalla versione fantasy
 rep("channel('dex-'+code", "channel('mil-'+code")
 # aspetto della pagina
