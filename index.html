@@ -91,6 +91,8 @@ textarea{min-height:200px;font:14px/1.5 ui-monospace,Menlo,monospace;resize:vert
 .mute{color:var(--mute);font-size:14px}
 .tbar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:2px 0 10px}.tbar i{display:block;height:100%;background:var(--ok);width:100%}
 #ovHome{place-items:start center}
+.seas{margin-top:8px;gap:8px}.seas button{flex:1 1 140px;font-size:17px;padding:10px 14px}.seas button[aria-selected=true]{outline:2px solid var(--gold);outline-offset:2px}.seas button small{display:block;font-size:12px;opacity:.75;font-family:"Atkinson Hyperlegible",sans-serif}
+.camp.soon{cursor:default;opacity:.85}.camp.soon strong{font-size:17px}
 .modes{margin-top:6px}.modes.mp button{flex:1 1 160px;font-size:16px;padding:12px 14px}.modes button{flex:1 1 150px}
 .sech{margin:18px 0 0;padding-top:12px;border-top:2px dashed var(--line);font:700 17px "GameFont",monospace;color:var(--gold)}
 .camps{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin-top:10px}
@@ -160,6 +162,7 @@ label.tg{display:flex;gap:8px;align-items:center;font-size:15px}label.tg input{w
         <div class="row modes mp" id="mpRow" hidden><button id="btnDuel" data-dt="btn"></button><button id="btnCoop" data-dt="btnC"></button></div>
         <div class="row modes"><button class="ghost" id="btnLook" data-t="btnLook"></button><button class="ghost" id="btnGoDeck" data-t="deckH"></button></div>
         <h4 class="sech" data-t="campH"></h4>
+        <div class="row seas" id="seas" role="tablist"></div>
         <div class="camps" id="camps"></div>
       </div></div>
 
@@ -251,7 +254,7 @@ let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.
 const LG={it:'italiano',de:'Deutsch',fr:'français'};
 const T={
 it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il suo boss. Muoviti con WASD, le frecce o il dito: i mostri che ti raggiungono ti interrogano.',
- verMil:'🪖 Militare',hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',campH:'📜 Campagne',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
+ verMil:'🪖 Militare',hHearts:'Cuori',hPoints:'Punti',hGoal:'Creature',hCoins:'Monete',homeH:'La taverna: scegli la tua campagna',campH:'📜 Campagne',season:n=>'Stagione '+n,seasonN:n=>n?(n===1?'1 materia':n+' materie'):'in arrivo',soonH:'Nuove materie in arrivo',soonP:'Le campagne della seconda stagione compariranno qui.',homeP:"Ogni avviso in bacheca è una campagna, una per materia. Ogni capitolo è una missione con un boss alla fine.",
  btnLook:"Personalizza l'eroe",deckH:'Le mie domande',back:'← Campagne',timer:'Timer sulle domande',lookH:"L'armeria: prepara il tuo eroe",lookMsg:'Guadagni monete con ogni risposta giusta e con ogni boss sconfitto.',done:'Fatto',next:'Continua (Invio)',
  deckP:'Qui crei una campagna tua, per esempio per una materia nuova. Le tre materie già pronte non si modificano da qui.',genH:'Genera dagli appunti',genP:'Incolla un riassunto o il testo delle lezioni, oppure carica un file .txt o .md. Claude crea domande divise per capitolo e le aggiunge al mazzo.',
  notesPh:'Incolla qui i tuoi appunti…',nq:n=>n+' domande',genBtn:'Genera con Claude',promptBtn:'Copia prompt per la chat',boxH:'Mazzo (modificabile)',save:'Salva mazzo',reset:'Azzera progressi',
@@ -262,7 +265,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  kw:(h,n,m)=>`Concetti trovati: ${h}/${n}${m.length?'. Mancavano: '+m.join(', '):''}.`,good:(p,s)=>`Giusto! +${p} punti, +${s} ${s>1?'monete':'moneta'}`,timeout:'Tempo scaduto!',wrong:'Sbagliato.',lostHeart:'Perdi un cuore.',rightAns:'Risposta giusta:',
  review:'Da ripassare',nextCh:'Capitolo successivo',replay:'Rigioca',pauseH:'Pausa',pauseP:'Il gioco è fermo, riprendi quando vuoi.',pauseK:'(Tasto P o Esc)',resume:'Riprendi',map:'Capitoli',retry:'Riprova',beaten:b=>`${b} sconfitto!`,
  winStats:(s,r,a,c,m)=>`Punti ${s} · ${r}/${a} giuste (${c}%) · +${m} monete`,lost:'Sconfitto!',loseStats:(s,r,a,c)=>`Punti ${s} · ${r}/${a} giuste (${c}%). Ripassa queste e riprova.`,
- myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',loading:'Caricamento…',
+ myCamp:'La mia campagna',myCampSub:'Crea domande dai tuoi appunti',unavail:'Non disponibile: ricarica la pagina',prep:'In preparazione: le domande arrivano presto',loading:'Caricamento…',
  card:(n,q,d)=>`${n} capitoli · ${q} domande<br><span class="mute">${d}/${n} boss sconfitti</span>`,mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi le creature e poi il boss. ${d}/${n} boss sconfitti.`,
  qs:n=>n+' domande',defeated:'sconfitto',mixed:'Ripasso misto',mixedSub:'domande da tutti i capitoli',coins:n=>'Monete: '+n,cost:c=>c+' monete',
  hat:'Cappello',weapon:'Arma',sex:'Sesso',body:'Corporatura',outfit:'Vestito della classe',hairSt:'Acconciatura',beard:'Barba',suit:'Vestito',acc:'Accessori e cintura',hair:'Capelli',skin:'Pelle',need:(c,h)=>`Ti servono ${c} monete: ne hai ${h}. Rispondi giusto per guadagnarne.`,bought:'Comprato!',multiHint:'Più risposte possono essere giuste: seleziona tutte quelle corrette e conferma.',confirm:'Conferma',tryH:'Anteprima',buyBtn:c=>'Compra per '+c,cancelBtn:'Annulla',tryMsg:'Ecco come ti starebbe. Vuoi comprarlo?',
@@ -273,7 +276,7 @@ it:{intro:'Ogni materia è una campagna, ogni capitolo una stanza nuova con il s
  cls:'Classe',race:'Razza',scales:'Scaglie',healed:'Il paladino recupera un cuore!',timer:'Tempo per rispondere',musOn:'Musica attiva (clic per spegnere)',musOff:'Musica spenta (clic per accendere)',mode:'Modalità',modeOpts:['Normale','Allenamento (non si muore)'],noLoss:'Nessun cuore perso (allenamento).',tOpts:['Nessun timer','Corto','Normale','Lungo','Molto lungo'],
  perk:{mage:'Mago: +30% di tempo per rispondere.',knight:'Cavaliere: parte con 4 cuori invece di 3.',paladin:'Paladino: ogni 5 risposte giuste di fila recupera un cuore.',barb:'Barbaro: +50% di punti.',archer:'Arciere: si muove più veloce e schiva meglio.',rogue:'Ladro: monete doppie.'}},
 de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Monster, die dich erreichen, stellen dir Prüfungsfragen.',
- verMil:'🪖 Militär',hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',campH:'📜 Kampagnen',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
+ verMil:'🪖 Militär',hHearts:'Herzen',hPoints:'Punkte',hGoal:'Monster',hCoins:'Münzen',homeH:'Die Taverne: Wähle deine Kampagne',campH:'📜 Kampagnen',season:n=>'Staffel '+n,seasonN:n=>n?(n===1?'1 Fach':n+' Fächer'):'demnächst',soonH:'Neue Fächer folgen',soonP:'Die Kampagnen der zweiten Staffel erscheinen hier.',homeP:'Jeder Aushang am Brett ist eine Kampagne, eine pro Fach. Jedes Kapitel ist ein Auftrag mit einem Boss am Ende.',
  btnLook:'Held anpassen',deckH:'Meine Fragen',back:'← Kampagnen',timer:'Timer bei den Fragen',lookH:'Die Waffenkammer: Rüste deinen Helden aus',lookMsg:'Münzen gibt es für jede richtige Antwort und jeden besiegten Boss.',done:'Fertig',next:'Weiter (Enter)',
  deckP:'Hier erstellst du eine eigene Kampagne, zum Beispiel für ein neues Fach. Die drei fertigen Fächer lassen sich hier nicht bearbeiten.',genH:'Aus Notizen erstellen',genP:'Füge eine Zusammenfassung oder Vorlesungstext ein oder lade eine .txt- oder .md-Datei hoch. Claude erstellt Fragen nach Kapiteln und fügt sie dem Fragenstapel hinzu.',
  notesPh:'Füge hier deine Notizen ein…',nq:n=>n+' Fragen',genBtn:'Mit Claude erstellen',promptBtn:'Prompt für den Chat kopieren',boxH:'Fragenstapel (bearbeitbar)',save:'Stapel speichern',reset:'Fortschritt zurücksetzen',
@@ -284,7 +287,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  kw:(h,n,m)=>`Gefundene Begriffe: ${h}/${n}${m.length?'. Es fehlten: '+m.join(', '):''}.`,good:(p,s)=>`Richtig! +${p} Punkte, +${s} ${s>1?'Münzen':'Münze'}`,timeout:'Zeit abgelaufen!',wrong:'Falsch.',lostHeart:'Du verlierst ein Herz.',rightAns:'Richtige Antwort:',
  review:'Zum Wiederholen',nextCh:'Nächstes Kapitel',replay:'Nochmal',pauseH:'Pause',pauseP:'Das Spiel ist angehalten, weiter, wann du willst.',pauseK:'(Taste P oder Esc)',resume:'Weiter',map:'Alle Kapitel',retry:'Neuer Versuch',beaten:b=>`${b} besiegt!`,
  winStats:(s,r,a,c,m)=>`Punkte ${s} · ${r}/${a} richtig (${c}%) · +${m} Münzen`,lost:'Besiegt!',loseStats:(s,r,a,c)=>`Punkte ${s} · ${r}/${a} richtig (${c}%). Wiederhole diese Fragen und versuch es nochmal.`,
- myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',loading:'Wird geladen…',
+ myCamp:'Meine Kampagne',myCampSub:'Fragen aus deinen Notizen erstellen',unavail:'Nicht verfügbar: Seite neu laden',prep:'In Vorbereitung: die Fragen folgen bald',loading:'Wird geladen…',
  card:(n,q,d)=>`${n} Kapitel · ${q} Fragen<br><span class="mute">${d}/${n} Bosse besiegt</span>`,mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Monster und dann den Boss. ${d}/${n} Bosse besiegt.`,
  qs:n=>n+' Fragen',defeated:'besiegt',mixed:'Gemischte Wiederholung',mixedSub:'Fragen aus allen Kapiteln',coins:n=>'Münzen: '+n,cost:c=>c+' Münzen',
  hat:'Hut',weapon:'Waffe',sex:'Geschlecht',body:'Statur',outfit:'Klassen-Outfit',hairSt:'Frisur',beard:'Bart',suit:'Kleidung',acc:'Accessoires und Gürtel',hair:'Haare',skin:'Haut',need:(c,h)=>`Du brauchst ${c} Münzen, du hast ${h}. Beantworte Fragen richtig, um mehr zu verdienen.`,bought:'Gekauft!',multiHint:'Mehrere Antworten können richtig sein: Wähle alle richtigen aus und bestätige.',confirm:'Bestätigen',tryH:'Vorschau',buyBtn:c=>'Kaufen für '+c,cancelBtn:'Abbrechen',tryMsg:'So würde es dir stehen. Möchtest du es kaufen?',
@@ -295,7 +298,7 @@ de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein neuer Raum mit eigene
  cls:'Klasse',race:'Volk',scales:'Schuppen',healed:'Der Paladin erhält ein Herz zurück!',timer:'Antwortzeit',musOn:'Musik an (klicken zum Ausschalten)',musOff:'Musik aus (klicken zum Einschalten)',mode:'Modus',modeOpts:['Normal','Training (kein Game Over)'],noLoss:'Kein Herz verloren (Training).',tOpts:['Kein Timer','Kurz','Normal','Lang','Sehr lang'],
  perk:{mage:'Magier: +30 % Zeit zum Antworten.',knight:'Ritter: startet mit 4 statt 3 Herzen.',paladin:'Paladin: alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',barb:'Barbar: +50 % Punkte.',archer:'Bogenschütze: bewegt sich schneller und weicht besser aus.',rogue:'Dieb: doppelte Münzen.'}},
 fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les monstres qui t’atteignent te posent des questions d’examen.',
- verMil:'🪖 Militaire',hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',campH:'📜 Campagnes',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
+ verMil:'🪖 Militaire',hHearts:'Cœurs',hPoints:'Points',hGoal:'Monstres',hCoins:'Pièces',homeH:'La taverne : choisis ta campagne',campH:'📜 Campagnes',season:n=>'Saison '+n,seasonN:n=>n?(n===1?'1 matière':n+' matières'):'bientôt',soonH:'Nouvelles matières à venir',soonP:'Les campagnes de la deuxième saison apparaîtront ici.',homeP:'Chaque affiche du tableau est une campagne, une par matière. Chaque chapitre est une quête avec un boss à la fin.',
  btnLook:'Personnaliser le héros',deckH:'Mes questions',back:'← Campagnes',timer:'Minuteur sur les questions',lookH:'L’armurerie : équipe ton héros',lookMsg:'Tu gagnes des pièces à chaque bonne réponse et à chaque boss vaincu.',done:'Terminé',next:'Continuer (Entrée)',
  deckP:'Ici tu crées ta propre campagne, par exemple pour une nouvelle matière. Les trois matières prêtes ne se modifient pas ici.',genH:'Créer à partir de notes',genP:'Colle un résumé ou le texte des cours, ou charge un fichier .txt ou .md. Claude crée des questions par chapitre et les ajoute au paquet.',
  notesPh:'Colle tes notes ici…',nq:n=>n+' questions',genBtn:'Créer avec Claude',promptBtn:'Copier le prompt pour le chat',boxH:'Paquet (modifiable)',save:'Enregistrer',reset:'Réinitialiser la progression',
@@ -306,7 +309,7 @@ fr:{intro:'Chaque matière est une campagne, chaque chapitre une nouvelle salle 
  kw:(h,n,m)=>`Concepts trouvés : ${h}/${n}${m.length?'. Il manquait : '+m.join(', '):''}.`,good:(p,s)=>`Juste ! +${p} points, +${s} ${s>1?'pièces':'pièce'}`,timeout:'Temps écoulé !',wrong:'Faux.',lostHeart:'Tu perds un cœur.',rightAns:'Bonne réponse :',
  review:'À revoir',nextCh:'Chapitre suivant',replay:'Rejouer',pauseH:'Pause',pauseP:'Le jeu est en pause, reprends quand tu veux.',pauseK:'(Touche P ou Échap)',resume:'Reprendre',map:'Chapitres',retry:'Réessayer',beaten:b=>`${b} vaincu !`,
  winStats:(s,r,a,c,m)=>`Points ${s} · ${r}/${a} justes (${c} %) · +${m} pièces`,lost:'Vaincu !',loseStats:(s,r,a,c)=>`Points ${s} · ${r}/${a} justes (${c} %). Révise celles-ci et réessaie.`,
- myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',unavail:'Indisponible : recharge la page',loading:'Chargement…',
+ myCamp:'Ma campagne',myCampSub:'Crée des questions à partir de tes notes',prep:'En préparation : les questions arrivent bientôt',unavail:'Indisponible : recharge la page',loading:'Chargement…',
  card:(n,q,d)=>`${n} chapitres · ${q} questions<br><span class="mute">${d}/${n} boss vaincus</span>`,mapInfo:(d,n)=>`Choisis un chapitre. Bats les monstres, puis le boss. ${d}/${n} boss vaincus.`,
  qs:n=>n+' questions',defeated:'vaincu',mixed:'Révision mixte',mixedSub:'questions de tous les chapitres',coins:n=>'Pièces : '+n,cost:c=>c+' pièces',
  hat:'Chapeau',weapon:'Arme',sex:'Sexe',body:'Corpulence',outfit:'Tenue de classe',hairSt:'Coiffure',beard:'Barbe',suit:'Tenue',acc:'Accessoires et ceinture',hair:'Cheveux',skin:'Peau',need:(c,h)=>`Il te faut ${c} pièces, tu en as ${h}. Réponds juste pour en gagner.`,bought:'Acheté !',multiHint:'Plusieurs réponses peuvent être justes : sélectionne toutes les bonnes et valide.',confirm:'Valider',tryH:'Aperçu',buyBtn:c=>'Acheter pour '+c,cancelBtn:'Annuler',tryMsg:'Voici le résultat. Tu veux l’acheter ?',
@@ -544,7 +547,14 @@ function fuzzyEq(v,ans){
   return false}
 
 /* ---------- stato salvato ---------- */
-const BUILTIN=[{id:'bwl',name:'BWL I'},{id:'eu',name:'Europäische Integration'},{id:'welt',name:'Weltpolitik seit 1945'}];
+const BUILTIN=[{id:'bwl',name:'BWL I',s:1},{id:'eu',name:'Europäische Integration',s:1},{id:'welt',name:'Weltpolitik seit 1945',s:1},{id:'strat',name:'Strategische Studien',s:2},{id:'konf',name:'Konfliktforschung',s:2}];
+/* stagioni: la 1 si gioca qui (fantasy) o in militare.html, la 2 in terra.html (Terra di Mezzo). PAGE = questa pagina, SEASON = la stagione che contiene */
+const PAGE='./',SEASON=1,SEASON_PAGE={2:'terra.html'};const SEASONS=[1,2];const season=SEASON;
+const goSeason=n=>{store.set('ab_season',n);location.href=n===1?store.get('ab_s1page','./'):SEASON_PAGE[n]};
+if(SEASON===1)store.set('ab_s1page',PAGE);
+/* chi apre la stagione 1 ma aveva lasciato il gioco nella stagione 2 ci torna; la pagina aperta diventa l'ultima stagione giocata */
+if(SEASON===1&&store.get('ab_season',1)===2&&!/[?&]stay/.test(location.search))goSeason(2);else store.set('ab_season',SEASON);
+const inSeason=b=>(b.s||1)===SEASON;
 const deckFile=id=>lang==='it'?`decks/${id}.txt`:`decks/${id}.${lang}.txt`;
 const CAMPS={};
 let stats=store.get('aa_stats',{});
@@ -2137,7 +2147,7 @@ function duelClient(){if(!sbClient)sbClient=window.supabase.createClient(LB.url,
 const dBox=()=>$('duelBox');
 function dPeek(on){$('ovDuel').classList.toggle('peek',!!on)}
 const dHudMode=on=>document.querySelector('.hud').classList.toggle('duel',!!on);
-function dCamps(){return[...BUILTIN.map(b=>b.id),'custom'].filter(id=>CAMPS[id]&&CAMPS[id].chapters.some(c=>c.qs.length))}
+function dCamps(){return[...BUILTIN.filter(inSeason).map(b=>b.id),'custom'].filter(id=>CAMPS[id]&&CAMPS[id].chapters.some(c=>c.qs.length))}
 function dSelHtml(){const sel=store.get('ab_duel',{camp:'bwl',ch:0});const ids=dCamps();if(!ids.length)return'';
   const camp=ids.includes(sel.camp)?sel.camp:ids[0];
   return `<div class="row"><label class="tg" style="flex:1 1 200px"><span>${esc(dt('course'))}</span> <select id="dCamp" style="width:auto;flex:1;min-height:44px">${ids.map(id=>`<option value="${id}"${id===camp?' selected':''}>${esc(CAMPS[id].name)}</option>`).join('')}</select></label>
@@ -2375,13 +2385,16 @@ function watchHome(){if(!$('ovHome').classList.contains('on')){homeLay=modeLay='
 // i pulsanti delle modalità (sopra le campagne) controllano solo il proprio spostamento
 function homeSettled(kind){watchHome();const n=performance.now();return n-(kind==='mode'?modeShiftT:homeShiftT)>450&&n-scrollT>220}
 function renderHome(){if(D)leaveRoom();dPeek(false);dHudMode(false);music.play('lounge');
-  S=null;hud();scene('tavern',0);const list=[...BUILTIN.map(b=>b.id),'custom'];
+  S=null;hud();scene('tavern',0);const inS=BUILTIN.filter(inSeason).map(b=>b.id),list=[...inS,'custom'];
+  $('seas').innerHTML=SEASONS.map(n=>{const k=BUILTIN.filter(b=>(b.s||1)===n).length;return `<button role="tab" aria-selected="${n===season}" class="${n===season?'':'ghost'}" data-s="${n}">${esc(tr('season')(n))}<small>${esc(tr('seasonN')(k))}</small></button>`}).join('');
+  $('seas').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{const n=+b.dataset.s;if(n===season||!homeSettled('mode'))return;goSeason(n)});
   $('camps').innerHTML=list.map(id=>{const c=CAMPS[id];
     if(id==='custom'&&!c)return `<button class="camp ghost" data-c="custom"><strong>${esc(tr('myCamp'))}</strong><span class="mute">${esc(tr('myCampSub'))}</span></button>`;
-    if(!c)return `<button class="camp ghost" disabled><strong>${esc((BUILTIN.find(b=>b.id===id)||{}).name)}</strong><span class="mute">${esc((BUILTIN.find(b=>b.id===id)||{}).failed?tr('unavail'):tr('loading'))}</span><span class="meter"><i style="width:0"></i></span></button>`;
+    if(!c)return `<button class="camp ghost" disabled><strong>${esc((BUILTIN.find(b=>b.id===id)||{}).name)}</strong><span class="mute">${esc((BUILTIN.find(b=>b.id===id)||{}).failed?tr((BUILTIN.find(b=>b.id===id)||{}).s>1?'prep':'unavail'):tr('loading'))}</span><span class="meter"><i style="width:0"></i></span></button>`;
     const n=c.chapters.length,d=campDone(id),q=c.chapters.reduce((a,ch)=>a+ch.qs.length,0);
     const th=themeOf(id);return `<button class="camp ghost" data-c="${id}"><strong>${esc(c.name)}</strong>${th?esc(nm(th.label))+' · ':''}${tr('card')(n,q,d)}<span class="meter"><i style="width:${n?d/n*100:0}%"></i></span></button>`}).join('');
   $('camps').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{if(!homeSettled())return;const id=b.dataset.c;if(id==='custom'&&!CAMPS.custom){$('deck').scrollIntoView({behavior:'smooth'});return}openMap(id)});
+  if(!inS.length)$('camps').insertAdjacentHTML('afterbegin',`<div class="camp soon"><strong>${esc(tr('soonH'))}</strong><span class="mute">${esc(tr('soonP'))}</span></div>`);
   show('ovHome')}
 const starHtml=n=>'★'.repeat(n)+`<span style="opacity:.25">${'★'.repeat(3-n)}</span>`;
 function openMap(id){music.play('lounge');
@@ -2437,7 +2450,7 @@ $('btnLookDone').onclick=()=>{lookTry=null;renderHome()};
 function loadCustom(){const c=parse(customTxt,tr('myCamp'));if(c.chapters.length){if(c.name==='Materia')c.name=tr('myCamp');CAMPS.custom=c}else delete CAMPS.custom}
 applyLang();loadCustom();renderHome();
 const deckCache={};
-function loadBuiltins(){const l=lang;BUILTIN.forEach(b=>{delete CAMPS[b.id];b.failed=0;const key=l+b.id;
+function loadBuiltins(){const l=lang;BUILTIN.filter(inSeason).forEach(b=>{delete CAMPS[b.id];b.failed=0;const key=l+b.id;
   const done=t=>{if(l!==lang)return;deckCache[key]=t;const c=parse(t,b.name);if(c.chapters.length)CAMPS[b.id]=c;if(!S&&$('ovHome').classList.contains('on'))renderHome()};
   if(deckCache[key]){done(deckCache[key]);return}
   fetch(deckFile(b.id)).then(r=>{if(!r.ok)throw 0;return r.text()}).then(done).catch(()=>{if(l!==lang)return;b.failed=1;if(!S&&$('ovHome').classList.contains('on'))renderHome()})})}

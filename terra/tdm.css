@@ -1,0 +1,13 @@
+/* ===== Terra di Mezzo: legno scuro, verde della Contea, oro elfico ===== */
+:root{--bg:#141a10;--panel:#1f2818;--line:#4a5a36;--ink:#f2ecd8;--mute:#c4c0a0;--gold:#e8c35a;--plank:#24301a;--plank2:#1f2a16;--seam:#0e130a;--beam:#3a4628;--parch:#eee2c0;--parchInk:#2a2410;--parchMute:#6a6040}
+:root[data-theme=light]{--bg:#e8e4cc;--panel:#f6f2e0;--line:#a8a878;--ink:#22200e;--mute:#565236;--plank:#d8d4b4;--plank2:#cfcaa8;--seam:#9a9670;--beam:#5a6438}
+body{background-image:radial-gradient(ellipse 60% 420px at 50% 0,#ffe6a014,transparent 70%),repeating-linear-gradient(90deg,var(--seam) 0 3px,var(--plank) 3px 70px,var(--plank2) 70px 140px)}
+body::before{background:radial-gradient(circle at 50% 50%,#e8c35a 0 2px,#1a1408 2.5px 3.5px,transparent 4px) 0 0/90px 34px,linear-gradient(#4a5a32,var(--beam) 45%,#141a0c)}
+h1{text-shadow:3px 3px 0 #000,0 0 18px #ffd86a55}
+/* nel titolo un anello d'oro al posto delle torce */
+.torch{width:22px;height:22px;vertical-align:6px}
+.torch::before{left:0;top:0;bottom:auto;width:22px;height:22px;box-sizing:border-box;background:none;border:5px solid #e8b830;border-radius:50%;box-shadow:0 0 0 2px #120a05,inset 0 0 0 2px #120a05,0 0 12px #ffcf5a88}
+.torch::after{display:none}
+.cab{background:linear-gradient(#3a4628,#1e2614);box-shadow:0 0 0 4px #6a5a2e,0 0 0 8px #0d0f0a,0 18px 40px #000a}
+.cab::before,.cab::after{background:radial-gradient(circle at 35% 35%,#fff2b0,#d8a830 60%,#6a4a10)}
+.screen{background:#1a2214}

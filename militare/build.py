@@ -32,6 +32,8 @@ rep("hat:'none',weapon:'wand',cls:'mage',race:'human'}", "hat:'beret',weapon:'st
 # selettore di versione: qui è attiva la militare
 rep('<button class="ghost sel" data-go="./">', '<button class="ghost" data-go="./">')
 rep('<button class="ghost" data-go="militare.html"', '<button class="ghost sel" data-go="militare.html"')
+# questa pagina appartiene alla stagione 1 come la fantasy
+rep("const PAGE='./',SEASON=1", "const PAGE='militare.html',SEASON=1")
 # stanze multigiocatore separate dalla versione fantasy
 rep("channel('dex-'+code", "channel('mil-'+code")
 # aspetto della pagina
