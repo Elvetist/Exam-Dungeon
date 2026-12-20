@@ -8,6 +8,7 @@ const TDM_CLS=[
  {id:'dwarfw',n:'Guerriero nanico',pk:'knight',w:'daxe'},
  {id:'wizard',n:'Stregone',pk:'mage',w:'staff'},
  {id:'burglar',n:'Scassinatore',pk:'rogue',w:'sting'}];
+const TDM_RACE_OF={ranger:['human'],elfarcher:['elf'],gondor:['human'],rohan:['human'],dwarfw:['dwarf'],wizard:['human'],burglar:['hobbit']};
 const perkOf=L=>(TDM_CLS.find(c=>c.id===L.cls)||TDM_CLS[0]).pk;
 CLASSES.length=0;for(const c of TDM_CLS)CLASSES.push({id:c.id,n:c.n,w:c.w,body:['...CCCC...','..CCCCCC..','.SCCAACCS.','..CCCCCC..','..CC..CC..','..MM..MM..']});
 
@@ -111,28 +112,52 @@ if(!TDM_CLS.some(c=>c.id===look.cls)){look.cls='ranger';look.outfit=0}
 if(!RACES.some(r=>r.id===look.race))look.race='human';
 if(!WEAPONS.some(w=>w.id===look.weapon))look.weapon=clsOf(look).w;
 if(!(look.hat in HATS2))look.hat='rhood';
-if(look.race==='hobbit')look.beard='none';
+tdmRaceFix();if(look.race==='hobbit')look.beard='none';
 {const f=OUTFITS[look.cls];if(!f[look.outfit|0]||(f[look.outfit|0].c&&!wallet.owned.includes(look.cls+'_fit'+(look.outfit|0))))look.outfit=0}
 
-/* ---- cavaliere di Rohan: in sella al suo cavallo ---- */
-const TDM_HORSE=(()=>{const G=Grid(35,27);
+/* ---- cavaliere di Rohan: in sella al suo cavallo, con mantello e gualdrappa a scelta ---- */
+const TDM_COATS={white:{n:'Bianco',b:'#e8e4dc',B:'#8a8478',n2:'#c8c2b6'},bay:{n:'Baio',b:'#8a5230',B:'#2a1a12',n2:'#6e4024'},black:{n:'Morello',b:'#3a3434',B:'#141010',n2:'#2a2424'},
+  grey:{n:'Grigio pomellato',b:'#b4b4b8',B:'#5a5a60',n2:'#94949a',dots:'#dcdce0'},chestnut:{n:'Sauro',b:'#b0602a',B:'#ecd2a0',n2:'#8e4a20'}};
+const TDM_TACKS={red:{n:'Rossa',u:'#9a2a22',U:'#5a1612',Y:'#e0b84a'},green:{n:'Verde di Rohan',u:'#2e6a3a',U:'#1a4024',Y:'#e8e0c8'},blue:{n:'Blu',u:'#2a4a8a',U:'#182c56',Y:'#d8dce4'},black:{n:'Nera e oro',u:'#24242a',U:'#101014',Y:'#e0b84a'}};
+const tdmHorseCache={};
+function tdmHorse(L){const co=TDM_COATS[L.horse]?L.horse:'white',ta=TDM_TACKS[L.tack]?L.tack:'red',key=co+'/'+ta;if(tdmHorseCache[key])return tdmHorseCache[key];
+  const C=TDM_COATS[co],K=TDM_TACKS[ta],G=Grid(35,27);
   G.ell(15,14,10.5,5.2,'b').tri([[20,12],[24,2],[29,9]],'b').ell(26.5,4,3,2.6,'b').tri([[25,2.5],[33.5,6.5],[28,9]],'b').rect(29,6,33,8,'b').pts([[25,0],[26,0],[27,1]],'b');
+  if(C.dots)G.pts([[9,12],[12,15],[16,11],[19,15],[7,16],[22,13],[14,17],[24,10]],'d');
   G.line(20,11,24,1,'B',1).line(5,12,2,22,'B',1).line(4,12,3,20,'B').px(2,23,'B');
   for(const x of [7,10,19,22])G.rect(x,18,x+1,25,'b').rect(x,26,x+1,26,'B');
   G.ell(15,18,8,1.2,'n');
-  G.rect(9,8,20,14,'u').rect(10,7,19,7,'u').line(9,13,20,13,'Y').rect(9,15,20,15,'U');
-  G.px(27,3,'e').pts([[31,6],[32,7]],'w').px(33,8,'B').line(29,7,22,10,'M');
-  return hd(G.rows(),{b:'#e8e4dc',B:'#8a8478',n:'#c8c2b6',e:'#10131a',w:'#ffffff',u:'#3e6a32',U:'#2a4a22',Y:'#e0b84a',M:'#5a3a22'})})();
+  // gualdrappa con bordo, sella di cuoio con pomo e paletta
+  G.rect(8,9,21,15,'u').rect(9,8,20,8,'u').line(8,14,21,14,'Y').rect(8,16,21,16,'U');
+  G.rect(9,6,20,8,'s').rect(9,5,10,5,'s').rect(19,4,20,5,'s').line(9,8,20,8,'S').rect(12,10,13,17,'S').px(12,18,'S');
+  G.px(27,3,'e').pts([[31,6],[32,7]],'w').px(33,8,'B').line(29,7,22,8,'M');
+  return tdmHorseCache[key]=hd(G.rows(),{b:C.b,B:C.B,n:C.n2,d:C.dots||C.b,e:'#10131a',w:'#ffffff',u:K.u,U:K.U,Y:K.Y,M:'#4a2a16',s:'#7a4a24',S:'#3a2210'})}
 function tdmMount(c,L){if(L.cls!=='rohan')return c;
   /* il cavaliere in sella: busto sopra la sella, una gamba lungo il fianco, il resto del corpo nascosto dal cavallo */
-  const H=TDM_HORSE,hw=H.width,hh=H.height,cut=Math.round(c.height*.7),seatX=15,seatY=9;
+  const H=tdmHorse(L),hw=H.width,hh=H.height,cut=Math.round(c.height*.7),seatX=15,seatY=7;
   const ox=Math.max(0,Math.round(c.width/2)-seatX),top=Math.max(0,cut-seatY);
   const out=document.createElement('canvas');out.width=Math.max(hw+ox,c.width);out.height=top+hh;const g=out.getContext('2d');
   const hx=ox,hy=top,rx=hx+seatX-Math.round(c.width/2),ry=hy+seatY-cut;
-  // gamba posteriore (dietro il cavallo), cavallo, poi busto e gamba anteriore
-  const legW=3,legX=Math.round(c.width/2)-4;
-  g.drawImage(c,legX+5,cut,legW,c.height-cut-1,rx+legX+5,hy+seatY-1,legW,c.height-cut-1);
   g.drawImage(H,hx,hy);
   g.drawImage(c,0,0,c.width,cut,rx,ry,c.width,cut);
-  g.drawImage(c,legX,cut,legW,c.height-cut,rx+legX-1,hy+seatY,legW,c.height-cut);
+  // contorno scuro alla vita: separa bene il cavaliere dalla sella
+  const tmp=document.createElement('canvas');tmp.width=c.width;tmp.height=1;const tg=tmp.getContext('2d');tg.drawImage(c,0,cut-1,c.width,1,0,0,c.width,1);
+  const px=tg.getImageData(0,0,c.width,1).data;g.fillStyle='#10131a';for(let x=0;x<c.width;x++)if(px[x*4+3]>0)g.fillRect(rx+x,hy+seatY,1,1);
+  // gamba con lo stivale lungo il fianco, con il suo contorno
+  const legW=3,legX=Math.round(c.width/2)-4,lx=rx+legX-1,ly=hy+seatY+1,lh=c.height-cut-1;
+  g.fillStyle='#10131a';g.fillRect(lx-1,ly,legW+2,lh+1);
+  g.drawImage(c,legX,cut+1,legW,lh,lx,ly,legW,lh);
   out.trimW=out.width;out.trimX=0;return out}
+/* scelta del cavallo nella personalizzazione (solo per il cavaliere di Rohan) */
+const TDM_HT={it:['Cavallo','Gualdrappa'],de:['Pferd','Satteldecke'],fr:['Cheval','Tapis de selle']};
+function tdmHorsePick(pick){if(look.cls!=='rohan')return'';if(!look.horse)look.horse='white';if(!look.tack)look.tack='red';
+  return pick('horse',Object.entries(TDM_COATS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][0])+pick('tack',Object.entries(TDM_TACKS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][1])}
+/* classi legate alle razze, come nei libri */
+const TDM_ONLY={it:'Per questa classe solo: ',de:'Für diese Klasse nur: ',fr:'Pour cette classe seulement : '};
+function tdmRaceFix(){const ok=TDM_RACE_OF[look.cls];if(!ok||ok.includes(look.race))return;look.race=ok[0];
+  if(look.race==='dwarf'&&look.beard==='none')look.beard='long';if(look.race==='hobbit'&&look.hairSt==='short')look.hairSt='curly';if(look.race!=='dwarf'&&look.race!=='human')look.beard='none'}
+function tdmRacePick(){const ok=TDM_RACE_OF[look.cls]||RACES.map(r=>r.id);
+  return `<div class="opt"><span>${tr('race')}</span><div class="sw">${RACES.map(it=>{const can=ok.includes(it.id);return `<button class="${look.race===it.id?'sel':''}" data-k="race" data-v="${it.id}"${can?'':' disabled'}>${esc(nm(it.n))}</button>`}).join('')}</div></div>`+
+    `<p class="mute" style="margin:-4px 0 10px">${esc(TDM_ONLY[lang]+ok.map(id=>nm(RACES.find(r=>r.id===id).n)).join(', '))}</p>`}
+Object.assign(NM,{'Bianco':['Schimmel','Blanc'],'Baio':['Brauner','Bai'],'Morello':['Rappe','Moreau'],'Grigio pomellato':['Apfelschimmel','Gris pommelé'],'Sauro':['Fuchs','Alezan'],
+  'Rossa':['Rot','Rouge'],'Verde di Rohan':['Grün Rohans','Vert du Rohan'],'Blu':['Blau','Bleu'],'Nera e oro':['Schwarz und Gold','Noir et or']});
