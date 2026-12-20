@@ -14,11 +14,11 @@ THEMES.compagnia={label:'Il viaggio della Compagnia',mixBoss:TDM_MIX.compagnia,b
  {n:'Lothlórien',floor:TF('leaves','#4e7a4a','#467244','#2e4e2e'),wall:['forest','#1a2a3a','#2a4058','#1e3022'],deco:['mallorns','elflights','flowers'],fx:'sparkle',dark:.2,tint:['#c8e0ff',.08]},
  {n:'Il Grande Fiume',floor:TF('grass','#5a8a4a','#528244','#3a5e30'),wall:['forest','#8fc0e8','#bcdcf4','#2e4a2a'],deco:['river','boats','reeds'],fx:'none'},
  {n:'Paludi Morte',floor:TF('marsh','#4a5a40','#42523a','#2a3426'),wall:['forest','#6a7480','#8a949e','#2a3426'],deco:['marshpools','marshlights','deadtrees'],fx:'fog',dark:.2,tint:['#b0c0a0',.12]},
- {n:'Tana del grande ragno',floor:F('dirt','#2e2a2a','#282424','#161414'),wall:['rock','#221e20','#2a2628','#100e0e'],deco:['bigwebs','bones','cocoons'],fx:'drip',dark:.5},
+ {n:"La tana di Shelob",floor:F('dirt','#2e2a2a','#282424','#161414'),wall:['rock','#221e20','#2a2628','#100e0e'],deco:['bigwebs','bones','cocoons'],fx:'drip',dark:.5},
  {n:'Monte Fato',floor:TF('ash','#3a3030','#342a2a','#1e1616'),wall:['mordor','#5a1e14','#a83a1a','#1a1010'],deco:['lavaflow','ashrocks','eyetower'],fx:'embers',dark:.15,tint:['#ff5a2a',.08]}]};
 THEMES.guerra={label:"La Guerra dell'Anello",mixBoss:TDM_MIX.guerra,bosses:TDM_BOSSES.guerra,mix:10,rooms:[
  {n:'Edoras',floor:TF('grass','#7a9a48','#729244','#4e6a2e'),wall:['hills','#8fc8f0','#c8e8fa','#4e6a2e'],deco:['goldenhall','horsebanners','fences','flowers'],fx:'none'},
- {n:"Meduseld, la sala d'oro",floor:F('wood','#8a6a3a','#806236','#4a361c'),wall:['logs','#7a5a2a','#6e4e24','#3a2810'],deco:['throne','horsebanners','hearthlong','pillarsW','carpet'],fx:'embers',dark:.1},
+ {n:"Meduseld, il Castello d'Oro",floor:F('wood','#8a6a3a','#806236','#4a361c'),wall:['logs','#7a5a2a','#6e4e24','#3a2810'],deco:['throne','horsebanners','hearthlong','pillarsW','carpet'],fx:'embers',dark:.1},
  {n:'Fosso di Helm',floor:F('stone','#6a6a68','#626260','#3e3e3c'),wall:['battlements','#2a3446','#4a5468','#3a3a38'],deco:['ladders','torches','arrowslits'],fx:'rain',dark:.3},
  {n:'Isengard',floor:TF('ash','#4a4846','#424040','#2a2828'),wall:['isentower','#6a7078','#8a9098','#2a2828'],deco:['pits','furnaces','stumps'],fx:'embers',dark:.2,tint:['#ff8a3d',.05]},
  {n:'Foresta di Fangorn',floor:TF('leaves','#3e5a30','#38522c','#22361c'),wall:['forest','#2a3a2a','#3a4e36','#1a2616'],deco:['oldtrees','moss','mushrooms'],fx:'spores',dark:.3},
@@ -27,7 +27,7 @@ THEMES.guerra={label:"La Guerra dell'Anello",mixBoss:TDM_MIX.guerra,bosses:TDM_B
  {n:'Campi del Pelennor',floor:TF('grass','#6a7a44','#627240','#46522c'),wall:['whitecity','#8a7a6a','#a89888','#46522c'],deco:['catapults','rubble','horsebanners'],fx:'embers',dark:.15,tint:['#ff8a3d',.06]},
  {n:'Sentieri dei Morti',floor:F('dirt','#2e3436','#282e30','#161a1c'),wall:['rock','#22282a','#2a3032','#101416'],deco:['ghostlights','bones','deadgate'],fx:'fog',dark:.5,tint:['#8affc8',.06]},
  {n:'Ithilien',floor:TF('leaves','#5a7a3a','#527236','#365024'),wall:['forest','#8fc0e8','#bcdcf4','#2e4a22'],deco:['ferns','flowers','waterfall'],fx:'none'},
- {n:'Il Cancello Nero',floor:TF('ash','#3a3634','#343030','#1e1c1a'),wall:['blackgate','#4a2a24','#7a3a2a','#141210'],deco:['ashrocks','spikes'],fx:'embers',dark:.25,tint:['#ff5a2a',.06]},
+ {n:'Il Nero Cancello',floor:TF('ash','#3a3634','#343030','#1e1c1a'),wall:['blackgate','#4a2a24','#7a3a2a','#141210'],deco:['ashrocks','spikes'],fx:'embers',dark:.25,tint:['#ff5a2a',.06]},
  {n:'Piana di Gorgoroth',floor:TF('ash','#3e3432','#382e2c','#201a18'),wall:['mordor','#4a1a12','#8a2a14','#141010'],deco:['ashpits','ashrocks','eyetower'],fx:'embers',dark:.2,tint:['#ff5a2a',.06]},
  {n:'Porti Grigi',floor:F('stone','#a8b0b8','#9ea6ae','#6e767e'),wall:['sea','#6a8aa8','#b8cce0'],deco:['elvenship','elflights'],fx:'none',tint:['#d0e0ff',.06]}]};
 /* locanda al posto della taverna, armeria degli elfi */
@@ -41,19 +41,19 @@ const TDMT={
   lookH:'Il Consiglio di Elrond: prepara il tuo eroe',mapInfo:(d,n)=>`Scegli un capitolo. Sconfiggi i nemici e poi il boss. ${d}/${n} boss sconfitti.`,monLegend:(a,b,c,yn)=>`Nemici: ${a} (risposta multipla), ${b} (${yn?'sì/no':'una parola'}), ${c} (risposta aperta).`,
   mc:'Un orco ti sfida!',short:'Un mannaro ti sfida!',long:'Un Uruk-hai ti sfida!',hat:'Copricapo',outfit:'Vestito',cls:'Classe',race:'Razza',healed:'Recuperi un cuore!',
   perk:{ranger:'Ramingo: conosce le erbe che curano, ogni 5 risposte giuste di fila recupera un cuore.',elfarcher:'Arciere elfico: non manca mai il bersaglio, +50% di punti.',gondor:'Guerriero di Gondor: resistente, parte con 4 cuori invece di 3.',
-   rohan:'Cavaliere di Rohan: a cavallo si muove più veloce e schiva meglio.',dwarfw:'Guerriero nanico: duro come la roccia, parte con 4 cuori.',wizard:'Stregone: saggio e paziente, +30% di tempo per rispondere.',burglar:'Scassinatore: trova tesori ovunque, monete doppie.'}},
+   rohan:'Cavaliere di Rohan: a cavallo si muove più veloce e schiva meglio.',dwarfw:'Guerriero nanico: duro come la roccia, parte con 4 cuori.',wizard:'Stregone: saggio e paziente, +30% di tempo per rispondere.',burglar:'Scassinatore: trova tesori ovunque, mithril doppio.'}},
  de:{intro:'Jedes Fach ist eine Kampagne, jedes Kapitel ein Ort in Mittelerde mit eigenem Boss. Bewege dich mit WASD, den Pfeiltasten oder dem Finger: Gegner, die dich erreichen, fragen dich ab.',hGoal:'Gegner',
   homeH:'Bruchtal: Wähle deine Kampagne',homeP:'Jede Schriftrolle ist eine Kampagne, eine pro Fach. Jedes Kapitel ist eine Etappe der Reise mit einem Boss am Ende.',btnLook:'Held anpassen',
   lookH:'Elronds Rat: Rüste deinen Helden aus',mapInfo:(d,n)=>`Wähle ein Kapitel. Besiege die Gegner und dann den Boss. ${d}/${n} Bosse besiegt.`,monLegend:(a,b,c,yn)=>`Gegner: ${a} (Multiple Choice), ${b} (${yn?'Ja/Nein':'ein Wort'}), ${c} (offene Antwort).`,
   mc:'Ein Ork fordert dich heraus!',short:'Ein Warg fordert dich heraus!',long:'Ein Uruk-hai fordert dich heraus!',hat:'Kopfbedeckung',outfit:'Kleidung',cls:'Klasse',race:'Volk',healed:'Du erhältst ein Herz zurück!',
   perk:{ranger:'Waldläufer: kennt heilende Kräuter, alle 5 richtigen Antworten in Folge gibt es ein Herz zurück.',elfarcher:'Elbischer Bogenschütze: verfehlt nie, +50 % Punkte.',gondor:'Krieger Gondors: zäh, startet mit 4 statt 3 Herzen.',
-   rohan:'Reiter Rohans: zu Pferd schneller und weicht besser aus.',dwarfw:'Zwergenkrieger: hart wie Fels, startet mit 4 Herzen.',wizard:'Zauberer: weise und geduldig, +30 % Zeit zum Antworten.',burglar:'Meisterdieb: findet überall Schätze, doppelte Münzen.'}},
+   rohan:'Reiter Rohans: zu Pferd schneller und weicht besser aus.',dwarfw:'Zwergenkrieger: hart wie Fels, startet mit 4 Herzen.',wizard:'Zauberer: weise und geduldig, +30 % Zeit zum Antworten.',burglar:'Meisterdieb: findet überall Schätze, doppeltes Mithril.'}},
  fr:{intro:'Chaque matière est une campagne, chaque chapitre un lieu de la Terre du Milieu avec son boss. Déplace-toi avec ZQSD/WASD, les flèches ou le doigt : les ennemis qui t’atteignent t’interrogent.',hGoal:'Ennemis',
   homeH:'Fondcombe : choisis ta campagne',homeP:'Chaque parchemin est une campagne, une par matière. Chaque chapitre est une étape du voyage, avec un boss à la fin.',btnLook:'Personnaliser le héros',
   lookH:'Le Conseil d’Elrond : prépare ton héros',mapInfo:(d,n)=>`Choisis un chapitre. Bats les ennemis, puis le boss. ${d}/${n} boss vaincus.`,monLegend:(a,b,c,yn)=>`Ennemis : ${a} (QCM), ${b} (${yn?'oui/non':'un mot'}), ${c} (réponse ouverte).`,
   mc:'Un orque te défie !',short:'Un warg te défie !',long:'Un Uruk-hai te défie !',hat:'Couvre-chef',outfit:'Tenue',cls:'Classe',race:'Peuple',healed:'Tu récupères un cœur !',
   perk:{ranger:'Rôdeur : connaît les herbes qui soignent, toutes les 5 bonnes réponses d’affilée il récupère un cœur.',elfarcher:'Archer elfe : ne rate jamais sa cible, +50 % de points.',gondor:'Guerrier du Gondor : résistant, commence avec 4 cœurs au lieu de 3.',
-   rohan:'Cavalier du Rohan : à cheval, plus rapide et esquive mieux.',dwarfw:'Guerrier nain : dur comme la roche, commence avec 4 cœurs.',wizard:'Magicien : sage et patient, +30 % de temps pour répondre.',burglar:'Cambrioleur : trouve des trésors partout, pièces doublées.'}}};
+   rohan:'Cavalier du Rohan : à cheval, plus rapide et esquive mieux.',dwarfw:'Guerrier nain : dur comme la roche, commence avec 4 cœurs.',wizard:'Magicien : sage et patient, +30 % de temps pour répondre.',burglar:'Cambrioleur : trouve des trésors partout, mithril doublé.'}}};
 for(const l of Object.keys(TDMT)){const {perk,...rest}=TDMT[l];Object.assign(T[l],rest)}
 const tdmPerk=id=>((TDMT[lang]||TDMT.it).perk[id])||TDMT.it.perk[id]||'';
 Object.assign(NM,{
@@ -70,15 +70,15 @@ Object.assign(NM,{
  'Nessuno':['Keiner','Aucun'],'Cappuccio da ramingo':['Waldläuferkapuze','Capuche de rôdeur'],'Cappuccio elfico':['Elbenkapuze','Capuche elfique'],'Cappello a punta':['Spitzhut','Chapeau pointu'],
  'Diadema elfico':['Elbisches Diadem','Diadème elfique'],'Elmo nanico':['Zwergenhelm','Casque nain'],'Elmo di Rohan':['Helm Rohans','Casque du Rohan'],'Elmo di Gondor':['Helm Gondors','Casque du Gondor'],'Corona del re':['Königskrone','Couronne du roi'],
  'Spada da ramingo':['Waldläuferschwert','Épée de rôdeur'],'Arco da ramingo':['Waldläuferbogen','Arc de rôdeur'],'Arco elfico':['Elbenbogen','Arc elfique'],'Spada di Gondor':['Schwert Gondors','Épée du Gondor'],
- 'Lancia di Rohan':['Speer Rohans','Lance du Rohan'],'Ascia nanica':['Zwergenaxt','Hache naine'],'Bastone dello stregone':['Zauberstab','Bâton de magicien'],'Pungiglione elfico':['Elbischer Stachel','Dard elfique'],
+ 'Lancia di Rohan':['Speer Rohans','Lance du Rohan'],'Ascia nanica':['Zwergenaxt','Hache naine'],'Bastone dello stregone':['Zauberstab','Bâton de magicien'],'Pungolo':['Stich','Dard'],
  'Martello nanico':['Zwergenhammer','Marteau nain'],'Corno di Gondor':['Horn Gondors','Cor du Gondor'],'Lama elfica luminosa':['Leuchtende Elbenklinge','Lame elfique lumineuse'],'Spada del re':['Schwert des Königs','Épée du roi'],
  'Il viaggio della Compagnia':['Die Reise der Gefährten','Le voyage de la Communauté'],"La Guerra dell'Anello":['Der Ringkrieg','La Guerre de l’Anneau'],'Locanda':['Gasthaus','Auberge'],'Armeria':['Waffenkammer','Armurerie'],'Consiglio di Elrond':['Elronds Rat','Conseil d’Elrond'],
  'La Contea':['Das Auenland','La Comté'],'Locanda di Brea':['Gasthaus in Bree','Auberge de Bree'],'Colle Vento':['Wetterspitze','Mont Venteux'],'Gran Burrone':['Bruchtal','Fondcombe'],'Passo del Caradhras':['Pass am Caradhras','Col du Caradhras'],
  'Cancelli di Moria':['Tore von Moria','Portes de la Moria'],'Miniere di Moria':['Minen von Moria','Mines de la Moria'],'Ponte di Khazad-dûm':['Brücke von Khazad-dûm','Pont de Khazad-dûm'],'Lothlórien':['Lothlórien','Lothlórien'],
- 'Il Grande Fiume':['Der Grosse Strom','Le Grand Fleuve'],'Paludi Morte':['Totensümpfe','Marais des Morts'],'Tana del grande ragno':['Höhle der grossen Spinne','Antre de la grande araignée'],'Monte Fato':['Schicksalsberg','Montagne du Destin'],
- 'Edoras':['Edoras','Edoras'],"Meduseld, la sala d'oro":['Meduseld, die goldene Halle','Meduseld, le palais d’or'],'Fosso di Helm':['Helms Klamm','Gouffre de Helm'],'Isengard':['Isengart','Isengard'],'Foresta di Fangorn':['Fangornwald','Forêt de Fangorn'],
+ 'Il Grande Fiume':['Der Grosse Strom','Le Grand Fleuve'],'Paludi Morte':['Totensümpfe','Marais des Morts'],"La tana di Shelob":['Kankras Lauer','L’antre d’Arachné'],'Monte Fato':['Schicksalsberg','Montagne du Destin'],
+ 'Edoras':['Edoras','Edoras'],"Meduseld, il Castello d'Oro":['Meduseld, die Goldene Halle','Meduseld, le Château d’Or'],'Fosso di Helm':['Helms Klamm','Gouffre de Helm'],'Isengard':['Isengart','Isengard'],'Foresta di Fangorn':['Fangornwald','Forêt de Fangorn'],
  'Osgiliath in rovina':['Ruinen von Osgiliath','Ruines d’Osgiliath'],'Minas Tirith':['Minas Tirith','Minas Tirith'],'Campi del Pelennor':['Pelennor-Felder','Champs du Pelennor'],'Sentieri dei Morti':['Pfade der Toten','Chemins des Morts'],
- 'Ithilien':['Ithilien','Ithilien'],'Il Cancello Nero':['Das Schwarze Tor','La Porte Noire'],'Piana di Gorgoroth':['Ebene von Gorgoroth','Plateau de Gorgoroth'],'Porti Grigi':['Graue Anfurten','Havres Gris']});
+ 'Ithilien':['Ithilien','Ithilien'],'Il Nero Cancello':['Das Schwarze Tor','La Porte Noire'],'Piana di Gorgoroth':['Ebene von Gorgoroth','Plateau de Gorgoroth'],'Porti Grigi':['Graue Anfurten','Havres Gris']});
 
 /* ---- musiche originali della Terra di Mezzo: ballata della locanda, viaggio, marcia di guerra ---- */
 Object.assign(SONGS,{

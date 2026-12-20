@@ -77,7 +77,7 @@ Object.assign(HATS2,{none:null,
 
 /* ---- armi ---- */
 WEAPONS.length=0;WEAPONS.push(...[['rsword','Spada da ramingo',0,'#c8d0d8'],['rbow','Arco da ramingo',0,'#c8a070'],['ebow','Arco elfico',20,'#f0d890'],['gsword','Spada di Gondor',20,'#e8eef4'],
- ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungiglione elfico',25,'#9fe0ff'],
+ ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungolo',25,'#9fe0ff'],
  ['hammer','Martello nanico',30,'#ffb070'],['horn','Corno di Gondor',35,'#f4ecd8'],['elfblade','Lama elfica luminosa',45,'#7fe8ff'],['kingsword','Spada del re',70,'#ffffff']].map(([id,n,c,col])=>({id,n,c,col,r:['..c..']})));
 const BOW=WEAP2.bow.rows;
 for(const k of Object.keys(WEAP2))delete WEAP2[k];

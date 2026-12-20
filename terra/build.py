@@ -30,6 +30,15 @@ rep("store.get('ab_wallet'", "store.get('tdm_wallet'")
 rep("store.set('ab_wallet'", "store.set('tdm_wallet'")
 rep("{shells:0,owned:['none','cap','wand']}", "{shells:0,owned:['none','rhood','rsword','rbow']}")
 rep("hat:'none',weapon:'wand',cls:'mage',race:'human'}", "hat:'rhood',weapon:'rsword',cls:'ranger',race:'human'}", 2)
+# valuta: nella Terra di Mezzo si raccoglie mithril al posto delle monete (solo i testi del dizionario T)
+import re
+_a = s.index('const T={'); _b = s.index('}};', _a) + 3
+_t = s[_a:_b]
+_t = _t.replace("des pièces", "du mithril")
+_t = re.sub(r"\b(Münzen|Münze)\b", "Mithril", _t)
+_t = re.sub(r"\b(monete|moneta|pièces|pièce)\b", "mithril", _t)
+_t = re.sub(r"\b(Monete|Pièces)\b", "Mithril", _t)
+s = s[:_a] + _t + s[_b:]
 # stanze multigiocatore separate
 rep("channel('dex-'+code", "channel('tdm-'+code")
 # aspetto della pagina

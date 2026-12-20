@@ -237,10 +237,10 @@ G.ell(14,5.5,5.4,4.4,'P');                                          // testone
 for(const k of ['tc_rider','tc_wight','tc_stonetroll','tc_crebain','tc_wolf','tc_watcher','tc_cavetroll','tc_balrog','tc_orccap','tc_uruk','tc_marsh','tc_spider','tc_gollum','tc_eye'])IMG[k]=hd(BOSS3[k].rows,BOSS3[k].pal);
 TDM_BOSSES.compagnia=[{img:'tc_rider',name:'Cavaliere Nero'},{img:'tc_wight',name:'Spettro dei Tumuli'},{img:'tc_stonetroll',name:'Troll di pietra'},{img:'tc_crebain',name:'Stormo di Crebain'},
   {img:'tc_wolf',name:'Lupo bianco del Caradhras'},{img:'tc_watcher',name:"Guardiano nell'acqua"},{img:'tc_cavetroll',name:'Troll delle caverne'},{img:'tc_balrog',name:'Balrog'},
-  {img:'tc_orccap',name:'Capitano orco di Moria'},{img:'tc_uruk',name:'Capitano Uruk-hai'},{img:'tc_marsh',name:'Spettri della palude'},{img:'tc_spider',name:'Grande ragno'},{img:'tc_gollum',name:'Gollum'}];
+  {img:'tc_orccap',name:'Capitano orco di Moria'},{img:'tc_uruk',name:'Capitano Uruk-hai'},{img:'tc_marsh',name:'Spettri della palude'},{img:'tc_spider',name:'Shelob'},{img:'tc_gollum',name:'Gollum'}];
 TDM_MIX.compagnia={img:'tc_eye',name:"Occhio di Sauron del ripasso"};
-Object.assign(NM,{'Cavaliere Nero':['Schwarzer Reiter','Cavalier Noir'],'Spettro dei Tumuli':['Grabunhold','Esprit des Tertres'],'Troll di pietra':['Steintroll','Troll de pierre'],
+Object.assign(NM,{'Cavaliere Nero':['Schwarzer Reiter','Cavalier Noir'],'Spettro dei Tumuli':['Grabunhold','Être des Galgals'],'Troll di pietra':['Steintroll','Troll de pierre'],
   'Stormo di Crebain':['Crebain-Schwarm','Nuée de Crebain'],'Lupo bianco del Caradhras':['Weisser Wolf des Caradhras','Loup blanc du Caradhras'],"Guardiano nell'acqua":['Wächter im Wasser',"Guetteur de l'eau"],
   'Troll delle caverne':['Höhlentroll','Troll des cavernes'],'Balrog':['Balrog','Balrog'],'Capitano orco di Moria':['Orkhauptmann von Moria','Capitaine orque de la Moria'],
-  'Capitano Uruk-hai':['Uruk-hai-Hauptmann','Capitaine Uruk-hai'],'Spettri della palude':['Sumpfgeister','Spectres des marais'],'Grande ragno':['Riesenspinne','Araignée géante'],'Gollum':['Gollum','Gollum'],
+  'Capitano Uruk-hai':['Uruk-hai-Hauptmann','Capitaine Uruk-hai'],'Spettri della palude':['Sumpfgeister','Spectres des marais'],'Shelob':['Kankra','Arachné'],'Gollum':['Gollum','Gollum'],
   'Occhio di Sauron del ripasso':['Auge Saurons der Wiederholung','Œil de Sauron de la révision']});

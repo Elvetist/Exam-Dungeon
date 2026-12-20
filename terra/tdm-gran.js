@@ -68,3 +68,8 @@ Object.assign(TDMFLOOR,{
      for(const [dx,dy,w] of [[13,3,3],[16,1,2],[-15,4,2],[11,6,2]])R('#9aa0a8',x+dx,y+dy,w,1),R('#c8ccd2',x+dx,y+dy-1,1,1);R('#6a4426',x+18,y+5,5,1)}})}}
 Object.assign(TAVERN,{n:'Gran Burrone',floor:F('elvterrace','#d8ceb4','#cec4aa','#a89e84'),wall:['rivendell','#000000','#000000','#a89e84'],deco:['rivpool','rivbench','flowers','rivtrees','rivlanterns'],fx:'sparkle',dark:0,tint:['#ffc870',.06]});
 Object.assign(ARMORY,{n:'Consiglio di Elrond',floor:F('council','#ddd3ba','#cfc5aa','#a89e84'),wall:['councilwall','#000000','#000000','#a89e84'],deco:['counciltrees','councilchairs','councilpedestal','rivlanterns'],fx:'sparkle',dark:0,tint:['#ffc870',.05]});
+
+/* ---------- mithril al posto delle monete: scaglia argentata lucente ---------- */
+IMG.coin=(()=>{const c=document.createElement('canvas');c.width=c.height=6;const g=c.getContext('2d'),P=(col,x,y)=>{g.fillStyle=col;g.fillRect(x,y,1,1)};
+  const rows=['..aa..','.abWa.','abWWba','abbbba','.abba.','..aa..'],pal={a:'#5a6a80',b:'#b8c8dc',W:'#f4fbff'};
+  rows.forEach((r,y)=>[...r].forEach((k,x)=>{if(pal[k])P(pal[k],x,y)}));return c})();
