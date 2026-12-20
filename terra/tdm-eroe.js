@@ -200,9 +200,11 @@ function tdmHorsePick(pick){if(look.cls!=='rohan')return'';if(!look.horse)look.h
 const TDM_ONLY={it:'Per questa classe solo: ',de:'Für diese Klasse nur: ',fr:'Pour cette classe seulement : '};
 function tdmRaceFix(){const ok=TDM_RACE_OF[look.cls];if(!ok||ok.includes(look.race))return;look.race=ok[0];
   if(look.race==='dwarf'&&look.beard==='none')look.beard='long';if(look.race==='hobbit'&&look.hairSt==='short')look.hairSt='curly';if(look.race!=='dwarf'&&look.race!=='human')look.beard='none'}
-function tdmRacePick(){const ok=TDM_RACE_OF[look.cls]||RACES.map(r=>r.id);
-  return `<div class="opt"><span>${tr('race')}</span><div class="sw">${RACES.map(it=>{const can=ok.includes(it.id);return `<button class="${look.race===it.id?'sel':''}" data-k="race" data-v="${it.id}"${can?'':' disabled'}>${esc(nm(it.n))}</button>`}).join('')}</div></div>`+
-    `<p class="mute" style="margin:-4px 0 10px">${esc(TDM_ONLY[lang]+ok.map(id=>nm(RACES.find(r=>r.id===id).n)).join(', '))}</p>`}
+function tdmRacePick(){return `<div class="opt"><span>${tr('race')}</span><div class="sw">${RACES.map(it=>`<button class="${look.race===it.id?'sel':''}" data-k="race" data-v="${it.id}">${esc(nm(it.n))}</button>`).join('')}</div></div>`}
+/* prima la razza, poi le classi di quella razza */
+const tdmClsOfRace=r=>CLASSES.filter(c=>(TDM_RACE_OF[c.id]||[r]).includes(r));
+function tdmClsPick(){return `<div class="opt"><span>${tr('cls')}</span><div class="sw">${tdmClsOfRace(look.race).map(it=>`<button class="${look.cls===it.id?'sel':''}" data-k="cls" data-v="${it.id}">${esc(nm(it.n))}</button>`).join('')}</div></div>`}
+function tdmClsFix(){const ok=tdmClsOfRace(look.race);if(!ok.length||ok.some(c=>c.id===look.cls))return;look.cls=ok[0].id;look.outfit=0;const w=ok[0].w;if(!wallet.owned.includes(w))wallet.owned.push(w);look.weapon=w}
 Object.assign(NM,{'Bianco':['Schimmel','Blanc'],'Baio':['Brauner','Bai'],'Morello':['Rappe','Moreau'],'Grigio pomellato':['Apfelschimmel','Gris pommelé'],'Sauro':['Fuchs','Alezan'],
   'Rossa':['Rot','Rouge'],'Verde di Rohan':['Grün Rohans','Vert du Rohan'],'Blu':['Blau','Bleu'],'Nera e oro':['Schwarz und Gold','Noir et or']});
 Object.assign(NM,{'Guerriero elfico':['Elbenkrieger','Guerrier elfe'],'Guaritore elfico':['Elbischer Heiler','Guérisseur elfe'],'Minatore nanico':['Zwergischer Bergmann','Mineur nain'],
