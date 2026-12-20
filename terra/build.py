@@ -42,6 +42,8 @@ s = s[:_a] + _t + s[_b:]
 # mithril: alone e scintillio intorno alle scaglie sul campo
 rep("  for(const g of S.pearls)cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6);",
     "  for(const g of S.pearls)tdmMithril(g.x,g.y+Math.sin(t*3+g.x),t,g.x);")
+# hobbit: niente barba (né nella scelta né nel disegno)
+rep("+pick('beard',Object.keys(BEARDS).map(id=>({id,n:BEARDN[id]})),tr('beard'))", "+(look.race==='hobbit'?'':pick('beard',Object.keys(BEARDS).map(id=>({id,n:BEARDN[id]})),tr('beard')))")
 # stanze multigiocatore separate
 rep("channel('dex-'+code", "channel('tdm-'+code")
 # aspetto della pagina
@@ -50,7 +52,7 @@ rep('Dungeons &amp; Exams', 'Rings &amp; Exams', 3)
 # eroe: razze (hobbit), oggetti sulla schiena, cavallo di Rohan
 rep("cls=L.cls in OUTFITS?L.cls:'mage'", "cls=L.cls in OUTFITS?L.cls:Object.keys(OUTFITS)[0]")
 rep("  if(cls==='archer')stamp(QUIVER.rows,0,Y0+QUIVER.y);", "  if(fit.back)stamp(fit.back.rows,0,Y0+fit.back.y);")
-rep("const {rows,hand}=heroGrid(L);", "tdmPal(pal,L);let {rows,hand}=heroGrid(L);({rows,hand}=tdmBody(rows,hand,L));")
+rep("const {rows,hand}=heroGrid(L);", "tdmPal(pal,L);let {rows,hand}=heroGrid(L.race==='hobbit'?{...L,beard:'none'}:L);({rows,hand}=tdmBody(rows,hand,L));")
 rep("g.drawImage(body,hx,hy,2,1,hx,hy,2,1);\n  return c}", "g.drawImage(body,hx,hy,2,1,hx,hy,2,1);\n  return tdmMount(c,L)}")
 rep("function heroPv(c,im,big){c.width=im.width;c.height=im.height;const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(im,0,0)}",
     "function heroPv(c,im,big){const w=im.trimW||im.width;c.width=w;c.height=im.height;const k=Math.min(big?6:3,(big?176:88)/w);c.style.width=w*k+'px';c.style.height=im.height*k+'px';const x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(im,im.trimX||0,0,w,im.height,0,0,w,im.height)}")

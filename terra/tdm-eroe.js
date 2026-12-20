@@ -19,8 +19,10 @@ RACES.length=0;RACES.push(
  {id:'human',n:'Uomo',head:['...RRRR...','..RRRRRR..','..RSSSSR..','..SESSES..','..SSSSSS..'],skin:SKIN});
 HEADS.hobbit={y:0,rows:FACE.map((r,i)=>i===2?'..SSSSSSSSSSSS..':r)};
 RSKIN.hobbit=SKIN2;
-/* l'hobbit è più basso (gambe corte) e va a piedi nudi, con i piedi grandi e pelosi */
-function tdmBody(rows,hand,L){if(L.race!=='hobbit')return {rows,hand};
+/* l'hobbit e il nano sono più bassi (gambe corte); l'hobbit va a piedi nudi, il nano tiene gli stivali */
+function tdmBody(rows,hand,L){
+  if(L.race==='dwarf'){const r=rows.slice();r.splice(r.length-5,2);r.unshift('.'.repeat(HW),'.'.repeat(HW));return {rows:r,hand:[hand[0],hand[1]+2]}}
+  if(L.race!=='hobbit')return {rows,hand};
   const r=rows.slice();const n=r.length;r.splice(n-5,2);
   const feet=(s,fn)=>{const a=[...s];const seg=[];for(let x=0;x<a.length;x++)if(a[x]!=='.'&&(x===0||a[x-1]==='.'))seg.push(x);return fn(a,seg).join('')};
   const m=r.length;
@@ -109,17 +111,28 @@ if(!TDM_CLS.some(c=>c.id===look.cls)){look.cls='ranger';look.outfit=0}
 if(!RACES.some(r=>r.id===look.race))look.race='human';
 if(!WEAPONS.some(w=>w.id===look.weapon))look.weapon=clsOf(look).w;
 if(!(look.hat in HATS2))look.hat='rhood';
+if(look.race==='hobbit')look.beard='none';
 {const f=OUTFITS[look.cls];if(!f[look.outfit|0]||(f[look.outfit|0].c&&!wallet.owned.includes(look.cls+'_fit'+(look.outfit|0))))look.outfit=0}
 
-/* ---- cavaliere di Rohan: cavallo condotto per le redini ---- */
-const TDM_HORSE=(()=>{const G=Grid(26,22);
-  G.ell(11,12,8.4,4.2,'b').tri([[15,10],[18,1],[22,7]],'b').ell(19.5,3,2.6,2.4,'b').tri([[18,2],[25,6],[21,7]],'b').rect(22,5,25,7,'b').pts([[18,0],[19,0],[20,0]],'b');
-  G.line(15,9,18,0,'B',1).line(3,10,1,18,'B',1).px(2,10,'B');
-  for(const x of [5,8,14,17])G.rect(x,15,x+1,20,'b').rect(x,21,x+1,21,'B');
-  G.px(20,3,'e').pts([[23,5],[24,6]],'w').px(25,7,'B').rect(7,5,15,9,'u').rect(8,4,14,4,'u').line(7,7,15,7,'Y').rect(10,10,12,15,'U').rect(11,5,11,9,'Y');
-  return hd(G.rows(),{b:'#e8e4dc',B:'#8a8478',e:'#10131a',w:'#ffffff',u:'#3e6a32',U:'#2a4a22',Y:'#e0b84a'})})();
+/* ---- cavaliere di Rohan: in sella al suo cavallo ---- */
+const TDM_HORSE=(()=>{const G=Grid(35,27);
+  G.ell(15,14,10.5,5.2,'b').tri([[20,12],[24,2],[29,9]],'b').ell(26.5,4,3,2.6,'b').tri([[25,2.5],[33.5,6.5],[28,9]],'b').rect(29,6,33,8,'b').pts([[25,0],[26,0],[27,1]],'b');
+  G.line(20,11,24,1,'B',1).line(5,12,2,22,'B',1).line(4,12,3,20,'B').px(2,23,'B');
+  for(const x of [7,10,19,22])G.rect(x,18,x+1,25,'b').rect(x,26,x+1,26,'B');
+  G.ell(15,18,8,1.2,'n');
+  G.rect(9,8,20,14,'u').rect(10,7,19,7,'u').line(9,13,20,13,'Y').rect(9,15,20,15,'U');
+  G.px(27,3,'e').pts([[31,6],[32,7]],'w').px(33,8,'B').line(29,7,22,10,'M');
+  return hd(G.rows(),{b:'#e8e4dc',B:'#8a8478',n:'#c8c2b6',e:'#10131a',w:'#ffffff',u:'#3e6a32',U:'#2a4a22',Y:'#e0b84a',M:'#5a3a22'})})();
 function tdmMount(c,L){if(L.cls!=='rohan')return c;
-  const hw=TDM_HORSE.width,ov=-1,W2=c.width+2*(hw-ov),out=document.createElement('canvas');out.width=W2;out.height=c.height;const g=out.getContext('2d');
-  g.drawImage(TDM_HORSE,0,c.height-TDM_HORSE.height-1);const sx=hw-ov;g.drawImage(c,sx,0);
-  g.fillStyle='#5a3a22';const hx=hw-3,hy=c.height-TDM_HORSE.height+9,tx=sx+3,ty=c.height-9;for(let i=0;i<=8;i++){g.fillRect(Math.round(hx+(tx-hx)*i/8),Math.round(hy+(ty-hy)*i/8+Math.sin(i/8*Math.PI)*2),1,1)}
-  out.trimW=sx+c.width;out.trimX=0;return out}
+  /* il cavaliere in sella: busto sopra la sella, una gamba lungo il fianco, il resto del corpo nascosto dal cavallo */
+  const H=TDM_HORSE,hw=H.width,hh=H.height,cut=Math.round(c.height*.7),seatX=15,seatY=9;
+  const ox=Math.max(0,Math.round(c.width/2)-seatX),top=Math.max(0,cut-seatY);
+  const out=document.createElement('canvas');out.width=Math.max(hw+ox,c.width);out.height=top+hh;const g=out.getContext('2d');
+  const hx=ox,hy=top,rx=hx+seatX-Math.round(c.width/2),ry=hy+seatY-cut;
+  // gamba posteriore (dietro il cavallo), cavallo, poi busto e gamba anteriore
+  const legW=3,legX=Math.round(c.width/2)-4;
+  g.drawImage(c,legX+5,cut,legW,c.height-cut-1,rx+legX+5,hy+seatY-1,legW,c.height-cut-1);
+  g.drawImage(H,hx,hy);
+  g.drawImage(c,0,0,c.width,cut,rx,ry,c.width,cut);
+  g.drawImage(c,legX,cut,legW,c.height-cut,rx+legX-1,hy+seatY,legW,c.height-cut);
+  out.trimW=out.width;out.trimX=0;return out}
