@@ -71,7 +71,7 @@ rep("+tdmOutfits()", "+tdmOutfits()+tdmHorsePick(pick)")
 rep("else if(k==='cls'){look.cls=v;look.outfit=0;", "else if(k==='cls'){look.cls=v;look.outfit=0;tdmRaceFix();")
 rep("    else if(k==='body'||k==='hairSt'||k==='beard')look[k]=v;",
     "    else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){lookTry={k:'outfit',val:+v,own:b.dataset.own,c:+b.dataset.c,n:b.textContent.split(' · ')[0]};$('lookMsg').textContent='';renderLook();$('buyBox')&&$('buyBox').scrollIntoView({block:'nearest',behavior:'smooth'});return}\n"
-    "    else if(k==='body'||k==='hairSt'||k==='beard'||k==='horse'||k==='tack')look[k]=v;")
+    "    else if(k==='body'||k==='hairSt'||k==='beard'||k==='horse'||k==='tack'||k==='ride')look[k]=v;")
 rep("else if(k==='race'){look.race=v;if(v==='dwarf'&&look.beard==='none')look.beard='long';if(v==='orc'&&look.hairSt==='short')look.hairSt='mohawk'}",
     "else if(k==='race'){look.race=v;if(v==='dwarf'&&look.beard==='none')look.beard='long';if(v==='hobbit'&&look.hairSt==='short')look.hairSt='curly';if(v!=='dwarf'&&v!=='human'&&look.beard!=='none')look.beard='none'}")
 # poteri delle classi: ogni classe usa uno dei sei poteri del gioco base

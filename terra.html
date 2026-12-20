@@ -1346,7 +1346,10 @@ function tdmHorse(L){const co=TDM_COATS[L.horse]?L.horse:'white',ta=TDM_TACKS[L.
   G.rect(9,6,20,8,'s').rect(9,5,10,5,'s').rect(19,4,20,5,'s').line(9,8,20,8,'S').rect(12,10,13,17,'S').px(12,18,'S');
   G.px(27,3,'e').pts([[31,6],[32,7]],'w').px(33,8,'B').line(29,7,22,8,'M');
   return tdmHorseCache[key]=hd(G.rows(),{b:C.b,B:C.B,n:C.n2,d:C.dots||C.b,e:'#10131a',w:'#ffffff',u:K.u,U:K.U,Y:K.Y,M:'#4a2a16',s:'#7a4a24',S:'#3a2210'})}
-function tdmMount(c,L){if(L.cls!=='rohan')return c;
+function tdmMount(c,L){if(L.cls!=='rohan'||L.ride==='none')return c;
+  if(L.ride==='side'){/* il cavaliere a piedi, con il cavallo accanto */
+    const H=tdmHorse(L),ov=6,out=document.createElement('canvas');out.width=c.width+H.width-ov;out.height=Math.max(c.height,H.height);const g=out.getContext('2d');
+    g.drawImage(H,c.width-ov,out.height-H.height);g.drawImage(c,0,out.height-c.height);out.trimW=out.width;out.trimX=0;return out}
   /* il cavaliere in sella: busto sopra la sella, una gamba lungo il fianco, il resto del corpo nascosto dal cavallo */
   const H=tdmHorse(L),hw=H.width,hh=H.height,cut=Math.round(c.height*.7),seatX=15,seatY=7;
   const ox=Math.max(0,Math.round(c.width/2)-seatX),top=Math.max(0,cut-seatY);
@@ -1364,8 +1367,11 @@ function tdmMount(c,L){if(L.cls!=='rohan')return c;
   out.trimW=out.width;out.trimX=0;return out}
 /* scelta del cavallo nella personalizzazione (solo per il cavaliere di Rohan) */
 const TDM_HT={it:['Cavallo','Gualdrappa'],de:['Pferd','Satteldecke'],fr:['Cheval','Tapis de selle']};
-function tdmHorsePick(pick){if(look.cls!=='rohan')return'';if(!look.horse)look.horse='white';if(!look.tack)look.tack='red';
-  return pick('horse',Object.entries(TDM_COATS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][0])+pick('tack',Object.entries(TDM_TACKS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][1])}
+const TDM_RIDES={ride:'In sella',side:'Accanto al cavallo',none:'Senza cavallo'};
+const TDM_RT={it:'Il cavallo',de:'Das Pferd',fr:'Le cheval'};
+function tdmHorsePick(pick){if(look.cls!=='rohan')return'';if(!look.horse)look.horse='white';if(!look.tack)look.tack='red';if(!TDM_RIDES[look.ride])look.ride='ride';
+  const r=pick('ride',Object.entries(TDM_RIDES).map(([id,n])=>({id,n})),TDM_RT[lang]);if(look.ride==='none')return r;
+  return r+pick('horse',Object.entries(TDM_COATS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][0])+pick('tack',Object.entries(TDM_TACKS).map(([id,o])=>({id,n:o.n})),TDM_HT[lang][1])}
 /* classi legate alle razze, come nei libri */
 const TDM_ONLY={it:'Per questa classe solo: ',de:'Für diese Klasse nur: ',fr:'Pour cette classe seulement : '};
 function tdmRaceFix(){const ok=TDM_RACE_OF[look.cls];if(!ok||ok.includes(look.race))return;look.race=ok[0];
@@ -1388,6 +1394,7 @@ Object.assign(NM,{'Bastone di Gran Burrone':['Stab aus Bruchtal','Bâton de Fond
   'Ascia a due mani':['Zweihandaxt','Hache à deux mains'],'Padella di Sam':['Sams Bratpfanne','Poêle de Sam'],'Arco corto da hobbit':['Kurzer Hobbitbogen','Arc court de hobbit'],
   'Elmo dei Galadhrim':['Helm der Galadhrim','Casque des Galadhrim'],'Diadema della Stella del Vespro':['Diadem des Abendsterns','Diadème de l’Étoile du Soir'],'Elmo da minatore':['Bergmannshelm','Casque de mineur'],
   'Elmo di Dáin':['Dáins Helm','Casque de Dáin'],'Cappello di paglia':['Strohhut','Chapeau de paille']});
+Object.assign(NM,{'In sella':['Im Sattel','En selle'],'Accanto al cavallo':['Neben dem Pferd','À côté du cheval'],'Senza cavallo':['Ohne Pferd','Sans cheval']});
 
 IMG.sub=buildHero(look);
 /* ---------- musica chiptune (WebAudio, niente file) ---------- */
@@ -3793,7 +3800,7 @@ function renderLook(){
     else if(k==='race'){look.race=v;if(v==='dwarf'&&look.beard==='none')look.beard='long';if(v==='hobbit'&&look.hairSt==='short')look.hairSt='curly';if(v!=='dwarf'&&v!=='human'&&look.beard!=='none')look.beard='none'}
     else if(k==='sex'){look.sex=v;if(v==='f'){if(look.hairSt==='short'||look.hairSt==='bald')look.hairSt='long';look.beard='none'}else if(look.hairSt==='long')look.hairSt='short'}
     else if(k==='outfit'&&b.dataset.own&&!wallet.owned.includes(b.dataset.own)){lookTry={k:'outfit',val:+v,own:b.dataset.own,c:+b.dataset.c,n:b.textContent.split(' · ')[0]};$('lookMsg').textContent='';renderLook();$('buyBox')&&$('buyBox').scrollIntoView({block:'nearest',behavior:'smooth'});return}
-    else if(k==='body'||k==='hairSt'||k==='beard'||k==='horse'||k==='tack')look[k]=v;
+    else if(k==='body'||k==='hairSt'||k==='beard'||k==='horse'||k==='tack'||k==='ride')look[k]=v;
     else look[k]=+v;
     IMG.sub=buildHero(look);saveAll();hud();renderLook()})}
 $('btnLook').onclick=()=>{if(!homeSettled('mode'))return;scene('armory',0);$('lookMsg').textContent=tr('lookMsg');renderLook();show('ovLook')};
