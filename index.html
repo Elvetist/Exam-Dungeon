@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dungeons &amp; Exams – Il Crocevia dei Mondi</title>
+<title>Dungeons &amp; Exams – Crossroads of Worlds</title>
 <meta name="claude:search" content="Dungeons &amp; Exams, gioco di studio in pixel art: il Crocevia dei Mondi è la schermata iniziale, un'isola di pietra sospesa nel cielo stellato con due portali. La Stagione 1 porta ai mondi Fantasy e Militare, la Stagione 2 alla Terra di Mezzo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -70,9 +70,9 @@ button:focus-visible{outline:3px solid #8fe9ff;outline-offset:2px}
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const LANGS=['it','de','fr'];
 const T={
-it:{title:'Il Crocevia dei Mondi',hint0:'Ogni portale conduce a una stagione. Scegline uno per entrare.',hint1:'La Stagione 1 ha due mondi: scegli la porta.',s1:'Stagione 1',s2:'Stagione 2',s1w:'Fantasy o Militare',s2w:'Terra di Mezzo',fan:'Fantasy',fanW:'Castello, dungeon e nave',mil:'Militare',milW:'Caserma, fortezza e base',back:'← Indietro',coins:'Monete',musOn:'Musica: accesa',musOff:'Musica: spenta'},
-de:{title:'Der Kreuzweg der Welten',hint0:'Jedes Portal führt zu einer Staffel. Wähle eines, um einzutreten.',hint1:'Staffel 1 hat zwei Welten: Wähle die Tür.',s1:'Staffel 1',s2:'Staffel 2',s1w:'Fantasy oder Militär',s2w:'Mittelerde',fan:'Fantasy',fanW:'Burg, Verlies und Schiff',mil:'Militär',milW:'Kaserne, Festung und Basis',back:'← Zurück',coins:'Münzen',musOn:'Musik: an',musOff:'Musik: aus'},
-fr:{title:'Le Carrefour des Mondes',hint0:'Chaque portail mène à une saison. Choisis-en un pour entrer.',hint1:'La saison 1 a deux mondes : choisis la porte.',s1:'Saison 1',s2:'Saison 2',s1w:'Fantasy ou Militaire',s2w:'Terre du Milieu',fan:'Fantasy',fanW:'Château, donjon et navire',mil:'Militaire',milW:'Caserne, forteresse et base',back:'← Retour',coins:'Pièces',musOn:'Musique : activée',musOff:'Musique : désactivée'}};
+it:{title:'Crossroads of Worlds',hint0:'Ogni portale conduce a una stagione. Scegline uno per entrare.',hint1:'La Stagione 1 ha due mondi: scegli la porta.',s1:'Stagione 1',s2:'Stagione 2',s1w:'Fantasy o Militare',s2w:'Terra di Mezzo',fan:'Fantasy',fanW:'Castello, dungeon e nave',mil:'Militare',milW:'Caserma, fortezza e base',back:'← Indietro',coins:'Monete',musOn:'Musica: accesa',musOff:'Musica: spenta'},
+de:{title:'Crossroads of Worlds',hint0:'Jedes Portal führt zu einer Staffel. Wähle eines, um einzutreten.',hint1:'Staffel 1 hat zwei Welten: Wähle die Tür.',s1:'Staffel 1',s2:'Staffel 2',s1w:'Fantasy oder Militär',s2w:'Mittelerde',fan:'Fantasy',fanW:'Burg, Verlies und Schiff',mil:'Militär',milW:'Kaserne, Festung und Basis',back:'← Zurück',coins:'Münzen',musOn:'Musik: an',musOff:'Musik: aus'},
+fr:{title:'Crossroads of Worlds',hint0:'Chaque portail mène à une saison. Choisis-en un pour entrer.',hint1:'La saison 1 a deux mondes : choisis la porte.',s1:'Saison 1',s2:'Saison 2',s1w:'Fantasy ou Militaire',s2w:'Terre du Milieu',fan:'Fantasy',fanW:'Château, donjon et navire',mil:'Militaire',milW:'Caserne, forteresse et base',back:'← Retour',coins:'Pièces',musOn:'Musique : activée',musOff:'Musique : désactivée'}};
 const SUBJ1='BWL I · Europäische Integration · Weltpolitik seit 1945',SUBJ2='Strategische Studien I · Konfliktforschung I';
 let lang=store.get('ab_lang',null);if(!LANGS.includes(lang)){const n=(navigator.language||'it').slice(0,2);lang=LANGS.includes(n)?n:'it'}
 const tr=k=>T[lang][k];const $=id=>document.getElementById(id);
@@ -126,7 +126,7 @@ function layout(){
   let aw=Math.round(iw*.27),maxAh=bottom-(topH+10);if(aw*1.5>maxAh)aw=Math.max(24,Math.floor(maxAh/1.5));
   const ah=Math.round(aw*1.5),iy=Math.round(topH+10+ah+Math.max(0,(bottom-(topH+10+ah))*.45));
   L={cx:BW/2|0,iw:Math.round(iw),iy,aw,ah,th:Math.max(3,Math.round(aw*.13)),ax:[Math.round(BW/2-iw*.25),Math.round(BW/2+iw*.25)]};
-  buildSky();buildIsle();buildArches();buildEye();buildDoors();
+  buildSky();buildIsle();buildArches();buildEye();buildDuo();buildDoors();
   for(let i=0;i<2;i++){const x=(L.ax[i]-L.aw/2)*S,y=(L.iy-L.ah)*S,h=$('hot'+i);Object.assign(h.style,{left:x+'px',top:y+'px',width:L.aw*S+'px',height:L.ah*S+'px'});
     const c=$('card'+i);c.style.left=L.ax[i]*S+'px';c.style.top=Math.min((L.iy+6)*S,vh-c.offsetHeight-(step?70:10))+'px'}}
 function buildSky(){sky=mk(BW,BH);const s=sky.getContext('2d'),id=s.createImageData(BW,BH),d=id.data;
@@ -222,6 +222,62 @@ function lightCv(w,h,inside,cols){const c=mk(w,h),s=c.getContext('2d'),P=cols.ma
 function drawTorch(x,y,t,ph){g.fillStyle='#2b1d12';g.fillRect(x-1,y,3,2);g.fillRect(x,y+2,1,3);
   const f=Math.sin(t*14+ph)*.5+.5,h=3+Math.round(f*2);for(let k=0;k<h;k++){g.fillStyle=k>h-2?'#ff6a1a':k>h-4?'#ffb347':'#fff1b0';g.fillRect(x-(k<h-2&&k>0?1:0),y-1-k,k<h-2&&k>0?3:1,1)}
   g.fillStyle='rgba(255,170,80,.09)';g.beginPath();g.arc(x+.5,y-2,7+f*2,0,7);g.fill()}
+function buildDuo(){const {aw,ah,th}=L,v=vort[0],N=aw*ah,cx=Math.round(aw/2),hz=Math.round(ah*.8);
+  const m=mk(aw,ah),mg=m.getContext('2d'),md=mg.createImageData(aw,ah);for(let k=0;k<N;k++)if(v.mask[k])md.data[k*4+3]=255;mg.putImageData(md,0,0);
+  const sky=mk(aw,ah),sk=sky.getContext('2d'),skd=sk.createImageData(aw,ah);
+  const SF=['#1e1236','#2e1a48','#4a2458','#6e3260','#9a4458','#c85e4a','#e8823e','#ffb050'].map(hex),SM=['#0c1622','#122236','#1c3248','#2a4a5a','#4a6a6a','#72907a','#a8b890','#d8d8a8'].map(hex);
+  for(let y=0;y<ah;y++)for(let x=0;x<aw;x++){const P=x<cx?SF:SM,n=P.length,f=Math.max(0,(y-th*.5)/(hz-th*.5)),q=Math.max(0,Math.min(n-1,Math.floor(Math.pow(Math.min(1,f),1.3)*(n-1)+BAYER[(y&3)*4+(x&3)]/16))),c=P[q],o=(y*aw+x)*4;
+    skd.data[o]=c[0];skd.data[o+1]=c[1];skd.data[o+2]=c[2];skd.data[o+3]=255}
+  sk.putImageData(skd,0,0);
+  const st=mk(aw,ah),s=st.getContext('2d'),P=(c,x,y,w=1,h=1)=>{s.fillStyle=c;s.fillRect(Math.round(x),Math.round(y),Math.max(1,Math.round(w)),Math.max(1,Math.round(h)))};
+  const U=Math.max(1,aw/46);
+  // --- lato fantasy: monti viola, collina, castello con tetti rossi ---
+  s.save();s.beginPath();s.rect(0,0,cx,ah);s.clip();
+  for(let x=0;x<cx;x++){const h=Math.round(ah*.06+ah*.07*Math.abs(Math.sin(x/(6*U)+.6)));P('#4a2a5a',x,hz-h,1,ah);P('#6a3a6a',x,hz-h)}
+  for(let x=0;x<cx;x++){const h=Math.round(ah*.03+ah*.02*Math.sin(x/(5*U)));P('#2e4a2a',x,hz-h+2,1,ah);P('#4a6e34',x,hz-h+2)}
+  const kx=Math.round(cx*.5),kb=hz-Math.round(ah*.01),bw=Math.round(10*U),bh=Math.round(8*U);
+  P('#5a5468',kx-bw/2,kb-bh,bw,bh);for(let i=0;i<bw;i+=2)P('#5a5468',kx-bw/2+i,kb-bh-1);P('#2a2030',kx-1,kb-3*U,2*U,3*U);
+  const tower=(x,w,h)=>{P('#6a6478',x,kb-h,w,h);P('#4a4458',x+w-1,kb-h,1,h);for(let i=0;i<=w;i++){const rh=Math.round((w/2+1)*1.6*(1-Math.abs(i-w/2)/(w/2+1)));P('#b8322a',x-1+i,kb-h-rh,1,rh)}P('#ffd27a',x+w/2-.5,kb-h+2*U,1,Math.max(1,U*1.5))};
+  tower(kx-bw/2-3*U,4*U,13*U);tower(kx+bw/2-U,4*U,11*U);tower(kx-1.5*U,3*U,17*U);
+  P('#ffd27a',kx-3*U,kb-bh+3*U);P('#ffd27a',kx+3*U,kb-bh+3*U);
+  for(let y=hz;y<ah;y++)for(let x=0;x<cx;x+=2)if(((x>>1)+y)%5===0)P('#3a5e2e',x+(y&1),y);
+  for(let y=kb;y<ah;y++){const f=(y-kb)/(ah-kb),px=kx+Math.sin(f*3)*cx*.18*f,w=1+f*4*U;P('#8a6a3a',px-w/2,y,w,1);if(y%3===0)P('#a8884a',px-w/4,y)}
+  for(const [tx,ty,r] of [[cx*.12,hz+ah*.06,2.6],[cx*.85,hz+ah*.1,3.2],[cx*.22,hz+ah*.15,3.6]]){P('#3a2414',tx-.5*U,ty,U,r*U);for(let k=-r;k<=r;k++){const hw=Math.sqrt(r*r-k*k)*U;P(k<0?'#2e5a26':'#1e4018',tx-hw,ty-r*U+k*U*.8,hw*2,U)}P('#5a8a3a',tx-U,ty-r*1.6*U,U,U)}
+  s.restore();
+  // --- lato militare: Alpi innevate, collina, caserma e torretta ---
+  s.save();s.beginPath();s.rect(cx,0,aw-cx,ah);s.clip();
+  for(let x=cx;x<aw;x++){const u=x/(7*U),h=Math.round(ah*.07+ah*.11*Math.abs(Math.sin(u+1.7))*(.7+.3*Math.sin(u*2.3)));P('#4e5866',x,hz-h,1,ah);P('#e8eef4',x,hz-h,1,Math.max(1,Math.round(h*.22)))}
+  for(let x=cx;x<aw;x++){const h=Math.round(ah*.025+ah*.015*Math.sin(x/(4*U)+1));P('#3a4a2a',x,hz-h+2,1,ah);P('#56683a',x,hz-h+2)}
+  const bx=cx+Math.round(4*U),by=hz-Math.round(ah*.005),lw=Math.round((aw-cx)*.5),lh=Math.round(6*U);
+  P('#7a7e74',bx,by-lh,lw,lh);P('#4a4e44',bx-1,by-lh-1,lw+2,1);for(let i=2;i<lw-1;i+=Math.round(3*U))for(let r=0;r<2;r++)P(r?'#2a2e28':'#ffe6a0',bx+i,by-lh+1.5*U+r*2.5*U,U,U);
+  const wx=bx+lw+Math.round(2*U),wh=Math.round(14*U);P('#4e5246',wx,by-wh,1,wh);P('#4e5246',wx+3*U,by-wh,1,wh);P('#5e6256',wx-U,by-wh-3*U,5*U,3*U);P('#3a3e34',wx-1.5*U,by-wh-3.5*U,6*U,1);P('#ffe6a0',wx+U,by-wh-2*U,U,U);
+  for(let y=hz;y<ah;y++)for(let x=cx;x<aw;x+=2)if(((x>>1)+y)%6===0)P('#4a5a32',x+(y&1),y);
+  for(let y=by;y<ah;y++){const f=(y-by)/(ah-by),px=bx+lw*.5+f*(aw-cx)*.15,w=2*U+f*6*U;P('#4a4c48',px-w/2,y,w,1);if(y%4<2&&f>.1)P('#e8c23a',px,y)}
+  const fy=hz+Math.round(ah*.05);for(let x=cx+2;x<aw;x+=Math.round(3*U)){P('#6a6a5e',x,fy-2*U,1,2*U)}P('#8a8a7a',cx+2,fy-1.6*U,aw-cx,1);P('#8a8a7a',cx+2,fy-.8*U,aw-cx,1);
+  const tx=cx+Math.round((aw-cx)*.62),ty=hz+Math.round(ah*.13);P('#3e4a2c',tx,ty,8*U,2.4*U);P('#4e5c36',tx+2*U,ty-1.6*U,4*U,1.8*U);P('#3e4a2c',tx+5.5*U,ty-1*U,4.5*U,.7*U);P('#1e2418',tx-.3*U,ty+2*U,8.6*U,1.2*U);for(let k=0;k<4;k++)P('#5a6a4a',tx+.6*U+k*2*U,ty+2.2*U,U,.7*U);
+  s.restore();
+  v.duo={m,sky,st,cx,hz,U,kx,kb,fx:cx+Math.round(2*U),fy:hz-Math.round(18*U)}}
+function drawDuo(t,hot){const v=vort[0],D=v.duo,c=v.cv,e=c.getContext('2d'),{aw,ah}=L,U=D.U;e.globalCompositeOperation='source-over';e.clearRect(0,0,aw,ah);e.drawImage(D.sky,0,0);
+  const F=(col,x,y,w=1,h=1)=>{e.fillStyle=col;e.fillRect(Math.round(x),Math.round(y),Math.max(1,Math.round(w)),Math.max(1,Math.round(h)))};
+  // sole al tramonto sul lato fantasy, nuvolette che scorrono
+  e.fillStyle='rgba(255,220,140,.9)';e.beginPath();e.arc(D.cx*.28,D.hz-ah*.1,Math.max(2,3*U),0,7);e.fill();
+  e.fillStyle='rgba(255,190,150,.35)';for(let k=0;k<3;k++){const x=((t*(2+k)+k*19)%(D.cx+20))-14;e.fillRect(x|0,L.th+4+k*5,10+k*3,1)}
+  e.fillStyle='rgba(230,240,240,.3)';for(let k=0;k<3;k++){const x=D.cx+(((t*(1.5+k)+k*13)%(aw-D.cx+20))-10);e.fillRect(x|0,L.th+3+k*6,12+k*2,1)}
+  // drago che vola in cerchio
+  const da=t*(hot?1.4:.9),dx=D.cx*.55+Math.cos(da)*D.cx*.28,dy=L.th+ah*.2+Math.sin(da)*ah*.06,flap=Math.sin(t*9)>0,dir=Math.sin(da)>0?-1:1;
+  F('#1a0e18',dx-2*U,dy,4*U,U);F('#1a0e18',dx+dir*2*U,dy-U*.5,U,U);F('#1a0e18',dx-dir*3*U,dy+U*.5,U*1.5,U*.6);F('#1a0e18',dx-U,dy+(flap?-2*U:U),2*U,U*1.4);
+  // elicottero che pattuglia
+  const hx=D.cx+((t*(hot?9:6))%(aw-D.cx+16))-8,hy=L.th+ah*.17+Math.sin(t*2)*1;
+  F('#1c2420',hx,hy,4*U,1.6*U);F('#1c2420',hx+4*U,hy+.3*U,3*U,.7*U);F('#1c2420',hx+6.5*U,hy-.4*U,.6*U,1.6*U);F(Math.sin(t*40)>0?'#9aa8a0':'#4a5a50',hx-1.5*U,hy-U,7*U,.5);F('#8fd0ff',hx+.5*U,hy+.3*U,U,U*.7);
+  e.drawImage(D.st,0,0);
+  // bandiere al vento: stendardo sul castello, croce svizzera sul pennone
+  const w1=Math.sin(t*5)>0?1:0;const ft=D.kb-17*U-Math.round((1.5*U+1)*1.6)-4*U+1;F('#e8c35a',D.kx,ft,1,4*U);F('#3a5ad8',D.kx+1,ft+w1*.5,3*U,1.6*U);
+  F('#c8c8c0',D.fx,D.fy,1,D.hz-D.fy);const fw=Math.max(4,Math.round(5*U)),fh=Math.max(3,Math.round(4*U));for(let i=0;i<fw;i++){const o=Math.round(Math.sin(t*6-i*.8)*.6);F('#d52b1e',D.fx+1+i,D.fy+o,1,fh)}
+  const cxF=D.fx+1+fw/2,cyF=D.fy+fh/2;F('#fff',cxF-.5,cyF-fh*.32,1,fh*.64);F('#fff',cxF-fw*.3,cyF-.5,fw*.6,1);
+  // la cucitura magica fra i due mondi
+  for(let y=0;y<ah;y++){const x=D.cx+Math.round(Math.sin(y/3+t*3)*1.2),q=(Math.sin(y*.7-t*6)+1)/2;F(q>.6?'#ffffff':q>.3?'#c7b3ff':'#8fe9ff',x,y);if(q>.8){e.fillStyle='rgba(199,179,255,.5)';e.fillRect(x-1,y,3,1)}}
+  for(let k=0;k<4;k++){const y=((t*12+k*29)%ah)|0;F('#ffffff',D.cx+Math.round(Math.sin(y/3+t*3)*1.2)+(k%2?2:-2),y)}
+  e.globalCompositeOperation='destination-in';e.drawImage(D.m,0,0);e.globalCompositeOperation='source-over';return c}
 function drawVortex(i,t,hot){const v=vort[i],{aw,ah}=L,d=v.img.data,P=v.pal,sp=hot?3.2:2,lift=hot?1:0;
   for(let k=0,n=aw*ah;k<n;k++){const o=k*4;if(!v.mask[k]){d[o+3]=0;continue}
     const a=v.ang[k],r=v.rad[k],w=Math.sin(a*3+r*.42-t*sp)*.5+.5,core=Math.max(0,1-r/(aw*.42));
@@ -234,7 +290,7 @@ function frame(now){const t=(now-t0)/1000;g.drawImage(sky,0,0);
   // rune luminose sul piano dell'isola
   const ru=.5+.5*Math.sin(t*1.6);g.fillStyle=`rgba(143,233,255,${.25+ru*.5})`;for(let k=-3;k<=3;k++){const x=L.cx+k*Math.max(4,aw*.12)|0;if(Math.abs(x-ax[0])<aw*.6||Math.abs(x-ax[1])<aw*.6)continue;g.fillRect(x,iy+1,2,1);if(k%2)g.fillRect(x+1,iy+2,1,1)}
   const k1=leaving?1:Math.min(1,stepT),showA=step===0?k1:1-k1,showD=step===1?k1:1-k1;
-  if(showA>0){g.globalAlpha=showA;for(let i=0;i<2;i++){const x=ax[i]-aw/2|0,y=iy-ah;g.drawImage(i?drawEye(t,hov===i):drawVortex(i,t,hov===i),x,y);g.drawImage(arch[i],x,y);
+  if(showA>0){g.globalAlpha=showA;for(let i=0;i<2;i++){const x=ax[i]-aw/2|0,y=iy-ah;g.drawImage(i?drawEye(t,hov===i):drawDuo(t,hov===i),x,y);g.drawImage(arch[i],x,y);
       if(i===0){drawTorch(x-2,y+Math.round(ah*.45),t,0);drawTorch(x+aw+1,y+Math.round(ah*.45),t,2)}
       else{const kx=ax[i],ky=y+2,gl=.5+.5*Math.sin(t*2);g.fillStyle=`rgba(246,224,138,${.15+gl*.25})`;g.beginPath();g.arc(kx,ky+1,4,0,7);g.fill();g.fillStyle='#f6d36b';g.fillRect(kx-1,ky-1,3,1);g.fillRect(kx-1,ky+3,3,1);g.fillRect(kx-2,ky,1,3);g.fillRect(kx+2,ky,1,3)}
       if(rnd()<(hov===i?.5:.15)){const v=vort[i];motes.push({x:ax[i]+(rnd()-.5)*aw*.5,y:iy-ah+v.vy+(rnd()-.5)*ah*.4,vx:(rnd()-.5)*.6,vy:-.2-rnd()*.5,l:1,c:i?'#ff8a3a':'#ffc070'})}}}
