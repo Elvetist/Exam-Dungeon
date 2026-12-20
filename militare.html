@@ -1374,6 +1374,8 @@ const music=(()=>{
     get on(){return on},get id(){return cur&&cur.id},
     toggle(){on=!on;store.set('aa_music',on);if(!on)stopCur(.1);else if(want)start(want);return on}}})();
 addEventListener('pointerdown',()=>music.unlock());addEventListener('keydown',()=>music.unlock());
+/* se si arriva dal Crocevia con un clic, il browser di solito permette già l'audio: si prova subito */
+try{music.unlock()}catch(e){}
 
 
 /* ---------- arena ---------- */

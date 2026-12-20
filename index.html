@@ -107,6 +107,7 @@ const M=(()=>{let ac,bus,on=store.get('aa_music',true),next=0,i=0,timer;
       bus.connect(dl);dl.connect(lp);lp.connect(fb);fb.connect(dl);lp.connect(master);next=ac.currentTime+.1;timer=setInterval(tick,40)},
     toggle(){on=!on;store.set('aa_music',on);if(ac){if(on){next=ac.currentTime+.1}else{bus.gain.setTargetAtTime(0,ac.currentTime,.05);setTimeout(()=>{bus.gain.value=1},400)}}return on}}})();
 addEventListener('pointerdown',()=>M.unlock());addEventListener('keydown',()=>M.unlock());
+try{M.unlock()}catch(e){}
 
 /* ---------- scena in pixel art ---------- */
 const cv=$('cv'),cx=cv.getContext('2d'),off=document.createElement('canvas'),g=off.getContext('2d');
