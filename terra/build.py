@@ -39,6 +39,9 @@ _t = re.sub(r"\b(Münzen|Münze)\b", "Mithril", _t)
 _t = re.sub(r"\b(monete|moneta|pièces|pièce)\b", "mithril", _t)
 _t = re.sub(r"\b(Monete|Pièces)\b", "Mithril", _t)
 s = s[:_a] + _t + s[_b:]
+# mithril: alone e scintillio intorno alle scaglie sul campo
+rep("  for(const g of S.pearls)cx.drawImage(IMG.coin,Math.round(g.x-3),Math.round(g.y-3+Math.sin(t*3+g.x)),6,6);",
+    "  for(const g of S.pearls)tdmMithril(g.x,g.y+Math.sin(t*3+g.x),t,g.x);")
 # stanze multigiocatore separate
 rep("channel('dex-'+code", "channel('tdm-'+code")
 # aspetto della pagina

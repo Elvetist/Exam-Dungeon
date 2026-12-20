@@ -69,7 +69,21 @@ Object.assign(TDMFLOOR,{
 Object.assign(TAVERN,{n:'Gran Burrone',floor:F('elvterrace','#d8ceb4','#cec4aa','#a89e84'),wall:['rivendell','#000000','#000000','#a89e84'],deco:['rivpool','rivbench','flowers','rivtrees','rivlanterns'],fx:'sparkle',dark:0,tint:['#ffc870',.06]});
 Object.assign(ARMORY,{n:'Consiglio di Elrond',floor:F('council','#ddd3ba','#cfc5aa','#a89e84'),wall:['councilwall','#000000','#000000','#a89e84'],deco:['counciltrees','councilchairs','councilpedestal','rivlanterns'],fx:'sparkle',dark:0,tint:['#ffc870',.05]});
 
-/* ---------- mithril al posto delle monete: scaglia argentata lucente ---------- */
-IMG.coin=(()=>{const c=document.createElement('canvas');c.width=c.height=6;const g=c.getContext('2d'),P=(col,x,y)=>{g.fillStyle=col;g.fillRect(x,y,1,1)};
-  const rows=['..aa..','.abWa.','abWWba','abbbba','.abba.','..aa..'],pal={a:'#5a6a80',b:'#b8c8dc',W:'#f4fbff'};
-  rows.forEach((r,y)=>[...r].forEach((k,x)=>{if(pal[k])P(pal[k],x,y)}));return c})();
+/* ---------- mithril al posto delle monete: scaglia argentata lucente, con alone e stella che scintilla ---------- */
+IMG.coin=(()=>{const c=document.createElement('canvas');c.width=c.height=8;const g=c.getContext('2d');
+  const rows=['...oo...','..oaao..','.oabWao.','oabWWbao','oabbbbao','.oabbao.','..oaao..','...oo...'],pal={o:'#1a2230',a:'#6a7c96',b:'#c8d8ec',W:'#ffffff'};
+  rows.forEach((r,y)=>[...r].forEach((k,x)=>{if(pal[k]){g.fillStyle=pal[k];g.fillRect(x,y,1,1)}}));return c})();
+function tdmMithril(x,y,t,seed){x=Math.round(x);y=Math.round(y);const pul=.5+.5*Math.sin(t*4+seed);
+  // alone luminoso bianco-azzurro
+  const R=13+pul*3,gr=cx.createRadialGradient(x,y,0,x,y,R);gr.addColorStop(0,'rgba(255,255,255,.95)');gr.addColorStop(.3,`rgba(190,225,255,${.6+.25*pul})`);gr.addColorStop(1,'rgba(150,200,255,0)');
+  cx.fillStyle=gr;cx.fillRect(x-R,y-R,R*2,R*2);
+  // anello che si allarga
+  const ph=(t*.9+seed*.07)%1;cx.strokeStyle=`rgba(230,245,255,${.7*(1-ph)})`;cx.lineWidth=1;cx.beginPath();cx.arc(x,y,4+ph*10,0,7);cx.stroke();
+  cx.drawImage(IMG.coin,x-4,y-4,8,8);
+  // stella a quattro punte sempre accesa, che pulsa
+  const L=3+Math.round(pul*4),sx=x+3,sy=y-4;cx.fillStyle='#ffffff';cx.fillRect(sx-L,sy,L*2+1,1);cx.fillRect(sx,sy-L,1,L*2+1);
+  cx.fillStyle='rgba(255,255,255,.7)';cx.fillRect(sx-1,sy-1,3,3);
+  // seconda stellina che si accende a tratti
+  if(Math.sin(t*5+seed*2.3)>.3){const s2x=x-4,s2y=y+3;cx.fillStyle='#ffffff';cx.fillRect(s2x-2,s2y,5,1);cx.fillRect(s2x,s2y-2,1,5)}
+  // granelli di luce che salgono
+  for(let k=0;k<3;k++){const q=(t*.8+seed*.13+k*.33)%1;cx.fillStyle=`rgba(240,250,255,${1-q})`;cx.fillRect(x-4+k*4,Math.round(y-3-q*12),1,1)}}
