@@ -2,13 +2,19 @@
 /* Classi della Terra di Mezzo. pk = potere del gioco base che la classe usa. */
 const TDM_CLS=[
  {id:'ranger',n:'Ramingo',pk:'paladin',w:'rsword'},
- {id:'elfarcher',n:'Arciere elfico',pk:'barb',w:'ebow'},
  {id:'gondor',n:'Guerriero di Gondor',pk:'knight',w:'gsword'},
  {id:'rohan',n:'Cavaliere di Rohan',pk:'archer',w:'spear'},
- {id:'dwarfw',n:'Guerriero nanico',pk:'knight',w:'daxe'},
  {id:'wizard',n:'Stregone',pk:'mage',w:'staff'},
- {id:'burglar',n:'Scassinatore',pk:'rogue',w:'sting'}];
-const TDM_RACE_OF={ranger:['human'],elfarcher:['elf'],gondor:['human'],rohan:['human'],dwarfw:['dwarf'],wizard:['human'],burglar:['hobbit']};
+ {id:'elfarcher',n:'Arciere elfico',pk:'barb',w:'ebow'},
+ {id:'elfwarrior',n:'Guerriero elfico',pk:'knight',w:'elfsword'},
+ {id:'elfheal',n:'Guaritore elfico',pk:'paladin',w:'elfsword'},
+ {id:'dwarfw',n:'Guerriero nanico',pk:'knight',w:'daxe'},
+ {id:'dwarfchamp',n:'Campione dei Colli Ferrosi',pk:'barb',w:'daxe'},
+ {id:'dwarfminer',n:'Minatore nanico',pk:'rogue',w:'hammer'},
+ {id:'burglar',n:'Scassinatore',pk:'rogue',w:'sting'},
+ {id:'gardener',n:'Giardiniere della Contea',pk:'paladin',w:'rsword'},
+ {id:'hobbitarcher',n:'Arciere della Contea',pk:'archer',w:'rbow'}];
+const TDM_RACE_OF={ranger:['human'],gondor:['human'],rohan:['human'],wizard:['human'],elfarcher:['elf'],elfwarrior:['elf'],elfheal:['elf'],dwarfw:['dwarf'],dwarfchamp:['dwarf'],dwarfminer:['dwarf'],burglar:['hobbit'],gardener:['hobbit'],hobbitarcher:['hobbit']};
 const perkOf=L=>(TDM_CLS.find(c=>c.id===L.cls)||TDM_CLS[0]).pk;
 CLASSES.length=0;for(const c of TDM_CLS)CLASSES.push({id:c.id,n:c.n,w:c.w,body:['...CCCC...','..CCCCCC..','.SCCAACCS.','..CCCCCC..','..CC..CC..','..MM..MM..']});
 
@@ -58,7 +64,25 @@ Object.assign(OUTFITS,{
   {n:'Veste bianca',c:60,rows:BO.mage[2].rows,pal:{C:'#eeeeea',A:'#c8c8c0',Y:'#ffffff',D:'#b8b8b0'}}],
  burglar:[{n:'Gilet da hobbit',rows:BO.rogue[1].rows,pal:{L:'#e8dcc0',C:'#c8a040',A:'#7a4a2a',D:'#4a6a3a'}},
   {n:'Mantello da viaggio',...nomask(BO.rogue[0]),pal:{C:'#5a6a3a',D:'#3e4a28'}},
-  {n:'Cotta di mithril',c:80,rows:BO.knight[1].rows,pal:{q:'#eef4ff',z:'#a8b8d0',C:'#c8d4e8',M:'#7a5a3a'}}]});
+  {n:'Cotta di mithril',c:80,rows:BO.knight[1].rows,pal:{q:'#eef4ff',z:'#a8b8d0',C:'#c8d4e8',M:'#7a5a3a'}}],
+ elfwarrior:[{n:'Armatura dei Galadhrim',cape:1,rows:BO.paladin[0].rows,pal:{C:'#6a4a1a',G:'#d8b860',Y:'#f0d890',D:'#4a3410'}},
+  {n:'Cotta elfica',rows:BO.knight[1].rows,pal:{C:'#4a6a5a',A:'#d8c070'}},
+  {n:'Armatura di Gran Burrone',c:60,cape:1,rows:BO.knight[2].rows,pal:{C:'#3a5a7a',G:'#d8dee8'}}],
+ elfheal:[{n:'Veste di Gran Burrone',rows:BO.mage[0].rows,pal:{C:'#5a6a9a',A:'#d8c070',Y:'#e8e0c0'}},
+  {n:'Veste di Lórien',rows:BO.mage[0].rows,pal:{C:'#d8d8c8',A:'#a8b890',Y:'#f0e8c8'}},
+  {n:'Manto della Stella del Vespro',c:50,rows:BO.mage[2].rows,pal:{C:'#2a3a6a',A:'#c8c8e8',Y:'#ffffff',D:'#1a2448'}}],
+ dwarfchamp:[{n:'Armatura di Dáin',rows:BO.knight[0].rows,pal:{C:'#5a2a1a',G:'#a8a8b0'}},
+  {n:'Guerriero dei Colli Ferrosi',rows:BO.barb[1].rows,pal:{C:'#6a2a20',M:'#4a2014',Y:'#e0b030'}},
+  {n:'Armatura del Re sotto la Montagna',c:70,rows:BO.knight[2].rows,pal:{C:'#2a2a34',G:'#e0b030',O:'#8a6a20'}}],
+ dwarfminer:[{n:'Grembiule da minatore',rows:BO.barb[1].rows,pal:{C:'#5a4030',M:'#3a2818',Y:'#c8a040'}},
+  {n:'Tunica di Moria',rows:BO.rogue[1].rows,pal:{L:'#8a7a5a',C:'#5a5a62',A:'#c8a040',D:'#3a3a40'}},
+  {n:'Cotta di mithril nanica',c:80,rows:BO.knight[1].rows,pal:{q:'#eef4ff',z:'#a8b8d0',C:'#c8d4e8',M:'#5a3a22'}}],
+ gardener:[{n:'Panciotto da giardiniere',rows:BO.rogue[1].rows,pal:{L:'#e8dcc0',C:'#6a8a3a',A:'#7a4a2a',D:'#4a3a2a'}},
+  {n:'Abiti da viaggio',...nomask(BO.rogue[0]),pal:{C:'#7a6a4a',D:'#4a3e2a'}},
+  {n:'Abito della festa',c:40,rows:BO.rogue[1].rows,pal:{L:'#f4ecd8',C:'#c84a3a',A:'#e0b84a',D:'#2a4a6a'}}],
+ hobbitarcher:[{n:'Casacca della Contea',back:QUIVER,rows:BO.archer[0].rows,pal:{C:'#5a7a3a',M:'#5a3a22',A:'#c8a070'}},
+  {n:'Casacca della Terra di Buck',back:QUIVER,rows:BO.archer[2].rows,pal:{C:'#8a5a2a',A:'#e0c890',M:'#5a3a22'}},
+  {n:'Mantello grigio di Lórien',c:40,cape:1,back:QUIVER,rows:BO.archer[2].rows,pal:{C:'#7a8a7a',A:'#d8e0d0',D:'#56645a'}}]});
 const fitOf=L=>{const a=OUTFITS[L.cls]||OUTFITS.ranger;return a[L.outfit|0]||a[0]};
 function tdmOutfits(){const arr=OUTFITS[look.cls]||OUTFITS.ranger;
   return `<div class="opt"><span>${esc(tr('outfit'))}</span><div class="sw">${arr.map((o,i)=>{const id=look.cls+'_fit'+i,own=!o.c||wallet.owned.includes(id);
@@ -80,12 +104,13 @@ Object.assign(HATS2,{none:null,
 
 /* ---- armi ---- */
 WEAPONS.length=0;WEAPONS.push(...[['rsword','Spada da ramingo',0,'#c8d0d8'],['rbow','Arco da ramingo',0,'#c8a070'],['ebow','Arco elfico',20,'#f0d890'],['gsword','Spada di Gondor',20,'#e8eef4'],
- ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungolo',25,'#9fe0ff'],
+ ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungolo',25,'#9fe0ff'],['elfsword','Spada elfica',20,'#d8f0ff'],
  ['hammer','Martello nanico',30,'#ffb070'],['horn','Corno di Gondor',35,'#f4ecd8'],['elfblade','Lama elfica luminosa',45,'#7fe8ff'],['kingsword','Spada del re',70,'#ffffff']].map(([id,n,c,col])=>({id,n,c,col,r:['..c..']})));
 const BOW=WEAP2.bow.rows;
 for(const k of Object.keys(WEAP2))delete WEAP2[k];
 Object.assign(WEAP2,{
  rsword:{g:[1,8],rows:['.c.','cwc','cwc','cwc','cwc','cwc','cwc','MMM','.M.','.M.','.O.']},
+ elfsword:{g:[1,8],rows:['.w.','wcw','wcw','wcw','wcw','wcw','wcw','YYY','Y.Y','.M.','.Y.']},
  rbow:{g:[1,5],rows:BOW},
  ebow:{g:[1,6],rows:['.Y.','W.w','W.w','W.w','.Ww','.Ww','.Yw','.Ww','.Ww','W.w','W.w','W.w','.Y.']},
  gsword:{g:[1,9],rows:['.c.','cwc','cwc','cwc','cwc','cwc','cwc','cwc','GGG','.M.','.M.','.G.']},
@@ -161,3 +186,12 @@ function tdmRacePick(){const ok=TDM_RACE_OF[look.cls]||RACES.map(r=>r.id);
     `<p class="mute" style="margin:-4px 0 10px">${esc(TDM_ONLY[lang]+ok.map(id=>nm(RACES.find(r=>r.id===id).n)).join(', '))}</p>`}
 Object.assign(NM,{'Bianco':['Schimmel','Blanc'],'Baio':['Brauner','Bai'],'Morello':['Rappe','Moreau'],'Grigio pomellato':['Apfelschimmel','Gris pommelé'],'Sauro':['Fuchs','Alezan'],
   'Rossa':['Rot','Rouge'],'Verde di Rohan':['Grün Rohans','Vert du Rohan'],'Blu':['Blau','Bleu'],'Nera e oro':['Schwarz und Gold','Noir et or']});
+Object.assign(NM,{'Guerriero elfico':['Elbenkrieger','Guerrier elfe'],'Guaritore elfico':['Elbischer Heiler','Guérisseur elfe'],'Minatore nanico':['Zwergischer Bergmann','Mineur nain'],
+  'Campione dei Colli Ferrosi':['Kämpe der Eisenberge','Champion des Monts du Fer'],'Giardiniere della Contea':['Gärtner aus dem Auenland','Jardinier de la Comté'],'Arciere della Contea':['Bogenschütze aus dem Auenland','Archer de la Comté'],
+  'Spada elfica':['Elbenschwert','Épée elfique'],
+  'Armatura dei Galadhrim':['Rüstung der Galadhrim','Armure des Galadhrim'],'Cotta elfica':['Elbisches Kettenhemd','Cotte elfique'],'Armatura di Gran Burrone':['Rüstung aus Bruchtal','Armure de Fondcombe'],
+  'Veste di Gran Burrone':['Gewand aus Bruchtal','Robe de Fondcombe'],'Veste di Lórien':['Gewand aus Lórien','Robe de Lórien'],'Manto della Stella del Vespro':['Mantel des Abendsterns','Manteau de l’Étoile du Soir'],
+  'Armatura di Dáin':['Dáins Rüstung','Armure de Dáin'],'Guerriero dei Colli Ferrosi':['Krieger der Eisenberge','Guerrier des Monts du Fer'],'Armatura del Re sotto la Montagna':['Rüstung des Königs unter dem Berge','Armure du Roi sous la Montagne'],
+  'Grembiule da minatore':['Bergmannsschürze','Tablier de mineur'],'Tunica di Moria':['Gewand aus Moria','Tunique de la Moria'],'Cotta di mithril nanica':['Zwergisches Mithrilhemd','Cotte de mithril naine'],
+  'Panciotto da giardiniere':['Gärtnerweste','Gilet de jardinier'],'Abiti da viaggio':['Reisekleidung','Habits de voyage'],'Abito della festa':['Festtagsgewand','Habit de fête'],
+  'Casacca della Contea':['Auenland-Wams','Casaque de la Comté'],'Casacca della Terra di Buck':['Bockländer Wams','Casaque du Pays-de-Bouc'],'Mantello grigio di Lórien':['Grauer Mantel aus Lórien','Cape grise de Lórien']});
