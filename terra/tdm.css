@@ -11,3 +11,5 @@ h1{text-shadow:3px 3px 0 #000,0 0 18px #ffd86a55}
 .cab{background:linear-gradient(#3a4628,#1e2614);box-shadow:0 0 0 4px #6a5a2e,0 0 0 8px #0d0f0a,0 18px 40px #000a}
 .cab::before,.cab::after{background:radial-gradient(circle at 35% 35%,#fff2b0,#d8a830 60%,#6a4a10)}
 .screen{background:#1a2214}
+/* ritratto dell'eroe: il cortile del Consiglio, pietra chiara e luce dorata */
+#pv{background:radial-gradient(ellipse 60% 14% at 50% 92%,#0005,transparent),radial-gradient(ellipse 95% 26% at 50% 88%,#e2d8be 0 34%,#b8ae94 34% 37%,#d6ccb2 37% 62%,#b8ae94 62% 65%,transparent 65%),linear-gradient(#e9c88a 0,#f3dfb4 50%,#cfc3a2 50%,#c4b896 100%);border-color:#2a1d0a;box-shadow:inset 0 0 0 2px #c9a14a,inset 0 0 16px #0006}
