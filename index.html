@@ -219,6 +219,17 @@ function buildDoors(){doors=[];const {aw,ah}=L,dw=Math.round(aw*.86),dh=Math.rou
 function lightCv(w,h,inside,cols){const c=mk(w,h),s=c.getContext('2d'),P=cols.map(hex);
   for(let y=0;y<h;y++)for(let x=0;x<w;x++){if(!inside(x,y))continue;const th=BAYER[(y&3)*4+(x&3)]/16,q=Math.round(y/h*2+(th-.5)*.9),c2=P[Math.max(0,Math.min(2,q))];
     s.fillStyle=`rgb(${c2[0]},${c2[1]},${c2[2]})`;s.fillRect(x,y,1,1)}return c}
+function drawOilLamp(x,y,t){const f=Math.sin(t*5)*.5+.5,F=(c,a,b,w=1,h=1)=>{g.fillStyle=c;g.fillRect(a,b,w,h)};
+  // staffa a muro e gancio
+  F('#2a2a30',x-1,y-6,4,1);F('#2a2a30',x+2,y-6,1,2);F('#4a4a54',x-1,y-7,1,3);
+  // maniglia ad arco
+  F('#6a6a74',x+1,y-4,3,1);F('#6a6a74',x,y-3,1,2);F('#6a6a74',x+4,y-3,1,2);
+  // cappello, vetro con fiamma, serbatoio
+  F('#3a3a44',x,y-1,5,1);F('#8a8a94',x+1,y-2,3,1);
+  F('#c8a060',x,y,1,4);F('#c8a060',x+4,y,1,4);F('#ffe6a0',x+1,y,3,4);
+  F(f>.5?'#fff6d0':'#ffd27a',x+2,y+1,1,2);F('#ff9a3a',x+2,y+3,1,1);
+  F('#6a4a20',x-1,y+4,7,1);F('#8a6230',x,y+5,5,2);F('#b8863a',x+1,y+5,1,1);F('#4a3214',x+1,y+7,3,1);
+  g.fillStyle=`rgba(255,200,110,${.08+f*.03})`;g.beginPath();g.arc(x+2.5,y+2,9+f,0,7);g.fill()}
 function drawTorch(x,y,t,ph){g.fillStyle='#2b1d12';g.fillRect(x-1,y,3,2);g.fillRect(x,y+2,1,3);
   const f=Math.sin(t*14+ph)*.5+.5,h=3+Math.round(f*2);for(let k=0;k<h;k++){g.fillStyle=k>h-2?'#ff6a1a':k>h-4?'#ffb347':'#fff1b0';g.fillRect(x-(k<h-2&&k>0?1:0),y-1-k,k<h-2&&k>0?3:1,1)}
   g.fillStyle='rgba(255,170,80,.09)';g.beginPath();g.arc(x+.5,y-2,7+f*2,0,7);g.fill()}
@@ -291,7 +302,7 @@ function frame(now){const t=(now-t0)/1000;g.drawImage(sky,0,0);
   const ru=.5+.5*Math.sin(t*1.6);g.fillStyle=`rgba(143,233,255,${.25+ru*.5})`;for(let k=-3;k<=3;k++){const x=L.cx+k*Math.max(4,aw*.12)|0;if(Math.abs(x-ax[0])<aw*.6||Math.abs(x-ax[1])<aw*.6)continue;g.fillRect(x,iy+1,2,1);if(k%2)g.fillRect(x+1,iy+2,1,1)}
   const k1=leaving?1:Math.min(1,stepT),showA=step===0?k1:1-k1,showD=step===1?k1:1-k1;
   if(showA>0){g.globalAlpha=showA;for(let i=0;i<2;i++){const x=ax[i]-aw/2|0,y=iy-ah;g.drawImage(i?drawEye(t,hov===i):drawDuo(t,hov===i),x,y);g.drawImage(arch[i],x,y);
-      if(i===0){drawTorch(x-2,y+Math.round(ah*.45),t,0);drawTorch(x+aw+1,y+Math.round(ah*.45),t,2)}
+      if(i===0){drawTorch(x-2,y+Math.round(ah*.45),t,0);drawOilLamp(x+aw+1,y+Math.round(ah*.45),t)}
       else{const kx=ax[i],ky=y+2,gl=.5+.5*Math.sin(t*2);g.fillStyle=`rgba(246,224,138,${.15+gl*.25})`;g.beginPath();g.arc(kx,ky+1,4,0,7);g.fill();g.fillStyle='#f6d36b';g.fillRect(kx-1,ky-1,3,1);g.fillRect(kx-1,ky+3,3,1);g.fillRect(kx-2,ky,1,3);g.fillRect(kx+2,ky,1,3)}
       if(rnd()<(hov===i?.5:.15)){const v=vort[i];motes.push({x:ax[i]+(rnd()-.5)*aw*.5,y:iy-ah+v.vy+(rnd()-.5)*ah*.4,vx:(rnd()-.5)*.6,vy:-.2-rnd()*.5,l:1,c:i?'#ff8a3a':'#ffc070'})}}}
   if(showD>0){g.globalAlpha=showD;for(let i=0;i<2;i++){const D=doors[i],x=ax[i]-D.dw/2|0,y=iy-D.dh,o=hov===i?Math.min(1,(D.o||0)+.08):Math.max(0,(D.o||0)-.08);D.o=o;
