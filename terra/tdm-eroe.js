@@ -7,13 +7,13 @@ const TDM_CLS=[
  {id:'wizard',n:'Stregone',pk:'mage',w:'staff'},
  {id:'elfarcher',n:'Arciere elfico',pk:'barb',w:'ebow'},
  {id:'elfwarrior',n:'Guerriero elfico',pk:'knight',w:'elfsword'},
- {id:'elfheal',n:'Guaritore elfico',pk:'paladin',w:'elfsword'},
+ {id:'elfheal',n:'Guaritore elfico',pk:'paladin',w:'elfstaff'},
  {id:'dwarfw',n:'Guerriero nanico',pk:'knight',w:'daxe'},
  {id:'dwarfchamp',n:'Campione dei Colli Ferrosi',pk:'barb',w:'daxe'},
- {id:'dwarfminer',n:'Minatore nanico',pk:'rogue',w:'hammer'},
+ {id:'dwarfminer',n:'Minatore nanico',pk:'rogue',w:'pickaxe'},
  {id:'burglar',n:'Scassinatore',pk:'rogue',w:'sting'},
- {id:'gardener',n:'Giardiniere della Contea',pk:'paladin',w:'rsword'},
- {id:'hobbitarcher',n:'Arciere della Contea',pk:'archer',w:'rbow'}];
+ {id:'gardener',n:'Giardiniere della Contea',pk:'paladin',w:'pan'},
+ {id:'hobbitarcher',n:'Arciere della Contea',pk:'archer',w:'hbow'}];
 const TDM_RACE_OF={ranger:['human'],gondor:['human'],rohan:['human'],wizard:['human'],elfarcher:['elf'],elfwarrior:['elf'],elfheal:['elf'],dwarfw:['dwarf'],dwarfchamp:['dwarf'],dwarfminer:['dwarf'],burglar:['hobbit'],gardener:['hobbit'],hobbitarcher:['hobbit']};
 const perkOf=L=>(TDM_CLS.find(c=>c.id===L.cls)||TDM_CLS[0]).pk;
 CLASSES.length=0;for(const c of TDM_CLS)CLASSES.push({id:c.id,n:c.n,w:c.w,body:['...CCCC...','..CCCCCC..','.SCCAACCS.','..CCCCCC..','..CC..CC..','..MM..MM..']});
@@ -90,7 +90,7 @@ function tdmOutfits(){const arr=OUTFITS[look.cls]||OUTFITS.ranger;
 
 /* ---- copricapi ---- */
 HATS.length=0;HATS.push(...[['none','Nessuno',0],['rhood','Cappuccio da ramingo',0],['elfhood','Cappuccio elfico',15],['wizhat','Cappello a punta',15],['circlet','Diadema elfico',20],
- ['dwarfhelm','Elmo nanico',25],['rohanhelm','Elmo di Rohan',30],['gondorhelm','Elmo di Gondor',35],['crown','Corona del re',70]].map(([id,n,c])=>({id,n,c,r:[]})));
+ ['dwarfhelm','Elmo nanico',25],['rohanhelm','Elmo di Rohan',30],['gondorhelm','Elmo di Gondor',35],['galhelm','Elmo dei Galadhrim',30],['starcirclet','Diadema della Stella del Vespro',35],['minerhelm','Elmo da minatore',25],['dainhelm','Elmo di Dáin',30],['strawhat','Cappello di paglia',10],['crown','Corona del re',70]].map(([id,n,c])=>({id,n,c,r:[]})));
 const HOOD=HATS2.hood.rows,CIRC=HATS2.circlet.rows;
 for(const k of Object.keys(HATS2))delete HATS2[k];
 Object.assign(HATS2,{none:null,
@@ -100,17 +100,28 @@ Object.assign(HATS2,{none:null,
  dwarfhelm:{y:-2,rows:['......OOOO......','....OOOOOOOO....','...OOOOOOOOOO...','..OYYYYYYYYYYO..','..OO..OOOO..OO..','.......OO.......']},
  rohanhelm:{y:-4,rows:['........LLL.....','.......LLLLL....','......YLLLLLL...','....YYYYYYY.LL..','...YYGYYYYGYY.L.','...YYYYYYYYYY...','...YY......YY...','...Y........Y...']},
  gondorhelm:{y:-4,rows:['.......GG.......','......GGGG......','.L...GGGGGG...L.','.LL.GGGGGGGG.LL.','..LLGGGGGGGGLL..','...GGGGGGGGGG...','...GG......GG...','...G........G...','...G........G...']},
+ galhelm:{y:-4,rows:['.......YY.......','......YYYY......','.....YYYYYY.....','....YYYYYYYY....','...YYLYYYYLYY...','...YY......YY...','...Y........Y...']},
+ starcirclet:{y:1,rows:['.......w........','...LLLLuLLLL....']},
+ minerhelm:{y:-4,rows:['......YYYY......','.....YwwwwY.....','......YYYY......','.....OOOOOO.....','....OOOOOOOO....','...OOOOOOOOOO...','..MMMMMMMMMMMM..'],},
+ dainhelm:{y:-3,rows:['.......GG.......','.....GGGGGG.....','....GGGGGGGG....','...GYYYYYYYYG...','...GG.GGGG.GG...','...GG..GG..GG...']},
+ strawhat:{y:-2,rows:['.....FFFFFF.....','....FFFFFFFF....','....WWWWWWWW....','.FFFFFFFFFFFFFF.']},
  crown:{y:-3,rows:['.L............L.','.LL..Y.YY.Y..LL.','..LL.YYYYYY.LL..','....YYcYYcYY....']}});
 
 /* ---- armi ---- */
 WEAPONS.length=0;WEAPONS.push(...[['rsword','Spada da ramingo',0,'#c8d0d8'],['rbow','Arco da ramingo',0,'#c8a070'],['ebow','Arco elfico',20,'#f0d890'],['gsword','Spada di Gondor',20,'#e8eef4'],
- ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungolo',25,'#9fe0ff'],['elfsword','Spada elfica',20,'#d8f0ff'],
+ ['spear','Lancia di Rohan',20,'#e0b84a'],['daxe','Ascia nanica',20,'#ff9a5a'],['staff','Bastone dello stregone',20,'#e8e8ff'],['sting','Pungolo',25,'#9fe0ff'],['elfsword','Spada elfica',20,'#d8f0ff'],['elfstaff','Bastone di Gran Burrone',25,'#e8f6ff'],['elfspear','Lancia elfica',30,'#d8f0ff'],['pickaxe','Piccone da minatore',20,'#c8cfda'],['greataxe','Ascia a due mani',40,'#ff9a5a'],['pan','Padella di Sam',15,'#9aa0a8'],['hbow','Arco corto da hobbit',20,'#c8a070'],
  ['hammer','Martello nanico',30,'#ffb070'],['horn','Corno di Gondor',35,'#f4ecd8'],['elfblade','Lama elfica luminosa',45,'#7fe8ff'],['kingsword','Spada del re',70,'#ffffff']].map(([id,n,c,col])=>({id,n,c,col,r:['..c..']})));
 const BOW=WEAP2.bow.rows;
 for(const k of Object.keys(WEAP2))delete WEAP2[k];
 Object.assign(WEAP2,{
  rsword:{g:[1,8],rows:['.c.','cwc','cwc','cwc','cwc','cwc','cwc','MMM','.M.','.M.','.O.']},
  elfsword:{g:[1,8],rows:['.w.','wcw','wcw','wcw','wcw','wcw','wcw','YYY','Y.Y','.M.','.Y.']},
+ elfstaff:{g:[2,8],rows:['.L.L.','L.w.L','L.u.L','.LuL.','..Y..','..L..','..L..','..L..','..L..','..L..','..L..','..Y..'],},
+ elfspear:{g:[1,8],rows:['.w.','wcw','wcw','.c.','YLY','.L.','.L.','.L.','.L.','.L.','.L.','.L.','.Y.']},
+ pickaxe:{g:[3,6],rows:['.GGGGG.','GG.W.GG','G..W..G','...W...','...W...','...W...','...M...','...W...'],},
+ greataxe:{g:[3,9],rows:['GG.W.GG','GGGWGGG','GwGWGwG','GGGWGGG','GG.W.GG','...W...','...W...','...W...','...W...','...M...','...W...','...Y...']},
+ pan:{g:[2,5],rows:['.ooo.','oOOOo','oOwOo','.ooo.','..M..','..M..','..M..']},
+ hbow:{g:[1,4],rows:['.W.','W.w','W.w','.Ww','.Ww','.Ww','W.w','W.w','.W.']},
  rbow:{g:[1,5],rows:BOW},
  ebow:{g:[1,6],rows:['.Y.','W.w','W.w','W.w','.Ww','.Ww','.Yw','.Ww','.Ww','W.w','W.w','W.w','.Y.']},
  gsword:{g:[1,9],rows:['.c.','cwc','cwc','cwc','cwc','cwc','cwc','cwc','GGG','.M.','.M.','.G.']},
@@ -195,3 +206,7 @@ Object.assign(NM,{'Guerriero elfico':['Elbenkrieger','Guerrier elfe'],'Guaritore
   'Grembiule da minatore':['Bergmannsschürze','Tablier de mineur'],'Tunica di Moria':['Gewand aus Moria','Tunique de la Moria'],'Cotta di mithril nanica':['Zwergisches Mithrilhemd','Cotte de mithril naine'],
   'Panciotto da giardiniere':['Gärtnerweste','Gilet de jardinier'],'Abiti da viaggio':['Reisekleidung','Habits de voyage'],'Abito della festa':['Festtagsgewand','Habit de fête'],
   'Casacca della Contea':['Auenland-Wams','Casaque de la Comté'],'Casacca della Terra di Buck':['Bockländer Wams','Casaque du Pays-de-Bouc'],'Mantello grigio di Lórien':['Grauer Mantel aus Lórien','Cape grise de Lórien']});
+Object.assign(NM,{'Bastone di Gran Burrone':['Stab aus Bruchtal','Bâton de Fondcombe'],'Lancia elfica':['Elbenspeer','Lance elfique'],'Piccone da minatore':['Spitzhacke','Pioche de mineur'],
+  'Ascia a due mani':['Zweihandaxt','Hache à deux mains'],'Padella di Sam':['Sams Bratpfanne','Poêle de Sam'],'Arco corto da hobbit':['Kurzer Hobbitbogen','Arc court de hobbit'],
+  'Elmo dei Galadhrim':['Helm der Galadhrim','Casque des Galadhrim'],'Diadema della Stella del Vespro':['Diadem des Abendsterns','Diadème de l’Étoile du Soir'],'Elmo da minatore':['Bergmannshelm','Casque de mineur'],
+  'Elmo di Dáin':['Dáins Helm','Casque de Dáin'],'Cappello di paglia':['Strohhut','Chapeau de paille']});
