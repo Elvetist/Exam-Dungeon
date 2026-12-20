@@ -3003,11 +3003,52 @@ Object.assign(ARMORY,{n:'Consiglio di Elrond',floor:F('council','#ddd3ba','#cfc5
   let x=4;while(x<TW-18){const n=2+(rnd()*3|0);for(let k=0;k<n&&x<TW-20;k++)x+=glyph(x)+1;x+=2;x+=vine(x)+2}
   return cv.toDataURL()}
 
+ /* ---------- legno scuro per i riquadri (pixel da 2px) ---------- */
+ function woodTile(){
+  const U=2,TW=128,TH=64,cv=document.createElement('canvas');cv.width=TW*U;cv.height=TH*U;const g=cv.getContext('2d'),rnd=rng(9090);
+  const R=(c,x,y,a=1,b=1)=>{g.fillStyle=c;g.fillRect(x*U,y*U,a*U,b*U)};
+  const BASE=['#2c1b0e','#2a190c','#301e10','#28180b'];
+  for(let p=0;p<4;p++){const y0=p*16;R(BASE[p],0,y0,TW,16);
+    for(let k=0;k<7;k++){const yy=y0+2+rnd()*12|0,ph=rnd()*6;for(let x=0;x<TW;x++){const y=yy+Math.round(Math.sin(x/(9+k)+ph)*1.2);if(y>y0&&y<y0+15&&rnd()<.85)R(k%2?'#24150a':'#36220f',x,y)}}
+    const kx=rnd()*TW|0,ky=y0+5+(rnd()*6|0);R('#1e1208',kx,ky,3,2);R('#3e2814',kx-1,ky-1,5,1);
+    R('#3a2512',0,y0,TW,1);R('#120a04',0,y0+15,TW,1)}
+  for(let p=0;p<4;p++){const sx=(p*37+11)%TW;R('#120a04',sx,p*16,1,15)}
+  return cv.toDataURL()}
+ /* ---------- cornice intagliata (border-image, 7 pixel da 2px per lato) ---------- */
+ function carvedFrame(){
+  const U=2,N=60,B=7,cv=document.createElement('canvas');cv.width=cv.height=N*U;const g=cv.getContext('2d');
+  const R=(c,x,y)=>{g.fillStyle=c;g.fillRect(x*U,y*U,U,U)};
+  /* profilo della cornice in profondità d (0 = esterno) */
+  const band=d=>['#0d0703','#c9a14a','#6e4624','#4a2e16','#4a2e16','#3a2410','#e8c35a'][d];
+  /* intaglio lungo il lato: tralcio ondulato con foglie, ad ogni posizione i (periodo 23) */
+  const carve=(i,d)=>{const t=((i%23)+23)%23,wave=Math.round(3.5+Math.sin(t/23*Math.PI*2)*1.2);
+    if(d===wave)return'#c9a14a';if(d===wave+1&&d<6)return'#1a0e06';
+    if((t===5&&d===2)||(t===17&&d===5))return'#9aba5a';if((t===6&&d===2)||(t===16&&d===5))return'#6a8a3a';
+    if(t===11&&d===3)return'#fff2b0';return null};
+  const px=(i,d)=>{if(d===0||d===1||d===6)return band(d);return carve(i,d)||band(d)};
+  for(let i=0;i<N;i++)for(let d=0;d<B;d++){R(px(i,d),i,d);R(px(i,d),i,N-1-d);R(px(i,d),d,i);R(px(i,d),N-1-d,i)}
+  /* rosette negli angoli */
+  for(const [cx,cy] of [[0,0],[N-B,0],[0,N-B],[N-B,N-B]]){for(let y=0;y<B;y++)for(let x=0;x<B;x++){const dx=x-3,dy=y-3,r=Math.hypot(dx,dy);
+    R(x===0||y===0||x===B-1||y===B-1?'#0d0703':r<1?'#1a0e06':r<2.2?'#e8c35a':r<3.1?((dx*dy)>=0?'#c9a14a':'#9a7a34'):'#4a2e16',cx+x,cy+y)}}
+  /* la cornice copre solo il bordo: l'interno resta trasparente */
+  g.clearRect(B*U,B*U,(N-2*B)*U,(N-2*B)*U);
+  return cv.toDataURL()}
+
  function boot(){
+  const WOOD=woodTile(),FRAME=carvedFrame();
   const st=document.createElement('style');
   st.textContent=`html{background:#0f1430}body{background:none!important}
 #tdmbg{position:fixed;left:0;top:0;width:100%;height:100%;z-index:-1;image-rendering:pixelated;image-rendering:crisp-edges;pointer-events:none}
-body .top p{text-shadow:0 1px 0 #000,0 0 6px #000,0 0 12px #0a0e1c}
+
+:root{--panel:#2a1a0d;--bg:#170e07;--line:#6a4a26}
+.cab,.card,.panel{background:linear-gradient(#0000,#0000),url(${WOOD}) 0 0/256px 128px;background-color:#2a190c;border:14px solid transparent;border-image:url(${FRAME}) 14 repeat;border-radius:0;image-rendering:pixelated}
+.cab{box-shadow:0 18px 40px #000a;padding:6px}
+.card{box-shadow:inset 0 0 24px #0009,6px 6px 0 2px #000a}
+.panel{box-shadow:inset 0 0 24px #0008,0 10px 24px #0008}
+.cab::before,.cab::after{top:-10px;width:18px;height:18px}.cab::before{left:-10px}.cab::after{right:-10px}
+.screen{border:2px solid #0d0703;box-shadow:0 0 0 2px #c9a14a}
+@media(max-width:560px){.pvw{background:#2a190c;border-bottom-color:#c9a14a}}
+body .top p,[data-t=foot]{text-shadow:0 1px 0 #000,0 0 6px #000,0 0 12px #0a0e1c}
 body::before{background:url(${frieze()}) 0 0/360px 34px repeat-x!important}`;
   document.head.appendChild(st);
   const cv=document.createElement('canvas');cv.id='tdmbg';cv.setAttribute('aria-hidden','true');document.body.prepend(cv);
