@@ -1,0 +1,1114 @@
+# Materia: Militärökonomie I
+## Capitolo 1: L'economia militare come problema di organizzazione (S. 5–21)
+
+? Come era organizzata la prestazione militare nel Medioevo (Sachsenspiegel, ca. 1225) secondo le slide?
+* In modo privato
+- Tramite un esercito permanente statale
+- Tramite private military companies quotate in borsa
+- Tramite un ministero della guerra centralizzato
+> La cronologia delle slide parte dall'organizzazione privata della prestazione militare nel Medioevo. Secondo il manuale il potere militare era decentrato e finanziato con le rendite dei principi, e i costi della guerra disciplinavano perché ognuno pagava il proprio esercito.
+
+? Chi costruì, sotto l'assolutismo francese, un esercito permanente statale (stehendes Heer)?
+- Justus Lipsius
+- Niccolò Machiavelli
+* Michel Le Tellier
+- Maurizio d'Orange
+> Michel Le Tellier (nominato nel 1643 da Mazarino) costruì l'esercito nazionale permanente sotto Luigi XIV. I collegi di guerra dell'assolutismo sono i precursori dei ministeri; Lipsius è invece l'ideatore delle riforme orangiste.
+
+? Come viene coordinata la prestazione nel militare, a differenza di altre organizzazioni?
+- Tramite il prezzo e lo scambio volontario
+- Tramite la solidarietà dei clan
+- Tramite contratti a tempo con i mercenari
+* Tramite ordini e coercizione (Befehl und Zwang)
+> Nel militare non si coordina tramite il prezzo ma tramite ordini e coercizione, cioè tramite la gerarchia. Mercato contro gerarchia è una delle contrapposizioni chiave del corso.
+
+? Che cosa caratterizza la possibilità di produzione «mercato» (mercenari, PMC) nella slide 21?
+- Finanziamento permanente dal bilancio statale
+* La prestazione è fornita solo a tempo, finché serve
+- Produzione individuale e decentrata per autodifesa
+- Obbligo di produzione garantito dalla Costituzione
+> Nel modello di mercato si incontrano domanda e offerta di prestazione militare (mercenari, PMC); la prestazione dura solo finché serve, il militare è uno strumento. Il finanziamento dal bilancio statale caratterizza invece lo Stato, la Selbstsorge il privato.
+
+?+ Quali sono le tre possibilità di produzione della prestazione militare (S. 21)?
+* Privato
+- Alleanza sovranazionale
+* Mercato
+* Stato
+- Organizzazioni non governative
+> La slide 21 distingue privato (Selbstsorge, clan, milizie, leghe di città), mercato (mercenari, PMC) e Stato (esercito come parte dello Stato, finanziato dal bilancio).
+
+?+ Quali cambiamenti porta la Rivoluzione francese secondo il corso?
+* Burocratizzazione del militare
+- Ritorno agli eserciti di mercenari
+* Esercito di massa con altra logistica e leva
+* Standardizzazione dell'equipaggiamento
+- Privatizzazione delle forze armate
+> Con la Rivoluzione francese il cittadino è soggetto alla leva e il militare diventa parte integrante dello Stato nazionale, amministrato dalla sua burocrazia. L'esercito di massa richiede altra logistica, altre infrastrutture e la standardizzazione dell'equipaggiamento.
+
+?+ Quali affermazioni del manuale (cap. 1) su mercenari e PMC sono corrette?
+* I mercenari erano strumenti usati dallo Stato al bisogno
+- Le PMC di oggi sono un'innovazione senza precedenti storici
+* Le PMC di oggi sono un ritorno al modello originario decentrato
+- I mercenari erano finanziati da un bilancio statale permanente
+> Nel Medioevo e nel Rinascimento i mercenari erano strumenti acquistati al bisogno, mentre i sudditi restavano a casa come base fiscale. Per questo le PMC non sono un'innovazione ma un ritorno al modello decentrato originario.
+
+? Chi fu l'ideatore delle riforme orangiste (oranische Heeresreformen)?
+= Justus Lipsius|Lipsius|Giusto Lipsio
+> Le riforme orangiste, ideate da Justus Lipsius, rispondevano alla fanteria spagnola (tercio): esercito permanente e addestrato, ma ancora strumento del sovrano.
+
+? Da quale anno, secondo il manuale, l'esercito svizzero è guidato centralmente?
+= 1852
+> Dopo la Rivoluzione francese il militare diventa parte dello Stato nazionale; in Svizzera la guida centrale esiste dal 1852.
+
+? Con quale termine tedesco si indica la produzione decentrata e individuale della prestazione militare (colonna «Privato»)?
+= Selbstsorge|autodifesa|Selbstverteidigung
+> Nella colonna «Privato» della S. 21 la prestazione nasce dalla Selbstsorge e dalla cooperazione volontaria (clan, milizie, leghe di città), coordinata dalla solidarietà e non da Stato o mercato.
+
+? Spiega le tre possibilità di produzione (Produktionsmöglichkeiten) della prestazione militare e fai un esempio per ciascuna.
+~ privato Selbstsorge, mercato mercenari PMC, prestazione a tempo, Stato esercito permanente, bilancio statale, coordinamento ordini e coercizione
+> La prestazione militare può essere prodotta in modo privato (Selbstsorge, cooperazione volontaria: clan, milizie, Somalia ca. 1993), sul mercato (mercenari delle città-stato italiane, PMC di oggi: prestazione solo a tempo) o dallo Stato (esercito permanente come parte dello Stato, finanziato dal bilancio). Lo Stato coordina tramite ordini e coercizione invece che tramite il prezzo. La scelta della forma determina finanziamento, incentivi e quindi l'efficienza della prestazione.
+
+? Descrivi lo sviluppo storico dell'organizzazione militare dal Medioevo allo Stato nazionale.
+~ Medioevo privato decentrato, mercenari città-stato, riforme orangiste, Le Tellier esercito permanente, Rivoluzione francese burocratizzazione, PMC oggi
+> Nel Medioevo la prestazione era privata e decentrata, finanziata con le rendite dei principi; nel Rinascimento le città-stato italiane usavano eserciti di mercenari come strumenti. Con le riforme orangiste (Lipsius) e l'assolutismo (Le Tellier, collegi di guerra) nasce l'esercito permanente statale. La Rivoluzione francese porta leva, esercito di massa e burocratizzazione: il militare diventa parte dello Stato nazionale. Oggi le PMC segnano un possibile ritorno all'organizzazione privata.
+
+? Confronta il modello decentralizzato (mercenari del Rinascimento) con il modello centralizzato dello Stato nazionale.
+~ mercenari mercato, prestazione a tempo, costi disciplinanti, esercito permanente, burocrazia, economia pianificata
+> Nel modello decentralizzato il principe acquista prestazione militare sul mercato (mercenari) solo quando serve e paga di tasca propria, quindi i costi della guerra lo disciplinano. Nel modello centralizzato lo Stato mantiene un esercito permanente, amministrato dalla burocrazia e finanziato con tributi obbligatori. Così il militare diventa un'isola di economia pianificata senza prezzi né disciplina dei costi. La conseguenza economica è una tendenza all'inefficienza, indipendentemente dal sistema politico.
+
+? Spiega perché per Keupp la causa dei problemi dell'economia militare è il sistema pianificato in sé e non il sistema politico.
+~ economia pianificata, indipendente da monarchia dittatura democrazia, nessun prezzo, istituzioni, incentivi, inefficienza
+> Il manuale sostiene che i problemi nascono dal sistema di economia pianificata in sé, sia in monarchia, sia in dittatura, sia in democrazia. Nell'esercito statale mancano prezzi, diritti di proprietà e concorrenza, quindi le istituzioni creano incentivi sbagliati per tutti gli attori. Esempio: anche l'Esercito svizzero, in una democrazia, presenta le caratteristiche del socialismo (quiz delle S. 55–59). La conseguenza è inefficienza e rent seeking a prescindere dal regime.
+
+? Quali compiti militari devono per forza essere svolti dallo Stato e quali potrebbero essere organizzati privatamente? Spiega con esempi.
+~ infrastrutture critiche, effettori statali, cyber, servizio informazioni, sensori, privatizzabili
+> La domanda guida della lezione è quali compiti siano necessariamente statali e quali si potrebbero organizzare sul mercato. Secondo la lezione restano statali le infrastrutture critiche e gli effettori (Effektoren), cioè l'impiego della forza. Tecnicamente privatizzabili sono invece cyber, servizio informazioni e sensori. La scelta ha conseguenze economiche: più mercato significa prezzi e concorrenza, ma anche dipendenze dai fornitori.
+
+## Capitolo 2: Il concetto di prestazione: beni, assicurazione, capacità (S. 22–52)
+
+? Che cosa misura l'efficienza (Effizienz)?
+- Se la missione viene compiuta
+* Il rapporto tra prestazione e risorse impiegate
+- La quantità di materiale disponibile
+- La sicurezza percepita dalla popolazione
+> L'efficienza è «fare la cosa nel modo giusto»: rapporto tra prestazione e risorse impiegate. L'efficacia (Effektivität) chiede invece se lo scopo viene raggiunto, cioè «fare la cosa giusta».
+
+? Che cosa produce il militare secondo la posizione del docente?
+- Il bene pubblico «sicurezza»
+- Una prestazione quasi-assicurativa
+- Il bene di club «sicurezza»
+* Capacità militari (militärische Fähigkeiten)
+> Delle quattro opzioni (bene pubblico, bene di club, quasi-assicurazione, capacità) il docente sceglie le capacità, applicando il rasoio di Occam: si preferisce la spiegazione più vicina. Le capacità non garantiscono il successo nel conflitto reale.
+
+? Come si chiama un bene escludibile ma non rivale nel consumo?
+- Bene privato
+- Bene comune (Allmendegut)
+* Bene di club (Clubgut)
+- Bene pubblico
+> Bene privato: rivale ed escludibile; bene di club: escludibile, non rivale (p.es. protezione dell'alleanza solo per i membri); bene comune: rivale, non escludibile; bene pubblico: né rivale né escludibile.
+
+? Quale paese NATO aveva nel 2024 la quota di spesa per la difesa più bassa in % del PIL secondo le slide?
+- Italia
+- Canada
+- Belgio
+* Spagna
+> Spagna 1.28 % era ultima; Polonia 4.12 % prima, USA 3.38 %. Gli USA pagano in assoluto la parte maggiore: esempio di free riding nell'alleanza.
+
+?+ Quali critiche muove il docente al concetto di «bene pubblico sicurezza» (S. 29)?
+* Protezione e sicurezza sono forse conseguenza della prestazione, non la prestazione stessa
+- La sicurezza è troppo facile da misurare
+* La disponibilità a pagare è politicamente e dottrinalmente arbitraria
+* La sicurezza è difficilmente o per nulla misurabile
+- Chi non paga può essere escluso senza problemi
+> Il docente critica la vaghezza del termine («pubblico» per chi?), l'arbitrarietà politica e la quasi impossibilità di misurare la sicurezza. Soprattutto protezione, sicurezza e difesa sono al massimo conseguenza della prestazione militare, non la prestazione in sé.
+
+?+ Quali sono problemi del concetto di bene di club (S. 30)?
+* Il problema del «fratello maggiore»: chi non paga è protetto lo stesso
+* Pooling & sharing di risorse non è ancora prestazione
+- I membri non hanno mai bisogno di interoperabilità
+* Con risorse scarse torna la rivalità tra i membri
+- Il bene di club è per definizione non escludibile
+> Il bene di club soffre del «fratello maggiore» (di fatto non escludibile), della qualità incerta, del fatto che pooling & sharing non è prestazione, dei problemi d'interfaccia (interoperabilità, asset specificity) e della rivalità che riemerge con risorse scarse.
+
+?+ Quali caratteristiche hanno le capacità secondo la slide 43?
+* Sono visibili in guerra e in pace
+* Sono misurabili (ef/nef, AAR, perdite)
+- Dipendono dalle opinioni politiche del momento
+* Sono una combinazione di risorse materiali e personali
+- Esistono appena il budget è approvato
+> Le capacità sono visibili, misurabili, fine a sé stesse per il militare, indipendenti dalle opinioni politiche e combinano risorse materiali e personali. Non esistono con il solo budget: vanno prodotte.
+
+? Come si chiama l'errore di considerare lo stock di materiale come capacità?
+= errore Giardino|Giardino-Fehler|Giardino|errore di Giardino
+> «Errore Giardino» (S. 47): stock di materiale ≠ capacità, «la presenza non è produttività». La Russia aveva lo stock maggiore di carri, ma ne ha persi oltre 1000 in Ucraina entro settembre 2022.
+
+? Come si chiama l'ipotesi di Olson & Zeckhauser (1966) secondo cui nelle alleanze i piccoli fanno i free rider sui grandi?
+= ipotesi dello sfruttamento|exploitation hypothesis|Ausbeutungshypothese|sfruttamento
+> Teoria delle alleanze: i grandi Stati portano un carico sproporzionato, i piccoli sfruttano la protezione (free riding). Esempio NATO: USA 3.38 % contro Spagna 1.28 % del PIL.
+
+? Con quanti carri armati la Russia aveva lo stock maggiore nel grafico NZZ della slide 47?
+= 2700|2'700|2.700|2 700
+> La Russia aveva 2700 carri (USA 2384), ma il numero non dice nulla sul valore d'impiego: Oryx documentava oltre 1000 carri russi persi entro il 3.9.2022.
+
+? Definisci bene pubblico (öffentliches Gut) e fai un esempio militare.
+~ non rivale, non escludibile, free rider, Trittbrettfahrer, NATO Spagna 1.28 %, sicurezza conseguenza
+> Un bene pubblico è non rivale (il consumo di A non riduce quello di B) e non escludibile (chi non paga non può essere escluso). Da qui nasce il problema del free rider (Trittbrettfahrer): tutti usano il bene, nessuno vuole pagare, e il mercato ne offre troppo poco. Esempio: nella NATO la Spagna (1.28 % del PIL) approfitta della protezione pagata dagli USA. Per il docente però la «sicurezza» è conseguenza e non prestazione, quindi il concetto è debole.
+
+? Spiega l'idea della prestazione quasi-assicurativa (Quasi-Versicherungsleistung) e i suoi problemi.
+~ stock di capitale lavoro tecnologia, Solow, piccola probabilità danno enorme, invasione francese 1798, nessun mercato del rischio, premio non calcolabile
+> L'esercito proteggerebbe come un'assicurazione lo stock dell'economia (capitale, lavoro, tecnologia) e la sua produttività (Solow 1956). Il danno è poco probabile ma enorme: l'invasione francese del 1798 costò ca. 30 Mio. di lire del tesoro bernese più 16 Mio. di contribuzioni. Il problema è che non esiste un mercato del rischio, quindi il premio non si può calcolare e la monetizzazione è speculativa (50 o 300 Mrd.?). Per questo è solo «quasi» un'assicurazione e si presta a pseudo-argomenti politici.
+
+? Spiega perché per il docente la prestazione militare sono le capacità (Fähigkeiten) e quali sono i due errori tipici.
+~ capacità prodotte non messe a disposizione, risorse processi tempo, materiale = capacità, errore Giardino, budget acquisto routine, controllo della prestazione
+> Le capacità sono visibili, misurabili e sottoposte a un controllo della prestazione (conflitto, istruzione, AAR). Primo errore: materiale = capacità; ma lo stock da solo non dice nulla (errore Giardino: Russia 2700 carri, oltre 1000 persi). Secondo errore: le capacità vengono «messe a disposizione»; in realtà all'inizio non esistono e vanno prodotte (budget → acquisto → routine d'istruzione). Economicamente le capacità nascono solo da risorse trasformate con processi, tempo ed energia.
+
+? Spiega i costi opportunità (Opportunitätskosten) con la curva delle possibilità di produzione «guns vs. butter».
+~ risorse scarse, migliore alternativa non scelta, beni civili, punti dentro inefficienti, punti fuori irraggiungibili, esempio militare
+> I costi opportunità sono il valore della migliore alternativa non scelta. Poiché tutte le risorse sono scarse, ogni unità di militare (guns) costa beni civili (butter); i punti dentro la curva sono inefficienti, quelli fuori irraggiungibili. Esempio: un miliardo speso per aerei da combattimento manca alle truppe di terra o alla formazione. Ogni decisione di budget militare ha quindi un prezzo in benessere civile.
+
+? Distingui efficacia (Effektivität) ed efficienza (Effizienz) e fai un esempio militare.
+~ efficacia fare la cosa giusta, scopo raggiunto, efficienza prestazione/risorse, fare nel modo giusto, efficace ma inefficiente, costi opportunità
+> L'efficacia chiede se la prestazione raggiunge lo scopo (fare la cosa giusta), l'efficienza misura il rapporto tra prestazione e risorse (fare la cosa nel modo giusto). Un esercito può compiere la missione ma a costi eccessivi (efficace ma inefficiente) oppure essere economico senza compierla (efficiente ma inefficace). Esempio: una difesa aerea che protegge lo spazio aereo ma con sistemi sovrapprezzati è efficace ma inefficiente. Nel primo caso i costi opportunità sono alti, nel secondo la spesa è sprecata.
+
+## Capitolo 3: Lo Stato come produttore: l'isola di economia pianificata (S. 53–70)
+
+? Che cos'è un «credito» per l'esercito svizzero (S. 63)?
+- Un finanziamento in contanti a libera disposizione
+- Un prestito sul mercato dei capitali
+* Il permesso di generare costi (Erlaubnis, Kosten zu verursachen)
+- Una riserva che si può portare liberamente all'anno successivo
+> Il credito non è finanziamento: l'esercito non ha proprietà né contanti, gli acquisti sono contabilizzati contro soldi delle imposte. Non ha accesso al mercato dei capitali e dipende da trasferimenti controllati politicamente.
+
+? Quale sistema descrivevano le caratteristiche del quiz delle slide 55–59 (niente diritti di proprietà, acquisti con 8 anni di pianificazione, riforme di 10–15 anni)?
+- L'Unione Sovietica
+- La DDR
+- La Corea del Nord
+* L'Esercito svizzero
+> «Falso, ancora falso, del tutto falso»: la risposta era «benvenuti a casa, nell'Esercito svizzero». Il militare ha le caratteristiche del socialismo ed è un'isola di economia pianificata nel settore privato di mercato.
+
+? Quale articolo della Costituzione federale stabilisce che la Svizzera ha un esercito (produzione obbligatoria e garanzia di esistenza)?
+- Art. 87a Cost.
+* Art. 58 Cost.
+- Art. 32a Cost.
+- Art. 21 Cost.
+> L'art. 58 Cost. garantisce l'esistenza dell'esercito. L'art. 87a è della Legge fondamentale tedesca (GG), l'art. 32a della legge sulle finanze della Confederazione, l'art. 21 della LAPub (incarico diretto).
+
+? Quale budget personale ha un comandante di scuola secondo la slide 70 («ironia del combattente»)?
+- Nessun budget
+* Fr. 1'000 all'anno
+- Fr. 10'000 all'anno
+- Fr. 100'000 all'anno
+> Il combattente usa beni costosissimi, ma personalmente non dispone di budget: un comandante di scuola ha fr. 1'000 all'anno. Salari e prezzi sono fissati dallo Stato, indipendentemente dalla prestazione.
+
+?+ Quali sono caratteristiche tipiche dell'economia pianificata (S. 61)?
+* Proprietà statale dei mezzi di produzione
+- Libera formazione dei prezzi sul mercato
+* Pianificazione centralizzata invece dell'imprenditorialità
+* Obbligo di produzione e di consumo
+- Libero accesso al mercato dei capitali
+> Le sei caratteristiche: proprietà statale dei mezzi di produzione, pianificazione centralizzata, nessuna libertà economica, obbligo di produzione e consumo, controllo statale di salari e prezzi, monopolio statale nei rapporti con l'estero.
+
+?+ Quali sono gli elementi costitutivi dello Stato secondo Jellinek (S. 54)?
+* Popolo (Staatsvolk)
+* Territorio (Staatsgebiet)
+- Esercito permanente
+* Potere statale (Staatsgewalt)
+- Costituzione scritta
+> Jellinek: popolo, territorio, potere statale. Lo Stato domanda prestazione militare per proteggerli, per la produttività dell'economia (base fiscale), per obblighi verso terzi e per imporre interessi politici.
+
+?+ Che cosa vale per un esercito statale secondo la slide 68?
+* Non può né fondarsi né sciogliersi da solo
+* Produce «in scorta» (auf Vorrat)
+- Si finanzia sul mercato dei capitali
+* È controllato politicamente, non economicamente
+- È coordinato dai prezzi di mercato
+> Un esercito statale non può fondarsi né sciogliersi da sé, non ha accesso al mercato dei capitali, produce in scorta, deve creare regole formali (principio di legalità) ed è controllato dalla politica, non dall'economia.
+
+? Quale articolo della legge sulle finanze della Confederazione permette dal 2014 riserve a destinazione vincolata?
+= art. 32a|32a|Art. 32a FHG|articolo 32a
+> Dal 2014 l'art. 32a della legge sulle finanze della Confederazione permette riserve legate a progetti: un rimedio parziale al «use it or lose it».
+
+? A quanti miliardi di franchi fu fissato infine (marzo 2017) il limite di spesa 2017–2020 dell'esercito?
+= 19.3|19,3|19.3 Mrd|19.3 miliardi
+> Il limite partì da 20.0 Mrd. (DF 5.12.2013), fu tagliato più volte (19.5 → 19.1 → 18.3), risalì a 18.8 e 20.0 e finì a 19.3 Mrd. Mostra che i mezzi sono politici e impossibili da pianificare.
+
+? Quale articolo della Legge fondamentale tedesca (GG) stabilisce che la Federazione costituisce forze armate per la difesa?
+= 87a|art. 87a|Art. 87a GG|articolo 87a
+> L'art. 87a GG è l'equivalente tedesco dell'art. 58 Cost.: obbligo di produzione e garanzia di esistenza delle forze armate.
+
+? Elenca e spiega le caratteristiche dell'economia pianificata (Kennzeichen der Planwirtschaft) nel militare con esempi.
+~ proprietà statale mezzi di produzione, pianificazione centralizzata, nessuna libertà economica, obbligo di produzione e consumo, controllo salari e prezzi, monopolio estero
+> Il militare è un'isola di economia pianificata: proprietà statale dei mezzi di produzione (il «credito» è solo permesso di generare costi), pianificazione centralizzata (acquisti pianificati 8 anni prima), nessuna libertà economica, obbligo di produzione e consumo (art. 58 Cost.), controllo statale di salari e prezzi (ALLEGRA) e monopolio statale verso l'estero. Mancano prezzi e concorrenza, quindi mancano segnali e incentivi all'efficienza. La conseguenza economica è che l'esercito non può comportarsi come un'impresa privata.
+
+? Spiega la mancanza di diritti di proprietà nell'esercito (Eigentums- vs. Verfügungsrechte) e la sua conseguenza economica.
+~ credito permesso di generare costi, nessun contante, nessun mercato dei capitali, solo diritti d'uso, utenti non proprietari, nessun interesse a risparmiare
+> La proprietà è il diritto pieno di usare, tenere i frutti, modificare e vendere; l'esercito ha al massimo diritti d'uso. Il credito è solo il permesso di generare costi, non ci sono contanti né accesso al mercato dei capitali, e i combattenti sono utenti, non proprietari. Esempio: i risparmi di un'unità tornano al bilancio federale e non a lei. Senza diritti sui frutti non c'è interesse a risparmiare, il che alimenta la febbre di dicembre.
+
+? Spiega l'obbligo di produzione e di consumo (Produktions- und Konsumzwang) e la garanzia statale condizionata.
+~ fondazione politica, monopolio statale, tributi obbligatori, obbligo di consumo indipendente dalla prestazione, non può essere messo a riposo, garanzia condizionata ridotto ma non sciolto
+> La fondazione dell'esercito segue motivi politici, è un monopolio statale finanziato con tributi obbligatori. L'obbligo di consumo garantisce l'esercito indipendentemente dalla sua prestazione reale, l'obbligo di produzione impedisce di «metterlo a riposo» (art. 58 Cost.). Ne risulta una garanzia statale condizionata: l'organizzazione non può essere sciolta, ma può essere ridotta (effettivi da 625'000 a 100'000). Manca quindi la minaccia di uscita dal mercato che disciplina le imprese.
+
+? Spiega il problema d'informazione e d'incentivo della pianificazione centralizzata e la differenza tra libertà negativa e pressione positiva a dare forma.
+~ pianificatore non conosce prezzi di mercato, non vuole conoscerli, top-down Costituzione legge ordinanza, crescita delle istituzioni, libertà negativa imprenditore, pressione positiva Stato
+> Il pianificatore non conosce i prezzi di mercato (problema d'informazione) e non ha nemmeno bisogno di conoscerli (problema d'incentivo). L'imprenditore gode della libertà negativa: può fare tutto ciò che non è vietato; lo Stato deve invece concretizzare il mandato e può fare solo ciò che è permesso (pressione positiva a dare forma, top-down Costituzione → legge → ordinanza). Esempio: la crescita esponenziale delle istituzioni (raccolta 95.006). Risultato: decisioni senza segnali di prezzo e costi burocratici crescenti.
+
+? Spiega il controllo statale di salari e prezzi nell'esercito e l'«ironia del combattente».
+~ salari fissati dallo Stato, indipendenti dalla prestazione, ALLEGRA, prezzi non di mercato, burocrazia fissa prezzi per terzi, comandante di scuola fr. 1000
+> Tutti i salari sono fissati dallo Stato e non dipendono dalla prestazione (gli «obiettivi» ALLEGRA); i prezzi d'acquisto raramente sono di mercato e la burocrazia decide come fatturare prestazioni a terzi. L'ironia: il combattente usa beni costosissimi ma ha un budget personale minimo (comandante di scuola fr. 1'000/anno). Mancano così incentivi alla prestazione e segnali di scarsità. Le risorse vengono allocate senza informazione sui costi reali.
+
+## Capitolo 4: Istituzioni e comportamento, costi di transazione (S. 71–82)
+
+? Come definisce North (1990) le istituzioni (Institutionen)?
+* Regole che orientano il comportamento umano definendo incentivi e sanzioni
+- Organizzazioni come l'esercito o armasuisse
+- Edifici pubblici dell'amministrazione federale
+- Persone che decidono sul budget dello Stato
+> Le istituzioni sono regole (leggi, regolamenti, norme sociali). L'organizzazione è invece l'attore che agisce secondo queste regole, p.es. l'esercito: nel linguaggio comune i due termini si confondono.
+
+? Quale quota delle regole è creata dall'organizzazione stessa secondo la slide 76?
+- 2 %
+- 18 %
+- 50 %
+* 80 %
+> 80 % delle regole sono create dall'organizzazione, 18 % dai burocrati e solo 2 % dalla politica: per questo l'esercito è un'«amministrazione con annessa azienda militare».
+
+? A quanto ammontano i costi di regolamentazione in Svizzera secondo la slide 81?
+- Ca. 1 % del PIL
+* Ca. 10 % del PIL, circa 60 Mrd. fr. all'anno
+- Ca. 25 % del PIL
+- Ca. 3100 Mrd. fr. all'anno
+> Studio HSG/Tages-Anzeiger: ca. 10 % del PIL, cioè ca. 60 Mrd. fr. all'anno. Le istituzioni non sono gratuite.
+
+? Quale livello gerarchico delle istituzioni ha un costo di modifica «medio» (S. 76)?
+- Diritto internazionale
+- Diritto nazionale (legge militare)
+* Ordinanze (p.es. OAMC/VUM)
+- Regole informali
+> Diritto internazionale: molto alto; diritto nazionale: alto; ordinanze (decise da commissioni/organi): medio; regole organizzative: basso; regole informali: molto basso.
+
+?+ Quali sono esempi di istituzioni informali?
+* Lo spirito di corpo
+- La legge militare
+* «Si è sempre fatto così»
+- Il regolamento di servizio
+- armasuisse
+> Le istituzioni informali sono norme costruite socialmente: convinzioni di un gruppo su cosa sia «buono» o «giusto». Leggi e regolamenti sono istituzioni formali, armasuisse è un'organizzazione.
+
+?+ Quali sono tipi di costi di transazione (Transaktionskosten)?
+* Costi di ricerca e informazione
+- Costi di produzione
+* Costi di controllo e di esecuzione
+* Costi di adattamento
+- Costi opportunità
+> I quattro tipi sono: ricerca/informazione, negoziazione/contratto, controllo/esecuzione, adattamento. I costi di produzione riguardano la fabbricazione, i costi opportunità la migliore alternativa non scelta.
+
+?+ Perché nascono i costi di transazione?
+* Le informazioni sono limitate e incomplete
+* Gli attori sono razionali solo in modo limitato
+- I prezzi di mercato sono sempre perfettamente noti
+* Gli attori possono comportarsi in modo opportunistico
+- Le regole sono gratuite
+> I costi di transazione nascono da informazione limitata, razionalità limitata e opportunismo. Se tutto fosse noto e nessuno imbrogliasse, cercare, negoziare e controllare non costerebbe nulla.
+
+? Quale sigla indica le «Istruzioni sull'uso di prodotti di canapa legali nel servizio militare» (2017), esempio della densità di regole?
+= WHANF
+> Le WHANF del 18.05.2017 (S. 78) mostrano il grado di dettaglio della regolamentazione: anche le istituzioni creano costi.
+
+? Come definisce il docente l'esercito, visto che l'80 % delle regole è creato dall'organizzazione?
+= amministrazione con annessa azienda militare|Verwaltung mit angegliedertem Militärbetrieb|amministrazione con azienda militare annessa
+> Slide 77: con 80 % di regole interne, 18 % burocratiche e 2 % politiche, l'esercito è un'amministrazione con annessa azienda militare.
+
+? Qual è il termine tedesco per «costi di transazione»?
+= Transaktionskosten|TAK|Transaktionskost
+> Transaktionskosten (TAK) = costi per l'uso dei mercati e delle relazioni di scambio. All'esame va usato il termine tedesco.
+
+? Spiega il meccanismo con cui le istituzioni influenzano i risultati economici (S. 75) e fai un esempio militare.
+~ istituzioni, incentivi e sanzioni, comportamento, risultati economici, risultati cattivi regole cattive, esempio febbre di dicembre
+> Le istituzioni creano incentivi e sanzioni, questi condizionano il comportamento, e il comportamento determina i risultati economici. Quindi ogni problema economico si riconduce al comportamento e alle regole: risultati cattivi sono conseguenza di regole cattive. Esempio: la regola che i crediti non usati scadono a fine anno spinge a spendere a dicembre (febbre di dicembre). Per migliorare l'efficienza bisogna cambiare le regole, non solo le persone.
+
+? Distingui istituzione e organizzazione e istituzioni formali e informali, con esempi militari.
+~ istituzione regola, organizzazione attore, North, formali leggi regolamenti, informali norme sociali, spirito di corpo
+> Un'istituzione è una regola che guida il comportamento con incentivi e sanzioni (North 1990), un'organizzazione è l'attore che agisce secondo le regole (esercito, armasuisse). Le istituzioni formali sono scritte e sanzionate (legge militare, regolamenti di servizio), quelle informali sono norme sociali (spirito di corpo, «si è sempre fatto così»). Confonderle porta a riformare l'organizzazione lasciando intatte le regole che producono gli incentivi sbagliati.
+
+? Spiega i livelli gerarchici delle istituzioni (S. 76) con esempi e costi di modifica.
+~ diritto internazionale, legge militare, ordinanze VUM, regolamenti, regole informali, costo di modifica decrescente, 80/18/2 %
+> Dal più alto al più basso: diritto internazionale (alleanze, costo di modifica molto alto), diritto nazionale (legge militare, alto), ordinanze (OAMC/VUM, medio), regole organizzative (regolamenti, basso), regole informali («dare l'esempio», molto basso). L'80 % delle regole nasce però nell'organizzazione, il 18 % dai burocrati e solo il 2 % dalla politica. Esempio: la questione se avere un esercito si decide nella Costituzione, i regolamenti d'acquisto in un'ordinanza. Ne segue che gran parte dei costi di regolamentazione è autoprodotta dall'esercito.
+
+? Definisci i costi di transazione e spiega i quattro tipi con esempi militari.
+~ costi d'uso del mercato, ricerca e informazione, negoziazione e contratto, controllo ed esecuzione, adattamento, valutazione F-35
+> I costi di transazione sono i costi per usare mercati e relazioni di scambio; nascono da informazione limitata, razionalità limitata e opportunismo. Costi di ricerca e informazione: armasuisse valuta gli aerei da combattimento con voli di prova; negoziazione e contratto: accordi offset dell'F-35; controllo ed esecuzione: verifiche del CDF e test di collaudo; adattamento: aggiornamento del motore dell'F-35. Si aggiungono ai costi di produzione e rendono ogni acquisto più caro del prezzo.
+
+? Spiega perché le istituzioni non sono gratuite e fai un esempio.
+~ costi di regolamentazione 10 % PIL, 60 Mrd., burocrazia, costi di controllo, densità di regole WHANF, costi di transazione
+> Ogni regola deve essere scritta, comunicata, controllata e fatta rispettare: più regolamentazione significa più costi. In Svizzera i costi di regolamentazione sono ca. il 10 % del PIL (60 Mrd. fr. all'anno). Esempio militare: le istruzioni WHANF sull'uso di canapa legale mostrano la densità di regole che occupa personale e tempo. Le istituzioni generano quindi costi di transazione che vanno confrontati con il loro beneficio.
+
+## Capitolo 5: I politici (S. 83–102)
+
+? Quale logica segue il politico secondo la slide 85?
+* Principio del massimo: «difesa secondo la cassa» (Verteidigung nach Kassenlage)
+- Principio del minimo: «difesa secondo la minaccia»
+- Principio di causalità: chi usa paga
+- Principio di legalità: solo ciò che è permesso
+> Il politico dà un budget e chiede all'esercito di farne il meglio (mezzi dati, risultato massimo). Il pianificatore segue il principio del minimo: un risultato dato (difesa contro la minaccia) con il minimo sforzo.
+
+? Qual è l'interesse proprio principale del politico secondo la slide 84?
+- Massimizzare l'efficacia militare
+* Mantenere il potere ed essere rieletto
+- Minimizzare i costi di transazione
+- Massimizzare il budget della propria burocrazia
+> Il politico è un attore con interessi propri: mantenimento del potere e rielezione. Serve elettori e gruppi d'interesse e non risponde personalmente delle decisioni sbagliate. La massimizzazione del budget è invece attribuita alle burocrazie (Niskanen).
+
+? Come è cambiata la quota della sicurezza nel bilancio federale tra il 1990 e il 2018 (S. 95)?
+- Da 8.6 % a 18.6 %
+- Da 31.7 % a 21.7 %
+* Da 18.6 % a 8.6 %
+- È rimasta stabile intorno al 12 %
+> La sicurezza scese da 18.6 % a 8.6 %, mentre la previdenza sociale salì da 21.7 % a 31.8 %: il dividendo della pace è andato in ridistribuzione invece che in sgravi fiscali.
+
+? Quale effettivo regolamentare aveva l'Esercito XXI (S. 93–94)?
+- 625'000
+- 400'000
+* 200'000
+- 100'000
+> Esercito 61: 625'000 → Esercito 95: 400'000 → Esercito XXI: 200'000 → USEs: 100'000. Gestione tramite tagli dalla fine della Guerra fredda.
+
+?+ Quali conseguenze ha il comportamento dei politici sul finanziamento del militare (S. 84)?
+* Il finanziamento è sostanzialmente casuale e politico
+- Il finanziamento è stabile e calcolato sulla minaccia
+* Il finanziamento è fondamentalmente non pianificabile (illusione di pianificazione)
+* Non si possono presentare calcoli d'investimento solidi
+- I politici rispondono personalmente delle decisioni sbagliate
+> Poiché i politici servono elettori e gruppi d'interesse, il finanziamento è casuale, politico e non pianificabile («principio speranza»). Il manuale aggiunge che i politici non rispondono delle decisioni sbagliate e che il budget potrebbe in teoria scendere a zero.
+
+?+ Quali affermazioni sul preventivo federale 2026 (S. 86) sono corrette?
+* Le spese totali sono circa 90.8 Mrd. fr.
+- La sicurezza è la voce di spesa maggiore
+* La previdenza sociale (ca. 31.7 Mrd.) è la voce maggiore
+* La sicurezza riceve circa 7.77 Mrd. fr.
+- La sicurezza riceve circa un terzo del bilancio
+> Preventivo 2026: ca. 90.8 Mrd. di spese, di cui ca. 7.77 Mrd. per la sicurezza e ca. 31.7 Mrd. per la previdenza sociale, la voce più grande.
+
+?+ Quali dati SIPRI 2025 sulla spesa militare mondiale riportano le slide 96–99?
+* Gli USA spendono circa il 37 % della spesa mondiale
+* La Cina spende circa il 12 %
+- Le quote delle grandi potenze sono quasi uguali (mondo multipolare)
+* La spesa dell'Ucraina è salita di circa il 640 % tra 2021 e 2022
+- La spesa mondiale è calata dopo il 2022
+> USA ca. 37 %, Cina ca. 12 % («altro che mondo multipolare»). Lo scoppio di una guerra provoca salti: l'Ucraina +640 % tra 2021 e 2022.
+
+? Come si chiamava il piano d'attacco tedesco del 4.10.1940 contro la Svizzera, citato come esempio dell'incertezza delle previsioni?
+= Tannenbaum|piano Tannenbaum|Operation Tannenbaum|Unternehmen Tannenbaum
+> La slide 92 chiede se un piano come «Tannenbaum» sarebbe possibile anche oggi: le minacce arrivano inattese, ma il budget viene deciso politicamente.
+
+? Su quale concetto di Clausewitz si basano principio del minimo e del massimo?
+= economia delle forze|Ökonomie der Kräfte|economia delle forze di Clausewitz
+> Clausewitz: i comandanti devono puntare al massimo successo oppure, con obiettivi fissati, usare con cura le forze scarse. Da qui principio del massimo e del minimo.
+
+? Qual è il termine tedesco per «difesa secondo la cassa»?
+= Verteidigung nach Kassenlage|nach Kassenlage|Kassenlage
+> «Verteidigung nach Kassenlage» è la logica del politico (principio del massimo), «Verteidigung gemäss Bedrohung» quella del pianificatore (principio del minimo).
+
+? Spiega gli interessi del politico e le conseguenze per il finanziamento dell'esercito.
+~ mantenimento del potere, rielezione, gruppi d'interesse, nessuna responsabilità, finanziamento casuale e politico, illusione di pianificazione
+> Il politico è un attore con interessi propri: potere e rielezione. Decide finanziamento e sistema di difesa e distribuisce il bilancio a favore dei suoi elettori e gruppi d'interesse, senza rispondere delle decisioni sbagliate. Esempio: il limite di spesa 2017–2020 è stato cambiato più volte (20.0 → 18.3 → 19.3 Mrd.). Il finanziamento diventa casuale e non pianificabile, e non si possono fare calcoli d'investimento solidi.
+
+? Spiega il principio del massimo e il principio del minimo e attribuiscili agli attori, con esempio.
+~ principio del massimo mezzi dati risultato massimo, politico, Kassenlage, principio del minimo risultato dato sforzo minimo, pianificatore, minaccia
+> Principio del massimo (Maximalprinzip): con mezzi dati ottenere il massimo risultato; è la logica del politico («difesa secondo la cassa»). Principio del minimo (Minimalprinzip): un risultato dato con il minimo sforzo; è la logica del pianificatore («difesa secondo la minaccia»). Nel primo i mezzi sono fissi e l'obiettivo varia, nel secondo il contrario. Esempio: il Parlamento fissa 7.77 Mrd. per la sicurezza, mentre il pianificatore calcola le capacità necessarie contro la minaccia; i due approcci entrano in conflitto.
+
+? Spiega come la politica gestisce l'esercito tramite tagli dopo la Guerra fredda e con quali dati.
+~ effettivi 625'000 400'000 200'000 100'000, indice 1990 = 100, spese federali quasi 250, limite di budget, esercito riceve ciò che avanza
+> Gli effettivi sono passati da 625'000 (Esercito 61) a 400'000, 200'000 e 100'000 (USEs). Con l'indice 1990 = 100 le spese federali salgono a quasi 250, quelle per la sicurezza restano intorno a 100. L'esercito riceve ciò che avanza (limite di budget, S. 91). Economicamente la sicurezza perde massicciamente in termini relativi rispetto alle altre spese dello Stato.
+
+? Spiega perché, secondo la slide 95, il dividendo della pace ha portato a ridistribuzione invece che a sgravi fiscali.
+~ quota sicurezza 18.6 % 8.6 %, previdenza sociale 21.7 % 31.8 %, ridistribuzione, interessi dei politici, gruppi d'interesse, nessuno sgravio
+> Dopo la Guerra fredda la quota della sicurezza nel bilancio federale è scesa dal 18.6 % (1990) all'8.6 % (2018), mentre la previdenza sociale è salita dal 21.7 % al 31.8 %. I risparmi militari non sono tornati ai contribuenti come sgravi fiscali, ma sono stati ridistribuiti ad altre spese. È coerente con l'interesse del politico a servire gruppi di elettori per essere rieletto. Il budget militare dipende quindi dalla concorrenza politica tra voci di spesa, non dalla minaccia.
+
+? Spiega l'incertezza delle previsioni e perché il finanziamento politico è un problema per la sicurezza.
+~ Tannenbaum 1940, minacce inattese, previsione, budget politico, limite di budget, nessuna responsabilità
+> Le minacce arrivano spesso inattese: il piano tedesco «Tannenbaum» del 1940 contro la Svizzera ne è un esempio. Il budget però è deciso dalla politica secondo la cassa e l'esercito riceve ciò che avanza. Se la minaccia cambia più in fretta del budget, le capacità mancano proprio quando servono. I politici non ne rispondono personalmente, quindi il rischio ricade su abitanti e combattenti.
+
+## Capitolo 6: I pianificatori (S. 103–116)
+
+? Quale logica segue il pianificatore secondo la slide 107?
+- Budget ⇒ capacità ⇒ situazione ⇒ previsione
+* Previsione ⇒ situazione ⇒ capacità ⇒ budget
+- Capacità ⇒ previsione ⇒ budget ⇒ situazione
+- Situazione ⇒ budget ⇒ previsione ⇒ capacità
+> Il pianificatore parte dalla minaccia (scenario UMBS), ricava le capacità SOLL, le confronta con le capacità IST e valuta in costi la lacuna di capacità (Fähigkeitslücke): principio del minimo.
+
+? Che cosa deve fare il pianificatore se il tempo di costruzione di una capacità è più lungo del tempo di preallarme?
+- Aspettare il preallarme e poi acquistare
+- Rinunciare alla capacità
+* La capacità deve esistere già oggi
+- Affidare la capacità a un alleato
+> Se la Fähigkeitsaufbauzeit supera la Vorwarnzeit, non si fa in tempo a costruire la capacità dopo il preallarme: deve quindi essere disponibile già oggi.
+
+? Di quanto erano superiori i pagamenti di dicembre 2013 rispetto alla media degli altri mesi secondo la CdG (S. 116)?
+- Del 23 %
+- Del 50 %
+* Dell'89 %
+- Del 230 %
+> La Commissione della gestione rilevò pagamenti a dicembre 2013 superiori dell'89 % alla media: è la febbre di dicembre. Il manuale cita anche 2.3 volte nell'ultimo mese per le forze armate USA.
+
+? Come si confrontano cicli d'acquisto e cicli d'innovazione secondo la slide 113 (Bundeswehr 2018)?
+* Acquisto 28 + X anni, innovazione circa 2 anni
+- Acquisto circa 2 anni, innovazione 28 + X anni
+- Acquisto e innovazione durano entrambi circa 10 anni
+- Acquisto 8 anni, innovazione 15 anni
+> L'acquisto dura 28 + X anni, l'innovazione circa 2: i sistemi sono già vecchi quando arrivano.
+
+?+ Quali restrizioni il pianificatore non può cambiare (S. 104)?
+* La dottrina
+* Il sistema di difesa
+* Il budget militare
+- Le ordinanze di attuazione che lui stesso elabora
+- La pianificazione pluriennale interna
+> Il pianificatore opera sotto dottrina, sistema di difesa, budget e istituzioni superiori (Costituzione, leggi) che non può cambiare: può solo attuare, non plasmare. Concretizza però le direttive creando ordinanze e piani.
+
+?+ Quali affermazioni sulla teoria della burocrazia (manuale 2.2.2) sono corrette?
+* Secondo Niskanen (1971) le burocrazie massimizzano il proprio budget
+- Secondo Parkinson l'amministrazione si riduce in proporzione alla flotta
+* Nell'Admiralty britannica 1914–1928 la flotta calò di due terzi ma l'amministrazione crebbe dell'80 %
+- Secondo Niskanen le burocrazie minimizzano i costi per aiutare i contribuenti
+* In Svizzera 1990–2014 i combattenti calarono del 77.5 %, gli impiegati della Difesa solo del 21.5 %
+> Niskanen: massimizzazione del budget. Legge di Parkinson: l'amministrazione cresce indipendentemente dal lavoro, assumere è più facile che licenziare (Admiralty +80 %; Svizzera −77.5 % combattenti contro −21.5 % impiegati).
+
+?+ Quali pressioni subisce il pianificatore secondo la slide 115?
+* Deve pianificare qualcosa e non può semplicemente «non investire»
+- Conosce con certezza il futuro
+* Dipende da trasferimenti variabili
+* Il suo lavoro è spesso inutile se cambiano le condizioni
+- Può tenere i risparmi per la propria unità
+> Il pianificatore deve pianificare senza mai conoscere il futuro, dipende da trasferimenti variabili e lavora spesso invano. Il manuale aggiunge che i costi di pianificazione sono sunk costs.
+
+? Che cosa significa la lettera «V» nei livelli di capacità K/M/T/V (S. 108)?
+= piena capacità|vollbefähigt|pienamente capace|voll
+> K/M/T/V = keine, minimal, teil-, vollbefähigt: nessuna, minima, parziale, piena capacità.
+
+? Quale autore (1984) ha coniato il termine «febbre di dicembre» (Dezemberfieber) secondo il manuale?
+= Vaubel|Roland Vaubel
+> Vaubel (1984): senza diritti di proprietà il pianificatore si comporta come con una «tassa di successione del cento per cento». Le forze armate USA spesero l'ultimo giorno dell'anno fiscale 1983 ancora 4.5 Mrd. USD.
+
+? Qual è il termine tedesco per «effetto cricchetto»?
+= Ratscheneffekt|Ratchet-Effekt|Ratchet-Effect|Ratscheneffekt|effetto cricchetto
+> Ratscheneffekt: gli agenti trattengono prestazione perché più prestazione oggi porta a richieste più alte domani.
+
+? Spiega la febbre di dicembre (Dezemberfieber) e fai un esempio militare.
+~ crediti scadono a fine anno, use it or lose it, nessun diritto di proprietà, budget più basso l'anno dopo, dicembre 2013 +89 %, spreco
+> La febbre di dicembre è l'aumento delle spese a fine anno perché i crediti non usati scadono («use it or lose it»). Chi non spende rischia un budget più basso l'anno dopo, e senza diritti di proprietà non ha alcun vantaggio dal risparmio (Vaubel 1984). Esempio: in Svizzera i pagamenti di dicembre 2013 erano superiori dell'89 % alla media; le forze armate USA spesero 4.5 Mrd. USD l'ultimo giorno dell'anno fiscale 1983. Ne derivano acquisti affrettati e poco efficienti; le riserve dell'art. 32a sono solo un rimedio parziale.
+
+? Spiega il confronto tra tempo di preallarme (Vorwarnzeit) e tempo di costruzione della capacità (Fähigkeitsaufbauzeit).
+~ preallarme fino alla minaccia, costruzione della capacità, costruzione più lunga capacità già oggi, livelli K M T V, lacuna di capacità, minacce ibride
+> Il tempo di preallarme va dal riconoscimento di una minaccia al suo verificarsi, il tempo di costruzione è quello necessario per creare una capacità. Se la costruzione dura più del preallarme, la capacità deve esistere già oggi (livelli K/M/T/V). Esempio: un sistema di difesa aerea richiede anni d'acquisto e d'istruzione, mentre la situazione può peggiorare in pochi mesi. Economicamente bisogna quindi investire prima che la minaccia sia visibile, il che è difficile da giustificare politicamente.
+
+? Spiega l'effetto cricchetto (Ratscheneffekt) e fai un esempio militare.
+~ trattenere prestazione, motivi strategici, più prestazione oggi richieste più alte domani, standard scatta verso l'alto, budget tagliato, febbre di dicembre
+> L'effetto cricchetto descrive agenti che trattengono prestazione per motivi strategici, perché una prestazione migliore oggi alza lo standard richiesto domani, come un cricchetto che scatta solo verso l'alto. Esempio: un'unità non segnala di poter lavorare con meno budget, altrimenti glielo tagliano. È affine alla febbre di dicembre. Il principale non scopre mai il vero potenziale di risparmio e le risorse restano mal allocate.
+
+? Spiega la massimizzazione del budget (Niskanen) e la legge di Parkinson con esempi.
+~ Niskanen 1971, burocrazia massimizza il budget, Parkinson, amministrazione cresce indipendentemente dal lavoro, Admiralty +80 %, Svizzera −77.5 % −21.5 %
+> Secondo Niskanen (1971) le burocrazie massimizzano il proprio budget; per il manuale il pianificatore militare è più vincolato, ma le forze armate competono tra loro per le quote. La legge di Parkinson dice che l'amministrazione cresce indipendentemente dal lavoro: nell'Admiralty britannica 1914–1928 la flotta calò di due terzi, ma l'amministrazione crebbe dell'80 %. In Svizzera 1990–2014 i combattenti calarono del 77.5 %, gli impiegati della Difesa solo del 21.5 %. La conseguenza è un'amministrazione sproporzionata rispetto alla prestazione militare.
+
+? Spiega i limiti della pianificazione militare e l'utilità negativa dell'informazione (negativer Informationsnutzen).
+~ cicli d'acquisto 28+X anni, innovazione 2 anni, minacce ibride, condizioni stabili ipotizzate, informazione sui prezzi costa, risparmi al bilancio dello Stato
+> Il pianificatore pianifica in modo meccanico su più anni nell'ipotesi forse falsa di condizioni stabili; con minacce ibride non si capisce se un aggressore sta costruendo potenziali. L'acquisto dura 28 + X anni contro cicli d'innovazione di circa 2, quindi i sistemi arrivano già vecchi. In più cercare informazioni sui prezzi gli costa tempo e denaro, mentre i risparmi tornano al bilancio dello Stato senza premio: l'informazione ha per lui utilità negativa. Ne risultano acquisti costosi e tecnologicamente superati.
+
+## Capitolo 7: Gli abitanti e il problema principale-agente (S. 117–136)
+
+? Chi sono gli «abitanti» (Einwohner) nel senso del corso?
+- Solo i cittadini svizzeri con diritto di voto
+- Solo i militari di milizia
+* Tutti coloro che finanziano il militare con tributi obbligatori
+- I membri delle commissioni parlamentari
+> Abitanti = tutti coloro che finanziano il militare con tributi obbligatori (Zwangsabgaben), indipendentemente da cittadinanza e diritti politici. Non possono votare direttamente sul budget dell'esercito.
+
+? Secondo quale autore i cittadini stipulano un contratto di protezione ma mantengono i loro diritti naturali, e un governo che non li protegge diventa illegittimo?
+- Hobbes
+* Locke
+- Hirschman
+- Jellinek
+> Locke: lo Stato è un organo derivato dalla libertà individuale, protegge «Lives, Liberties and Estates». Hobbes invece prevede che tutti trasferiscano i diritti a un sovrano perfetto (Leviatano).
+
+? Con quale percentuale fu respinto l'acquisto del Gripen in votazione popolare (S. 128)?
+- 50.1 %
+* 53.4 %
+- 58.7 %
+- 61.2 %
+> Il No al Gripen con il 53.4 % è un esempio di voice: gli abitanti esercitano il controllo tramite il voto.
+
+? Quale risposta dello Stato all'exit verso il servizio civile è un esempio di «raising rivals' costs» (S. 134)?
+- Aumentare i salari dei soldati di milizia
+* Rendere il servizio civile meno attraente con 8 misure di revisione della LSC
+- Introdurre il GI Bill in Svizzera
+- Abolire l'obbligo di servizio
+> Invece di migliorare la propria offerta, lo Stato aumenta i costi dell'alternativa (revisione della legge sul servizio civile LSC/ZDG con 8 misure).
+
+?+ Quali sono forme di voice (protesta) secondo la slide 122?
+* Organi di controllo formali come CPI e CDF
+* Media
+- Passaggio al servizio civile
+* Non rielezione e comportamento di voto
+- Emigrazione
+> Voice: il controllo è esercitato in pubblico o in politica (CPI/PUK, CDF/EFK, media, voto, non rielezione). Servizio civile ed emigrazione sono forme di exit.
+
+?+ Quali sono forme di exit (uscita) secondo la slide 122?
+* Rifiuto di finanziare
+* Passaggio a sistemi alternativi (servizio civile, protezione civile)
+- Commissione parlamentare d'inchiesta
+* Emigrazione
+- Articoli di stampa critici
+> Exit = «votare con i piedi»: rifiuto di finanziare, passaggio a sistemi alternativi, emigrazione, ritorno all'autodifesa. CPI e stampa sono voice.
+
+?+ Quali sono le vie d'uscita generiche dal problema principale-agente (S. 121)?
+* Definire obiettivi di prestazione
+* Motivazione tramite incentivi (premio per l'agire efficiente)
+* Controllo tramite sanzioni (per l'agire inefficiente)
+- Aumentare l'asimmetria informativa
+- Abolire il monopolio statale della forza
+> Obiettivi, incentivi e controllo/sanzioni. Nel privato si usano accordi rigidi sugli obiettivi, bonus-malus, stock option e licenziamento; nell'esercito, a causa dei costi di transazione, il controllo è indiretto (exit e voice).
+
+? Quale autore (1970) ha distinto exit e voice?
+= Hirschman|Albert Hirschman|Albert O. Hirschman
+> Hirschman (1970): exit (uscita) e voice (protesta) come forme di controllo indiretto; Vaubel (1989) le applica alla concorrenza tra decisori politici.
+
+? Come si chiama il programma USA «You served – get benefits», citato come innovazione istituzionale (S. 135)?
+= GI Bill|G.I. Bill|GI-Bill
+> Il GI Bill offre prestazioni di formazione come incentivo: invece di aumentare i costi dell'alternativa, migliora l'offerta del militare.
+
+? A quanti milioni di franchi ammontava il flop del FIS Esercito riportato dai media (S. 125–127)?
+= 750|750 Mio|750 milioni
+> I media riportano il flop del FIS Esercito da 750 Mio., il sistema radar da 296 Mio. e l'ERP/SAP da 240 Mio.: esempi di voice tramite i media.
+
+? Spiega il problema principale-agente (Principal-Agent-Problem) tra abitanti e militare e fai un esempio.
+~ abitanti principale, militare agente, delega della forza, monopolio della forza, asimmetria informativa, conflitto d'obiettivi, obiettivi incentivi controllo
+> Gli abitanti (principale) finanziano il militare e gli delegano l'uso della forza (monopolio statale della forza); il militare (agente) sa più di loro e ha interessi propri. Il problema nasce da asimmetria informativa e conflitto d'obiettivi. Esempio: gli abitanti non possono verificare se un acquisto come il FIS Esercito (750 Mio.) è sensato. Le vie d'uscita sono obiettivi, incentivi e controllo, ma per i costi di transazione il controllo è solo indiretto (exit e voice).
+
+? Spiega exit e voice come forme di controllo del militare e fai esempi.
+~ Hirschman, exit votare con i piedi, servizio civile, voice protesta, CDF media, No al Gripen 53.4 %, controllo indiretto
+> Per i costi di transazione gli abitanti controllano il militare in modo indiretto (Hirschman 1970). Exit significa lasciare il sistema: rifiuto di finanziare, passaggio al servizio civile (ca. 5'100–6'800 ammissioni all'anno), uscite dei quadri. Voice significa protestare restando: verifiche del CDF, media (flop FIS Esercito da 750 Mio.), votazioni come il No al Gripen (53.4 %). Entrambe aumentano la pressione sull'efficienza, ma reagiscono solo dopo che il danno è avvenuto.
+
+? Distingui la selezione avversa (Adverse Selection) dall'abbassamento degli standard di selezione (sinkende Auswahlstandards), con esempio militare.
+~ selezione avversa involontaria, asimmetria informativa, qualità non riconosciuta, standard abbassati apposta, raggiungere i numeri, ASVAB solo l'1 %
+> La selezione avversa è una scelta sbagliata involontaria prima del contratto, perché per asimmetria informativa non si riconosce la qualità del candidato o del fornitore. L'abbassamento degli standard è invece una decisione consapevole: si riducono i requisiti per raggiungere i numeri quando manca personale. Esempio: negli USA, con il test ASVAB, solo l'1 % sarebbe idoneo a iniziare una formazione militare, quindi cresce la pressione ad abbassare gli standard. In entrambi i casi la qualità del personale cala, ma le cause e i rimedi sono diversi.
+
+? Spiega il concetto di «raising rivals' costs» e fai un esempio militare.
+~ aumentare i costi della concorrenza, invece di migliorare la propria offerta, servizio civile, revisione LSC 8 misure, exit, GI Bill alternativa
+> Raising rivals' costs significa migliorare la propria posizione aumentando i costi dell'alternativa invece di migliorare la propria offerta. Esempio: lo Stato reagisce all'exit verso il servizio civile con 8 misure di revisione della LSC per renderlo meno attraente. L'alternativa sarebbe un'innovazione istituzionale come il GI Bill USA, che rende il servizio più attraente. Economicamente il problema d'incentivo resta irrisolto e la libertà di scelta degli abitanti viene ridotta.
+
+? Spiega il disinteresse razionale (rationales Desinteresse) degli abitanti e il ruolo di media e organi di controllo.
+~ costi di transazione, informazione bene pubblico, errore di coordinamento, delega, CDF commissioni media, efficacia ed efficienza
+> Gli abitanti vogliono sia efficacia sia efficienza, ma per il singolo controllare il militare è troppo caro: l'informazione sarebbe un bene pubblico per tutti, quindi nessuno ne paga i costi (errore di coordinamento). Per questo all'inizio la voice è sostenuta da pochi (disinteresse razionale). Gli abitanti delegano allora il controllo a media e organi come CDF e commissioni, che risolvono il problema di coordinamento. Esempio: le verifiche del CDF sul drone da ricognizione; senza questi organi l'asimmetria informativa resterebbe intatta.
+
+## Capitolo 8: Gruppi d'interesse e rent seeking (S. 137–153)
+
+? Come definisce la slide 138 il rent seeking?
+- La corruzione di funzionari pubblici
+- Il profitto ottenuto con una prestazione migliore in concorrenza
+* La realizzazione di vantaggi economici a spese del militare
+- Il lobbying che informa i decisori senza costi per terzi
+> Rent seeking = vantaggi economici tramite influenza politica e istituzionale invece che tramite creazione di valore, a spese del militare. Di solito è legale, quindi non coincide con la corruzione.
+
+? Quale formula riassume il modello di Olson (1965) sull'azione collettiva?
+* «Benefits concentrated, costs dispersed»
+- «Costs concentrated, benefits dispersed»
+- «Use it or lose it»
+- «Ends, ways and means»
+> Il rent seeking nasce quando un gruppo ben organizzato può influenzare pianificatori e politici e distribuire ampiamente i costi: il singolo contribuente perde poco e non si oppone.
+
+? Quanto ha pagato armasuisse per la migrazione SAP S/4HANA con un solo offerente (S. 144)?
+- 8.5 Mio. fr.
+- 28 Mio. fr.
+* 85 Mio. fr.
+- 850 Mio. fr.
+> 85 Mio. fr. con un solo offerente: esempio di poca concorrenza, che favorisce prezzi alti e rent seeking.
+
+? Quanto costava circa un F-35 alla Germania secondo la slide 150 (35 aerei per 10 Mrd. €)?
+- Circa 167 Mio. € al pezzo
+- Circa 100 Mio. € al pezzo
+- Circa 450 Mio. € al pezzo
+* Circa 286 Mio. € al pezzo
+> Germania: ca. 286 Mio. € al pezzo; Svizzera (36 aerei per ca. 6 Mrd. fr.): ca. 167 Mio. €. In entrambi i casi la manutenzione solo da aziende USA crea dipendenza.
+
+?+ Quali gruppi d'interesse stanno sul lato della domanda (S. 138)?
+- Fornitori civili
+* Politici regionali e locali
+- Industria degli armamenti
+* Attori privati (imprenditori, associazioni, fondazioni)
+> Lato dell'offerta: fornitori civili e industria degli armamenti, che vogliono rifornire il militare. Lato della domanda: politici regionali/locali e attori privati, che vogliono consumare prestazione militare gratis o quasi.
+
+?+ Perché l'economia pianificata è ideale per il rent seeking (S. 139)?
+* Il pianificatore non conosce i prezzi di mercato
+- C'è forte concorrenza di mercato tra gli offerenti
+* Senza diritti di proprietà non c'è interesse a risparmiare
+* La febbre di dicembre crea pressione del tempo
+- Politici e pianificatori rispondono personalmente degli errori
+> Problema d'informazione, valutazione costosa delle offerte, nessun interesse a risparmiare, pressione del tempo, interessi propri senza responsabilità e concorrenza politica invece che di mercato.
+
+?+ Quali sono forme di rent seeking dei fornitori secondo la slide 142?
+* Fatturazione a ore invece che a prezzo fisso
+* Minimizzare la qualità
+- Offrire prezzi fissi trasparenti
+* Massimizzare prezzi e quantità di vendita
+- Rinunciare all'outsourcing
+> Forme tipiche: «consulenza» e «gestione della qualità», massimizzare il government outsourcing, estendere prestazioni di un'unità a tutto l'esercito, massimizzare prezzi e quantità, minimizzare la qualità, fatturare a ore.
+
+? Quanto costava la scala di corda della Bundeswehr criticata dalla Corte dei conti tedesca (S. 145)?
+= 7000|7'000|7000 €|7.000|7 000
+> Una scala di corda da 7'000 €: esempio di prezzi gonfiati dei fornitori civili.
+
+? Quanto costò la spia privata del SIC senza «prestazioni comprensibili e sensate» (S. 149)?
+= 280000|280'000|280.000|280 000|280'000 fr.
+> 280'000 fr. per una spia privata: esempio di rent seeking tramite consulenze e mandati esterni.
+
+? Quale capo dell'armamento disse sull'F-35 «un contratto è un contratto» (S. 152–153)?
+= Loher|Urs Loher
+> Nonostante costi aggiuntivi da 650 Mio. a 1.3 Mrd. fr. e costi edilizi da 750 Mio. a 1.35 Mrd., rinunciare resta l'«ultimissima» opzione: un caso di lock-in.
+
+? Definisci il rent seeking e fai un esempio militare.
+~ vantaggi economici a spese del militare, influenza politica invece di creazione di valore, offerta e domanda, legale non corruzione, WEF, offset
+> Il rent seeking è la realizzazione di vantaggi economici a spese del militare tramite influenza politica e istituzionale invece che tramite creazione di valore. Lo praticano sia i fornitori (lato dell'offerta) sia Cantoni e privati (lato della domanda). Esempio: il WEF scarica tre quarti dei costi di sicurezza sull'ente pubblico; oppure gli offset che gonfiano il prezzo. Il risultato è un consumo aggiuntivo di risorse e una distorsione della loro allocazione.
+
+? Spiega il modello di Olson (1965) e applicalo all'economia militare.
+~ gruppo ben organizzato, influenza su pianificatori e politici, costi distribuiti, benefits concentrated costs dispersed, disinteresse razionale, esempio
+> Secondo Olson il rent seeking nasce quando un gruppo ben organizzato può influenzare pianificatori e politici e distribuire ampiamente i costi: «benefits concentrated, costs dispersed». Il singolo contribuente perde poco e per disinteresse razionale non si oppone. Esempio: l'industria degli armamenti ottiene offset e incarichi diretti, mentre il costo aggiuntivo (5–15 %) si distribuisce su tutti i contribuenti. Ne segue una sistematica sovrarappresentazione degli interessi organizzati.
+
+? Distingui il rent seeking dal profitto regolare, dalla corruzione e dal lobbying legittimo.
+~ profitto da prestazione migliore, rendita senza prestazione in più, rent seeking spesso legale, non corruzione, lobbying legittimo informa, costi a terzi
+> Il profitto regolare nasce da una prestazione migliore in concorrenza, la rendita da vantaggi creati politicamente senza prestazione in più. Il rent seeking è spesso legale, quindi non è corruzione. Il lobbying legittimo informa i decisori; diventa rent seeking quando assicura rendite scaricando i costi su terzi. Esempio: un fornitore che vince una gara aperta realizza profitto, uno che ottiene un incarico diretto grazie a contatti politici realizza una rendita.
+
+? Spiega il meccanismo del rent seeking dalla regolazione alla distorsione dell'allocazione delle risorse.
+~ regolazione statale, rendita, concorrenza per la rendita lobbying, consumo di risorse, distorsione dell'allocazione, esempio militare
+> La regolazione statale crea una possibile rendita economica; i gruppi d'interesse competono per ottenerla (lobbying). Questa concorrenza consuma risorse aggiuntive senza creare valore. Alla fine le risorse non vanno dove sono più produttive, ma a chi ha più influenza. Esempio: le regole sugli offset creano rendite per l'industria nazionale e spingono le imprese a fare lobbying per ottenere le commesse di compensazione.
+
+? Spiega il caso F-35 come esempio di rent seeking e dipendenza.
+~ Germania 286 Mio. €, Svizzera 167 Mio. €, offset, manutenzione solo USA, nessun accesso alla proprietà intellettuale, costi aggiuntivi, un contratto è un contratto
+> La Germania paga ca. 286 Mio. € per aereo, la Svizzera ca. 167 Mio. €; la Germania ha rinunciato agli offset, la Svizzera si è assicurata un ritorno. In entrambi i casi la manutenzione è solo di aziende USA, senza accesso alla proprietà intellettuale, quindi nasce dipendenza. In Svizzera si aggiungono un motore superato e costi aggiuntivi (650 Mio.–1.3 Mrd. fr., più costi edilizi), ma «un contratto è un contratto». Il fornitore sfrutta la posizione dopo il contratto e i costi reali superano di molto il prezzo d'acquisto.
+
+## Capitolo 9: I fornitori civili: appalti, outsourcing, PPP (S. 154–177)
+
+? Che cosa caratterizza la procedura per incarico diretto (freihändiges Verfahren, art. 21 LAPub)?
+- Bando pubblico, tutti possono offrire
+- Bando pubblico con preselezione secondo l'idoneità
+- Invito senza bando di almeno tre offerenti
+* Aggiudicazione diretta senza bando
+> Art. 18 procedura libera, art. 19 selettiva, art. 20 su invito, art. 21 incarico diretto: aggiudicazione diretta senza bando.
+
+? Da quale valore soglia la Confederazione deve usare la procedura libera o selettiva per le forniture (art. 16, S. 160)?
+- Da CHF 23'000
+* Da CHF 230'000
+- Da CHF 700'000
+- Da CHF 8.7 Mio.
+> Committenti secondo l'art. 4 cpv. 1 (Confederazione): forniture e servizi da CHF 230'000, costruzione da CHF 8.7 Mio.; per l'art. 4 cpv. 2 forniture e servizi da CHF 700'000.
+
+? Quale era il maggiore fornitore della Confederazione (Ø 2015–2019, S. 165)?
+- Mowag
+- Implenia
+* RUAG
+- Marti
+> RUAG 710 Mio. fr., Marti 202, Implenia 114, Mowag 98: cinque dei dieci maggiori fornitori sono del settore sicurezza/difesa («fornitori di corte»).
+
+? Quanto dura tipicamente un partenariato pubblico-privato (PPP) secondo la slide 168?
+- 1–2 anni
+- 2–5 anni
+* 5–25 anni
+- 50–100 anni
+> Il PPP dura 5–25 anni, cioè il ciclo di vita del sistema; l'esercito resta solo garante della prestazione con funzione di sorveglianza.
+
+?+ In quali casi l'art. 21 cpv. 2 LAPub permette l'incarico diretto indipendentemente dal valore soglia (S. 158)?
+* Entra in questione un solo offerente (tecnica, proprietà intellettuale)
+* Urgenza per eventi imprevedibili
+- Il committente preferisce un fornitore già noto
+* Prototipi e nuovi sviluppi
+- Il valore della commessa supera la soglia
+> Fra i casi: nessuna offerta idonea, sospetto di accordi, un solo offerente possibile, urgenza imprevedibile, cambio impossibile per sostituzione/ampliamento, prototipi. Il cpv. 3 permette inoltre l'incarico diretto per mantenere imprese nazionali importanti per la difesa.
+
+?+ Quali rischi del PPP indica la slide 169?
+* Dipendenze e perdita di capacità
+* Sussidio al partner privato con soldi delle imposte
+- Assenza di qualsiasi costo di sorveglianza
+- Risparmi garantiti per contratto
+* Potenziali calcolati col «principio speranza»
+> Conclusione: «l'agente sfrutta (quasi sempre) il principale». Rischio 1: dipendenze, perdita di capacità, costi opportunità; rischio 2: sussidio al privato. Decisivi sono buona impostazione, incentivi e sanzioni.
+
+?+ Quali procedure prevede l'art. 17 LAPub?
+* Procedura libera
+* Procedura selettiva
+* Procedura mediante invito
+- Procedura d'urgenza parlamentare
+- Asta inversa elettronica obbligatoria
+> Le quattro procedure sono libera, selettiva, mediante invito e per incarico diretto. Per armi, munizioni e materiale bellico la procedura su invito vale senza considerare le soglie (art. 20 cpv. 3).
+
+? A quanto ammontava l'aggiudicazione per incarico diretto a Nexplore AG, esempio di aggiramento della soglia (S. 161)?
+= 340000|340'000|340.000|340 000|CHF 340'000
+> CHF 340'000, sopra la soglia di 230'000, aggiudicati per incarico diretto con motivazione art. 13 cpv. 1 lett. c OAPub.
+
+? Da quale valore soglia (in milioni di CHF) le commesse di costruzione della Confederazione vanno messe a concorso con procedura libera o selettiva?
+= 8.7|8,7|8.7 Mio|8.7 milioni|CHF 8.7 Mio.
+> Costruzione da CHF 8.7 Mio. per entrambi i tipi di committente; forniture e servizi da 230'000 o 700'000.
+
+? Quale società IT fondò la Bundeswehr nel 2006 in outsourcing (7.1 Mrd. €), poi ristatalizzata nel 2016?
+= BWI|BWI Informationstechnik|BWI Informationstechnik GmbH|BWI GmbH
+> La BWI Informationstechnik GmbH mostra che sciogliere cooperazioni lunghe è caro: fu ristatalizzata nel 2016.
+
+? Definisci l'aggiudicazione per incarico diretto (freihändige Vergabe) e fai un esempio.
+~ senza bando, art. 21 LAPub, un solo offerente urgenza prototipi, art. 20 cpv. 3 armamenti, Nexplore 340'000, meno concorrenza
+> L'incarico diretto è l'aggiudicazione di una commessa direttamente, senza bando (art. 21 LAPub). È ammesso indipendentemente dalla soglia se c'è un solo offerente, urgenza imprevedibile, prototipi o per mantenere imprese nazionali importanti per la difesa (cpv. 3). Esempio: CHF 340'000 a Nexplore AG, sopra la soglia di 230'000. Senza concorrenza i prezzi salgono e si aprono porte al rent seeking dei «fornitori di corte».
+
+? Distingui outsourcing e partenariato pubblico-privato (PPP), con esempi militari.
+~ outsourcing affidare una prestazione a terzi, oltre 3000 acquisti, PPP partenariato lungo 5–25 anni, responsabilità condivisa, esercito garante, BWI
+> Con l'outsourcing l'esercito affida una singola prestazione a terzi (Esercito svizzero 2018: oltre 3000 acquisti di informatica, logistica, consulenze). Il PPP è un partenariato di lungo periodo (5–25 anni) con responsabilità condivisa sul ciclo di vita; l'esercito resta solo garante e sorvegliante (New Public Management). Esempio: la BWI della Bundeswehr (7.1 Mrd. €). Il PPP lega più a fondo, quindi scioglierlo costa caro (BWI ristatalizzata nel 2016).
+
+? Spiega perché nel PPP i risparmi promessi spesso non si realizzano (calcolo del manuale) e il ruolo del lock-in.
+~ margine di profitto, IVA 7.7 %, 17.7 % riduzione dei costi, sinergie promesse, dipendenza dal percorso, lock-in Arthur
+> La fattura del privato contiene in più margine di profitto e IVA: con IVA 7.7 % e profitto 10 % l'esercito non migliora la propria posizione nemmeno se il privato riduce i costi del 17.7 %. Le «sinergie» restano quindi promesse. I legami lunghi creano dipendenza dal percorso e lock-in (Arthur 1989): nel nuovo acquisto decide la relazione esistente invece della tecnologia migliore. Esempio: la BWI, ristatalizzata a caro prezzo nel 2016.
+
+? Spiega la collusione tra pianificatori e fornitori e il fenomeno dei «fornitori di corte» (Hoflieferanten) con esempi.
+~ collusione, Duro Mowag 100 Mio. più caro, Airbus documenti di pianificazione, RUAG 710 Mio., tre offerte non rispettate, rent seeking
+> Collusione significa che pianificatori e fornitori collaborano a scapito della concorrenza. Esempio: il mantenimento del valore dei Duro affidato a Mowag, mentre Aebi Schmidt l'avrebbe fatto 100 Mio. fr. più economico; Airbus era in possesso di documenti di pianificazione della Bundeswehr. I fornitori di corte sono pochi fornitori fissi (RUAG 710 Mio. fr. all'anno), e lo standard di tre offerte non è sempre rispettato. Ne derivano prezzi più alti e rendite a spese dei contribuenti.
+
+? Spiega il rischio strategico dell'outsourcing della manutenzione e fai esempi militari.
+~ manutenzione esterna, F/A-18 Puma F-5, colla dal Canada, grounding, dipendenza strategica, perdita di capacità
+> Il rischio strategico è che l'esercito perda capacità proprie e diventi dipendente da fornitori esterni. La manutenzione della maggior parte dei sistemi (F/A-18, Puma/Super Puma, F-5 Tiger) è soprattutto esterna. Esempio: «solo questa colla» speciale dal Canada evita il grounding dell'F/A-18; il cantiere della Gorch Fock voleva dichiarare insolvenza. In crisi la prestazione dipende quindi da terzi che l'esercito non controlla.
+
+## Capitolo 10: L'industria degli armamenti (S. 178–207)
+
+? Che cos'è un monopsonio (Monopson)?
+- Un mercato con un solo venditore
+- Un mercato con pochi venditori
+* Un mercato con un solo acquirente
+- Un mercato con un venditore e un acquirente
+> Monopsonio: un solo acquirente, cioè lo Stato per i beni d'armamento. Monopolio = un venditore, oligopolio = pochi venditori, monopolio bilaterale = un venditore e un acquirente.
+
+? Come sono cresciuti i costi di riparazione della Gorch Fock (S. 187–188)?
+- Da 1 a 13 Mio. €
+- Da 35 a 135 Mio. €
+- Da 100 a 135 Mio. €
+* Da ca. 10 (9.6) a 135 Mio. €
+> «Tredici volte tanto»: da 9.6 a 135 Mio. €. Il commissario parlamentare parla di diffusione della responsabilità in una cultura delle competenze frammentata.
+
+? Quale margine di RUAG Aviation 2013–2017 sulle commesse federali stimò il CDF (S. 192)?
+- 2–4 %, concordato max 8 %
+* 11.6–14.6 %, concordato max 8 %
+- 8 %, esattamente come concordato
+- 25–30 %, concordato max 15 %
+> Margine stimato 11.6–14.6 % invece del massimo concordato dell'8 %: esempio di fatturazione opaca.
+
+? Quali costi aggiuntivi degli offset rispetto all'acquisto libero rilevò il CDF nel 2007 (28 offset 1995–2005)?
+- 0–2 %
+* 5–15 %
+- 30–40 %
+- 100 %
+> CDF 2007: costi aggiuntivi 5–15 %. Il capo di Pilatus parla addirittura di ricarichi del 15–20 %.
+
+?+ Quali problemi aggiuntivi hanno i beni d'armamento (S. 191)?
+* Quasi nessun mercato secondario (problema dei sunk costs)
+- Mercati completi e trasparenti
+* Le regole dell'OMC non valgono
+* Deficit informativo dell'acquirente (black box)
+- Molti acquirenti in concorrenza
+> Mercati incompleti e opachi, forti partecipazioni statali, deficit informativo, quasi nessun mercato secondario, assenza di regole OMC, vantaggio tattico del fornitore e interesse a «grandi pacchetti per lungo tempo».
+
+?+ Quali problemi degli offset sottolineano slide ed Ergänzung?
+* Sono in realtà sussidi (a pioggia invece che mirati)
+* Azzardo morale: gli effetti sono difficili da osservare
+- Favoriscono la distruzione creatrice di Schumpeter
+* Cementificano strutture inefficienti
+- Abbassano il prezzo d'acquisto
+> Gli offset sono sussidi nascosti, favoriscono l'opportunismo (moral hazard) e impediscono la distruzione creatrice: chi ha bisogno di commesse statali per sopravvivere non è competitivo. In più aumentano il prezzo del 5–20 %.
+
+?+ Quali sono le conclusioni dell'Ergänzung sul mercato degli armamenti?
+* Il mercato è caratterizzato da dipendenze reciproche
+* Bisogna distinguere l'inefficienza aziendale dai costi aggiuntivi giustificati dalla politica di sicurezza
+- Il prezzo d'acquisto mostra sempre i costi reali
+* I costi reali spesso non si vedono nel prezzo d'acquisto
+> Tre conclusioni: dipendenze reciproche; distinguere inefficienza da costi giustificati (capacità nazionali, scorte, riserve); i costi reali (manutenzione, istruzione, ricambi, cambio) non sono nel prezzo, quindi conta il ciclo di vita.
+
+? Quale termine tedesco indica la «diffusione della responsabilità» rilevata nel caso Gorch Fock?
+= Verantwortungsdiffusion|diffusione della responsabilità|Diffusion von Verantwortung
+> Verantwortungsdiffusion: potere decisionale e rischio non coincidono, quindi nessuno si sente responsabile (Gorch Fock 10 → 135 Mio. €).
+
+? Quale era il volume degli offset in Svizzera nel 2023 (in miliardi di franchi)?
+= 1.94|1,94|1.94 Mia|1.94 miliardi|fr. 1.94 Mia.
+> Volume 2023: fr. 1.94 Mia. Dal 2010 esiste l'Ufficio offset di armasuisse, finanziato con l'1 per mille delle ditte.
+
+? Di quanto aumenta il prezzo d'acquisto chi deve concedere compensazioni, secondo il capo di Pilatus (S. 203–204)?
+= 15-20 %|15–20 %|15-20|15–20|15 al 20 %|15-20%
+> Il capo di Pilatus Schwenk: chi deve concedere offset aumenta il prezzo del 15–20 %. Gli offset sono quindi un sussidio pagato dall'acquirente.
+
+? Definisci gli affari di compensazione (offset) e spiega perché sono problematici.
+~ commesse all'industria del Paese acquirente, vietati OMC eccezione armamenti, sussidio, ricarico 5–20 %, azzardo morale, niente distruzione creatrice
+> Con l'offset il Paese fornitore dà commesse all'industria del Paese acquirente nella misura dell'affare d'armamento; l'OMC li vieta, ma fa eccezione per gli armamenti (Svizzera 100 %, F-35 60 %). In realtà sono sussidi nascosti nel prezzo: il CDF ha rilevato costi aggiuntivi del 5–15 %, Pilatus parla del 15–20 %. Favoriscono l'azzardo morale (effetti difficili da verificare) e cementificano strutture inefficienti, impedendo la distruzione creatrice (Schumpeter). Chi ne beneficia di più, come RUAG, ottiene una rendita a spese dei contribuenti.
+
+? Spiega il monopsonio e la dipendenza reciproca nel mercato degli armamenti (monopolio bilaterale).
+~ un solo acquirente, pochi produttori specializzati, restrizioni all'export, grandi pacchetti per lungo tempo, monopolio bilaterale, potere contrattuale variabile, hold-up
+> Lo Stato è l'unico acquirente (monopsonio) e i produttori hanno pochi mercati alternativi per le restrizioni all'export. Gli acquisti sono grandi e rari, con lunghe pause e alti costi fissi e sunk costs; lo Stato ha bisogno di produttori specializzati e questi di commesse statali, quindi nasce di fatto un monopolio bilaterale. Prima del contratto il potere è dello Stato, dopo gli investimenti specifici cresce il rischio di hold-up. Esempio: 30 aerei con manutenzione per 30 anni legano entrambe le parti per decenni.
+
+? Distingui lock-in e hold-up e fai un esempio militare.
+~ lock-in legame per costi di cambio alti, hold-up sfruttamento successivo, investimenti specifici, ricambi, manutenzione F-35, situazione vs sfruttamento
+> Il lock-in è il legame a un sistema o fornitore perché cambiare costerebbe troppo; l'hold-up è lo sfruttamento successivo di questa situazione da parte del fornitore. Il lock-in è la condizione, l'hold-up il suo abuso. Esempio: dopo l'acquisto dell'F-35 la manutenzione è possibile solo con aziende USA (lock-in), che possono poi aumentare i prezzi di ricambi e aggiornamenti (hold-up). Per questo il potere contrattuale dello Stato cala dopo la firma.
+
+? Spiega la differenziazione dei prezzi (Preisdifferenzierung) e il finanziamento incrociato (Querfinanzierung) con esempi.
+~ stessi beni prezzi diversi per Paese, disponibilità a pagare, Svizzera prezzi record, finanziamento incrociato, RUAG business DDPS, separazione 2018
+> Con la differenziazione dei prezzi lo stesso bene costa diversamente a seconda del Paese, perché gli offerenti sfruttano la disponibilità a pagare; la Svizzera paga spesso prezzi record. Con il finanziamento incrociato gli utili di un'attività finanziano un'altra: il CEO di RUAG ammise che gli utili del business con il DDPS finanziavano il business aggiuntivo. Per questo nel 2018 RUAG fu separata in MRO CH (per l'esercito) e RUAG International. In entrambi i casi l'esercito paga più dei costi reali.
+
+? Spiega i costi del ciclo di vita (Lebenszykluskosten) e perché il prezzo d'acquisto inganna.
+~ tutti i costi dall'acquisto allo smaltimento, manutenzione istruzione ricambi aggiornamenti, Ergänzung punto 3, dipendenza dal percorso, costi di cambio, F-35
+> I costi del ciclo di vita comprendono tutti i costi di un sistema dall'acquisto allo smaltimento: manutenzione, ammodernamento, istruzione, ricambi. Secondo l'Ergänzung i costi reali spesso non si vedono nel prezzo d'acquisto, perché vi si aggiungono rent seeking, dipendenza dal percorso e costi di cambio. Esempio: per l'F-35 il prezzo d'acquisto è minore dei costi su 30 anni, con aggiornamenti del motore e costi edilizi aggiuntivi. Un confronto basato solo sul prezzo porta quindi a decisioni sbagliate.
+
+## Capitolo 11: I politici regionali e locali (S. 208–214)
+
+? Che cosa ha prodotto il tentativo di centralizzazione «Logistica XXI» (S. 211)?
+- Una forte riduzione dei costi di trasporto
+* Una «centralizzazione finta» (unechte Zentralisierung)
+- La chiusura di tutte le sedi regionali
+- Il trasferimento della logistica a una PMC
+> Gli interessi regionali hanno impedito la concentrazione: la distribuzione sul territorio è rimasta di fatto, con costi di gestione e di trasporto più alti.
+
+? Quale legge economica cita la slide 212 per spiegare la domanda locale di prestazioni militari?
+- Legge di Parkinson
+- Legge di Goodhart
+* Legge di Say: l'offerta crea la propria domanda
+- Legge di Olson: benefits concentrated, costs dispersed
+> Poiché l'esercito deve offrire capacità in permanenza prima del conflitto, l'offerta disponibile genera domanda locale (legge di Say): per il politico locale è una risorsa gratuita.
+
+? Quali Cantoni approfittano soprattutto dell'effetto di sussidio degli interventi in caso di catastrofe (S. 213)?
+- ZH, BE, GE
+- TI, VD, NE
+* GR, UR, VS
+- BS, ZG, SZ
+> Gli interventi in caso di catastrofe vanno soprattutto a GR, UR e VS: un effetto di sussidio per regioni di montagna.
+
+? Perché per il politico regionale la clientela locale conta più della politica federale (S. 209)?
+- Perché decide direttamente sul budget dell'esercito
+* Perché viene rieletto a livello regionale e ha poca influenza sui livelli superiori
+- Perché è nominato dal Consiglio federale
+- Perché risponde personalmente dei costi dell'esercito
+> Il politico regionale ha poca influenza a Berna ma deve essere rieletto in regione: vuole quindi posti di lavoro e domanda locale, e sposta i costi verso i livelli superiori.
+
+?+ Quali obiettivi perseguono i politici regionali e locali (S. 209)?
+* Aumentare la domanda di beni e servizi locali
+* Creare posti di lavoro («crescita artificiale»)
+- Centralizzare le sedi militari per risparmiare
+* Spostare costi ai livelli superiori
+- Ridurre i sussidi federali alla propria regione
+> I politici regionali vogliono domanda locale, posti di lavoro e sussidi («politica strutturale»), scaricando i costi su Confederazione e contribuenti.
+
+?+ Quali sono effetti della «centralizzazione finta» secondo la slide 211?
+* La distribuzione sul territorio resta di fatto
+* Costi di gestione più alti
+* Costi di trasporto più alti
+- Concentrazione delle sedi in un unico centro logistico
+- Risparmi pari a quelli pianificati
+> La centralizzazione finta lascia le sedi distribuite perché gli interessi regionali bloccano la concentrazione; quindi aumentano i costi di gestione e trasporto invece di calare.
+
+?+ Quali affermazioni su centralizzazione e decentralizzazione (Kernbegriff) sono corrette?
+* La centralizzazione riduce i costi fissi
+- La decentralizzazione riduce sempre tutti i costi
+* La decentralizzazione crea resilienza e ridondanza
+- La centralizzazione crea ridondanza
+> Centralizzare abbassa i costi fissi, decentralizzare crea resilienza e ridondanza. Il conflitto tra i due va deciso con argomenti di efficienza e sicurezza, non con interessi regionali.
+
+? Qual è il termine tedesco per «centralizzazione finta»?
+= unechte Zentralisierung|centralizzazione finta|unechte Zentralisation
+> Unechte Zentralisierung (Logistik XXI): formalmente centralizzato, di fatto ancora distribuito sul territorio.
+
+? Quale principio di compensazione propone il corso per le prestazioni militari usate dalle regioni (S. 212)?
+= principio di causalità|Verursacherprinzip|user pays|user-pays|chi usa paga
+> User-pays / principio di causalità (Verursacherprinzip): chi usa le prestazioni militari dovrebbe pagarle, invece di trattare l'esercito come risorsa gratuita.
+
+? Quale esempio di opera permanente costruita dall'esercito che resta alla regione cita il riassunto (S. 214)?
+= funivie|funivia|Seilbahn|Seilbahnen
+> Opere permanenti come funivie o infrastrutture costruite dall'esercito restano alla regione: un beneficio locale pagato dalla Confederazione.
+
+? Spiega gli interessi dei politici regionali e locali nell'economia militare e fai un esempio.
+~ rielezione regionale, clientela locale, posti di lavoro, domanda di beni locali, spostare costi in alto, politica strutturale, sedi in regioni deboli
+> Il politico regionale ha poca influenza sui livelli superiori ma deve essere rieletto in regione, quindi conta la clientela locale. Vuole domanda di beni e servizi locali, posti di lavoro («crescita artificiale») e sussidi, e cerca di spostare i costi ai livelli superiori tramite lobbying a Berna. Esempio: piazze d'armi e sedi logistiche spesso in regioni strutturalmente deboli. Le decisioni di sede seguono così interessi politici e non l'efficienza.
+
+? Spiega la «centralizzazione finta» (unechte Zentralisierung) di Logistica XXI.
+~ tentativo di centralizzazione, interessi regionali, sedi restano, costi di gestione e trasporto più alti, rent seeking regionale, inefficienza
+> Con Logistica XXI si voleva centralizzare la logistica dell'esercito per ridurre i costi. Gli interessi regionali hanno però impedito la concentrazione: formalmente centralizzata, di fatto la logistica è rimasta distribuita sul territorio. Così non si ottengono i risparmi della centralizzazione e aumentano costi di gestione e di trasporto. È un esempio di rent seeking dal lato della domanda.
+
+? Spiega perché il militare è per il politico locale una «risorsa gratuita sempre disponibile» e quale soluzione propone il corso.
+~ prestazione disponibile prima del conflitto, offerta permanente, legge di Say, nessun costo per il politico locale, imposte locali basse, user pays principio di causalità
+> L'esercito deve avere capacità disponibili prima del conflitto, quindi offre in permanenza capacità utilizzabili anche in civile. Questa offerta crea domanda locale (legge di Say), e per il politico locale non costa nulla, così le imposte locali restano basse. Esempio: interventi in caso di catastrofe e opere costruite dall'esercito. Il corso propone la compensazione secondo user-pays o principio di causalità, per evitare che la risorsa venga sovrasfruttata.
+
+? Spiega l'effetto di sussidio degli interventi militari in caso di catastrofe e delle opere permanenti.
+~ interventi catastrofe, GR UR VS, sussidio implicito, opere permanenti funivie, costi alla Confederazione, nessuna compensazione
+> Gli interventi in caso di catastrofe forniscono prestazioni gratuite soprattutto a GR, UR e VS: è un sussidio implicito dalla Confederazione a queste regioni. Lo stesso vale per opere permanenti, come funivie e infrastrutture, che restano alla regione. Il costo è pagato dal bilancio militare e quindi da tutti i contribuenti. Senza compensazione le regioni hanno un incentivo a chiedere sempre più prestazioni.
+
+? Spiega il conflitto tra centralizzazione e decentralizzazione nell'organizzazione militare con un esempio.
+~ centralizzazione riduce costi fissi, decentralizzazione resilienza ridondanza, sedi logistiche, interessi regionali, Logistica XXI, trade-off
+> La centralizzazione riduce i costi fissi concentrando sedi e personale; la decentralizzazione crea resilienza e ridondanza, perché un attacco a un sito non blocca tutto. Esempio: Logistica XXI voleva centralizzare la logistica, ma gli interessi regionali hanno prodotto una centralizzazione finta. Il problema è che la scelta non è stata fatta in base a efficienza o resilienza, ma per interessi locali. Si ottengono così i costi della decentralizzazione senza averne deciso consapevolmente i benefici.
+
+## Capitolo 12: Gli attori privati (S. 215–233)
+
+? Che cosa paga il richiedente secondo l'art. 9 dell'OAMC/VUM?
+- Il prezzo di mercato completo della prestazione
+* Solo i costi aggiuntivi (vitto, alloggio, carburante)
+- Una tassa fissa per ogni soldato impiegato
+- Niente, nemmeno i costi aggiuntivi in nessun caso
+> Il richiedente paga solo i costi aggiuntivi; il materiale per attività fuori servizio è gratuito e l'art. 10 permette perfino il condono dei costi: compensazione minima, se c'è.
+
+? Quanto costa circa l'impiego dell'esercito al WEF secondo le slide 219–225?
+- Ca. fr. 4.3 Mio.
+* Ca. fr. 43 Mio.
+- Ca. fr. 430 Mio.
+- Ca. fr. 2.25 Mio.
+> L'impiego dell'esercito costa ca. 43 Mio., mentre la fondazione WEF paga solo ca. 2.25 Mio. di costi di sicurezza.
+
+? Quale quota dei costi di sicurezza del WEF paga l'ente pubblico?
+- Un quarto
+- La metà
+* Tre quarti
+- Tutto
+> L'ente pubblico paga tre quarti (la Confederazione la metà), il WEF un quarto: «costi socializzati, utili privatizzati».
+
+? Quale tribunale ha permesso all'esercito di proteggere il nome «Swiss Military» contro Charmex (2018)?
+- Il Tribunale federale
+* Il Tribunale amministrativo federale
+- La Corte europea dei diritti dell'uomo
+- Il Tribunale militare di cassazione
+> Il Tribunale amministrativo federale ha dato ragione all'esercito: i diritti di proprietà intellettuale vanno fatti valere.
+
+?+ Quali interessi hanno gli attori privati verso il militare (S. 216)?
+* Usare soldati come manodopera a basso costo
+* Usare gratuitamente la proprietà intellettuale dell'esercito
+* Migliorare immagine e reputazione
+- Pagare prezzi di mercato per le prestazioni
+- Finanziare l'esercito con contributi volontari
+> I privati vogliono ridurre i costi usando risorse militari e aumentare i ricavi. Il problema non è la prestazione in sé, ma che sia fornita gratis o molto sotto i costi reali.
+
+?+ Quali conclusioni trae la slide 226 sulle prestazioni a favore di terzi?
+* «Senza pagamento nessuna prestazione»
+* Le prestazioni gratuite spiazzano i fornitori civili (crowding-out)
+- Costruire tribune è un bene pubblico della sicurezza esterna
+* Gli impieghi per terzi andrebbero fatturati a prezzi di mercato, come la REGA
+- I Cantoni sostengono senza riserve la fatturazione
+> Costruire tribune o la protezione dalle catastrofi non riguardano la sicurezza esterna e non sono beni pubblici: andrebbero sospese o fatturate. C'è però resistenza politica dei Cantoni.
+
+?+ Quali dati sul WEF riportano le slide?
+* Il capitale proprio della fondazione è di ca. 321 Mio. fr.
+* Uno «Strategic Partner» paga ca. 600'000 fr.
+- Il WEF paga tre quarti dei costi di sicurezza
+* I costi della polizia grigionese sono saliti da 7.7 a 9.5 Mio.
+- Un membro paga ca. 6'000 fr. all'anno
+> Capitale proprio 321 Mio., membro 60'000 fr. all'anno più biglietto, partner strategico 600'000 fr.; il WEF paga solo un quarto dei costi di sicurezza.
+
+? Come si chiama lo spiazzamento dei fornitori civili da parte di prestazioni militari gratuite?
+= crowding-out|crowding out|spiazzamento|Verdrängung
+> Crowding-out (S. 226): l'offerta gratuita dell'esercito spiazza le imprese private, p.es. nella costruzione di tribune.
+
+? Quale organizzazione cita la slide 226 come modello per fatturare impieghi a terzi a prezzi di mercato?
+= REGA|Rega
+> Come la REGA, l'esercito dovrebbe fatturare gli impieghi per terzi a prezzi di mercato.
+
+? In quale località la protezione civile sgomberò una fattoria privata (45 militi, giugno 2023), «uno schiaffo in faccia»?
+= Eschenbach|Eschenbach SG
+> Eschenbach SG: prestazione a favore di privati, esempio di uso gratuito di risorse pubbliche.
+
+? Spiega il problema delle prestazioni militari a favore di attori privati con l'esempio del WEF.
+~ prestazione gratuita o sotto costo, WEF 43 Mio., ente pubblico tre quarti, capitale proprio 321 Mio., costi socializzati utili privatizzati, assegno in bianco
+> Il problema non è la prestazione in sé, ma che sia fornita gratis o molto sotto i costi reali. Al WEF l'impiego dell'esercito costa ca. 43 Mio., l'ente pubblico paga tre quarti dei costi di sicurezza, mentre la fondazione ha un capitale proprio di 321 Mio. e incassa 600'000 fr. per partner strategico. I costi sono socializzati e gli utili privatizzati: è rent seeking dal lato della domanda. Il messaggio del Consiglio federale che dichiara la sovranità funziona come un assegno in bianco.
+
+? Spiega l'OAMC/VUM e perché porta a una compensazione minima.
+~ ordinanza appoggio attività civili e fuori servizio, art. 9 solo costi aggiuntivi, materiale gratuito, art. 10 condono, art. 11 diritti sulle opere, sussidio
+> L'OAMC/VUM regola l'appoggio ad attività civili e fuori del servizio con mezzi militari. Secondo l'art. 9 il richiedente paga solo i costi aggiuntivi (vitto, alloggio, carburante), il materiale per attività fuori servizio è gratuito e l'art. 10 permette perfino il condono dei costi. Esempio: eventi sportivi supportati con soldati e mezzi dell'esercito. La compensazione è minima, quindi la regola stessa crea un sussidio e un incentivo a chiedere sempre più prestazioni.
+
+? Spiega il crowding-out e fai un esempio militare.
+~ offerta statale gratuita, spiazza fornitori privati, costruzione tribune, prezzi di mercato REGA, nessun bene pubblico, sospendere o fatturare
+> Il crowding-out è lo spiazzamento dei fornitori privati da parte di un'offerta statale gratuita o sotto costo. Esempio: se l'esercito costruisce tribune per un evento, un'impresa privata perde la commessa. Queste prestazioni non riguardano la sicurezza esterna e non sono beni pubblici. Per questo il corso propone di sospenderle o fatturarle a prezzi di mercato, come fa la REGA.
+
+? Spiega il problema common pool applicato all'esercito come risorsa gratuita.
+~ risorsa comune, beneficio privato, costo comune, sovrasfruttamento, Cantoni WEF associazioni, user pays
+> Una risorsa comune viene sovrasfruttata se il beneficio è privato e il costo comune. L'esercito diventa così una risorsa gratuita per Cantoni, WEF e associazioni, che ne usano le prestazioni senza pagarle (VUM: solo costi aggiuntivi). I costi ricadono sul bilancio militare e quindi su tutti i contribuenti. La soluzione è far pagare chi usa (user-pays, prezzi di mercato), così la domanda si riduce a ciò che vale davvero il suo prezzo.
+
+? Spiega come i privati sfruttano la proprietà intellettuale dell'esercito e come l'esercito può difendersi.
+~ uso gratuito proprietà intellettuale, coperta militare 149 229 €, marchio Swiss Army, Swiss Military, Tribunale amministrativo federale Charmex, diritti vanno fatti valere
+> Gli attori privati aumentano i ricavi usando gratis la proprietà intellettuale dell'esercito. Esempio: il design della coperta militare venduto da privati a 149 o 229 € (in Svizzera CHF 69.–), o l'uso del marchio Swiss Army. L'esercito può proteggere il nome «Swiss Military», come ha confermato il Tribunale amministrativo federale contro Charmex nel 2018. Economicamente i diritti esistono solo se vengono fatti valere, altrimenti il valore va ai privati.
+
+## Capitolo 13: I combattenti e i concetti chiave (S. 235 + Kernbegriffe)
+
+? A che cosa sono interessati soprattutto i combattenti secondo la slide 235?
+* All'efficacia
+- All'efficienza
+- Ai costi d'acquisto
+- Alla massimizzazione del budget
+> I combattenti sono interessati soprattutto all'efficacia, meno all'efficienza o ai costi d'acquisto, anche per incentivi di carriera.
+
+? Che cosa significa «responsabilità con la vita» (Haftung mit dem Leben) per i combattenti?
+- Rispondono penalmente dei costi di acquisto
+- Devono pagare di tasca propria il materiale perso
+* Pagano gli acquisti sbagliati con un rischio di morte più alto
+- Sono responsabili della pianificazione pluriennale
+> A differenza dei politici, che non rispondono delle decisioni, i combattenti pagano gli acquisti sbagliati con il rischio della propria vita.
+
+? Che cosa descrive la dipendenza dal percorso (Pfadabhängigkeit)?
+- Il fatto che ogni decisione si possa sempre rivedere senza costi
+- La scelta del percorso logistico più breve
+* Il fatto che decisioni passate limitino quelle future per gli alti costi di cambio
+- La crescita dell'amministrazione indipendente dal lavoro
+> Dipendenza dal percorso: decisioni passate limitano quelle future. Esempio: il sistema d'aereo scelto determina manutenzione, istruzione e infrastruttura per decenni.
+
+? A che cosa porta la condizione di hidden characteristics (caratteristiche nascoste) prima del contratto?
+* Alla selezione avversa (Adverse Selection)
+- All'azzardo morale (Moral Hazard)
+- All'effetto cricchetto
+- Alla febbre di dicembre
+> Hidden characteristics prima del contratto → selezione avversa; hidden action/information dopo il contratto → azzardo morale; hidden intention → hold-up.
+
+?+ Quali caratteristiche dei combattenti indica la slide 235?
+* Stanno «alla fine della catena» e creano a loro volta istituzioni
+* Sono salariati dello Stato
+- Sono proprietari delle risorse militari
+* Sono solo utenti delle risorse militari
+- Sono interessati soprattutto ai costi d'acquisto
+> I combattenti attuano sotto restrizioni e creano ordini, regolamenti e istruzioni; sono salariati («la guerra non rende più ricchi»), utenti e non proprietari, e interessati all'efficacia.
+
+?+ Quali abbinamenti tra concetti sono corretti?
+* Principio del massimo → logica del politico
+* Principio del minimo → logica del pianificatore
+- Istituzione → attore che agisce secondo le regole
+* Efficacia → raggiungere lo scopo
+- Efficienza → raggiungere lo scopo a qualsiasi costo
+> Il politico segue il principio del massimo, il pianificatore quello del minimo. L'istituzione è la regola, l'organizzazione l'attore; l'efficacia è raggiungere lo scopo, l'efficienza il rapporto prestazione/risorse.
+
+?+ Quali affermazioni sull'azzardo morale (Moral Hazard) sono corrette?
+* Si verifica dopo la conclusione del contratto
+* Nasce da hidden action o hidden information
+- Si verifica prima della conclusione del contratto
+- Nasce da hidden characteristics
+* Esempio: un fornitore abbassa gli standard di qualità dopo il contratto
+> L'azzardo morale è postcontrattuale: il principale non può osservare il comportamento dell'agente, che agisce in modo opportunistico. Le hidden characteristics portano invece alla selezione avversa, prima del contratto.
+
+? Come si chiama la legge «quando una misura diventa un obiettivo, smette di essere una buona misura»?
+= legge di Goodhart|Goodhart|Goodharts Gesetz|Goodhart's law
+> Legge di Goodhart (citata a lezione): se un indicatore diventa obiettivo perde valore informativo, p.es. contare effettivi invece di misurare capacità.
+
+? Come si chiamano gli investimenti che hanno valore solo in una relazione precisa e creano dipendenza e rischio di hold-up?
+= investimenti specifici|asset specificity|spezifische Investitionen|specificità degli asset
+> Investimenti specifici (asset specificity): p.es. attrezzi solo per la manutenzione dell'F/A-18 o investimenti per l'interoperabilità. Dopo averli fatti il potere contrattuale passa al fornitore.
+
+? Come si chiamano i costi già sostenuti e irreversibili, irrilevanti per le decisioni future?
+= sunk costs|costi irrecuperabili|versunkene Kosten|sunk cost|costi affondati
+> Sunk costs: p.es. i costi di pianificazione di un sistema non acquistato o i tributi già pagati dagli abitanti. Solo i costi futuri contano per la decisione.
+
+? Spiega la posizione dei combattenti nell'economia militare secondo la slide 235.
+~ fine della catena, creano altre istituzioni, salariati dello Stato, responsabilità con la vita, interessati all'efficacia, utenti non proprietari
+> I combattenti stanno alla fine della catena: inseriti nelle istituzioni, devono attuare sotto restrizioni e per farlo creano altre istituzioni (ordini, regolamenti). Sono salariati dello Stato, rispondono con la vita degli acquisti sbagliati e sono interessati soprattutto all'efficacia, meno all'efficienza. Sono solo utenti, non proprietari delle risorse. Per questo non hanno incentivi a risparmiare, ma il massimo interesse a ricevere materiale efficace.
+
+? Distingui sunk costs e costi futuri e spiega la sunk-cost fallacy con un esempio militare.
+~ sunk costs irreversibili, irrilevanti, costi futuri influenzabili, solo costi futuri rilevanti, sunk-cost fallacy, F-35 non rinunciare
+> I sunk costs sono costi già sostenuti e irreversibili (p.es. costi di pianificazione), i costi futuri sono ancora influenzabili. Per decidere contano solo i costi futuri; chi considera i sunk costs cade nella sunk-cost fallacy, cioè continua un progetto «perché si è già investito tanto». Esempio: non rinunciare all'F-35 nonostante costi aggiuntivi da centinaia di milioni perché il contratto è firmato e molto è già stato speso. La conseguenza è che si buttano risorse in progetti che non andrebbero continuati.
+
+? Distingui selezione avversa (Adverse Selection) e azzardo morale (Moral Hazard) con esempi militari.
+~ selezione avversa prima del contratto, hidden characteristics, azzardo morale dopo il contratto, hidden action hidden information, fornitore abbassa qualità, asimmetria informativa
+> La selezione avversa è una scelta sbagliata prima del contratto, perché il principale non conosce le caratteristiche dell'agente (hidden characteristics); esempio: un fornitore nasconde difetti di qualità durante la valutazione. L'azzardo morale è un comportamento scorretto dopo il contratto, perché il principale non può osservare l'agente (hidden action/information); esempio: il fornitore abbassa gli standard di qualità e servono più manutenzioni. Entrambi nascono dall'asimmetria informativa. Fanno salire i costi e richiedono controlli che generano costi di transazione.
+
+? Spiega la dipendenza dal percorso (Pfadabhängigkeit) e il lock-in con un esempio militare.
+~ decisioni passate limitano future, costi di cambio, lock-in, relazione consolidata, sistema d'aereo, manutenzione istruzione infrastruttura
+> La dipendenza dal percorso significa che decisioni passate limitano quelle future, perché cambiare costerebbe troppo; ne risulta un lock-in. Esempio: un sistema d'aereo, una volta scelto, determina per decenni manutenzione, istruzione e infrastruttura. Nel PPP i legami lunghi fanno sì che nel nuovo acquisto decida la relazione consolidata invece della tecnologia migliore (Arthur 1989). La conseguenza sono costi di cambio alti e un minore potere contrattuale dello Stato.
+
+? Spiega, come sintesi del corso, perché le istituzioni dell'esercito statale spingono gli attori verso inefficienza e rent seeking.
+~ isola di economia pianificata, istituzioni incentivi comportamento, politici pianificatori abitanti gruppi d'interesse combattenti, nessun diritto di proprietà, asimmetria informativa, rent seeking
+> L'esercito statale è un'isola di economia pianificata: senza prezzi, diritti di proprietà e concorrenza le sue istituzioni creano incentivi sbagliati. I politici decidono secondo la cassa e senza responsabilità, i pianificatori spendono a dicembre e trattengono prestazione, gli abitanti controllano solo indirettamente per l'asimmetria informativa, i gruppi d'interesse cercano rendite (offset, WEF) e i combattenti sono solo utenti. Poiché risultati cattivi derivano da regole cattive, il rimedio sta nel cambiare le istituzioni. Altrimenti inefficienza e rent seeking restano sistematici.

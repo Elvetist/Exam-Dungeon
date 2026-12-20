@@ -1,0 +1,1112 @@
+# Materia: Militärgeschichte I
+## Kapitel 1: Militärgeschichte und Krieg vor 1789 (VL 1)
+
+? Welcher Army Style nach Lynn entspricht den stehenden Berufsheeren des Absolutismus (Freiwillige + Söldner, lange Dienstzeit)?
+- Popular-Conscript
+- Aggregate-Contract
+* State-Commission
+- Mass-Reserve
+> State-Commission (Ende 16.–17. Jh.): stehende Heere im Frieden, im Krieg vergrössert; Vorbild Frankreich bis in die 1740er-Jahre, danach Preussen. Popular-Conscript (1789–1810) ist das Bürgerheer der Revolution.
+
+? Was kennzeichnet die Schlacht bei Leuthen (5.12.1757)?
+* Die «schiefe» Schlachtordnung: Gewicht auf einem Flügel gegen die feindliche Flanke
+- Zwei Kavallerieattacken, die in 90 Minuten alles entscheiden
+- Der erste massive Einsatz von Artillerie gegen österreichische Festungen
+- Der Angriff in Kolonnen mit Plänklern (ordre mixte)
+> Leuthen ist die «schiefe Schlacht», die «Musterschlacht» Friedrichs II. Die zwei Kavallerieattacken in rund 90 Minuten sind dagegen Rossbach (5.11.1757).
+
+? Was ermöglichte die «ordre mince» des 17./18. Jahrhunderts?
+- Den raschen Wechsel zwischen Linie und Kolonne während der Schlacht
+- Den Kampf der verbundenen Waffen Infanterie, Kavallerie und Artillerie
+- Das Vorgehen in aufgelöster Ordnung unter Ausnützung des Geländes
+* Das Salvenschiessen mit hoher Kadenz der in drei Gliedern aufgestellten Linieninfanterie
+> Mit dem Bajonett wird das Gewehr zur Schuss- und Stichwaffe; die ordre mince stellt die Linieninfanterie in drei Gliedern zum Salvenschiessen auf. Der Wechsel Linie/Kolonne ist die napoleonische ordre mixte.
+
+? Wo entsteht die Kriegsgeschichte als Analyse vergangener Kriege zur Führung künftiger?
+- In Frankreich (1751) mit der Ecole Militaire
+* In Österreich (1779, Joseph II.) und in Preussen (1816)
+- In der Schweiz (1878) an der ETH Zürich
+- In Deutschland (1895) mit Hans Delbrück
+> Die Kriegsgeschichte entsteht in Österreich (1779) und Preussen (1816): «Geschichte von Militärs für Militärs». Delbrück (Berlin 1895) und Rothpletz (ETH 1878) markieren dagegen den Übergang zum Universitätsfach Ende des 19. Jahrhunderts.
+
+?+ Welche Elemente gehören zu den oranischen Heeresreformen?
+* Mehr Feuerwaffen und kleinere Formationen
+- Allgemeine Wehrpflicht aller tauglichen Männer
+* Drill, Exerzieren und erstes Exerzierreglement für den Einzelnen (1608)
+* Stehendes Heer und Offiziersausbildung
+- Ordre mixte und Armeekorps
+> Die oranischen Reformen im Achtzigjährigen Krieg (Nieuwpoort 1600) bringen mehr Feuerwaffen, kleinere Formationen, Drill, stehendes Heer, Offiziersausbildung und ein Heer aus Landeskindern. Wehrpflicht und Armeekorps kommen erst mit der Französischen Revolution.
+
+?+ Welches sind Merkmale der Lineartaktik im 18. Jahrhundert?
+* Langsames Manövrieren im Schritt
+- Kampf der verbundenen Waffen
+* Deckung irrelevant, Ziel ist das Massenfeuer
+* Schlachten von 1–2 Tagen
+- Angriff in Kolonne mit vorausgehenden Plänklern
+> In der «Phase der Stabilität» kämpft man mit feuernden und vorrückenden Linien, im langsamen Schritt, ohne Rücksicht auf Deckung; Infanterie, Artillerie und Kavallerie kämpfen getrennt nebeneinander. Die Schlachten dauern 1–2 Tage.
+
+?+ Welche Aussagen zur Schlacht bei Rossbach (5.11.1757) sind richtig?
+* Zwei Attacken der preussischen Kavallerie zersprengen das feindliche Gros
+- Sie ist die «schiefe» Musterschlacht Friedrichs II.
+* Sie dauert rund 90 Minuten
+* Die Verluste betragen rund 10'000 gegen 550
+> Bei Rossbach (Siebenjähriger Krieg) versuchen Reichsarmee und Franzosen, die Preussen zu umfassen; zwei Kavallerieattacken zersprengen sie in rund 90 Minuten. Die schiefe Schlacht ist Leuthen.
+
+? Welcher Historiker formulierte 1996 das Modell der «Army Styles» (The Evolution of Army Style in the Modern West, 800–2000)?
+= Lynn|John A. Lynn|John Lynn|J. A. Lynn|J.A. Lynn
+> John A. Lynn unterscheidet sieben Styles; im Kurs werden Nr. 4–7 behandelt (State-Commission, Popular-Conscript, Mass-Reserve, Volunteer-Technical). In jeder Epoche gibt eine «paradigm army» den Takt vor.
+
+? Seit welchem Jahr besteht das preussische Kantonssystem?
+= 1733
+> Das preussische Kantonssystem ab 1733 ist ein Sonderfall im Zeitalter der Berufsheere des Absolutismus, die meist Söldner anwarben (Reislaufwirtschaft) und kaum eine Wehrpflicht kannten.
+
+? Wer wurde 1878 Professor für Kriegsgeschichte an der Militärabteilung der ETH Zürich?
+= Rothpletz|Emil Rothpletz|E. Rothpletz
+> Emil Rothpletz (ETH 1878) lehrte auch Strategie und Taktik. Mit Hans Delbrück (Berlin 1895) wird die Militärgeschichte Ende des 19. Jahrhunderts zum Universitätsfach.
+
+? Erklären Sie die Transformation der Streitkräfte vor den Französischen Kriegen.
+~ Reislauf und Söldner, oranische Heeresreformen, State-Commission stehendes Heer, Kantonssystem 1733, Lineartaktik und ordre mince, Leuthen 1757, Guibert und französische Reformen
+> Kontext: Absolutismus und Aufklärung; im 16. Jh. dominieren die Söldner (Reislauf), das Milizheer ist fast unbekannt. Die oranischen Reformen (Nieuwpoort 1600, Reglement 1608) bringen Drill, kleinere Formationen, Offiziersausbildung und stehendes Heer: Es entsteht der Style State-Commission (Freiwillige + Söldner, lange Dienstzeit; Preussen mit dem Kantonssystem 1733). Die Kampfführung folgt der Lineartaktik mit Bajonett und ordre mince, getrennten Waffen, Schlachten von 1–2 Tagen (Rossbach und Leuthen 1757). Nach der Niederlage im Siebenjährigen Krieg reformiert Frankreich (Guibert 1772, Ecole Militaire 1751, Edit de Ségur 1781, Gribeauval, Division ab 1759): Dies ist die Grundlage der militärischen Revolution nach 1789.
+
+? Erklären Sie das Modell der Army Styles von John A. Lynn für die Styles 4–7.
+~ State-Commission, Popular-Conscript 1789–1810, Mass-Reserve 1866–1905, Volunteer-Technical 1970–1995, paradigm army, Rekrutierung und Grösse
+> Lynn (1996) beschreibt typische Formen der Streitkräfte; eine paradigm army führt die Entwicklung an. State-Commission: stehende Heere aus Freiwilligen und Söldnern (Frankreich, dann Preussen). Popular-Conscript (1789–1810): Levée en masse und Wehrpflicht, Frankreich bis in die 1860er-Jahre, Höhepunkt des Bürgersoldaten. Mass-Reserve (1866–1905): allgemeine Wehrpflicht und Reserven, Millionenheere, Preussen/Reich bis 1918. Volunteer-Technical (1970–1995): gut ausgebildete Freiwillige, Elektronik, Modell USA nach der Abschaffung der Wehrpflicht 1973.
+
+? Beschreiben Sie die Entwicklung der Militärgeschichte als Disziplin vom 18. Jahrhundert bis heute.
+~ Kriegsgeschichte Österreich 1779 Preussen 1816, von Militärs für Militärs, Clausewitz Übung des Geistes, Delbrück und Rothpletz, nach 1945 verbannt, Neukonstituierung nach 1989 multiperspektivisch
+> Anfänglich analysiert die Kriegsgeschichte (Österreich 1779, Preussen 1816) vergangene Kriege zur Führung künftiger: Geschichte von Militärs für Militärs. Clausewitz sieht darin keine Regeln, sondern eine «Übung des Geistes». Ende des 19. Jahrhunderts wird sie Universitätsfach (Delbrück in Berlin 1895, Rothpletz an der ETH 1878). Nach 1945 wird sie aus den Universitäten verbannt (Diskreditierung des Militärischen, Friedensforschung als Gegenmodell); nach 1989 wird sie multiperspektivisch rehabilitiert, die Operationsgeschichte bleibt aber umstritten.
+
+? Beschreiben Sie die Lineartaktik des 18. Jahrhunderts anhand eines Beispiels.
+~ feuernde und vorrückende Linien, langsames Manövrieren, Massenfeuer, Deckung irrelevant, getrennte Waffen, Rossbach oder Leuthen 1757
+> Im 18. Jahrhundert, dem Zeitalter der Berufsheere des Absolutismus, kämpft die Infanterie in Linien zu drei Gliedern (ordre mince), die Salven schiessen und im langsamen Schritt vorrücken. Ziel ist das Massenfeuer, Deckung ist irrelevant, und die drei Waffen kämpfen getrennt; die Schlachten dauern 1–2 Tage. Beispiele: Rossbach (5.11.1757, zwei Kavallerieattacken, 90 Minuten) und Leuthen (5.12.1757, schiefe Schlachtordnung Friedrichs II.). Dieses System wird von der napoleonischen ordre mixte abgelöst.
+
+? Beschreiben Sie die Entwicklung der Gefechtsformationen vom 16. bis zum 18. Jahrhundert.
+~ gemischte Formationen Blank- und Feuerwaffen, spanischer Tercio, Treffen, oranische Reformen kleinere Formationen, Bajonett, ordre mince drei Glieder
+> Im 16. Jahrhundert besteht das Problem darin, Blank- und Feuerwaffen zu kombinieren (Dornach 1499). In der spanischen Ordonnanz (Tercio) schützen die Stangenwaffen die Feuerwaffen; danach setzt sich die Linearformation in mehreren Treffen durch (Weisser Berg 1620). Die oranischen Reformen führen kleinere Formationen und den Drill ein (1608). Im 17./18. Jahrhundert ermöglichen Bajonett und ordre mince in drei Gliedern das Salvenschiessen: Es entsteht die Lineartaktik.
+
+## Kapitel 2: Die Französischen Kriege 1792–1815 (VL 2)
+
+? Wann wurde in Frankreich die Wehrpflicht für Männer von 18 bis 25 Jahren eingeführt?
+- 14.7.1789
+- 20.9.1792
+* 23.8.1793
+- 10.11.1799
+> Die Wehrpflicht vom 23.8.1793 folgt auf die Levée en masse: Der Bürgersoldat erreicht seinen Höhepunkt («high point des Wehrsoldaten»). Der 20.9.1792 ist Valmy, der 14.7.1789 der Sturm auf die Bastille.
+
+? Was bezeichnet die «ordre mixte»?
+- Die Linieninfanterie in drei Gliedern mit Salvenschiessen
+* Den dynamischen Wechsel von Linie und Kolonne mit Plänklern während der Schlacht
+- Die Kombination von Söldnern und Wehrpflichtigen im selben Bataillon
+- Den getrennten Marsch der Armeekorps
+> Angriffskolonne und Plänkler bilden ein taktisches System: Die ordre mixte wechselt je nach Lage zwischen Linie und Kolonne. Drei Glieder mit Salven sind die ordre mince des 18. Jahrhunderts.
+
+? Warum ist die Kanonade von Valmy (20.9.1792) bedeutend?
+- Weil sie die blutigste Schlacht der Revolutionskriege war
+- Weil sie die erste Koalition beendete
+- Weil sie Napoleons erster Sieg war
+* Weil sie, militärisch unbedeutend (rund 500 Tote), eine enorme symbolische Wirkung hatte
+> Valmy ist ein typischer Prüfungsfehler: keine grosse Schlacht, sondern Symbol des national inspirierten Revolutionsheeres. Goethe war als einer der ersten «Kriegsberichterstatter» dabei.
+
+? Was legte das Edit de Ségur (1781) fest?
+- Die Öffnung des Offizierskorps für Leistung und Bildung
+* Dass nur Adlige mit Nachweis von vier Generationen direkt Offiziere der Infanterie und Kavallerie werden konnten
+- Die Gründung der Ecole Militaire Royale
+- Die Einführung der Wehrpflicht für alle tauglichen Männer
+> Das Edit de Ségur ist der Höhepunkt des Kampfes zwischen Leistung und Adelsprivileg im Offizierskorps. Artillerie (1720) und Genie (1748) hatten eigene Schulen, professionalisierten sich und blieben davon ausgenommen.
+
+?+ Welche Ideen vertritt Guibert im «Essai général de tactique» (1772)?
+* Eine patriotische Nationalmiliz
+* Leben aus dem Feindesland
+- Ein Berufssöldnerheer
+* Flexible Taktik mit Angriff in Kolonne
+- Starre Lineartaktik mit Salvenschiessen
+> Guibert will eine Milizarmee aller tauglichen Männer, taktisch flexibel, mit Kolonnenangriff, zahlenmässiger Überlegenheit und gezieltem Feuer. Seine Ideen werden zur Grundlage des Infanteriereglements von 1791.
+
+?+ Welches sind Merkmale der napoleonischen Kriegführung?
+* Getrennt marschieren der Korps und Vereinigung bei Gefechtsbeginn
+* Schwergewichtsbildung mit Angriff auf das Zentrum
+- Statische Verteidigung in Festungen
+* Kavallerieattacke als entscheidender Schlag
+- Schlachtführung nach Phasenlinien gemäss Zeitplan
+> Napoleon führt den Krieg beweglich und offensiv: getrennt marschierende Korps, Vereinigung zur Schlacht, Schwergewicht im Zentrum mit Umfassung der Flanken, Überraschung, Bataillon in Angriffskolonne und Kavallerie als «Hammer». Die Schlacht nach Phasenlinien ist die französische bataille conduite der 1930er-Jahre.
+
+?+ Welche Aussagen zum Russlandfeldzug 1812 entsprechen der Lektüre?
+* Borodino (7.9.1812) war ein Pyrrhussieg mit über 30'000 französischen Verlusten
+* Moskau wurde am 14.9. eingenommen und brannte vom 14. bis 18.9.
+- Moskau wurde im November erreicht und im Dezember angezündet
+- Bei Borodino fielen an einem Tag über 100'000 Mann
+* Der Rückzug begann Mitte Oktober
+> Die Notizen enthalten falsche Daten; laut Lektüre wurde Moskau am 14.9. eingenommen, Brand 14.–18.9., Rückzug Mitte Oktober, Borodino über 30'000 Verluste. Von der Hauptarmee kehrten nur rund 10'000 Mann zurück.
+
+? Wer gliederte ab 1790 die französische Armee in Divisionen?
+= Carnot|Lazare Carnot|L. Carnot
+> Unter Lazare Carnot erreichen die Divisionen bis zu 20'000 Mann (1792); Napoleon bildet danach die Armeekorps, selbständige «kleine Armeen» aller Waffen (2–3 Divisionen), und ab 1805 die Grande Armée mit 7–10 Korps.
+
+? In welchem Jahr wurde die «perfekte» Schlacht bei Austerlitz geschlagen?
+= 1805|2.12.1805|2. Dezember 1805
+> Bei Austerlitz (2.12.1805) täuscht Napoleon einen Rückzug vor, die Russen setzen nach und öffnen eine Lücke im Zentrum; Napoleon greift das Zentrum an und spaltet die österreichisch-russische Armee. Es folgt der Friede von Pressburg (26.12.1805).
+
+? Welcher Marschall, Sohn eines Küfers und im Dezember 1815 erschossen, ist das Beispiel für das leistungsorientierte napoleonische Offizierskorps?
+= Ney|Michel Ney|Marschall Ney|Maresciallo Ney
+> Michel Ney (1769–1815): 1788 Husar, bei Valmy, 1805 Korpskommandant, 1812 «letzter Franzose auf russischem Boden», bei Waterloo, wegen Hochverrats erschossen. Napoleon wollte talentierte Offiziere aus allen Gesellschaftsschichten.
+
+? Beschreiben Sie die napoleonische Kriegführung.
+~ Levée en masse und Bürgersoldat, Armeekorps, ordre mixte, getrennt marschieren vereint schlagen, Schwergewicht im Zentrum, Kavallerie entscheidender Schlag, Austerlitz 1805
+> Voraussetzungen: Levée en masse, Wehrpflicht 1793, national motivierte Bürgersoldaten (Popular-Conscript), junges und leistungsorientiertes Offizierskorps (Ney), Divisionen und Armeekorps (Carnot), bewegliche und standardisierte Artillerie. Die Kriegführung ist beweglich und offensiv: ordre mixte, getrennt marschieren und vereint schlagen, Schwergewicht mit Angriff auf das Zentrum und Umfassung, Überraschung, Kavallerie als entscheidender Schlag, Leben aus dem Land. Beispiele: Lodi 1796, Austerlitz 2.12.1805, Jena-Auerstedt 14.10.1806. Einordnung: Impulskriegführung; das Bürgerheer ersetzt das absolutistische Söldnerheer.
+
+? Erklären Sie die politische Revolution der Streitkräftebildung in Frankreich nach 1789.
+~ citoyen-soldat défenseur de la patrie, Levée en masse, nationale statt finanzielle Motivation, Wehrpflicht 23.8.1793, Divisionen und Korps, Offiziere nach Leistung
+> Mit dem Zusammenbruch der Monarchie (1789–92) und dem militärischen Druck von innen und aussen entsteht die Idee des citoyen-soldat als défenseur de la patrie. Die Levée en masse schafft ein Volksheer mit nationaler statt finanzieller Motivation (Valmy 20.9.1792 als Symbol); am 23.8.1793 folgt die Wehrpflicht (18–25 Jahre). Carnot gliedert in Divisionen, Napoleon in Armeekorps; das Offizierskorps öffnet sich der Leistung. Nach Lynn ist dies der Style Popular-Conscript (1789–1810), der den State-Commission ablöst.
+
+? Beschreiben Sie die französische Armee vor 1789 und ihre Reformen nach dem Siebenjährigen Krieg.
+~ Niederlage und Verwissenschaftlichung, Guibert 1772, Ecole Militaire 1751, Edit de Ségur 1781, Steinschlossgewehr 1777, Gribeauval-Geschütze, Division ab 1759
+> Nach der Niederlage im Siebenjährigen Krieg und im Geist der Aufklärung werden militärische Fragen diskutiert und verwissenschaftlicht. Guibert (1772) schlägt Nationalmiliz, Kolonne und Leben aus dem Feindesland vor (Reglement 1791). Die Offiziersausbildung wird professionalisiert (Ecole Militaire 1751), aber das Edit de Ségur (1781) reserviert die Stellen dem Adel. Technik: Steinschlossgewehr Mod. 1777 (max. 200 m, in Massen produziert) und Gribeauval-Geschütze (4–12 Pfünder); Division bereits ab 1759. Die folgenden Kriege bringen keine neuen Waffen, sondern Massenheer plus Massenproduktion.
+
+? Beschreiben Sie die Schlacht bei Austerlitz (2.12.1805) als Beispiel napoleonischer Kriegführung.
+~ dritte Koalition, vorgetäuschter Rückzug, Lücke im Zentrum, Angriff auf das Zentrum, Spaltung der feindlichen Armee, Friede von Pressburg
+> Im Dritten Koalitionskrieg (1805, nach Ulm und der Einnahme Wiens) lässt Napoleon Russen und Österreicher auf das Plateau vorrücken und täuscht den Rückzug des Gros nach Süden vor. Die Russen setzen nach und öffnen eine Lücke im Zentrum; Napoleon greift sie mit dem Schwergewicht an und spaltet die feindliche Armee. Die russischen Verluste übersteigen die französischen bei Weitem (laut Notizen über 10'000 Tote und 20'000 Gefangene). Es folgen Pressburg (26.12.1805) und 1806 das Ende des Heiligen Römischen Reiches: die «perfekte» Schlacht der Impulskriegführung.
+
+? Erklären Sie die Grenzen der napoleonischen Kriegführung anhand von Beispielen.
+~ Spanien Guerilla ab 1808, Russland 1812 Logistik, Borodino Pyrrhussieg, Rückzug und Verluste, Leipzig 1813, Waterloo 1815, Gegner kopieren das System
+> In Spanien verhindern der Volksaufstand vom Mai 1808 und die von den Briten unterstützte Guerilla eine dauerhafte Kontrolle. In Russland (1812) erringt die Armee bei Borodino (7.9.) nur einen Pyrrhussieg, nimmt Moskau (14.9.), muss sich aber Mitte Oktober zurückziehen: Von der Hauptarmee kehren rund 10'000 Mann zurück. Die Gegner kopieren das französische System: Völkerschlacht bei Leipzig (16.–19.10.1813, rund 600'000 Soldaten) und Waterloo (18.6.1815). Das System der raschen Impulse stösst an Logistik, Raum und Volkskrieg.
+
+## Kapitel 3: Der Amerikanische Bürgerkrieg 1861–1865 (VL 3)
+
+? Welche Formel verwendet die Vorlesung für die Massenkriegführung?
+- Berufsheer + Technik = Blitzkrieg
+* Volkskrieg + Industrialisierung = Massenkriegführung
+- Söldner + Eisenbahn = Abnützungskrieg
+- Wehrpflicht + Telegraf = begrenzter Krieg
+> Volkskrieg + Industrialisierung = Massenkriegführung: unbegrenzter Einsatz der Ressourcen, Sieg eher durch Abnützung als durch Entscheidungsschlachten, «Millionenheere» (Mass-Reserve nach Lynn).
+
+? Warum ist der Angriff auf Fort Stedman (25.3.1865) bedeutsam?
+- Es war die erste Schlacht mit Gatling-Maschinengewehren
+- Er markierte die Kapitulation Lees
+* Er erfolgte in drei Wellen und ist eine frühe Form des Stosstruppverfahrens
+- Es war der erste operative Eisenbahntransport
+> Bei Fort Stedman bahnen Pioniere und Scharfschützen den Weg, es folgen drei Kompanien in der Tiefe und dann die Infanterie: eine frühe Form des Stosstruppverfahrens von 1918. Lees Kapitulation erfolgt in Appomattox (9.4.1865).
+
+? Welches Geschoss kennzeichnet die gezogenen Gewehre mit einer Reichweite von 350–450 m?
+- Die Rundkugel
+- Die Repetierpatrone
+- Die Aufschlaggranate
+* Das Minié-Geschoss
+> Das gezogene Gewehr (Enfield P1853) verschiesst das Minié-Geschoss auf 350–450 m, aber noch 2–3 Schuss pro Minute. Patronen kennzeichnen Hinterlader und Repetierwaffen (Spencer, 14–20 Schuss/min).
+
+? Welche Abfolge der Wehrpflicht im Bürgerkrieg ist richtig?
+* Süden April 1862, Norden März 1863
+- Norden April 1861, Süden März 1862
+- Beide bereits 1861
+- Norden April 1862, Süden März 1863
+> Der Süden führt die Wehrpflicht im April 1862 ein (18–35, später 17–50), der Norden im März 1863. Der bezahlte Ersatzmann («rich man's war and poor man's fight») löst im Juli 1863 die New York Draft Riots aus.
+
+?+ Welche Auswirkungen hatte die gesteigerte Feuerkraft auf dem Schlachtfeld?
+* Auflösung der Formationen
+- Rückkehr zu farbigen Uniformen zur Erkennung
+* Eingraben
+* «Leeres Schlachtfeld»
+- Rückkehr zur Lineartaktik in drei Gliedern
+> Die Wirkungskette: Feuerkraft → aufgelockerte Formationen und Eingraben → leeres Schlachtfeld. Farbige Uniformen verschwinden, weil man nicht gesehen werden darf; die Kampfmotivation wird wichtiger.
+
+?+ Welche Potenzialverhältnisse Norden : Süden sind richtig?
+* Bevölkerung 2.5 : 1
+* Kohle 38 : 1
+- Baumwolle 25 : 1 zugunsten des Nordens
+* Feuerwaffen 32 : 1
+- Eisenbahnnetz 1 : 2
+> Der Norden dominiert bei Bevölkerung, Eisen (15:1), Kohle (38:1), Feuerwaffen (32:1) und Eisenbahnen (21'800 : 8'800 Meilen); der Süden nur bei der Baumwolle (1:25). Der Süden zieht jedoch 90 % der freien Männer ein, der Norden 44 %.
+
+?+ Welche Ereignisse nennt die Vorlesung als Wendepunkte des Krieges?
+* Die Emanzipationsproklamation nach Antietam (ab 1.1.1863)
+- Die erste Schlacht am Bull Run (1861)
+* Gettysburg und Vicksburg im Juli 1863
+- Die Kapitulation von Appomattox (1865)
+> Antietam (17.9.1862) beendet die Offensiven des Südens und ermöglicht die Emanzipationsproklamation: 1. Wendepunkt. Gettysburg (1.–3.7.1863) und Vicksburg (4.7.1863) sind der 2. Wendepunkt.
+
+? Mit welchem Begriff wird der Amerikanische Bürgerkrieg in den Theorien (Lynn, Totalisierung, militärische Revolutionen) bezeichnet?
+= Scharnierkrieg|Scharnier|hinge war|guerra cerniera
+> Der Bürgerkrieg ist ein Scharnierkrieg zwischen dem napoleonischen und dem industriellen Massenkrieg; er ist auch der blutigste Krieg der US-Geschichte.
+
+? Welcher konföderierte Kommandant ohne militärische Ausbildung wurde von seiner Kompanie zum Captain gewählt und führte 1865 faktisch das II. Korps?
+= Gordon|John B. Gordon|John Gordon|J. B. Gordon
+> John B. Gordon (1832–1904) steigt vom gewählten Captain zum Major General auf; Gründe: Talent und Charakter, gute Vorgesetzte (Rhodes, Lee) und Zeit zum Lernen. Er ist das Beispiel für das Kommandantenproblem in Massenheeren.
+
+? In welcher Schlacht (September 1863) wurde das I. konföderierte Korps mit der Eisenbahn als operatives Transportmittel verlegt?
+= Chickamauga|Schlacht bei Chickamauga|Schlacht von Chickamauga
+> Chickamauga zeigt die Eisenbahn als operatives Mittel: Operatives Tempo und Bedeutung der Logistik steigen, es entsteht die «operative» Führungsebene.
+
+? Erklären Sie die Entwicklung der Kriegführung durch den Amerikanischen Bürgerkrieg.
+~ Scharnierkrieg, Volkskrieg + Industrialisierung, Feuerkraft und Eingraben, Eisenbahn und Telegraf operative Ebene, Abnützung Overland und Sherman, Petersburg, Frage nach 1914
+> Der Bürgerkrieg ist ein Scharnierkrieg: Volkskrieg + Industrialisierung = Massenkriegführung. Gezogene Waffen und Hinterlader steigern die Feuerkraft → aufgelockerte Formationen, Eingraben, leeres Schlachtfeld (Petersburg 1864/65 ähnlich dem Stellungskrieg; Pickett's Charge bei Gettysburg mit über 50 % Verlusten). Eisenbahn und Telegraf erhöhen das Tempo und schaffen die operative Ebene (Chickamauga 1863). Mit Grant (1864) setzt sich die Abnützung statt der Entscheidungsschlacht durch (Overland Campaign, Shermans Marsch). Es bleibt die Frage: Wenn alles sichtbar war, warum die Überraschung von 1914?
+
+? Beschreiben Sie die Streitkräftebildung im Amerikanischen Bürgerkrieg.
+~ Problem des Aufwuchses, reguläre Armee 16'000, Freiwilligkeit und Offizierswahl, Kommandantenproblem Gordon, Wehrpflicht 1862/1863, befristete Dienstzeit, 2.1 Millionen gegen 880'000
+> Die USA hatten minimale Bundestruppen (rund 16'000 Reguläre) und Staatsmilizen: Das zentrale Problem ist der Aufwuchs. Ein Drittel der Offiziere geht in den Süden; es entsteht ein Freiwilligenheer mit Wahl der Offiziere (Volkskrieg), aber es braucht viele neue Kommandanten (Beispiel John B. Gordon). Zum Erhalt der Massenheere wird die Wehrpflicht eingeführt (Süden April 1862, Norden März 1863), mit bezahltem Ersatzmann und Draft Riots (1863); die befristete Dienstzeit lässt die Erfahrenen gehen. Insgesamt mobilisiert die Union rund 2.1 Mio., die Konföderation rund 880'000 Soldaten.
+
+? Beschreiben Sie die technische Entwicklung der Waffen im Bürgerkrieg und ihre taktischen Auswirkungen.
+~ glattläufige Muskete, gezogener Lauf und Minié-Geschoss, Hinterlader und Patronen 14–20 Schuss, gezogene Artillerie noch Direktschuss, Gatling, Eingraben und leeres Schlachtfeld
+> Man geht von der glattläufigen Muskete (< 300 m) zum gezogenen Gewehr mit Minié-Geschoss (350–450 m) und dann zu Hinterladern und Repetierwaffen mit Patronen über (Spencer, 14–20 Schuss/min). Die Artillerie wird leichter und stärker (Parrott, Whitworth bis 2560 m), schiesst aber noch im direkten Schuss; Maschinengewehre (Gatling ab 1862) werden wenig eingesetzt. Wirkung: Die Feuerkraft löst die Formationen auf, zwingt zum Eingraben und leert das Schlachtfeld. Beispiel: Petersburg/Richmond 1864/65 mit Gräben und Mörsern, Battle of the Crater (30.7.1864).
+
+? Erklären Sie Grants Abnützungsstrategie ab 1864 anhand von Beispielen.
+~ Grant Oberbefehlshaber März 1864, koordinierte Offensive aller Armeen, Overland Campaign Verluste 45 und 50 Prozent, Shermans Marsch zum Meer, Petersburg, Appomattox 1865
+> Im März 1864 wird Grant Oberbefehlshaber und koordiniert die Offensive aller Unionsarmeen: Statt die Entscheidungsschlacht zu suchen, nützt er den Gegner durch die Überlegenheit an Menschen und Material ab. In der Overland Campaign (4.5.–24.6.1864) verliert er 65'000 Mann (45 %), Lee 35'000 (50 %). Shermans Marsch zum Meer (15.11.–21.12.1864) verwüstet das Kernland des Südens mit psychologischer Wirkung. Die Belagerung von Petersburg (1864/65) führt zur Kapitulation Lees in Appomattox (9.4.1865).
+
+? Beschreiben Sie die wirtschaftliche Mobilisierung des Nordens und das Potenzialverhältnis zwischen Norden und Süden.
+~ Bevölkerung 2.5:1, Kohle 38:1 und Waffen 32:1, Seeblockade, Springfield 20'000 auf 200'000 Gewehre, Maschinen und Frauen, Exporte des Südens brechen ein
+> Der Norden hat die 2.5-fache Bevölkerung, die 38-fache Kohle und die 32-fache Menge an Feuerwaffen; der Süden hat Baumwolle und Rohstoffe, aber wenig Industrie. Die Seeblockade (wirksam ab 1863/64) lässt die Exporte des Südens auf 2 % (1864) einbrechen und führt zu Inflation. Der Norden mobilisiert die Wirtschaft: Die Springfield Armory steigert sich von 20'000 auf 200'000 Gewehre pro Jahr, und trotz 500'000 eingezogener Bauern wird 1862 dank effizienterem Transport, Maschinen und Frauenarbeit mehr Getreide produziert als 1859. Der Krieg entscheidet sich so durch industrielle Abnützung.
+
+## Kapitel 4: Kriege vor 1914 (VL 4)
+
+? Wie ist laut Trevor Dupuy das Verhältnis zwischen Kommandant und Generalstab?
+- Der Generalstab entscheidet, der Kommandant führt aus
+- Der Kommandant entscheidet nur im Frieden, im Krieg entscheidet der Generalstab
+* Der Kommandant entscheidet und befiehlt; der Generalstab sorgt dafür, dass die Entscheide rechtzeitig, fundiert und wirksam sind
+- Der Generalstab befasst sich nur mit Kartografie und Archiv
+> Dupuy (A Genius for War, 1977): Der Generalstab ist eine ausgewählte Gruppe militärischer Generalisten, die die Führung beim Planen, Leiten, Lenken, Koordinieren und Überwachen unterstützt. Der Entscheid bleibt beim Kommandanten.
+
+? Wann wurde der preussische Generalstab geschaffen?
+- 1733, mit dem Kantonssystem
+* 1808, in den Reformen nach 1806
+- 1870, vor dem Deutsch-Französischen Krieg
+- 1816, zusammen mit der Kriegsgeschichte
+> Nach der Niederlage von 1806 schafft Preussen Kriegsministerium, Generalstab (1808) und Kriegsakademie. Der Generalstab entwickelt sich vom Befehlsschreiber zum konzeptionellen Berater des Kommandanten.
+
+? Wie gewannen die Briten den Zweiten Burenkrieg (1899–1902)?
+- Mit der Entscheidungsschlacht am Spion Kop
+- Mit einer raschen Kavallerieoffensive
+- Mit der Belagerung von Port Arthur
+* Mit dem Unterdrückungskrieg gegen die Zivilbevölkerung (Blockhäuser, Konzentrationslager, verbrannte Erde)
+> Die Buren kämpfen vor allem defensiv und nützen das Gelände; die Briten siegen mit dem Blockhouse-System und der Internierung der Zivilbevölkerung, nicht mit einer Entscheidungsschlacht. Am Spion Kop (1900) brachen sogar die Briten den Kampf ab.
+
+? Was kennzeichnet die Schlacht bei Mukden (20.2.–10.3.1905)?
+* Eine Front von rund 140 km, japanische Umfassungsversuche und der russische Zusammenbruch
+- Der entscheidende japanische Seesieg
+- Eine viermonatige Belagerung
+- Die Kapitulation Napoleons III.
+> Mukden mit rund 400'000 Soldaten ist die bis dahin grösste Landschlacht an einem Ort und beendet die Landoperationen. Tsushima ist der Seesieg, Port Arthur die viermonatige Belagerung.
+
+?+ Welches sind Merkmale des Deutsch-Französischen Krieges 1870/71?
+* Initiative, Auftragstaktik und Angriffsdisziplin gleichen die bessere französische Bewaffnung aus
+* Deutsche Wehrpflichtarmeen schlagen das französische Berufsheer
+- Frankreich besitzt einen Generalstab mit klarem Führungsanspruch
+* Vom Generalstab geplanter Aufmarsch
+- Operative Erfolge mit sehr geringen taktischen Verlusten
+> Die deutschen Staaten kämpfen mit Wehrpflicht, Reserven und preussischem Generalstab; Frankreich hat ein Berufsheer ohne Friedensstruktur über dem Regiment. Die deutschen operativen Erfolge kosten aber hohe taktische Verluste (Gravelotte–St. Privat).
+
+?+ Welche «Kriegslehren» zogen die europäischen Armeen vor 1914?
+* Moral und Disziplin sind wichtiger als Technik
+* Man erwartet relativ kurze Kriege
+- Der Stellungskrieg wird die Regel sein
+* Die Feuerwirkung wird unterschätzt
+- Die Defensive ist der Offensive überlegen
+> Die Lehren: Offensive und Frontalangriff möglich und nötig, Moral vor Technik, Stellungskrieg als Ausnahme, Feuer unterschätzt, kurze Kriege; unbequeme Lehren werden der Geografie oder den tieferen Standards anderer Armeen zugeschrieben.
+
+?+ Welche Aufgaben hatte der preussische Generalstab?
+* Mobilmachungs- und Operationspläne
+* Landesaufnahme und Kartografie
+- Direkte Truppenführung anstelle des Kommandanten
+* Aus Fehlern lernen und Doktrin entwickeln
+- Lokale Rekrutierung der Wehrpflichtigen
+> Aufgaben: Nachrichten, Kartografie, Kriegsarchiv, Planung der Verschiebungen, Übungen, Mobilmachungs- und Operationspläne, aus Fehlern lernen, Ausbildung und Doktrin. Typisch war die Rotation zwischen Truppenkommando und Generalstab.
+
+? In welcher Schlacht (1./2.9.1870) kapitulierte die Armee MacMahons mit Napoleon III.?
+= Sedan|Schlacht bei Sedan|Schlacht von Sedan|Sedan 1870
+> Bei Sedan entscheiden Angriffe und Artillerie; die Kapitulation markiert das Ende der französischen Monarchie. Es folgen die Belagerung von Paris, der Franktireurkrieg und die Commune.
+
+? Welcher Historiker schrieb «Kriegsbild und Rüstung vor 1914» (1992) mit der Formel «das Unmögliche möglich machen»?
+= Storz|Dieter Storz|D. Storz
+> Für Storz hingen Macht und Einfluss der Kommandostellen von der Fähigkeit ab, Kriege rasch und zu tragbaren Kosten zu gewinnen; das Pflichtgefühl verbot es, den Krieg für undurchführbar zu erklären.
+
+? Wie viele Tote forderten die britischen Konzentrationslager im Zweiten Burenkrieg ungefähr?
+= 30000|30'000|30.000|30 000|dreissigtausend|30’000
+> Die Lager waren Teil des Unterdrückungskrieges; die schockierenden Zustände waren oft Folge von Gleichgültigkeit, und die rund 30'000 Toten waren nicht beabsichtigt.
+
+? Erklären Sie den preussischen Generalstab: Entstehung, Ausbildung, Aufgaben und Wirkung.
+~ Dupuy militärische Generalisten, Kommandant entscheidet, Reformen nach 1806 und Generalstab 1808, Kriegsakademie und Rotation, Moltke, Mobilmachungspläne, Einigungskriege
+> Das Wachstum der Armeen und Grossverbände macht die Planung komplexer; nach 1806 schafft Preussen den Generalstab (1808) und die Kriegsakademie. Nach Dupuy ist er eine ausgewählte Gruppe von Generalisten, die den Kommandanten unterstützt, der entscheidet. Die Offiziere kommen von der Kriegsakademie und rotieren zwischen Truppenkommando und Stab; Moltke prägt den Stil. Aufgaben: Nachrichten, Kartografie, Mobilmachungs- und Operationspläne, Übungen, Lehren aus Fehlern, Doktrin. Er ist das Erfolgsmodell der Einigungskriege (1870/71) und wird kopiert (Österreich, Schweiz), wirft aber das Problem des Primats zwischen Politik und Militär auf.
+
+? Beschreiben Sie den Deutsch-Französischen Krieg 1870/71: Streitkräftebildung und Kriegführung.
+~ französisches Berufsheer, deutsche Wehrpflicht und Reserve, preussischer Generalstab, Auftragstaktik, Gravelotte und Sedan 1870, Franktireurs, hohe taktische Verluste
+> Frankreich kämpft mit einem Berufsheer ohne Struktur über dem Regiment und ohne führenden Generalstab; die deutschen Staaten mit Wehrpflichtkontingenten und Reserven, koordiniert vom preussischen Generalstab. Die deutsche Kriegführung ist eine strategisch-operative Offensive mit geplantem Aufmarsch; das bessere französische Gewehr wird durch Initiative, Auftragstaktik und überlegene Artillerie ausgeglichen. Beispiele: Gravelotte–St. Privat (18.8.1870, Wellen mit enormen Verlusten) und Sedan (1./2.9.1870, Kapitulation MacMahons und Napoleons III.). Nach Sedan nehmen Franktireurkrieg und Commune den Volkskrieg vorweg, Bezugspunkt für 1914.
+
+? Erklären Sie die «Kriegslehren» vor 1914 und die systemischen Denkbarrieren.
+~ Offensive möglich und nötig, Moral vor Technik, Stellungskrieg Ausnahme, Feuer unterschätzt, kurze Kriege, Lehren der Geografie zugeschrieben, Storz
+> Aus den Kriegen 1870–1905 folgern die europäischen Armeen, dass Offensive und Frontalangriff möglich und nötig sind und Moral und Disziplin mehr zählen als Technik (Schweiz: «Moral, Moral, Moral»). Der Stellungskrieg (Port Arthur, Petersburg) wird als Ausnahme abgetan, das Feuer unterschätzt, kurze Kriege erwartet. Unbequeme Lehren des Burenkrieges oder des Russisch-Japanischen Krieges werden der Geografie oder Armeen tieferen Niveaus zugeschrieben. Storz erklärt: Die Kommandostellen mussten rasche Siege versprechen und «das Unmögliche möglich machen». Dies bereitet den Schock von 1914 vor.
+
+? Beschreiben Sie den Zweiten Burenkrieg (1899–1902).
+~ Burenmilizen gegen britische Berufstruppen, Spion Kop 1900, Gelände und individuelle Initiative, aufgelockerte Formationen, Blockhäuser, Konzentrationslager 30'000 Tote, Unterdrückungskrieg
+> Burenmilizen kämpfen gegen britische Berufstruppen; die Buren bleiben fast nur in der Verteidigung, nützen Gelände, aufgelockerte Formationen und individuelle Initiative mit teils modernen Waffen. Am Spion Kop (23./24.1.1900) scheitert ein britischer Nachtangriff im Artillerie- und Präzisionsgewehrfeuer. Die Briten siegen mit dem Blockhaussystem und dem Unterdrückungskrieg (Konzentrationslager, verbrannte Erde, rund 30'000 Tote). Man bezweifelt, dass die Lehren für Europa gelten.
+
+? Beschreiben Sie den Russisch-Japanischen Krieg 1904/05 und die Lehren, die die Europäer daraus zogen.
+~ japanische Offensive, Port Arthur Belagerung vier Monate, Mukden 1905 Front 140 km, Tsushima, hohe Verluste, Moral, Port Arthur Ausnahme
+> Japan führt mit Preussen als Vorbild eine strategisch-operative Offensive; die Russen bleiben fast nur in der Verteidigung. Port Arthur fällt nach viermonatiger Belagerung; bei Mukden (20.2.–10.3.1905) bringen Umfassungen und Angriff auf breiter Front die Russen auf rund 140 km Front zum Zusammenbruch; Tsushima entscheidet zur See. Die Erfolge kosten hohe Verluste. Die Lehren (Beispiel Schweiz): Moral entscheidend, Offensive mit disziplinierten Truppen möglich, Bewegungskrieg; Port Arthur «klare Ausnahme».
+
+## Kapitel 5: Erster Weltkrieg 1914–1916 (VL 5)
+
+? Was sah der Schlieffen-Moltke-Plan vor?
+* Zuerst Frankreich über das neutrale Belgien schlagen (Gewicht auf dem rechten Flügel), dann Russland
+- Zuerst Russland schlagen, dann im Westen verteidigen
+- Eine Frontaloffensive in Elsass-Lothringen
+- Einen Verteidigungskrieg an beiden Fronten
+> Der Plan wollte den Zweifrontenkrieg vermeiden, indem zuerst Frankreich geschlagen würde; der Einmarsch in Belgien brachte Grossbritannien am 4.8.1914 in den Krieg. Die Offensive in Elsass-Lothringen ist der französische Plan XVII.
+
+? Welche Grossmacht führte die Wehrpflicht erst 1916 ein?
+- Russland
+- Österreich-Ungarn
+- Italien
+* Grossbritannien
+> Nach 1871 gilt die Wehrpflicht in allen Hauptstaaten, mit den Ausnahmen USA und Grossbritannien. Die BEF war eine Mischung aus Berufsheer, Territorials und Freiwilligen; die britische Wehrpflicht kommt 1916.
+
+? Was drückt die Formel von 1915 «l'artillerie conquiert, l'infanterie occupe» aus?
+- Dass die Infanterie angreifen muss, ohne auf die Artillerie zu warten
+* Dass man in der Offensive nicht mit Infanterie ohne Artillerie angreift
+- Dass die Artillerie auf die Infanteriebataillone verteilt werden soll
+- Dass die Kavallerie die entscheidende Waffe bleibt
+> Im Grabenkrieg von 1915 braucht die Offensive die Artillerie zum Erobern, die Infanterie besetzt; ungelöst war das Problem, wie die beiden Waffen zu koordinieren sind.
+
+? Warum war die Schlacht an der Somme (1916) für die BEF ein Desaster?
+- Wegen Mangels an Artillerie und Munition
+- Wegen eines deutschen Überraschungsangriffs
+* Wegen der starren Planung: Befehl von 57 Seiten, Zeitplan, Anpassungen verboten, Feind als irrelevant betrachtet
+- Wegen des Einsatzes schlecht ausgebildeter Stosstruppen
+> Van Creveld nennt sie «one of the most thoroughly organised battles in history»: Der Krieg galt als planbar, Funk war ungeeignet, die Kommandanten ab Bataillon aufwärts waren hinten. Die Kontrolle endete mit den Telegrafenleitungen.
+
+?+ Welches sind Merkmale der «offensive à outrance» von 1914?
+* Schützenlinie trotz verstärkter Artillerie
+* Kaum Zusammenarbeit der Waffen
+- Elastische Verteidigung in der Tiefe
+* Suche nach der Entscheidungsschlacht
+- Infiltration mit kleinen Stosstrupps
+> Greenhalgh: zu viele schlecht ausgebildete und schlecht geführte Männer, ohne Artillerie und Aufklärung. Die höchsten Verluste des Krieges entstanden in den ersten Monaten; die Lehre war, dass der Krieg wie im 19. Jahrhundert nicht mehr funktionierte.
+
+?+ Welche Schlachten gehören zu den Materialschlachten von 1916?
+* Verdun
+* Somme
+- Tannenberg
+* Brussilow-Offensive
+- Marne
+> 1916 ist das Jahr der Materialschlachten: Verdun (21.2.–18.12.), Somme (1.7.–18.11.), Isonzo, Brussilow-Offensive (4.6.–20.9.). Marne und Tannenberg sind von 1914.
+
+?+ Welche Aussagen zur russischen Armee 1914 sind richtig?
+* Die Wehrpflicht lastete vor allem auf den Bauern (85 %)
+* Ein bis zwei Drittel der Soldaten waren Analphabeten
+- Sie verfügte über viele Unteroffiziere aus dem Mittelstand
+* Man fürchtete die «russische Dampfwalze»
+- Sie hatte das dichteste Eisenbahnnetz Europas
+> Russland mobilisierte 12–16 Mio. Mann, aber mit ineffizienter Praxis, wenigen Unteroffizieren (kaum Mittelstand), spärlichen Eisenbahnen und ohne nationale Identität.
+
+? Welche Schlacht im September 1914 stoppte den deutschen Vormarsch im Westen?
+= Marne|Marneschlacht|Schlacht an der Marne|bataille de la Marne|Marna
+> Die Marneschlacht (5.–12.9.1914) liess den Schlieffenplan scheitern; es folgten der «Wettlauf zum Meer» und eine Front von der Schweizer Grenze bis zur Nordsee.
+
+? In welcher Schlacht im August 1914 schloss Hindenburg die russische 2. Armee ein?
+= Tannenberg|Schlacht bei Tannenberg|Schlacht von Tannenberg
+> Tannenberg (26.–31.8.1914), gefolgt von den Masurischen Seen, zeigte, dass im Osten der Bewegungskrieg noch möglich war.
+
+? Wie viele Seiten umfasste der britische Befehl für die Schlacht an der Somme?
+= 57|siebenundfünfzig
+> Der Befehl von 57 Seiten legte alles nach Zeitplan fest; die Kommunikation lief nur von unten nach oben, und Anpassungen waren verboten.
+
+? Beschreiben Sie die Streitkräftebildung 1914 (Mass-Reserve).
+~ Wehrpflicht nach 1871 Ausnahmen USA und GB, Millionenheere, Reserven und Landwehr 25 Jahre, Division und Pferde, Reich Kader für den Aufwuchs, Unterschiede zwischen Staaten, keine Erfahrung mit Grossverbänden
+> Bevölkerungswachstum, Industrie und Eisenbahnen (290'000 km) ermöglichen Millionenheere: der Style Mass-Reserve. Nach 1871 haben alle Hauptstaaten ausser USA und GB die Wehrpflicht: Berufsoffiziere, Wehrpflichtige 2–3 Jahre, Reservisten und Landwehr, Dienstpflicht von rund 25 Jahren, aber keine Erfahrung mit Grossverbänden. Die Division (16–21'000 Mann, über 4000 Pferde) trägt das Gefecht. Unterschiede: Das Reich nützt das aktive Heer als Kader für den Aufwuchs (rund 13 Mio. im Dienst); Frankreich hat ein republikanisches Wehrpflichtheer; GB nur die BEF und Wehrpflicht 1916; Russland oft analphabetische Bauern; Österreich-Ungarn ein vielsprachiges Heer. Alle halten dennoch vier Jahre durch.
+
+? Erklären Sie, warum die offensive à outrance 1914 scheiterte und welche Folgen dies hatte.
+~ Entscheidungsschlacht und Moral, Schützenlinie, verstärkte Artillerie, geringe Zusammenarbeit der Waffen, enorme Verluste, Marne 1914, Eingraben und Munitionskrise
+> Die Armeen ziehen mit den Vorkriegslehren in den Krieg: Moral und Angriff vor Technik, Suche nach der Entscheidungsschlacht. Sie greifen in Schützenlinien und dichten Formationen gegen Maschinengewehre und verstärkte Artillerie an, fast ohne Zusammenarbeit der Waffen; schlecht ausgebildete Männer, ohne Aufklärung. Die Verluste sind schon in den ersten Monaten enorm; an der Marne (5.–12.9.1914) scheitert der deutsche Plan. Ende 1914 graben sich alle ein, und die Munitionskrise bricht aus: Der Krieg wie im 19. Jahrhundert funktioniert nicht mehr, man geht zum Stellungskrieg über.
+
+? Beschreiben Sie den Grabenkrieg von 1915.
+~ Jahr der Gewöhnung und Experimente, halten was man halten kann, Artillerie erobert Infanterie besetzt, neue Mittel Gas und Stacheldraht, Logistik Munition und Kommandanten hinten, Kriegswirtschaft
+> 1915 ist das Jahr der Gewöhnung und der Experimente, noch ohne neue Doktrin; alle stellen auf Kriegswirtschaft um. In der Verteidigung gilt «halten, was man halten kann»; im Angriff keine Infanterie ohne Artillerie («l'artillerie conquiert, l'infanterie occupe»), doch die Koordination bleibt ungelöst. Es kommen Stacheldraht, Stahlhelme, Maschinengewehre, Gas und Minenwerfer. Die Logistik ändert sich: Rund zwei Drittel des Nachschubs sind Munition, Ersatzteile und Baumaterial; die Kommandanten rücken immer weiter nach hinten in grosse Hauptquartiere. Beispiele: Neuve Chapelle, Gorlice-Tarnów, Gallipoli.
+
+? Beschreiben Sie die Schlacht an der Somme (1916) als Beispiel britischer Kriegführung.
+~ Krieg als planbar betrachtet, Befehl von 57 Seiten, Zeitplan, Kommunikation nur von unten, Starrheit, Feind irrelevant, Desaster, Kontrolle bis zu den Telegrafenleitungen
+> 1916, im Jahr der Materialschlachten, greift die BEF an der Somme an (1.7.–18.11.), ausgehend von der Vorstellung, der Krieg sei planbar. Der Befehl umfasst 57 Seiten; Funk funktioniert nicht, also folgt alles einem Zeitplan, und die Kommunikation läuft nur von unten nach oben. Anpassungen sind verboten, die Kommandanten ab Bataillon aufwärts bleiben hinten, und der Feind gilt als irrelevant: Das Ergebnis ist ein Desaster. Einordnung: Der Maschinenkrieg verlangt zentrale Planung, aber die Kontrolle endete mit den Telegrafenleitungen; bei Verdun suchen die Deutschen und dann die Franzosen andere Ansätze.
+
+? Beschreiben Sie den Aufmarsch 1914 und die Zwischenbilanz 1914–1916.
+~ minutiöse Planung eines kurzen Krieges, Eisenbahn zentral aber starr, 1168 Wagen pro Korps, Kommunikationsproblem, Scheitern der Pläne, keine Wunderwaffe, vom Stellungskrieg zum Bewegungskrieg
+> Die Deutschen planen minutiös einen kurzen Krieg; die Eisenbahn ist zentral, aber starr, ab dem Endbahnhof wird mit mehr Material als je zuvor zu Fuss marschiert (1168 Wagen pro Korps gegenüber 457 im Jahr 1870). Ein enormes Kommunikationsproblem lässt alle Vorkriegspläne scheitern (Marne 1914). Die Bilanz 1914–16: Neue Möglichkeiten schaffen neue Probleme, es gibt keine Wunderwaffe, bis zu 10 % der Bevölkerung stehen in Uniform. Das zu lösende Problem ist der Übergang vom Stellungskrieg zum Bewegungskrieg.
+
+## Kapitel 6: Erster Weltkrieg 1917/18 (VL 6)
+
+? Bis zu welcher Tiefe reichte die deutsche elastische Verteidigung?
+- 300 m
+- 1000 m
+* 3000 m
+- 30 km
+> Die Tiefenverteidigung gliedert sich in Vorfeldzone, Grosskampfzone und rückwärtige Kampfzone, bis zu 3000 m tief; die vordersten Linien sind dünn.
+
+? Wer formulierte das britische Verfahren «Bite and Hold» (25.3.1915)?
+* Rawlinson
+- Pétain
+- Nivelle
+- Foch
+> Rawlinson: ein Stück der feindlichen Linie «abbeissen» (wie bei Neuve Chapelle) und gegen Gegenangriffe halten, wobei mindestens doppelt so hohe Verluste zugefügt werden; erfordert viel Artilleriemunition.
+
+? Was war der «schwarze Tag des deutschen Heeres»?
+- Das Scheitern der Frühjahrsoffensive am 21.3.1918
+- Der Waffenstillstand vom 11.11.1918
+* Die Schlacht bei Amiens vom 8.8.1918
+- Die Kapitulation von Caporetto
+> Bei Amiens führen die Alliierten «inter-arms battles» mit materieller Überlegenheit (über 1000 Panzer und 1700 Flugzeuge). Caporetto (Oktober 1917) war dagegen ein Sieg der Mittelmächte.
+
+? Was kennzeichnet Pétains neue französische Angriffsdoktrin (1917)?
+- Rasche und brutale Entscheidungsschlachten nach dem Muster von 1916
+- «Gladiatorische» Elitedivisionen für den Durchbruch
+- Massenangriffe ohne Artillerievorbereitung
+* Begrenzte Offensiven mit Pausen und keinem Ziel, das nicht unter Artillerieschutz gehalten werden kann
+> Nach dem Scheitern Nivelles und den Meutereien setzt Pétain auf Methode, Ausbildung, Rotation der Divisionen, Artillerie zur Zerstörung und Niederhaltung (Flandern: 893 Geschütze auf 7 km). Das Verfahren funktioniert relativ gut gegen die elastische Verteidigung.
+
+?+ Welches sind Merkmale der deutschen Stosstrupps von 1918?
+* Aufgelockerte, tief gegliederte und von vorne geführte Formationen
+* Infiltration, die Stützpunkte umgeht, statt sie zu erobern
+- Vorgehen in dichten, ausgerichteten Wellen
+* Spezialbewaffnung wie Maschinenpistolen
+- Systematische Besetzung jedes eroberten Grabens
+> Die Stosstrupps (Hptm Willy Rohr) verbinden Feuer und Stoss mit Auftragstaktik und Überraschung; sie erobern nicht, sondern bahnen den Weg und stossen so weit wie möglich vor, um die Nervenzentren zu treffen.
+
+?+ Aus welchen Zonen besteht die deutsche elastische Verteidigung in der Tiefe?
+* Vorfeldzone
+* Grosskampfzone
+- Sturmzone
+* Rückwärtige Kampfzone
+> In der Grosskampfzone hat der Angreifer keine Artillerieunterstützung und keine Verbindungen mehr und wird von Gegenangriffen getroffen (offensive Verteidigung); es entscheidet die Feuerkraft, nicht die Zahl, und die Initiative bleibt beim Verteidiger.
+
+?+ Warum war die deutsche Frühjahrsoffensive (21.3.–18.7.1918) eine strategische Niederlage?
+* Ungenügende Logistik, fast ohne Motorisierung
+* Zu ausgedehnte Front und erschöpfte Truppen
+- Mangel an ausgebildeten Stosstrupps
+* Hohe Verluste und zu langsame Artillerie
+- Die Alliierten verfügten bereits über die perfekte elastische Verteidigung
+> Die Offensive erzielt anfangs enorme Geländegewinne (taktischer Erfolg), aber die Alliierten sind getroffen, nicht geschlagen; «Hat sich das deutsche Heer selbst verblutet?». Die Alliierten hatten die Tiefenverteidigung nur teilweise kopiert.
+
+? Welcher deutsche Oberst wird wegen des kurzen, überraschenden und präzisen Feuers von 1918 «Begründer des modernen Artillerieschiessens?» genannt?
+= Bruchmüller|Georg Bruchmüller|G. Bruchmüller
+> Bruchmüller nützt präzise Berechnungen, Gasgranaten, Feuerwalze und Niederhaltung der feindlichen Artillerie; die Koordination Infanterie–Artillerie bleibt dennoch problematisch.
+
+? Welcher Hauptmann führte das erste deutsche «Sturmbataillon»?
+= Rohr|Willy Rohr|W. Rohr
+> Die ersten Versuche mit Stosstrupps gehen auf August 1914 in den Argonnen zurück; Rohr entwickelt das Verfahren, das 1918 zur Angriffsdoktrin wird.
+
+? Wer wurde im April 1918 alliierter Generalissimus?
+= Foch|Ferdinand Foch|F. Foch
+> Bis 1918 führten die Alliierten einen «Parallelkrieg»; nach dem Supreme War Council (Herbst 1917) und der deutschen Offensive koordiniert Foch als Generalissimus.
+
+? Erklären Sie, wie man zwischen 1914 und 1918 vom Stellungskrieg zum Bewegungskrieg überging.
+~ offensive à outrance 1914, Artillerie erobert 1915, Materialschlachten und Somme 1916, elastische Verteidigung und Nivelle 1917, Pétain und Bite and Hold, Stosstrupps und Bruchmüller 1918, inter-arms battles Amiens
+> 1914 scheitert die offensive à outrance, und man gräbt sich ein; 1915 gilt «l'artillerie conquiert, l'infanterie occupe»; 1916 bringt die Materialschlachten (Somme: Planung ohne Kommunikation). Ab Dezember 1916 gehen die Deutschen zur elastischen Verteidigung in der Tiefe über, an der die Nivelle-Offensive (April 1917) scheitert. Die Alliierten antworten mit dem Verfahren Pétain, dem britischen Bite and Hold und einer niederhaltenden Artillerie. 1918 greifen die Deutschen mit Stosstrupps, Bruchmüller-Feuer und Auftragstaktik an (Frühjahrsoffensive: taktischer Erfolg, strategische Niederlage). Die Alliierten siegen mit inter-arms battles (Amiens 8.8.1918): Es entsteht der moderne Waffenverbund (Stachelbeck).
+
+? Erklären Sie die deutsche elastische Verteidigung in der Tiefe und das Scheitern der Nivelle-Offensive.
+~ Dezember 1916 Grundsätze, Verluste minimieren, Zonen bis 3000 m, Gegenangriffe offensive Verteidigung, Siegfriedstellung 1917, Nivelle April 1917 scheitert, Meutereien
+> Ende 1916 geben die Deutschen den Grundsatz «halten, was man halten kann» auf, um die Verluste zu minimieren (Grundsätze für die Führung in der Abwehrschlacht, Dez. 1916), und ziehen sich in die Siegfriedstellung zurück (Frühjahr 1917). Die Verteidigung gliedert sich in Vorfeld-, Grosskampf- und rückwärtige Zone bis 3000 m: In der Grosskampfzone verliert der Angreifer Artillerie und Verbindungen und wird im Gegenangriff getroffen; es entscheidet die Feuerkraft. Nivelle (16.4.–9.5.1917) sucht eine Entscheidungsschlacht nach Art von 1916, ohne sich anzupassen, und scheitert mit enormen Verlusten; es folgen die Meutereien und Pétains vorsichtige Wende.
+
+? Beschreiben Sie die neue deutsche Angriffsdoktrin von 1918.
+~ Stosstrupps aufgelockerte Formationen von vorne geführt, Infiltration, Bruchmüller kurzes und präzises Feuer, Feuerwalze und Gas, Auftragstaktik und Dezentralisierung, command gegen management, Frühjahrsoffensive 21.3.1918
+> Um vor dem Eintreffen der AEF zu siegen, verbindet das Reich drei Elemente. Infanterie: Stosstrupps (Rohr) in aufgelockerten und tiefen Formationen, von vorne geführt, mit Spezialbewaffnung, die unter Umgehung der Stützpunkte infiltrieren. Artillerie: Bruchmüller mit kurzem, überraschendem und präzisem Feuer, Gas und Feuerwalze. Führung: Auftragstaktik, Dezentralisierung und Improvisation von unten, das Gegenteil des britischen Managements. In der Frühjahrsoffensive (21.3.1918) erzielt sie grosse taktische Gewinne, scheitert aber strategisch an Logistik, Verlusten und ausgedehnter Front.
+
+? Beschreiben Sie die Entwicklung des Luftkrieges im Ersten Weltkrieg.
+~ Luftaufklärung wichtigste Aufgabe, Feuerleitung, Jagdflieger und Luftherrschaft, vom Einzelkämpfer zur Staffel, Erfindung und Gegenerfindung, strategische Bombardierung Trenchard psychologische Wirkung
+> Von rund 200 Flugzeugen pro Nation vor dem Krieg steigt die Zahl 1918 an der Westfront auf 8000, schneller und spezialisierter (Erfindung und Gegenerfindung, Synchronisierung mit dem Propeller 1915). Die wichtigste Aufgabe ist die Luftaufklärung mit Fotografie und Feuerleitung; für die Infanterie auch Versorgung und «fliegende Artillerie». Die Jagdflieger kämpfen um die Luftherrschaft: Von den Duellen von 1916 geht man zur Staffel über. Die strategische Bombardierung (Trenchard) zerstört wenig, hat aber grosse psychologische Wirkung und lässt die Fliegerabwehr entstehen.
+
+? Erklären Sie Stachelbecks These vom systemischen Waffenverbund als Ergebnis des Ersten Weltkrieges.
+~ Infanterie Artillerie Panzer zusammen, vom Stosstrupp zu kombinierten Operationen, automatische Waffen ersetzen den Menschen, Stosstrupps statt Massenangriff, Professionalisierung und Motivation, qualifizierter Einzelkämpfer
+> Für Stachelbeck markiert der Erste Weltkrieg den Beginn des modernen systemischen Waffenverbunds: Infanterie, Artillerie und Panzer wirken zusammen, vom Stosstrupp bis zu kombinierten Operationen zu Land, in der Luft und zur See. Automatische Waffen ersetzen den Menschen im Gefecht, und das Stosstruppverfahren ersetzt den Massenangriff. Dies erfordert Professionalisierung und Motivation: Der Infanterist wird zum hochqualifizierten Einzelkämpfer. Beispiele sind die Stosstrupps von 1918 und die alliierten inter-arms battles (Amiens); dies ist die Grundlage der Kriegführung im Zweiten Weltkrieg.
+
+## Kapitel 7: Die Zwischenkriegszeit (VL 7)
+
+? Welcher Autor formuliert das «modern system of force employment»?
+- Liddell Hart
+- Frieser
+* Biddle
+- Doughty
+> Stephen Biddle (Military Power, 2004): Seit 1900 beherrscht die zunehmende Letalität das Schlachtfeld; seit 1918 verringern die Armeen ihre Exponiertheit durch Deckung, Verschleierung, Zerstreuung, Niederhalten, Manöver kleiner Einheiten und Waffenverbund.
+
+? Welche Abfolge beschreibt die Phasen der sowjetischen Tiefen Operation?
+- Aufklärung → Schockbombardierung → Panzervorstoss → Nachrücken der Infanterie
+- Basen → Guerilla → konventioneller Krieg
+- Direct defense → deliberate escalation → general nuclear response
+* Taktischer Durchbruch → Staffelwechsel → Stoss in die Tiefe
+> Die Tiefe Operation erweitert den taktischen Durchbruch mit einer neuen Staffel zum operativen Durchbruch; die Luftwaffe trifft Reserven und Infrastruktur in der Tiefe, Luftlandetruppen vervollständigen das Bild. Die erste Abfolge ist das Schema des «Blitzkriegs».
+
+? Was bezeichnet die französische Doktrin der «bataille conduite»?
+- Den selbständigen Einsatz von Panzerdivisionen in der Tiefe
+* Eine streng gelenkte Schlacht, in Etappen zwischen Phasenlinien nach Zeitplan
+- Eine Überraschungsoffensive durch schwieriges Gelände
+- Den Bewegungskrieg mit Initiative der unteren Führer
+> Doughty: Die bataille conduite war für unvollständig ausgebildete Reservisten gedacht. Mit der Maginot-Linie (ab 1930) drückt sie die französische Wende zur Defensive aus; 1940 äussert sie sich als «Reaktion statt Aktion».
+
+? An welchem Ort in der UdSSR betrieb die Reichswehr geheim eine Panzerschule?
+* Kama
+- Lipezk
+- Kursk
+- Charkow
+> Die geheime Zusammenarbeit mit der UdSSR umfasste die Panzerschule Kama und die Fliegerschule Lipezk, um die Beschränkungen von Versailles zu umgehen.
+
+?+ Welches sind taktische Elemente von Biddles «modern system»?
+* Deckung und Verschleierung
+* Zerstreuung
+- Massenkonzentration auf schmaler Front
+* Niederhalten
+- Salvenschiessen in Linie
+> Auf taktischer Stufe: Deckung, Verschleierung, Zerstreuung, Niederhalten, selbständiges Manöver kleiner Einheiten und Waffenverbund; auf operativer Stufe: Tiefe, Reserven und differenzierte Konzentration.
+
+?+ Welche sowjetischen Denker sind mit der Tiefen Operation und der operativen Kunst verbunden?
+* Alexander Swetschin
+* Wladimir Triandafillow
+- J.F.C. Fuller
+* Georgi Isserson
+- Hans von Seeckt
+> Swetschin (Strategija, 1926/27) prägt die «operative Kunst», Triandafillow (1929) und Isserson (1932/37) entwickeln das Konzept, Tuchatschewski fördert es. Fuller ist Brite, Seeckt führt die Reichswehr.
+
+?+ Welche Aussagen zur deutschen Entwicklung in der Zwischenkriegszeit sind richtig?
+* Die Reichswehr war ein hochwertiges Kaderheer von 100'000 Mann
+* Das Reglement «Führung und Gefecht der verbundenen Waffen» (F.u.G.) setzte auf den taktischen Waffenverbund
+- Ab 1930 baute sie eine defensive Befestigungslinie an der Westgrenze
+* Guderian konzipierte die Panzerdivisionen als selbständiges Mittel des operativen Angriffs
+- Der Panzer wurde als blosse Unterstützungswaffe auf die Infanterie verteilt
+> Unter Seeckt wird die Reichswehr ein Kaderheer ohne demokratische Verankerung; in den 1930er-Jahren machen Guderian, Volckheim und Lutz den Panzer zum Zentrum, die übrigen Waffen in seinem Dienst: «Stosstrupps im operativen Massstab». Die Maginot-Linie ist französisch.
+
+? Wer prägte den Begriff der «operativen Kunst»?
+= Swetschin|Svechin|Svečin|Alexander Swetschin|Alexander Svechin|Aleksandr Svečin|Svecin
+> Alexander Swetschin führt ihn in Strategija (1926/27) ein; die operative Kunst wird zur Grundlage der sowjetischen Doktrin der Tiefen Operation.
+
+? Welcher Krieg wird als «Labor des künftigen Krieges» bezeichnet (Legion Condor, sowjetische Panzer)?
+= Spanischer Bürgerkrieg|Spanien|Bürgerkrieg in Spanien|Spanischer Buergerkrieg|guerra civile spagnola|guerre d'Espagne
+> Im Spanischen Bürgerkrieg (1936–39) erproben Deutschland, Italien und die UdSSR Mittel und Methoden; bei Brunete (1937) überwiegen jedoch Stellungskämpfe mit Infanterieangriffen.
+
+? Ab welchem Jahr baute Frankreich die Maginot-Linie?
+= 1930
+> Die Maginot-Linie (ab 1930) markiert den Übergang zu einer defensiven Strategie, bestimmt durch die Verlusterfahrung des Ersten Weltkrieges und durch Sparzwänge.
+
+? Vergleichen Sie die Landkriegsdoktrinen Frankreichs, der UdSSR und Deutschlands in der Zwischenkriegszeit.
+~ Frankreich defensiv Maginot-Linie, bataille conduite, Panzer als Unterstützung, UdSSR Tiefe Operation und operative Kunst, Deutschland Reichswehr und F.u.G., Panzerdivisionen Guderian, Rolle des Panzers taktisch oder operativ
+> Die Schlüsselfrage ist, ob der Panzer Unterstützungswaffe (taktisch) oder selbständige Waffe (operativ) ist. Frankreich, geprägt von den Verlusten des Ersten Weltkrieges, wird defensiv (Maginot ab 1930) mit der bataille conduite für Reservisten; de Gaulles operative Panzerwaffe setzt sich nicht durch. Die UdSSR entwickelt die voll operative Doktrin der Tiefen Operation (Swetschin, Triandafillow, Isserson, Tuchatschewski): Durchbruch, Staffelwechsel, Stoss in die Tiefe. Deutschland geht vom Kaderheer der Reichswehr aus (Seeckt, F.u.G., Kama/Lipezk) und schafft mit Guderian Panzerdivisionen als Stosstrupps im operativen Massstab. GB experimentiert (Fuller, Liddell Hart, 1934), bricht aber ab. Ergebnis: französische Niederlage 1940, Bagration 1944.
+
+? Erklären Sie die sowjetische Doktrin der Tiefen Operation.
+~ Swetschin operative Kunst, Triandafillow Isserson Tuchatschewski, taktischer Durchbruch, Staffelwechsel und operativer Durchbruch, Stoss in die Tiefe, Luftwaffe und Luftlandetruppen, Bagration 1944
+> In den 1920er/30er-Jahren suchen die sowjetischen Denker (Swetschin mit dem Begriff der operativen Kunst, Triandafillow, Isserson, gefördert von Tuchatschewski) eine Antwort auf den Stellungskrieg in den weiten Räumen. Die Tiefe Operation sieht einen taktischen Durchbruch vor, dann den Staffelwechsel, der ihn zum operativen Durchbruch erweitert, schliesslich den Stoss in die Tiefe; die Luftwaffe zerstört Reserven und Infrastruktur, und Luftlandetruppen wirken im Rücken. Sie ist die erste voll entwickelte Doktrin des beweglichen Krieges auf operativer Stufe. Sie wird in der Operation Bagration (1944) angewendet und im Kalten Krieg weiterentwickelt (OMG).
+
+? Erklären Sie Stephen Biddles These vom «modern system of force employment».
+~ zunehmende Letalität seit 1900, Exponiertheit verringern, Deckung Verschleierung Zerstreuung Niederhalten, Manöver kleiner Einheiten, Waffenverbund, Tiefe Reserven differenzierte Konzentration
+> Biddle (2004) vertritt die These, dass seit etwa 1900 die zunehmende Letalität der Waffen die bestimmende Tatsache des Schlachtfeldes ist: Die Armeen müssen ihre eigene Exponiertheit verringern. Seit 1918 tun sie dies mit dem modern system: taktisch Deckung, Verschleierung, Zerstreuung, Niederhalten, selbständiges Manöver kleiner Einheiten und Waffenverbund; operativ Tiefe, Reserven und differenzierte Konzentration. Die Wurzeln liegen in den Stosstrupps und der Tiefenverteidigung von 1917/18. Sie erklärt, warum siegt, wer die Kräfte gut einsetzt, nicht nur, wer mehr Material hat.
+
+? Beschreiben Sie die politische und militärische Lage nach dem Ersten Weltkrieg.
+~ Pariser Vorortverträge und 14 Punkte Wilsons, Selbstbestimmung und Gewalt ohne Ende, Völkerbund überforderter Garant, Siegerbund, Dolchstosslegende, Trauma und Revanchismus, Freikorps
+> Die Pariser Vorortverträge (nicht nur Versailles, 28.6.1919) folgen teilweise den 14 Punkten Wilsons, doch hinter einer liberalen Fassade geht die Machtpolitik weiter; die Selbstbestimmung erzeugt vor allem in Osteuropa Gewalt ohne Ende. Der Völkerbund ist ein überforderter Garant, dem vorgeworfen wird, ein Siegerbund zu sein; das Reich tritt 1926 bei und 1933 aus. In Deutschland nähren Dolchstosslegende und Kriegstrauma den Revanchismus; die Freikorps erleben Entgrenzung der Gewalt (Berlin 1919, Kapp-Putsch 1920).
+
+? Beschreiben Sie den Russischen und den Spanischen Bürgerkrieg als Beispiele des Krieges in der Zwischenkriegszeit.
+~ Russland Gewaltraum 1917–1922, Eisenbahn Kavallerie Panzer in weiten Räumen, 10 Millionen Tote, Gründung der UdSSR 1922, Spanien Labor, Legion Condor und sowjetische Panzer, Brunete 1937 Stellungskämpfe
+> Der Russische Bürgerkrieg (1917–22) verwandelt Russland in einen Gewaltraum: ausländische Interventionen, weisse Offensiven und roter Gegenangriff, Polnisch-Sowjetischer Krieg 1920 und Gründung der UdSSR am 30.12.1922. Man kämpft beweglich mit Eisenbahn, Kavallerie und Panzern in weiten Räumen; mit rund 10 Mio. Toten ist er ein extremes Beispiel ideologischer Gewalt. Der Spanische Bürgerkrieg (1936–39) ist das «Labor des künftigen Krieges» mit der Legion Condor und den sowjetischen Panzern. Bei Brunete (1937) dominieren jedoch Stellungskämpfe mit Infanterieangriffen und Luftunterstützung bis zur Erschöpfung.
+
+## Kapitel 8: Zweiter Weltkrieg in Europa 1939–1942 (VL 8)
+
+? Wo erfolgte der entscheidende Durchbruch im Westfeldzug 1940?
+- An der Maginot-Linie, an einem Tag durchbrochen
+- In Belgien, am Albertkanal
+* Bei Sedan, mit dem Übergang über die Maas
+- Bei Dünkirchen, an der Kanalküste
+> Die Panzerdivisionen durchqueren die Ardennen und brechen bei Sedan an der Maas durch, an der Nord-Süd-Nahtstelle der französischen Front. Die Maginot-Linie wurde umgangen, nicht durchbrochen: ein typischer Fehler.
+
+? Was zeigt Frieser (Blitzkrieg-Legende) zu den Kräfteverhältnissen 1940?
+- Eine klare deutsche Überlegenheit an Panzern und Flugzeugen
+* Eine quantitative und qualitative deutsche Unterlegenheit
+- Ein perfektes Gleichgewicht zwischen beiden Seiten
+- Eine deutsche Überlegenheit nur bei der Infanterie
+> Die Deutschen hatten in fast allen Bereichen weniger; entscheidend waren Führung, Tempo, Infanterie mit Stosstrupptaktik, Pioniere und Luftwaffe. Laut Olsansky war der Schlüssel die Qualität der Infanteriedivisionen.
+
+? Welche Lehre zieht man aus dem Unternehmen Weserübung (April 1940)?
+* Die Luftherrschaft zählt mehr als die Seeherrschaft
+- Amphibische Operationen ohne Luftwaffe sind am wirksamsten
+- Die deutsche Marine wird zur entscheidenden Waffe
+- Die Besetzung Norwegens erfordert wenige Truppen
+> Weserübung ist eine kombinierte Operation von Marine, Luftwaffe (Fallschirmjäger) und Heer an 14 Landungspunkten zur Sicherung des Eisenerzes. Die Kriegsmarine verliert an Handlungsfähigkeit, und die Besetzung bindet 350'000 Mann.
+
+? Wie viel Zeit sah die Weisung Nr. 21 (18.12.1940) für die Entscheidung gegen die UdSSR vor?
+- 4–8 Monate
+- 1 Jahr
+- 2 Wochen
+* 4–8 Wochen
+> Barbarossa war ein geplanter Blitzkrieg: die Sowjetarmee westlich von Düna und Dnjepr in 4–8 Wochen vernichten, danach säubern. Im Winter 1941/42 kehrte der Stellungskrieg zurück.
+
+?+ Welche Phasen gehören laut Folie zum Ablauf des «Blitzkriegs»?
+* Aufklärung am Boden und in der Luft
+* Schockbombardierungen der Schlüsselziele
+- Staffelwechsel mit neuen Armeen
+* Panzervorstoss mit Pionieren, Sturmgeschützen und motorisierter Infanterie
+- Luftlandungen in der Tiefe
+> Ablauf: Aufklärung → Schockbombardierungen → Panzervorstoss → Nachrücken der Infanterie. Der Staffelwechsel gehört zur sowjetischen Tiefen Operation.
+
+?+ Welche Elemente gehören zum rassenideologischen Vernichtungskrieg im Osten?
+* Der Kommissarbefehl
+* Der Kriegsgerichtsbarkeitserlass
+- Der Plan Challe
+* Das Hungerkalkül gegenüber Bevölkerung und Gefangenen
+- Die Directive #4
+> Mit dem Reichenau-Befehl, dem Wagner-Heydrich-Abkommen, dem Kriegsgerichtsbarkeitserlass und dem Kommissarbefehl beteiligt sich die Wehrmacht am Verbrechen; die Einsatzgruppen sind die Haupttäter. Rund 2 Mio. sowjetische Kriegsgefangene verhungerten in den ersten Monaten.
+
+?+ Welches waren Gründe für die französische Niederlage 1940?
+* Schwerfällige und langsame Führung
+* Doktrin «Reaktion statt Aktion; Initiative unerwünscht»
+- Französische zahlenmässige Unterlegenheit bei den Panzern
+* Mittel im entscheidenden Moment nicht eingesetzt
+- Maginot-Linie frontal durchbrochen
+> Ausserdem: neue Technik nicht verstanden, deutsche Pläne nicht erkannt, Moral. Die reaktive Doktrin erinnert an die bataille conduite der 1930er-Jahre.
+
+? Wie heisst der deutsche Plan für den Westfeldzug 1940 (Vorstoss durch die Ardennen)?
+= Sichelschnitt|Sichelschnittplan|Sichelschnitt-Plan|Sichelschnitt Plan|colpo di falce|coup de faucille
+> Vom «Schlieffenplan 2.0» geht man zum Sichelschnitt über: überraschender Vorstoss durch die Ardennen, um die französisch-britischen Armeen in Flandern zu vernichten, in zwei Phasen (Fall Gelb und Fall Rot).
+
+? Wie hiess die Evakuierungsoperation aus Dünkirchen?
+= Dynamo|Operation Dynamo|Unternehmen Dynamo|opération Dynamo|Operazione Dynamo
+> Nach dem umstrittenen Haltebefehl wurden 216'000 Briten und 123'000 Franzosen evakuiert: Die BEF wurde vertrieben, blieb aber intakt.
+
+? Welcher Faktor war der wichtigste Erfolgsfaktor der britischen Verteidigung in der Battle of Britain?
+= Radar|das Radar|der Radar|radar
+> Die Luftwaffe scheiterte am Mangel an strategischer Bomberkapazität und an der begrenzten Reichweite der Jäger; das Radar war der Hauptfaktor der Verteidigung. Die Angriffe auf die Städte ab 6.9.1940 stärkten den britischen Willen.
+
+? Was war der «Blitzkrieg»? Diskutieren Sie ihn anhand des Westfeldzugs 1940.
+~ deutsche Unterlegenheit nach Frieser, Sichelschnitt durch die Ardennen, Durchbruch bei Sedan an der Maas, Panzer-Flugzeug-Gespann, Initiative der Panzergenerale, Einkesselung Dünkirchen, keine geplante Doktrin
+> Der «Blitzkrieg» verbindet Aufklärung, Schockbombardierungen, Panzervorstoss und Nachrücken der Infanterie; Merkmale sind die Panzerdivision, das Gespann Panzer–Flugzeug, Kesselschlachten, Tempo und Überraschung. 1940 sind die Deutschen unterlegen (Frieser), aber mit dem Sichelschnitt durchqueren sie die Ardennen und brechen bei Sedan an der Maas durch, dank Infanterie mit Stosstrupptaktik, Pionieren und Luftwaffe. Die Panzergenerale (Rommel, Guderian) handeln aus eigener Initiative und erreichen am 20. Mai den Kanal; die Einkesselung bei Dünkirchen bleibt unvollständig (Dynamo). Das Fragezeichen der Folie und Frieser zeigen, dass der Blitzkrieg das Ergebnis der Feldzüge war, keine geplante Doktrin.
+
+? Beschreiben Sie die deutsche Aufrüstung 1933–1939 und das Problem des Aufwuchses.
+~ von 100'000 Mann auf 3.7 Millionen, Infanteriedivisionen von 7 auf 86, Offizierskorps von 4000 auf 22'600, gesenkte Kriterien, Heterogenität und Qualitätsverlust, Hauptproblem jedes Aufwuchses
+> Ab 1933 wächst die Wehrmacht von 100'000 Mann ohne Flugzeuge und Panzer auf 3.7 Mio. (1939), rund 4300 Flugzeuge, 3200 Panzer und 86 mobilisierte Infanteriedivisionen. Das Offizierskorps wächst von 4000 auf 22'600 (Bedarf 99'000): Die Kriterien werden gesenkt, Unteroffiziere befördert, ehemalige Offiziere reaktiviert und Polizisten und Österreicher übernommen. Die Folge sind Heterogenität und Qualitätsverlust, das Hauptproblem jedes Aufwuchses. Lehre nach Olsansky: Eine Armee lässt sich im Bedarfsfall nicht rasch vergrössern; die Leistung der Wehrmacht bleibt dennoch beachtlich.
+
+? Beschreiben Sie das Unternehmen Barbarossa und den Vernichtungskrieg im Osten (1941/42).
+~ Weisung Nr. 21 geplanter Blitzkrieg 4–8 Wochen, qualitativer Höhepunkt des Heeres, Kommissarbefehl, Einsatzgruppen, Hungerkalkül und Gefangene, Taifun und sowjetische Gegenoffensive, Rückkehr des Stellungskrieges
+> Die Ostfront ist der entscheidende Kriegsschauplatz und ein Krieg zweier totalitärer Regime. Barbarossa (Weisung Nr. 21, 18.12.1940) sieht die Entscheidung in 4–8 Wochen vor; das Heer ist auf seinem qualitativen Höhepunkt, materiell aber kaum stärker als 1940 (viele erbeutete französische Fahrzeuge). Es ist ein Vernichtungskrieg: Kommissarbefehl, Kriegsgerichtsbarkeitserlass, von der Wehrmacht unterstützte Einsatzgruppen, Hungerkalkül (rund 2 Mio. tote sowjetische Kriegsgefangene). Nach den Grenzschlachten, Leningrad und Kiew bleibt das Unternehmen Taifun gegen Moskau (30.9.–5.12.1941) stecken; die sowjetischen Gegenoffensiven ab 27.11.1941 bringen den Stellungskrieg zurück.
+
+? Beschreiben Sie den Luftkrieg 1939–1942.
+~ Luftwaffe Unterstützungswaffe des Heeres, Rotterdam 1940, britischer Entscheid 15.5.1940, Battle of Britain und Radar, moral bombing ohne Wirkung, Trenchard Mitchell Harris, Casablanca und bombing around the clock
+> Die Luftwaffe ist vor allem eine Unterstützungswaffe des Heeres, bombardiert aber Warschau und Rotterdam (14.5.1940); am 15.5.1940 entscheidet sich das britische War Cabinet für die strategische Bombardierung. In der Battle of Britain (10.7.–31.10.1940) scheitert die Luftwaffe am Mangel an strategischen Bombern und Langstreckenjägern, während das Radar die Verteidigung stützt; das moral bombing auf London und Coventry wirkt nicht. Die Väter der strategischen Bombardierung sind Trenchard, Mitchell und Harris (Flächenbombardierungen). Mit Casablanca (1943), Langstreckenbombern und «bombing around the clock» entsteht die alliierte Offensive.
+
+? Beschreiben Sie den Polenfeldzug 1939 und das Unternehmen Weserübung 1940.
+~ Fall Weiss Zange an der Weichsel, sowjetischer Einmarsch 17.9., fehlendes polnisches Schwergewicht, Überlegenheit im Gefecht der verbundenen Waffen, Kriegsverbrechen, Weserübung Eisenerz, kombinierte Operation, Luftherrschaft
+> In Polen (Fall Weiss, September 1939) führen die Deutschen eine Zangenoperation beidseits der Weichsel; ab 17.9. marschiert auch die UdSSR ein. Sie siegen dank des fehlenden Schwergewichts der zu weit ausgedehnten polnischen Verteidigung, des aggressiven Manövers, der Luftunterstützung und der Überlegenheit im Gefecht der verbundenen Waffen; schon hier werden Kriegsverbrechen begangen (Katyn auf sowjetischer Seite). Mit Weserübung (April 1940) besetzt Deutschland Dänemark und Norwegen wegen des Eisenerzes, in einer kombinierten Operation an 14 Landungspunkten mit Kämpfen bis Narvik. Lehre: Die Luftherrschaft zählt mehr als die Seeherrschaft.
+
+## Kapitel 9: Zweiter Weltkrieg in Asien 1937–1945 (VL 9)
+
+? Warum war die Schlacht bei Midway (4.–6.6.1942) wichtig?
+- Die USA verloren dort vier Flugzeugträger
+* Japan verlor vier Flugzeugträger mit Piloten und Mechanikern, und seine Offensivkraft wurde gebrochen
+- Sie markierte das Ende des Pazifikkrieges
+- Es war die erste Schlacht mit japanischem Radar
+> Dank der Entschlüsselung (MAGIC) versenken die USA vier japanische Flugzeugträger und verlieren einen. Midway entschied aber nicht allein: Es folgte die Abnützung bei Guadalcanal, und der Sieg kam aus Produktion, Logistik und Strategie.
+
+? Was bezeichnet die Strategie des Island Hopping?
+- Alle Inseln nacheinander erobern
+- Nur die japanischen Hauptinseln bombardieren
+* Starke Stützpunkte umgehen und von der Versorgung abschneiden, schwache als Sprungbrett nehmen
+- Nur auf den grössten Inseln landen
+> Das Island Hopping neutralisiert starke japanische Stützpunkte, ohne sie anzugreifen, und macht die eroberten schwachen zu Basen für den nächsten Sprung; die Lektüre nennt es den «Blitzkrieg des Pazifiks».
+
+? Wo kämpfte das Gros der Kaiserlich Japanischen Armee (IJA)?
+- Im Pazifik gegen die USA
+- In Burma gegen die Briten
+* In China
+- In der Mandschurei gegen die UdSSR
+> Es ist ein typischer Fehler zu glauben, die IJA habe vor allem gegen die USA gekämpft; die Marine dagegen hatte die USA als Priorität.
+
+? Wie viele Ausbildungsstunden hatten die Piloten 1945?
+* USA 545 h, Japan 90 h
+- USA 305 h, Japan 700 h
+- USA 90 h, Japan 545 h
+- Beide rund 300 h
+> 1941 waren die japanischen Piloten besser ausgebildet (700 h gegenüber 305), 1945 hatte sich das Verhältnis umgekehrt: Zeichen des japanischen Niedergangs ab 1944.
+
+?+ Welches sind Merkmale der Kaiserlich Japanischen Armee?
+* Seishin: Wille und Geist gelten als entscheidend
+* Direkte Loyalität zum Kaiser und Bereitschaft zu sterben
+- Zahlreiche Panzerdivisionen
+* Doktrin von Angriff, Überraschung, Tempo und Manöver
+- Starke Artillerie und Fliegerabwehr
+> Die IJA (Wehrpflicht ab 1873, rund 6 Mio. bis 1945) war eine Infanteriearmee mit «Eastern ethics, Western science»; es fehlten Panzerdivisionen, Panzerabwehr, Fliegerabwehr und Funk, was aber gegen manche Gegner irrelevant war.
+
+?+ Welche Elemente kennzeichnen den japanischen «Blitzkrieg» von 1941/42?
+* Kleine nächtliche amphibische Landungen an unverteidigten und weit auseinanderliegenden Punkten
+* Umfassungen mit leichten Kräften
+- Konzentrierte schwere Artillerie für den Durchbruch
+* Nutzung eroberter Flugplätze
+- Panzerdivisionen in der Tiefe
+> Die Japaner zerstören feindliche Flugzeuge und Schiffe, nützen eroberte Flugplätze und umgehen den Widerstand mit höchstens 4 Divisionen pro Operation. Der Mythos der «geborenen Dschungelkämpfer» ist falsch: Viele kamen aus China.
+
+?+ Welches waren Probleme Japans im Pazifikkrieg?
+* «Keine Strategie» als Grundproblem
+* Rivalität Heer/Marine und Doppelentwicklungen
+- Eine überlegene standardisierte Massenproduktion
+* Die Schlachtschiffe wurden noch als zu wichtig betrachtet
+- Ein Übermass an Radar
+> Ausserdem: Starrheit, Vernachlässigung von Verteidigung, Nachrichtendienst, Handelskrieg und Logistik; auf Qualität und Handarbeit ausgerichtete Produktion, verspätete Innovation (Radar).
+
+? In welcher Schlacht 1939 schlug die Rote Armee die IJA mit dem Waffenverbund?
+= Nomonhan|Chalchin Gol|Khalkhin-Gol|Khalkhin Gol|Halhin Gol|Chalchyn Gol|Khalkhin-Gol/Nomonhan
+> Bei Nomonhan setzt die Rote Armee schwere Mittel im Waffenverbund ein und schlägt die IJA, trotz jahrelanger japanischer Vorbereitung gegen die UdSSR.
+
+? Welcher Seetheoretiker vertrat die Entscheidungsschlacht der Schlachtflotten (The Influence of Seapower upon History)?
+= Mahan|Alfred Thayer Mahan|A. T. Mahan|A.T. Mahan
+> Der Erste Weltkrieg enttäuschte diese Doktrin; in der Zwischenkriegszeit war der Flugzeugträger die Neuerung, und 1943 ging die US Navy von der Schlachtschiffflotte zu den Task Forces über («Mahan who?»).
+
+? Wie heisst die von den USA in Serie gebaute Flugzeugträgerklasse?
+= Essex|Essex-Klasse|Essex Klasse|Essex class|classe Essex
+> Die Bauzeiten sanken von 33 auf 15 Monate; die USA hatten insgesamt 151 Flugzeugträger, und ihre Zahl wurde zum Massstab der Seemacht.
+
+? Warum verlor Japan den Pazifikkrieg?
+~ keine Strategie, Selbstüberschätzung und Yamamoto, IJA vor allem in China, Produktion und Logistik der USA, Flugzeugträger und Task Forces, Pilotenausbildung, Drea und Evans/Peattie
+> Japan greift wegen der Rohstoffe an und erzielt grosse Anfangserfolge (Pearl Harbor 7.12.1941, Singapur 15.2.1942), überschätzt aber die eigenen Kräfte, wie Yamamoto befürchtet hatte. Es hatte eine Infanteriearmee, die vor allem in China gebunden war, keine Gesamtstrategie, Rivalität Heer/Marine und eine nicht auf Abnützung ausgelegte Produktion. Die USA wachsen enorm (16 Mio. im Dienst, 151 Flugzeugträger, Task Forces) und rücken nach Midway und Guadalcanal mit dem Island Hopping vor. Drea: Die Alliierten dachten, manövrierten und kämpften besser; Evans/Peattie: entscheidend war die Fähigkeit, enorme Mengen an Material zu produzieren, zu transportieren und einzusetzen. Die Atombombe war wichtig, aber allein nicht entscheidend.
+
+? Beschreiben Sie die Streitkräftebildung und die Doktrin der Kaiserlich Japanischen Armee.
+~ Wehrpflicht 1873 und Losverfahren, Loyalität zum Kaiser, Seishin, Eastern ethics Western science, Angriff Überraschung Tempo Manöver, Infanteriearmee ohne Panzerdivisionen, brutale Ausbildung
+> Die IJA entsteht ab 1868; die Wehrpflicht von 1873 (2 Jahre plus Reserve, Los für die Tauglichsten) führt bis 1945 zu rund 6 Mio. Soldaten. Die Soldaten schulden dem Kaiser direkte Loyalität und sind bereit zu sterben; die Ausbildung spiegelt Hierarchie, Selbstdisziplin und «präventive» Gewalt. Das Motto «Eastern ethics, Western science» und das Seishin machen Wille und Geist zum entscheidenden Faktor. Die Doktrin setzt auf Angriff, Überraschung, Tempo und Manöver, ohne Defensive; die Armee ist eine Infanteriearmee ohne Panzerdivisionen und mit wenig Artillerie und Funk. Das genügte in China und 1941/42, nicht gegen die materielle Macht der USA.
+
+? Erklären Sie den Wandel des Seekrieges von Mahan zu den Flugzeugträgern.
+~ Holz und Wind zu Stahl und Motor, Mahan Entscheidungsschlacht, Enttäuschung im Ersten Weltkrieg, Flugzeugträger Neuerung der Zwischenkriegszeit, Midway, Task Forces 1943, Zahl der Flugzeugträger Massstab der Macht
+> Bis 1918 geht der Seekrieg vom Holz zum Stahl und vom Wind zum Motor über; Mahans Doktrin sieht die Entscheidungsschlacht der Flotten vor, aber der Erste Weltkrieg enttäuscht. In der Zwischenkriegszeit ist der Flugzeugträger die Neuerung, vor allem von den «Newcomern» Japan und USA entwickelt (1941: Japan 9 Flugzeugträger, USA 7). Midway (1942) und Guadalcanal zeigen das Gewicht der Flugzeugträger und der Abnützung. 1943 gibt die US Navy die Schlachtschiffflotte zugunsten der Task Forces auf; mit der Essex-Klasse und 151 Flugzeugträgern wird ihre Zahl zum Massstab der Seemacht.
+
+? Beschreiben Sie die alliierte Strategie im Pazifik von 1942 bis 1945.
+~ doppelter Vormarsch MacArthur und Nimitz, Island Hopping, U-Boot-Krieg, Golf von Leyte, B-29 von den Marianen, nächtliche Bombardierung der Städte, Hiroshima und Nagasaki, Kapitulation
+> Ab 1942 rücken die Alliierten auf zwei Achsen vor: MacArthur im Südwestpazifik und Nimitz im Zentralpazifik, mit Rivalität, aber auch Erfolgen. Mit dem Island Hopping umgehen sie starke Stützpunkte und nehmen schwache (Marianen 1944); der U-Boot-Krieg trifft den Handel, und bei Leyte (Oktober 1944) wird die japanische Flotte geschlagen. Ab November 1944 gehen die B-29 von den Marianen von Tagesangriffen auf die Industrie zu Nachtangriffen auf die Städte über (60 % der 60 grössten Städte niedergebrannt). Es folgen Hiroshima (6.8.) und Nagasaki (9.8.1945), August Storm und die Kapitulation (15.8., Unterzeichnung 2.9.1945).
+
+? Beschreiben Sie die Phasen des Krieges in Asien von 1937 bis 1945.
+~ Krieg gegen China ab Marco-Polo-Brücke 1937, Nanking, Eroberungsrausch Pearl Harbor und Singapur, Patt Korallenmeer Midway Guadalcanal, Gegenoffensiven und Island Hopping, Luftkrieg und Atombomben
+> Phase I: Krieg gegen China ab der Marco-Polo-Brücke (7.7.1937), mit Nanking und einer bis 1944 fast unbeweglichen Front, dazu die Niederlage bei Nomonhan (1939). Phase II: «Eroberungsrausch» von Pearl Harbor (7.12.1941) bis Singapur (15.2.1942) und Niederländisch-Indien. Phase III: Patt mit Korallenmeer, Midway (Juni 1942) und der Abnützungsschlacht um Guadalcanal (1942/43). Phase IV: alliierte Gegenoffensiven mit Island Hopping, Leyte (1944), B-29-Bombardierungen, Hiroshima und Nagasaki und Kapitulation im August/September 1945. Der «Messy War» lässt sich nicht auf Pearl Harbor reduzieren.
+
+## Kapitel 10: Zweiter Weltkrieg in Europa 1942–1945 (VL 10)
+
+? Was war die sowjetische Operation «Uranus» (ab 18.11.1942)?
+* Die Einkesselung der deutschen 6. Armee in Stalingrad
+- Die deutsche Sommeroffensive in Richtung Kaukasus
+- Die Verteidigung Moskaus
+- Die Offensive gegen die Heeresgruppe Mitte 1944
+> Uranus schliesst die 6. Armee ein, die am 2.2.1943 kapituliert. Der Fall Blau (28.6.1942) war die deutsche Sommeroffensive, Bagration (1944) die Offensive gegen die Heeresgruppe Mitte.
+
+? Worin unterschied sich die Operation Bagration (1944) vom Modell der Tiefen Operation?
+- Sie nützte den Staffelwechsel nicht
+- Sie hatte keine Luftunterstützung
+* Es gab keine Luftlandungen
+- Sie wurde in nur einem Durchbruchsabschnitt geführt
+> Bagration wendet die Tiefe Operation mit mehreren Durchbruchsabschnitten, Staffelwechsel, Panzerarmeen als Stossgruppen und Luftangriff in die Tiefe an, aber ohne Luftlandungen.
+
+? Was erreichte die «Big Week» (20.–25.2.1944)?
+- Die Zerstörung Hamburgs durch den Feuersturm
+* Das Brechen des Rückgrats der Luftwaffe dank Begleitjägern
+- Das Ende der Atlantikschlacht
+- Den ersten Einsatz des Verfahrens «Window»
+> Mit Begleitjägern (P-38, P-47, P-51) gehen die Alliierten von der Luftüberlegenheit zur Luftherrschaft über (ab März 1944); viele deutsche Verluste entstehen nun ohne Feindeinwirkung, wegen der sinkenden Qualität der Piloten.
+
+? Was war die Operation Gomorrha (24.7.–3.8.1943)?
+- Die Bombardierung Berlins mit untragbaren britischen Verlusten
+- Ein US-Präzisionsangriff auf die Flugzeugindustrie
+- Die deutsche Offensive bei Kursk
+* Der vorwiegend nächtliche Angriff der RAF auf Hamburg mit Feuersturm und rund 34'000 Toten
+> Bei Gomorrha setzt die RAF erstmals «Window» ein; der Feuersturm vom 27./28.7. hat eine enorme Schockwirkung, die Industrie wird aber wenig getroffen.
+
+?+ Welches waren indirekte Wirkungen der strategischen Bombardierung auf Deutschland?
+* Ein Drittel der Jäger und 65 % der Fliegerabwehr in der Reichsverteidigung eingesetzt
+* Hunderttausende Hilfskräfte, Schüler und Gefangene in der Luftverteidigung
+- Der Zusammenbruch der deutschen Flugzeugproduktion 1944
+- Das sofortige Ende der Panzerproduktion
+> Die deutsche Flugzeugproduktion stieg 1944 sogar an (Juli 4219), aber die Bombardierung band Waffen und Personal (1944 über 1 Mio. Menschen), die an der Front fehlten.
+
+?+ Welches waren Erfolgsfaktoren der Operation Bagration?
+* Massierter Einsatz: 7.5 Bataillone, 180 Geschütze und 20 Panzer pro km
+* Von den Westalliierten gelieferte Lastwagen
+- Luftlandungen in der Tiefe
+* Deutsche «feste Plätze» und Haltebefehle
+- Deutsche Luftüberlegenheit an der Ostfront
+> Dazu kommt die falsche Feindbeurteilung auf deutscher Seite. Bagration kostet die Deutschen rund 390'000 Mann Verluste (Folie; Lektüre 400'000).
+
+?+ Welche Probleme mussten die Alliierten für die Landung in der Normandie lösen?
+* Wetter und Gezeiten
+* Anzahl der Landungsfahrzeuge
+* Abhängigkeit von Tiefwasserhäfen
+- Fehlen jeglicher Luftaufklärung
+- Überlegenheit der Luftwaffe über dem Kanal
+> Die Operation war hochriskant; die Alliierten verringerten das Risiko mit massiver Täuschung (fiktive Stäbe für Norwegen und Calais), ULTRA, Résistance, vorbereitender Luftoffensive und technischen Lösungen.
+
+? Unter welchem Decknamen ist die deutsche Offensive bei Kursk (5.7.1943) bekannt?
+= Zitadelle|Unternehmen Zitadelle|Operation Zitadelle|Citadel|Cittadella|opération Citadelle
+> Nach Zitadelle (Prochorowka 12.7.) geht die Initiative endgültig an die UdSSR über.
+
+? An welchem Tag erfolgte die alliierte Landung in der Normandie (D-Day)?
+= 6.6.1944|6. Juni 1944|06.06.1944|6/6/1944|6.6.44
+> Der D-Day bringt 132'000 Mann über See und 24'000 aus der Luft an Land; bis 21.8. landen über 2 Mio. Mann.
+
+? Mit welchem Begriff beschreibt die Vorlesung die Wende 1942/43 als Prozess und nicht als einzelnen Punkt?
+= Gezeitenwechsel|Wechsel der Gezeiten|turn of the tide|cambio di marea
+> 1943 produzieren die Alliierten 70'600 Panzer gegenüber 12'100 der Achse; die Operationen der Achse bei Stalingrad, El Alamein, Midway und Guadalcanal scheitern.
+
+? Erklären Sie die Wende des Zweiten Weltkrieges 1942/43 als «Gezeitenwechsel».
+~ Sommeroffensive 1942 Fall Blau, Stalingrad und Uranus, Logistik 9 Züge pro Tag, sowjetische Rüstung 24'851 Panzer, Stalingrad El Alamein Midway Guadalcanal, Prozess statt einzelner Punkt, Kursk 1943
+> Mit dem Fall Blau (28.6.1942) teilen sich die Deutschen in Richtung Stalingrad und Kaukasus, mit einer Logistik am Limit (9 Munitionszüge pro Tag auf einer eingleisigen Strecke). Die UdSSR steigert trotz Gebietsverlusten und Evakuierungen die Panzerproduktion auf 24'851 (1942) gegenüber 5530 deutschen. Mit Uranus (18.11.1942) wird die 6. Armee eingekesselt (Kapitulation 2.2.1943); auch El Alamein, Midway und Guadalcanal scheitern. 1943 ist das Materialverhältnis erdrückend, und nach Kursk bleibt die Initiative bei der UdSSR. Es ist kein einzelner Wendepunkt, sondern ein Prozess zwischen Sommer 1942 und Winter 1942/43.
+
+? Beschreiben Sie den strategischen Luftkrieg 1942–1945 und beurteilen Sie seine Wirksamkeit.
+~ bombing around the clock USA Tag GB Nacht, Gomorrha Hamburg 1943 Feuersturm, Flugzeugproduktion stieg, indirekte Wirkungen Fliegerabwehr und Jäger, Begleitjäger und Big Week 1944, Luftherrschaft
+> Die USA greifen tagsüber präzise die Industrie an, die RAF nachts flächendeckend die Städte, um die Moral zu treffen; die Tonnage steigt von 40'000 t (1942) auf 120'000 t (1943). Gomorrha (Hamburg, Juli 1943) verursacht einen Feuersturm und rund 34'000 Tote, trifft die Industrie aber wenig; die Battle of Berlin kostet die Briten untragbare Verluste. Die deutsche Flugzeugproduktion wächst bis 1944, aber die Bombardierung bindet ein Drittel der Jäger, 65 % der Fliegerabwehr und über 1 Mio. Menschen. Mit Begleitjägern und der Big Week (Februar 1944) wird die Luftwaffe gebrochen, und die Alliierten erringen die Luftherrschaft.
+
+? Erklären Sie die Operation Bagration (1944) als Anwendung der Tiefen Operation.
+~ mehrere Durchbruchsabschnitte, Staffelwechsel und Panzerarmeen, Luftangriff in die Tiefe ohne Luftlandungen, 7.5 Bataillone 180 Geschütze 20 Panzer pro km, alliierte Lastwagen, feste Plätze und Haltebefehle, 390'000 Verluste
+> Im Sommer 1944 wendet die Rote Armee die Doktrin der 1930er-Jahre an: mehrere Durchbruchsabschnitte, Staffelwechsel mit Panzerarmeen als operative Stossgruppen und Luftangriff in die Tiefe, aber ohne Luftlandungen. Der Einsatz ist massiert (7.5 Schützenbataillone, 180 Geschütze und 20 Panzer pro km), und die Lastwagen der Westalliierten verleihen Beweglichkeit. Die Deutschen beurteilen den Feind falsch und begünstigen mit festen Plätzen und Haltebefehlen die Einkesselungen. Bagration kostet rund 390'000 Mann Verluste: der «Genickbruch» des Ostheeres.
+
+? Beschreiben Sie den alliierten Doppelschlag im Sommer 1944 und die Probleme beider Seiten.
+~ deutsche Verteidigung ohne Aufklärung und komplizierte Kommandostrukturen, alliiertes Risiko Wetter Landungsfahrzeuge Häfen, Täuschung und ULTRA, D-Day 6.6.1944, Bagration, deutsche Verluste letzte elf Monate
+> Die Deutschen wissen nicht, wo und wann die Landung erfolgt, haben komplizierte Kommandostrukturen, kämpfen an mehreren Fronten und verfügen im Westen über weniger gute Truppen. Die Alliierten sehen sich Wetter, Gezeiten, Mangel an Landungsfahrzeugen und Abhängigkeit von Häfen gegenüber; sie verringern das Risiko mit massiver Täuschung, ULTRA, Résistance und Luftoffensive. Der D-Day (6.6.1944) bringt 156'000 Mann an Land und bis August über 2 Mio.; es folgt der Durchbruch bei Avranches. Fast gleichzeitig zerschlägt Bagration (ab 22.6.1944) die Heeresgruppe Mitte. In den letzten elf Monaten fallen so viele deutsche Soldaten wie in den 4¾ Jahren davor.
+
+? Beschreiben Sie die Lage des deutschen Ostheeres im dritten Kriegsjahr und die Rolle der Logistik.
+~ Abgänge 1.9 Millionen gegen Zugänge 1.2 Millionen, Bestand von 3.14 auf 2.37 Millionen, überlastete Soldaten, nur 32 Prozent der Panzer einsatzbereit, Eisenbahnlogistik und Spurweite, Resilienz
+> Von Juli 1943 bis Mai 1944 verliert das Ostheer rund 1.9 Mio. Mann, erhält aber nur 1.24 Mio.: Der Bestand sinkt von 3.14 auf 2.37 Mio. Der Grenadier ruht tagsüber kaum mehr als 3 Stunden und wird über seine körperlichen Grenzen hinaus beansprucht. In der Heeresgruppe Süd (November 1943) sind nur rund 32 % der Panzer einsatzbereit, weil die Instandsetzung nicht nachkommt. Die Logistik ist entscheidend: Schon 1942 brauchte es 9 Munitionszüge pro Tag auf Strecken mit sowjetischer Spurweite. Die Notizen schliessen: deutsche Resilienz, Bedeutung der Logistik, Wandel als Prozess.
+
+## Kapitel 11: Asymmetrische Kriege im Kalten Krieg (VL 11)
+
+? Was ist die These von Gil Merom (How Democracies Lose Small Wars, 2003)?
+- Demokratien verlieren small wars wegen technologischer Unterlegenheit
+- Guerillas sind grundsätzlich unbesiegbar
+* Demokratien verlieren zu Hause, weil eine kritische Minderheit Brutalität und Verluste der Aufstandsbekämpfung ablehnt
+- Demokratien verlieren mangels Verbündeter
+> Merom: Demokratien finden kein Gleichgewicht zwischen Zweckmässigkeit und moralischer Kostentoleranz; der Schwerpunkt verlagert sich auf den «Marktplatz der Ideen», und der Staat reagiert despotisch. Laut Fazit erklärt die These den Ausgang nur teilweise.
+
+? Welches sind die drei Phasen des Krieges nach Giap?
+* Basen in sicheren Gebieten → Guerilla → offener Krieg mit regulären Kräften
+- Guerilla → Terrorismus → Verhandlungen
+- Durchbruch → Staffelwechsel → Stoss in die Tiefe
+- Konventioneller Krieg → Guerilla → städtischer Aufstand
+> Giaps Phasen sind flexibel: Je nach Verhalten des Feindes kann man zu einer früheren Phase zurückkehren. Dien Bien Phu (1954) ist Phase 3.
+
+? Wie lautet das Fazit der Vorlesung zum Ausgang der drei Kriege?
+- Frankreich verliert Indochina und Algerien nur politisch
+* Frankreich verliert Indochina vor allem militärisch und Algerien vor allem politisch; die USA verlieren Vietnam auf beide Arten
+- Die USA verlieren Vietnam nur militärisch
+- Alle drei Kriege lassen sich vollständig mit Merom erklären
+> Der Gegner bleibt der «blinde Fleck» von Geschichtsschreibung und Politikwissenschaft; die Abneigung gegen Verluste und Brutalität erklärt nur einen Teil.
+
+? Was war das Ergebnis der Tet-Offensive (31.1.1968)?
+- Ein militärischer Sieg der PLAF mit der Eroberung Saigons
+- Ein militärischer und politischer Erfolg der USA
+- Der sofortige Rückzug der USA
+* Eine militärische Niederlage der PLAF mit hohen Verlusten, aber eine politische Wende
+> Huế wurde am 24.2. zurückerobert; doch mit My Lai, der Forderung nach weiteren 200'000 Soldaten und den Protesten wird 1968 zur Wende des Krieges. Tet als militärischen Sieg der PLAF darzustellen, ist ein typischer Fehler.
+
+?+ Welche Elemente gehören zum «Plan Challe» (1959–61)?
+* Schrittweise Abriegelung der Zonen
+* Helikoptergestützte Jagdkommandos
+- Rückzug der Truppen vom Land
+* Sicherung durch Armee und Harkis
+- Direkte Verhandlungen mit dem FLN
+> Rund 450'000 französische Soldaten gegen rund 90'000 FLN: weite Gebiete «befreit», militärische Führung des FLN dezimiert. Der militärische Sieg blieb jedoch politisch wertlos.
+
+?+ Welches waren Hauptprobleme der USA in Vietnam vor 1968?
+* Fehlen einer Befriedungsstrategie
+* Missverhältnis zwischen Kampftruppen und Nichtkämpfern
+- Fehlende Luftüberlegenheit
+* Luftkrieg ohne Wirkung
+- Weniger als 10'000 Soldaten im Land
+> Ausserdem war die ARVN tendenziell wenig effizient. Mit «search and destroy» kehrte der Feind zurück; Ende 1967 standen über 500'000 GIs im Land.
+
+?+ Welche Theoretiker und Praktiker sind mit der französischen «guerre contre-révolutionnaire» verbunden?
+* David Galula
+* Roger Trinquier
+- Vo Nguyen Giap
+* Marcel Bigeard
+- William Westmoreland
+> Galula (Counterinsurgency Warfare, 1964) will die Bevölkerung gewinnen («préférer une ronéo à une mitrailleuse»); Trinquier (La guerre moderne, 1961) und Bigeard (Contre guérilla, 1957) zielen darauf, den Feind zu finden und zu vernichten.
+
+? In welcher Schlacht kapitulierten die Franzosen am 7.5.1954?
+= Dien Bien Phu|Điện Biên Phủ|Dien-Bien-Phu|Dien Bien Phu 1954|Diên Biên Phu
+> Der luftversorgte Stützpunkt wurde am 20.11.1953 besetzt; der Viet Minh brachte die Artillerie in die Berge, griff am 13.3.1954 an, und ab 27.3. war der Flugplatz nicht mehr benützbar.
+
+? Wie hiessen die algerischen Hilfstruppen der französischen Armee?
+= Harkis|Harki|harkis|harki
+> Nach dem Krieg wurden bis zu 10'000 Harkis getötet; Frankreich liess sie im Stich, ein erinnerungspolitisches Problem.
+
+? An welchem Breitengrad wurde Vietnam durch die Genfer Konferenz 1954 geteilt?
+= 17|17°|17. Breitengrad|17. Breitenkreis|siebzehnter|17th parallel|17° parallelo
+> Die Genfer Konferenz (26.4.–20.7.1954) beendet den Indochinakrieg; in Frankreich folgt die Radikalisierung der Militärs gegen die Vierte Republik.
+
+? Wie verlieren Demokratien kleine Kriege? Diskutieren Sie Meroms These anhand von Indochina, Algerien und Vietnam.
+~ Merom verlieren zu Hause, kritische Minderheit und Marktplatz der Ideen, Brutalität und Verluste, Indochina militärisch verloren Dien Bien Phu, Algerien militärisch gewonnen politisch verloren, Vietnam militärisch und politisch, erklärt nur teilweise
+> Merom (2003): Demokratien verlieren small wars zu Hause, wenn eine kritische Minderheit den Kampf auf den Marktplatz der Ideen verlagert und sowohl Brutalität als auch Verluste ablehnt. In Indochina verliert Frankreich vor allem militärisch (Cao Bang 1950, Dien Bien Phu 7.5.1954). In Algerien siegt es militärisch mit dem Plan Challe, verliert aber politisch: Folter in der Schlacht um Algier (1957), Opposition im Innern, Putsch 1961, Unabhängigkeit 1962. Die USA verlieren Vietnam militärisch und politisch (Tet 1968, Proteste, Rückzug 1973). Das Fazit: Merom erklärt nur teilweise, weil der Gegner der blinde Fleck der Analyse ist.
+
+? Beschreiben Sie den Indochinakrieg 1946–1954.
+~ Viet Minh Ho Chi Minh und Giap, drei Phasen nach Giap, statische französische Verteidigung Tonkin-Delta, Cao Bang 1950, De-Lattre-Linie und groupes mobiles, Dien Bien Phu 1954, Genf 17. Breitengrad
+> Der Viet Minh (Ho Chi Minh politisch, Giap militärisch) kämpft gegen das französische Expeditionskorps nach Giaps drei Phasen: Basen, Guerilla, konventioneller Krieg. Bis 1950 kontrollieren die Franzosen Zentren und Tonkin-Delta mit Feuerkraft in einer statischen Verteidigung; bei Cao Bang (8.10.1950) erleiden sie auf dem Rückzug eine schwere Niederlage. Sie antworten mit der De-Lattre-Linie, den groupes mobiles und befestigten luftversorgten Stützpunkten. Bei Dien Bien Phu baut der Viet Minh Logistik und Artillerie auf und zwingt 11'000 Franzosen zur Kapitulation (7.5.1954). Genf teilt das Land am 17. Breitengrad; Frankreich verliert vor allem militärisch.
+
+? Beschreiben Sie den Algerienkrieg 1954–1962 und die guerre contre-révolutionnaire.
+~ Algerien Teil Frankreichs, FLN, Schlacht um Algier 1957 Folter, Plan Challe 1959–61, Harkis, Galula Trinquier Bigeard, militärischer Sieg ohne Wert, Putsch 1961 OAS Unabhängigkeit 1962
+> Algerien galt als Teil Frankreichs; der FLN kämpft gegen den Staat und die Siedlergesellschaft. In der Stadt gewinnen die Fallschirmjäger die Schlacht um Algier (1957) mit Verhören und Folter; im Hinterland riegelt der Plan Challe (1959–61) die Zonen ab und setzt helikoptergestützte Kommandos und Harkis ein, wodurch die militärische Führung des FLN dezimiert wird. Theoretiker wie Galula, Trinquier und Bigeard formulieren die guerre contre-révolutionnaire. Doch die Opposition in Frankreich macht den militärischen Sieg wertlos: Putsch von Algier (1961), Terror der OAS, Rückzug und Unabhängigkeit 1962. Frankreich verliert Algerien vor allem politisch.
+
+? Beschreiben Sie den Vietnamkrieg (1956–1975) aus Sicht der USA.
+~ Berater und abgelehnte Counterinsurgency, Tonkin-Zwischenfall 1964, Rolling Thunder und Da Nang 1965, Abnützung search and destroy, Probleme Befriedung und Luftkrieg, Tet 1968 Wende, Vietnamisierung und Fall Saigons 1975
+> Nach der Teilung 1954 schicken die USA Berater; die Counterinsurgency bleibt Sache der Geheimdienste, und die Army lehnt sie ab. Nach dem Tonkin-Zwischenfall (2.8.1964) hat Johnson freie Hand: Rolling Thunder und Landung in Da Nang (8.3.1965). Westmoreland geht mit «search and destroy» zur Abnützung über (über 500'000 GIs Ende 1967), aber es fehlt eine Befriedungsstrategie, und der Luftkrieg wirkt nicht; die PLAF geht zum Kleinkrieg über. Tet (31.1.1968) ist eine militärische Niederlage der PLAF, aber die politische Wende. Mit Nixon kommt die Vietnamisierung, 1973 der Rückzug und am 30.4.1975 der Fall Saigons.
+
+? Erklären Sie die Folgen der asymmetrischen Kriege für die Streitkräftebildung der USA.
+~ Vietnam militärisch und politisch verloren, Proteste und Verlustaversion, Abschaffung der Wehrpflicht 1973, Volunteer-Technical nach Lynn, gut ausgebildete Freiwillige, Elektronik, kleinere Armeen
+> Der militärisch und politisch verlorene Vietnamkrieg zeigt die Grenzen einer Wehrpflichtarmee in einem langen und unpopulären Krieg: Proteste, Verlustaversion und Ablehnung der Brutalität (Merom). Die Folge ist ein neuer Army Style: 1973 schaffen die USA die Wehrpflicht ab. Es entsteht der Style Volunteer-Technical nach Lynn (1970–1995): kleinere Armeen aus Freiwilligen mit höheren Ausbildungsstandards, langen Verpflichtungen und Anreizen sowie wachsender Bedeutung der Elektronik. Dieses Modell trägt später die Doktrin AirLand Battle und den Golfkrieg von 1991.
+
+## Kapitel 12: Der konventionelle Krieg im Kalten Krieg (VL 12)
+
+? Was bezeichnet die «Flexible Response» (Taylor, The Uncertain Trumpet, 1960)?
+- Die Drohung mit einer massiven nuklearen Antwort auf jeden Angriff
+* Die Fähigkeit, über das ganze Spektrum zu reagieren, vom Atomkrieg bis zu Infiltrationen
+- Den Verzicht auf taktische Nuklearwaffen
+- Eine rein konventionelle Verteidigung ohne nukleare Abschreckung
+> Unter Kennedy ersetzt die Flexible Response Eisenhowers Massive Retaliation; das Heer reorganisiert sich in der ROAD-Division. Die NATO übernimmt sie mit MC 14/3 (1968–1991).
+
+? Welche Abfolge von Stufen sieht die NATO-Strategie MC 14/3 vor?
+- Massive retaliation → direct defense → forward defense
+- Deep attack → FOFA → general nuclear response
+- Deliberate escalation → direct defense → general nuclear response
+* Direct defense → deliberate escalation → general nuclear response
+> Direct defense: Verteidigung auf gleicher Stufe, so lange wie möglich konventionell, mit forward defense; dann kontrollierte Eskalation mit selektivem Nukleareinsatz; schliesslich allgemeine nukleare Antwort.
+
+? Was kennzeichnete die Pentomic Division der US Army in den 1950er-Jahren?
+- Fünf Panzerdivisionen in einem Korps zusammengefasst
+- Eine Luftlandedivision ohne Artillerie
+* Selbständige battle groups, die auch ohne übergeordnete Führung auf einem nuklearen Schlachtfeld kämpfen können
+- Eine Division nur aus technischen Freiwilligen
+> Mit taktischen Nuklearwaffen (Davy Crockett), Pentomic Division und Air Mobility sucht das Heer eine Rolle in der Massive Retaliation; Ridgway widersetzt sich und wird 1954 durch Taylor ersetzt.
+
+? Wie täuschten Ägypten und Syrien Israel vor dem Jom-Kippur-Krieg (1973)?
+* Mit einer «falschen Routine» von Eskalation und Deeskalation, die bei Israel zu einem Vertrauensverlust in die Warnungen führte
+- Mit einer fiktiven Kriegserklärung
+- Mit einem gleichzeitigen Angriff im Sinai und in Jordanien
+- Mit der offenen Mobilmachung aller Reserven
+> Ab Dezember 1971 wechseln Eskalation und Deeskalation ab; der Aufmarsch wird als Herbstmanöver getarnt, mit strikter OPSEC. Israel wird erst am Morgen des 6.10. gewarnt, mit der falschen Uhrzeit (18:00 statt 14:00).
+
+?+ Welches sind Elemente der Doktrin AirLand Battle (FM 100-5, 1982)?
+* Synchronisierung von rückwärtigem Raum, Front und Tiefe
+* Zusammenarbeit Army + Air Force
+- Statische Verteidigung an der Grenze ohne Gegenangriff
+* Zerschlagung der zweiten Staffel (deep attack, FOFA)
+- Verzicht auf die Initiative der unteren Führer
+> Starry: «deep attack is not a luxury, it is an absolute necessity to winning». Manöver und Feuer sind gleichwertig; es zählen menschlicher Faktor, Initiative und rasche Entscheide (C3I).
+
+?+ Welche Kritik wurde an der AirLand Battle geübt?
+* Das «Fulda-Gap-Syndrom»: Der Feind würde genau so angreifen, wie es die eigene Doktrin vorsieht
+* Die Tendenz zu einem feuerbasierten Ansatz
+- Der Widerspruch zur forward defense der NATO
+* Ein Konfliktbild, das von der Realität abweicht (Grenada 1983, Panama 1989)
+> Die AirLand Battle stand nicht im Widerspruch zur forward defense der NATO. In Grenada und Panama brauchte es vor allem Spezialkräfte.
+
+?+ Welches sind die zentralen Entwicklungslinien des konventionellen Krieges im Kalten Krieg?
+* Technisierung (Elektronik, Datenverarbeitung, Beschleunigung)
+* Nuklearisierung (Beweglichkeit und Überlebensfähigkeit)
+- Rückkehr der Massenwehrpflicht
+* Personalabbau
+- Verzicht auf Kampfpanzer
+> Das aktive Personal der USA sinkt von 12.1 Mio. (1945) auf 1.6 Mio. (1995), das sowjetische von 12.5 auf 1.4 Mio.; der Panzer entwickelt sich vom T-54/55 (Kampf bis 1500 m) zum T-80U (bis 4000 m).
+
+? Welches Handbuch der US Army (1982) führte die AirLand Battle ein?
+= FM 100-5|FM100-5|FM 100–5|Field Manual 100-5
+> FM 100-5 (1982) ist mit General Don A. Starry und der Synchronisierung der Tiefe des Schlachtfeldes verbunden.
+
+? Welcher US-General ist mit der AirLand Battle und dem Satz «deep attack is not a luxury» verbunden?
+= Starry|Don A. Starry|Don Starry|D. A. Starry
+> Starry (1981) sieht in der Zerschlagung der sowjetischen zweiten Staffel die Voraussetzung für den Sieg.
+
+? Welches Kürzel bezeichnet die Reaktion der Gegner auf die Präzisionsrevolution (Anti-Access/Area Denial)?
+= A2/AD|A2AD|A2-AD|A2 AD
+> Krepinevich (2023): Der CEP sinkt von rund 200 m auf unter 10 m; China und Russland arbeiten seit 25 Jahren an Gegenmassnahmen, während die US-Armee in permissiven Umgebungen «bad habits» entwickelt hat.
+
+? Von der Massive Retaliation zur AirLand Battle: Wie veränderte sich die US-Doktrin im Kalten Krieg?
+~ New Look und Massive Retaliation Eisenhower, Air Force 1947, Koreakrieg begrenzter Krieg, Pentomic Division, Flexible Response Taylor 1960 und MC 14/3, Volunteer-Technical 1973, AirLand Battle 1982 zweite Staffel
+> In den 1950er-Jahren setzt Eisenhower auf New Look und Massive Retaliation («more bang for the buck»): Bomber, selbständige Air Force ab 1947, Reduktion von Heer und Marine; das Heer antwortet mit der Pentomic Division und taktischen Nuklearwaffen. Der Koreakrieg (1950–53) und die sowjetische Bombe (1949) zeigen, dass begrenzte Kriege nötig sind: Taylor (1960) formuliert die Flexible Response, von der NATO mit MC 14/3 (1968) übernommen. Nach Vietnam und der Abschaffung der Wehrpflicht (1973) entsteht eine Volunteer-Technical-Armee mit den «Big Five». Die AirLand Battle (FM 100-5, 1982, Starry) synchronisiert Front und Tiefe, um die zweite Staffel zu zerschlagen, und wird 1991 in Desert Storm angewendet.
+
+? Beschreiben Sie die Entwicklung der sowjetischen Doktrin der Tiefen Operation im Kalten Krieg.
+~ vollständige Mechanisierung, Frontoperationen 400–600 km, Staffelwechsel, nukleare Euphorie und Aufgabe des operativen Denkens, Wiedergeburt in den 1970er-Jahren, Tempo gegen die nukleare Antwort und erste 24 Stunden, OMG
+> Ende der 1940er-Jahre ist die Sowjetarmee vollständig mechanisiert und entwickelt die Tiefe Operation mit taktischen und operativen Einkesselungen und aufeinanderfolgenden Frontoperationen von 400–600 km Tiefe, mit Staffelwechsel. In den 1950er/60er-Jahren führt die nukleare Euphorie zur Aufgabe des operativen Denkens zugunsten von Beweglichkeit und Zerstreuung. Anfang der 1970er-Jahre wird das operative Denken wiedergeboren: Die konventionellen Kräfte sollen die westliche nukleare Antwort durch Tempo unterlaufen, es zählen die ersten 24 Stunden, vorgeschobene Abteilungen und operative Manövergruppen (OMG). Ab den 1970er-Jahren wachsen die Initiative der unteren Führung und das Gewicht der ersten Staffel.
+
+? Beschreiben Sie den Jom-Kippur-Krieg (1973).
+~ nach dem Sechstagekrieg fehlende operative Tiefe, sowjetische Waffen Sagger und SA-6, strategische Täuschung falsche Routine, OPSEC, Suezübergang 6.10.1973, 80'000 Mann und 500 Panzer, Golan und Hammer und Amboss
+> Nach dem Sechstagekrieg besetzt Israel Gebiete, es fehlt ihm aber an operativer Tiefe; Ägypten und Syrien rüsten mit sowjetischen Mitteln auf (T-62, SA-6, AT-3 Sagger). Mit einer strategischen Täuschung auf Basis der «falschen Routine» und strikter OPSEC überraschen sie Israel, das erst am Morgen des 6.10.1973 gewarnt wird. Der Suezübergang beginnt um 14:05: In weniger als 18 Stunden setzen 80'000 Mann und 500 Panzer über, mit minimalen Verlusten der Genietruppen, auch dank Scheinbrücken. Es folgen der Sinaifeldzug und die Golanfront, wo Israel Hammer und Amboss einsetzt; die israelische Mobilmachung ist rasch, aber chaotisch.
+
+? Beschreiben Sie den Zweiten Golfkrieg (1990/91) und seine Lehren.
+~ Invasion Kuwaits 2.8.1990, Desert Shield, UNO-Resolution 678, Desert Storm Luft- und Bodenoffensive 24.–28.2.1991, AirLand Battle angewendet, Precision-Warfare Revolution CEP, A2/AD und bad habits
+> Am 2.8.1990 marschiert der Irak in Kuwait ein; es folgen Desert Shield und die UNO-Resolution 678. Desert Storm (16.1.–28.2.1991) verbindet eine Luftoffensive bis 24.2. mit einer Bodenoffensive von nur vier Tagen: Die Doktrin AirLand Battle wird erst nach dem Fall der Mauer wirklich angewendet. Krepinevich spricht von einer Precision-Warfare Revolution: Der CEP der Bomben sinkt von rund 200 m auf unter 10 m, die USA wählen Präzision statt Masse. Doch die Siege 1991–2001 errang man gegen Kleinmächte und nichtstaatliche Akteure; die Gegner antworten mit A2/AD, und die US-Armee hat «bad habits» entwickelt.
+
+? Erklären Sie die zentralen Entwicklungslinien des konventionellen Krieges im Kalten Krieg.
+~ Technisierung Elektronik und Beschleunigung, Nuklearisierung Beweglichkeit und Überlebensfähigkeit, Personalabbau USA und UdSSR, T-54/55 gegen T-80U, Lenkwaffen und Nachtsichtgeräte, Satelliten
+> Der konventionelle Krieg im Kalten Krieg ist von drei Linien geprägt. Technisierung: Elektronik und Datenverarbeitung beschleunigen alles; der Panzer entwickelt sich vom T-54/55 (100 mm, bis 1500 m) zum T-80U (125 mm mit Ladeautomat, Lenkwaffen, bis 4000 m, Verbundpanzerung und Nachtkampf); es kommen Helikopter, Mikroprozessoren und Satelliten. Nuklearisierung: Das Risikokalkül ändert sich, und es braucht Beweglichkeit und Überlebensfähigkeit. Personalabbau: Die USA sinken von 12.1 Mio. (1945) auf 1.6 Mio. (1995), die UdSSR von 12.5 auf 1.4 Mio. Daraus ergibt sich der Übergang zum Style Volunteer-Technical.
+
+## Kapitel 13: Die Kriege der 1990er-Jahre (VL 13)
+
+? Welches Merkmal gehört zu den «neuen Kriegen» nach Kaldor und Münkler?
+- Nationale Wehrpflichtarmeen in grossen Entscheidungsschlachten
+* Entpolitisierung und Ökonomisierung der Gewalt
+- Teure High-Tech- und Präzisionswaffen
+- Stärkung des staatlichen Gewaltmonopols
+> Die neuen Kriege entstehen aus dem Staatszerfall; in ihnen agieren Milizen, Söldner und Warlords mit billigen Low-Tech-Waffen, mit Terror, ethnischen Säuberungen und Zerstörung der Lebensgrundlagen.
+
+? Was war das «Silvestermassaker» (31.12.1994)?
+- Das Massaker an tschetschenischen Zivilisten in Budjonnowsk
+- Der Fall des Präsidentenpalasts in Grosny
+* Die tschetschenischen Hinterhalte gegen die russischen Kolonnen in Grosny, mit rund 2000 Verlusten und dem Zusammenbruch der russischen Führung
+- Der tschetschenische Angriff an der Grenze zu Dagestan
+> Nach dem Scheitern des Kolonnenangriffs gehen die Russen ab 4.1.1995 zum massiven Bombardement (rund 30'000 Granaten pro Tag), zur Infiltration von Spezialkräften und zum Kampf Häuserblock um Häuserblock über.
+
+? Was war die Operation Palliser (2000)?
+* Die britische Intervention in Sierra Leone nach der Geiselnahme von rund 500 Blauhelmen durch die RUF
+- Eine UNO-Operation in Bosnien
+- Die russische Offensive gegen Grosny
+- Eine NATO-Mission in Kosovo
+> Britische Fallschirmjäger und Spezialkräfte treffen am 7.5.2000 in Freetown ein: Evakuierung, Ausweitung des Mandats, RUF zurückgeschlagen, dann Übergang zu «Basilica» (Ausbildung und Stabilisierung).
+
+? Wie werden die Jugoslawienkriege (1991–2001) in der Vorlesung eingeordnet?
+- Als reines Beispiel eines «neuen Krieges»
+- Als klassischer konventioneller Krieg zwischen Staaten
+- Als Guerillakrieg nach Giaps Phasen
+* Als Mischform: eher konventionell mit asymmetrischen Zügen, Wehrpflichtarmeen neben Milizen und Banden
+> Territorial-, Angriffs- und Bürgerkrieg in einem zerfallenden Vielvölkerstaat, mit Low-Tech neben High-Tech, halb erfolgreicher westlicher Intervention sowie Massakern und ethnischen Säuberungen.
+
+?+ Welche Entwicklungen kennzeichnen den westlichen Weg in den 1990er-Jahren?
+* Re-Professionalisierung der Streitkräfte
+* Modularisierung und Multinationalisierung von Ad-hoc-Verbänden
+- Rückkehr zur Massenwehrpflicht
+* Network-Centric Warfare, vorangetrieben durch die RMA
+- Aufgabe der Peace Support Operations
+> Mit dem Ende der Bipolarität nehmen die Peace Support Operations zu; in den postheroischen Gesellschaften setzen sich die Berufssoldaten durch (ab den 2000er-Jahren auch PMC), und das Spektrum High-Tech/Low-Tech driftet auseinander.
+
+?+ Welche Akteure sind typisch für die «neuen Kriege»?
+* Milizen
+* Warlords
+- Generalstäbe nach preussischem Muster
+* Söldner
+- Schlachtflotten
+> Mit dem Verlust des staatlichen Gewaltmonopols kämpfen Teile von Streitkräften, Milizen, Söldner und Warlords; vieles davon gab es schon früher (Zweiter Weltkrieg).
+
+?+ Welche Aussagen zum Ersten Tschetschenienkrieg (1994–96) sind richtig?
+* Nach dem anfänglichen Scheitern bombardierten die Russen Grosny mit rund 30'000 Granaten pro Tag
+* Man kämpfte Häuserblock um Häuserblock
+- Russland siegte rasch in wenigen Wochen
+* Der Krieg endete mit dem Abkommen von Chassawjurt (1996) und dem russischen Rückzug
+> Die Rebellen zogen sich in die Berge zurück und gingen zur Guerilla über (Budjonnowsk 1995); die russischen Verluste betrugen 6000–14'000, die zivilen Toten rund 100'000.
+
+? Welche Autorin schrieb «New & Old Wars»?
+= Kaldor|Mary Kaldor|M. Kaldor
+> Mit Herfried Münkler (Die neuen Kriege) beschreibt Mary Kaldor die neuen Kriege: Staatszerfall, nichtstaatliche Akteure, Ökonomisierung, Low-Tech, Terror und ethnische Säuberungen.
+
+? Welches Kürzel bezeichnet die «Revolution in Military Affairs», den Motor der Network-Centric Warfare?
+= RMA|Revolution in Military Affairs
+> Die Technologie wirkt als «force multiplier and accelerator»; in den Unterlagen sind die Folien zu RMA und NCW nur grafisch, ohne genaue Definition.
+
+? Wie heissen die westlichen Gesellschaften, die den Tod von Milizsoldaten im Ausland nicht mehr akzeptieren und zu Berufsarmeen übergehen?
+= postheroisch|postheroische Gesellschaften|postheroische Gesellschaft|post-heroisch|postheroische|post-heroic|post-eroiche
+> In den postheroischen Gesellschaften fällt die Wehrpflicht, und der Tod von Berufssoldaten wird eher akzeptiert als jener von Milizsoldaten; es folgt die Re-Professionalisierung der 1990er-Jahre.
+
+? «Neue Kriege»: Lässt sich das Konzept von Kaldor und Münkler auf die Kriege der 1990er-Jahre anwenden?
+~ Staatszerfall, Milizen Söldner Warlords, Entpolitisierung und Ökonomisierung, Low-Tech und ethnische Säuberungen, Sierra Leone, Jugoslawien Mischform, Tschetschenien, vieles gab es schon früher
+> Kaldor und Münkler beschreiben Kriege, die aus dem Staatszerfall entstehen, von Milizen, Söldnern und Warlords mit Low-Tech-Waffen geführt werden, entpolitisiert und ökonomisiert sind, mit Terror und ethnischen Säuberungen. Sierra Leone (1991–2002: RUF, ausländische Militärfirmen, Operation Palliser 2000) kommt dem Modell nahe. Die Jugoslawienkriege sind dagegen eine Mischform: eher konventionell mit asymmetrischen Zügen, Wehrpflichtarmeen neben Milizen und Banden, Low-Tech neben High-Tech. Der Erste Tschetschenienkrieg (1994–96) beginnt als konventioneller Krieg eines Staates und wird zur Guerilla. Zudem gab es viele «neue» Elemente schon früher (Zweiter Weltkrieg): Das Konzept beschreibt Tendenzen, keinen totalen Bruch.
+
+? Beschreiben Sie den westlichen Weg der 1990er-Jahre: RMA und Rückkehr des Berufssoldaten.
+~ Ende der Bipolarität, Peace Support Operations, Modularisierung und Multinationalisierung, Re-Professionalisierung in postheroischen Gesellschaften, RMA und Network-Centric Warfare, Auseinanderdriften High-Tech Low-Tech, PMC
+> Mit dem Ende der Bipolarität nehmen die Peace Support Operations zu, die modulare und multinationale Ad-hoc-Verbände erfordern. In den postheroischen Gesellschaften verliert die Wehrpflicht ihren Sinn: Man kehrt zum Berufssoldaten zurück, ab den 2000er-Jahren auch mit privaten Militärfirmen (PMC). Das technologische Ziel ist die Network-Centric Warfare, vorangetrieben durch die RMA, mit der Information als Kraftmultiplikator; Zweck wird Sicherheit und Stabilität eines Landes. Daraus ergeben sich eine Ausdifferenzierung der Gewaltanwendung und ein Auseinanderdriften zwischen westlichem High-Tech und Low-Tech der Gegner. Dies ist die Fortsetzung des Style Volunteer-Technical.
+
+? Beschreiben Sie den Ersten Tschetschenienkrieg (1994–1996).
+~ Befehl Jelzins 11.12.1994, Kolonnenangriff, Silvestermassaker 31.12.1994, Bombardement 30'000 Granaten pro Tag, Häuserblock um Häuserblock, Guerilla in den Bergen, Chassawjurt 1996 und Rückzug
+> Am 11.12.1994 befiehlt Jelzin die Intervention mit einem Angriff in drei Kolonnen von rund 20'000 Mann. In der Schlacht um Grosny (22.12.1994–6.3.1995) geraten die russischen Kolonnen an Silvester (31.12.) in Hinterhalte, mit rund 2000 Verlusten und Zusammenbruch der Führung. Ab 4.1.1995 bombardieren die Russen die Stadt mit rund 30'000 Granaten pro Tag, infiltrieren Spezialkräfte und rücken Häuserblock um Häuserblock bis zum Präsidentenpalast vor (19.1.). Die Rebellen gehen zur Guerilla in den Bergen über (Budjonnowsk 1995). Mit dem Abkommen von Chassawjurt (August 1996) zieht sich Russland zurück; rund 100'000 Zivilisten sterben.
+
+? Beschreiben Sie die Jugoslawienkriege (1991–2001) als Mischform.
+~ zerfallender Vielvölkerstaat, Territorial- Angriffs- und Bürgerkrieg, konventionelle Kriegführung mit asymmetrischen Zügen, Wehrpflichtarmeen Milizen und Banden, Low-Tech und High-Tech, halb erfolgreiche westliche Intervention, Massaker und ethnische Säuberungen
+> Die Jugoslawienkriege stellen das Konzept der neuen Kriege auf die Probe. Im zerfallenden Vielvölkerstaat verbinden sich Territorialkrieg, Angriffskrieg und Bürgerkrieg. Die Kriegführung ist eher konventionell, aber mit asymmetrischen Zügen: Wehrpflichtarmeen kämpfen neben Milizen und Banden, Low-Tech koexistiert mit dem High-Tech der westlichen Intervention, die nur teilweise erfolgreich ist. Normativ ist die Gewalt entgrenzt, mit Massakern und ethnischen Säuberungen. Sie sind somit eine Mischform zwischen alten und neuen Kriegen.
+
+? Erklären Sie die Entwicklung von «wer kämpft» vom 18. Jahrhundert bis in die 1990er-Jahre mit dem Modell von Lynn.
+~ State-Commission Söldner und Berufssoldaten, Popular-Conscript Bürgersoldat 1793, Mass-Reserve Wehrpflicht und Reserven Millionenheere, Volunteer-Technical ab 1973, Re-Professionalisierung 1990er-Jahre, politischer und gesellschaftlicher Kontext
+> Im 18. Jahrhundert kämpfen die stehenden Heere aus Berufssoldaten und Söldnern des Absolutismus (State-Commission, Lineartaktik, Leuthen 1757). Mit der Französischen Revolution schaffen der Bürgersoldat und die Wehrpflicht von 1793 den Popular-Conscript (Austerlitz 1805). Ab 1866/1870 bringt die allgemeine Wehrpflicht mit Reserven die Millionenheere des Mass-Reserve hervor (Sedan 1870, Weltkriege). Nach Vietnam schaffen die USA die Wehrpflicht ab (1973): Es entsteht der Volunteer-Technical mit ausgebildeten Freiwilligen und Elektronik (Desert Storm 1991). In den 1990er-Jahren re-professionalisieren die postheroischen Gesellschaften die Streitkräfte. Jeder Übergang spiegelt den politischen, gesellschaftlichen und technischen Wandel.

@@ -1,0 +1,1112 @@
+# Materia: Militärgeschichte I
+## Chapitre 1 : Histoire militaire et guerre avant 1789 (VL 1)
+
+? Quel army style de Lynn correspond aux armées professionnelles permanentes de l'absolutisme (volontaires + mercenaires, service long) ?
+- Popular-Conscript
+- Aggregate-Contract
+* State-Commission
+- Mass-Reserve
+> State-Commission (fin XVIe–XVIIe s.) : armées permanentes (stehende Heere) en temps de paix, renforcées en temps de guerre ; modèle la France jusqu'aux années 1740, puis la Prusse. Popular-Conscript (1789–1810) est l'armée de citoyens de la Révolution.
+
+? Qu'est-ce qui caractérise la bataille de Leuthen (5.12.1757) ?
+* L'ordre « oblique » : effort sur une aile contre le flanc ennemi
+- Deux charges de cavalerie qui décident de tout en 90 minutes
+- Le premier emploi massif de l'artillerie contre les forteresses autrichiennes
+- L'attaque en colonnes avec tirailleurs (ordre mixte)
+> Leuthen est la bataille « oblique » (schiefe Schlacht), la « bataille modèle » de Frédéric II. Les deux charges de cavalerie en environ 90 minutes sont en revanche Rossbach (5.11.1757).
+
+? Que permettait l'« ordre mince » des XVIIe/XVIIIe siècles ?
+- L'alternance rapide entre ligne et colonne pendant la bataille
+- Le combat intégré de l'infanterie, de la cavalerie et de l'artillerie
+- L'avance en ordre dispersé en exploitant le terrain
+* Le tir par salves à cadence élevée de l'infanterie de ligne déployée sur trois rangs
+> Avec la baïonnette, le fusil devient une arme de tir et d'estoc ; l'ordre mince déploie l'infanterie de ligne sur trois rangs (drei Glieder) pour le tir par salves (Salvenschiessen). L'alternance ligne/colonne est l'ordre mixte napoléonien.
+
+? Où naît l'« histoire des guerres » (Kriegsgeschichte) comme analyse des guerres passées pour conduire les guerres futures ?
+- En France (1751) avec l'École militaire
+* En Autriche (1779, Joseph II) et en Prusse (1816)
+- En Suisse (1878) à l'EPF de Zurich
+- En Allemagne (1895) avec Hans Delbrück
+> La Kriegsgeschichte naît en Autriche (1779) et en Prusse (1816) : « histoire militaire faite par des militaires pour des militaires ». Delbrück (Berlin 1895) et Rothpletz (EPF 1878) marquent en revanche le passage à une discipline universitaire à la fin du XIXe siècle.
+
+?+ Quels éléments appartiennent aux réformes orangistes (oranische Heeresreformen) ?
+* Davantage d'armes à feu et des formations plus petites
+- Conscription générale de tous les hommes aptes
+* Drill, exercice et premier règlement d'instruction individuelle (1608)
+* Armée permanente et formation des officiers
+- Ordre mixte et corps d'armée
+> Les réformes orangistes pendant la guerre de Quatre-Vingts Ans (Nieuport 1600) apportent davantage d'armes à feu, des formations plus petites, le drill, une armée permanente, la formation des officiers et une armée d'« enfants du pays » (Landeskinder). La conscription et les corps d'armée n'arrivent qu'avec la Révolution française.
+
+?+ Quelles sont les caractéristiques de la tactique linéaire (Lineartaktik) au XVIIIe siècle ?
+* Manœuvre lente, au pas
+- Combat intégré des trois armes
+* Couverture sans importance, but : le feu massif
+* Batailles de 1–2 jours
+- Attaque en colonne précédée de tirailleurs
+> Pendant la « période de stabilité », on combat en lignes qui tirent et avancent, au pas lent, sans se soucier de la couverture ; infanterie, artillerie et cavalerie combattent séparément côte à côte. Les batailles durent 1–2 jours.
+
+?+ Quelles affirmations sur la bataille de Rossbach (5.11.1757) sont correctes ?
+* Deux charges de la cavalerie prussienne dispersent le gros ennemi
+- C'est la bataille « oblique » modèle de Frédéric II
+* Elle dure environ 90 minutes
+* Les pertes sont d'environ 10'000 contre 550
+> À Rossbach (guerre de Sept Ans), l'armée impériale et les Français tentent d'encercler les Prussiens ; deux charges de cavalerie les dispersent en environ 90 minutes. La bataille oblique est Leuthen.
+
+? Quel historien a formulé en 1996 le modèle des « Army Styles » (The Evolution of Army Style in the Modern West, 800–2000) ?
+= Lynn|John A. Lynn|John Lynn|J. A. Lynn|J.A. Lynn
+> John A. Lynn distingue sept styles ; le cours traite les n° 4–7 (State-Commission, Popular-Conscript, Mass-Reserve, Volunteer-Technical). À chaque période, une « paradigm army » donne le ton.
+
+? Depuis quelle année existe le système des cantons prussien (Kantonssystem) ?
+= 1733
+> Le système des cantons prussien de 1733 est un cas particulier à l'époque des armées professionnelles de l'absolutisme, qui recrutaient habituellement des mercenaires (économie du service étranger, Reislauf) et ne connaissaient guère la conscription.
+
+? Qui fut nommé en 1878 professeur d'histoire militaire à la section militaire de l'EPF de Zurich ?
+= Rothpletz|Emil Rothpletz|E. Rothpletz
+> Emil Rothpletz (EPF 1878) enseignait aussi la stratégie et la tactique. Avec Hans Delbrück (Berlin 1895), l'histoire militaire devient une discipline universitaire à la fin du XIXe siècle.
+
+? Expliquez la transformation des forces armées avant les guerres françaises (Transformation der Streitkräfte vor den Französischen Kriegen).
+~ Reislauf et mercenaires, réformes orangistes, State-Commission armée permanente, Kantonssystem 1733, tactique linéaire et ordre mince, Leuthen 1757, Guibert et réformes françaises
+> Contexte : absolutisme et Lumières ; au XVIe s., les mercenaires (Reislauf) dominent et l'armée de conscription est presque inconnue. Les réformes orangistes (Nieuport 1600, règlement de 1608) apportent le drill, des formations plus petites, la formation des officiers et l'armée permanente : naît le style State-Commission (volontaires + mercenaires, service long ; la Prusse avec le Kantonssystem de 1733). La conduite suit la tactique linéaire avec baïonnette et ordre mince, armes séparées, batailles de 1–2 jours (Rossbach et Leuthen 1757). Après la défaite de la guerre de Sept Ans, la France se réforme (Guibert 1772, École militaire 1751, édit de Ségur 1781, Gribeauval, division dès 1759) : c'est la base de la révolution militaire après 1789.
+
+? Expliquez le modèle des Army Styles de John A. Lynn pour les styles 4–7.
+~ State-Commission, Popular-Conscript 1789–1810, Mass-Reserve 1866–1905, Volunteer-Technical 1970–1995, paradigm army, recrutement et taille
+> Lynn (1996) décrit des formes typiques des forces armées ; une paradigm army guide l'évolution. State-Commission : armées permanentes de volontaires et de mercenaires (France, puis Prusse). Popular-Conscript (1789–1810) : levée en masse et conscription, France jusqu'aux années 1860, apogée du citoyen-soldat. Mass-Reserve (1866–1905) : conscription générale et réserves, armées de millions d'hommes, Prusse/Reich jusqu'en 1918. Volunteer-Technical (1970–1995) : volontaires bien instruits, électronique, modèle américain après l'abolition de la conscription en 1973.
+
+? Décrivez le développement de l'histoire militaire comme discipline du XVIIIe siècle à nos jours.
+~ Kriegsgeschichte Autriche 1779 Prusse 1816, par des militaires pour des militaires, Clausewitz exercice de l'esprit, Delbrück et Rothpletz, bannie après 1945, reconstitution multiperspective après 1989
+> Au départ, la Kriegsgeschichte (Autriche 1779, Prusse 1816) analyse les guerres passées pour conduire les guerres futures : une histoire faite par des militaires pour des militaires. Clausewitz n'y voit pas des règles mais un « exercice de l'esprit » (Übung des Geistes). À la fin du XIXe siècle, elle devient une discipline universitaire (Delbrück à Berlin 1895, Rothpletz à l'EPF 1878). Après 1945, elle est bannie des universités (discrédit du militaire, recherche sur la paix comme contre-modèle) ; après 1989, elle est réhabilitée sous une forme multiperspective, mais l'histoire des opérations reste controversée.
+
+? Décrivez la tactique linéaire (Lineartaktik) du XVIIIe siècle à l'aide d'un exemple.
+~ lignes qui tirent et avancent, manœuvre lente, feu massif, couverture sans importance, armes séparées, Rossbach ou Leuthen 1757
+> Au XVIIIe siècle, époque des armées professionnelles de l'absolutisme, l'infanterie combat en lignes sur trois rangs (ordre mince) qui tirent par salves et avancent au pas lent. Le but est le feu massif, la couverture est sans importance et les trois armes combattent séparément ; les batailles durent 1–2 jours. Exemples : Rossbach (5.11.1757, deux charges de cavalerie, 90 minutes) et Leuthen (5.12.1757, ordre oblique de Frédéric II). Ce système sera dépassé par l'ordre mixte napoléonien.
+
+? Décrivez l'évolution des formations de combat du XVIe au XVIIIe siècle.
+~ formations mixtes armes blanches et à feu, Tercio espagnol, lignes successives Treffen, réformes orangistes formations plus petites, baïonnette, ordre mince sur trois rangs
+> Au XVIe siècle, le problème est de combiner armes blanches et armes à feu (Dornach 1499). Dans l'ordonnance espagnole (Tercio), les armes d'hast protègent les armes à feu ; puis s'impose la formation linéaire en lignes successives (Treffen, Montagne Blanche 1620). Les réformes orangistes introduisent des formations plus petites et le drill (1608). Aux XVIIe/XVIIIe siècles, la baïonnette et l'ordre mince sur trois rangs permettent le tir par salves : naît la tactique linéaire.
+
+## Chapitre 2 : Les guerres françaises 1792–1815 (VL 2)
+
+? Quand la conscription des hommes de 18 à 25 ans fut-elle introduite en France ?
+- 14.7.1789
+- 20.9.1792
+* 23.8.1793
+- 10.11.1799
+> La conscription (Wehrpflicht) du 23.8.1793 suit la levée en masse : le citoyen-soldat atteint son apogée (« high point du Wehrsoldat »). Le 20.9.1792 est Valmy, le 14.7.1789 la Bastille.
+
+? Que désigne l'« ordre mixte » ?
+- L'infanterie de ligne sur trois rangs avec tir par salves
+* L'alternance dynamique de la ligne et de la colonne avec tirailleurs pendant la bataille
+- La combinaison de mercenaires et de conscrits dans le même bataillon
+- La marche séparée des corps d'armée
+> La colonne d'attaque et les tirailleurs (Plänkler) forment un système tactique : l'ordre mixte alterne ligne et colonne selon la situation. Les trois rangs avec salves sont l'ordre mince du XVIIIe siècle.
+
+? Pourquoi la canonnade de Valmy (20.9.1792) est-elle importante ?
+- Parce que ce fut la bataille la plus sanglante des guerres révolutionnaires
+- Parce qu'elle mit fin à la première coalition
+- Parce que ce fut la première victoire de Napoléon
+* Parce que, militairement insignifiante (environ 500 morts), elle eut un énorme effet symbolique
+> Valmy est un piège classique à l'examen : ce ne fut pas une grande bataille, mais le symbole de l'armée révolutionnaire d'inspiration nationale. Goethe y assista comme l'un des premiers « correspondants de guerre ».
+
+? Que prévoyait l'édit de Ségur (1781) ?
+- L'ouverture du corps des officiers au mérite et à l'instruction
+* Que seuls les aristocrates justifiant de quatre générations deviennent directement officiers d'infanterie et de cavalerie
+- La fondation de l'École militaire royale
+- L'introduction de la conscription pour tous les hommes aptes
+> L'édit de Ségur est le point culminant de la lutte entre mérite et privilège nobiliaire dans le corps des officiers. L'artillerie (1720) et le génie (1748) avaient leurs propres écoles, se professionnalisèrent et en restèrent exclus.
+
+?+ Quelles idées Guibert défend-il dans l'« Essai général de tactique » (1772) ?
+* Une milice nationale patriotique
+* Vivre sur le territoire ennemi
+- Une armée de mercenaires de métier
+* Une tactique flexible avec attaque en colonne
+- Une tactique linéaire rigide avec tir par salves
+> Guibert veut une milice de conscription de tous les hommes aptes, tactiquement flexible, avec attaque en colonne, supériorité numérique et feu ajusté. Ses idées deviennent la base du règlement d'infanterie de 1791.
+
+?+ Quelles sont les caractéristiques de la conduite de la guerre napoléonienne ?
+* Marche séparée des corps et réunion au début du combat
+* Formation de l'effort principal (Schwergewicht) avec attaque au centre
+- Défense statique dans des forteresses
+* Charge de cavalerie comme coup décisif
+- Bataille conduite par lignes de phase selon un horaire
+> Napoléon conduit la guerre de façon mobile et offensive : corps en marche séparée, réunion pour la bataille, effort principal au centre avec débordement des flancs, surprise, bataillon en colonne d'attaque et cavalerie comme « marteau ». La bataille par lignes de phase est la bataille conduite française des années 1930.
+
+?+ Quelles affirmations sur la campagne de Russie de 1812 correspondent à la lecture ?
+* Borodino (7.9.1812) fut une victoire à la Pyrrhus avec plus de 30'000 pertes françaises
+* Moscou fut prise le 14.9. et brûla du 14 au 18.9.
+- Moscou fut atteinte en novembre et incendiée en décembre
+- À Borodino, plus de 100'000 hommes moururent en un jour
+* La retraite commença à la mi-octobre
+> Les notes de cours contiennent des dates erronées ; la lecture donne Moscou prise le 14.9., incendie du 14.–18.9., retraite à la mi-octobre, Borodino plus de 30'000 pertes. De l'armée principale, seuls environ 10'000 hommes revinrent.
+
+? Qui réorganisa à partir de 1790 l'armée française en divisions ?
+= Carnot|Lazare Carnot|L. Carnot
+> Avec Lazare Carnot, les divisions atteignent jusqu'à 20'000 hommes (1792) ; Napoléon forme ensuite les corps d'armée, « petites armées » autonomes de toutes armes (2–3 divisions), et dès 1805 la Grande Armée de 7–10 corps.
+
+? En quelle année se déroula la bataille « parfaite » d'Austerlitz ?
+= 1805|2.12.1805|2 décembre 1805|2 decembre 1805
+> À Austerlitz (2.12.1805), Napoléon feint la retraite, les Russes poursuivent et ouvrent une brèche au centre ; Napoléon attaque le centre et coupe en deux l'armée austro-russe. Suit la paix de Presbourg (26.12.1805).
+
+? Quel maréchal, fils d'un tonnelier et fusillé en décembre 1815, est l'exemple du corps des officiers méritocratique napoléonien ?
+= Ney|Michel Ney|maréchal Ney|marechal Ney
+> Michel Ney (1769–1815) : hussard en 1788, à Valmy, commandant de corps en 1805, « dernier Français sur le sol russe » en 1812, à Waterloo, fusillé pour haute trahison. Napoléon voulait des officiers de talent issus de toutes les couches sociales.
+
+? Décrivez la conduite de la guerre napoléonienne (Napoleonische Kriegführung).
+~ levée en masse et citoyen-soldat, corps d'armée, ordre mixte, marche séparée et réunion, effort principal au centre, cavalerie coup décisif, Austerlitz 1805
+> Conditions : levée en masse, conscription de 1793, citoyens-soldats motivés par la nation (Popular-Conscript), corps des officiers jeune et méritocratique (Ney), divisions et corps d'armée (Carnot), artillerie mobile et standardisée. La conduite est mobile et offensive : ordre mixte, marche séparée et réunion, effort principal avec attaque au centre et débordement, surprise, cavalerie comme coup décisif, vivre sur le pays. Exemples : Lodi 1796, Austerlitz 2.12.1805, Iéna-Auerstedt 14.10.1806. Mise en perspective : conduite par impulsions (Impulskriegführung) ; l'armée de citoyens remplace l'armée de mercenaires absolutiste.
+
+? Expliquez la révolution politique de la constitution des forces armées en France après 1789.
+~ citoyen-soldat défenseur de la patrie, levée en masse, motivation nationale au lieu de pécuniaire, conscription 23.8.1793, divisions et corps, officiers au mérite
+> Avec l'effondrement de la monarchie (1789–92) et la pression militaire intérieure et extérieure naît l'idée du citoyen-soldat défenseur de la patrie. La levée en masse crée une armée populaire à motivation nationale plutôt que pécuniaire (Valmy 20.9.1792 comme symbole) ; le 23.8.1793 arrive la conscription (18–25 ans). Carnot réorganise en divisions, Napoléon en corps d'armée ; le corps des officiers s'ouvre au mérite. Selon Lynn, c'est le style Popular-Conscript (1789–1810), qui remplace le State-Commission.
+
+? Décrivez l'armée française avant 1789 et ses réformes après la guerre de Sept Ans.
+~ défaite et scientifisation, Guibert 1772, École militaire 1751, édit de Ségur 1781, fusil à silex 1777, canons Gribeauval, division dès 1759
+> Après la défaite de la guerre de Sept Ans et dans l'esprit des Lumières, les questions militaires sont discutées et scientifisées. Guibert (1772) propose milice nationale, colonne et vie sur le territoire ennemi (règlement de 1791). La formation des officiers se professionnalise (École militaire 1751), mais l'édit de Ségur (1781) réserve les postes à la noblesse. Sur le plan technique : fusil à silex mod. 1777 (max. 200 m, produit en masse) et canons Gribeauval (4–12 livres) ; division dès 1759. Les guerres suivantes n'apportent pas d'armes nouvelles, mais une armée de masse plus une production de masse.
+
+? Décrivez la bataille d'Austerlitz (2.12.1805) comme exemple de conduite napoléonienne.
+~ troisième coalition, retraite feinte, brèche au centre, attaque au centre, armée ennemie coupée en deux, paix de Presbourg
+> Pendant la troisième coalition (1805, après Ulm et la prise de Vienne), Napoléon laisse les Russes et les Autrichiens avancer sur le plateau et feint la retraite du gros vers le sud. Les Russes poursuivent et ouvrent une brèche au centre ; Napoléon l'attaque avec l'effort principal et coupe en deux l'armée ennemie. Les pertes russes dépassent de loin les pertes françaises (plus de 10'000 morts et 20'000 prisonniers selon les notes). Suivent Presbourg (26.12.1805) et en 1806 la fin du Saint-Empire romain germanique : c'est la bataille « parfaite » de la conduite par impulsions.
+
+? Expliquez les limites de la conduite de la guerre napoléonienne à l'aide d'exemples.
+~ Espagne guérilla dès 1808, Russie 1812 logistique, Borodino victoire à la Pyrrhus, retraite et pertes, Leipzig 1813, Waterloo 1815, les adversaires copient le système
+> En Espagne, l'insurrection populaire de mai 1808 et la guérilla, soutenues par les Britanniques, empêchent un contrôle durable. En Russie (1812), l'armée ne remporte à Borodino (7.9.) qu'une victoire à la Pyrrhus, prend Moscou (14.9.) mais doit se retirer à la mi-octobre : environ 10'000 hommes de l'armée principale reviennent. Les adversaires copient le système français : bataille des Nations à Leipzig (16.–19.10.1813, environ 600'000 soldats) et Waterloo (18.6.1815). Le système des impulsions rapides se heurte à la logistique, à l'espace et à la guerre populaire.
+
+## Chapitre 3 : La guerre de Sécession 1861–1865 (VL 3)
+
+? Quelle formule le cours utilise-t-il pour la guerre de masse (Massenkriegführung) ?
+- Armée professionnelle + technique = guerre éclair
+* Guerre populaire + industrialisation = guerre de masse
+- Mercenaires + chemin de fer = guerre d'usure
+- Conscription + télégraphe = guerre limitée
+> Volkskrieg + Industrialisierung = Massenkriegführung : emploi illimité des ressources, victoire plutôt par l'usure (Abnützung) que par des batailles décisives, « armées de millions d'hommes » (Mass-Reserve de Lynn).
+
+? Pourquoi l'attaque de Fort Stedman (25.3.1865) est-elle significative ?
+- Ce fut la première bataille avec des mitrailleuses Gatling
+- Elle marqua la reddition de Lee
+* Elle se déroula en trois vagues et constitue une forme précoce du procédé des troupes d'assaut
+- Ce fut le premier transport opératif par chemin de fer
+> À Fort Stedman, sapeurs et tireurs d'élite ouvrent la voie, suivis de trois compagnies échelonnées en profondeur puis de l'infanterie : une forme précoce du Stosstruppverfahren de 1918. La reddition de Lee a lieu à Appomattox (9.4.1865).
+
+? Quel projectile caractérise les fusils à canon rayé d'une portée de 350–450 m ?
+- La balle sphérique
+- La cartouche à répétition
+- L'obus percutant
+* La balle Minié
+> Le fusil à canon rayé (Enfield P1853) tire la balle Minié à 350–450 m, mais encore 2–3 coups par minute. Les cartouches caractérisent les armes à chargement par la culasse et à répétition (Spencer, 14–20 coups/min).
+
+? Quelle séquence de la conscription pendant la guerre de Sécession est correcte ?
+* Sud avril 1862, Nord mars 1863
+- Nord avril 1861, Sud mars 1862
+- Les deux dès 1861
+- Nord avril 1862, Sud mars 1863
+> Le Sud introduit la conscription en avril 1862 (18–35, puis 17–50 ans), le Nord en mars 1863. Le remplacement payant (« rich man's war and poor man's fight ») provoque les New York Draft Riots de juillet 1863.
+
+?+ Quels effets eut l'augmentation de la puissance de feu sur le champ de bataille ?
+* Dissolution des formations
+- Retour aux uniformes colorés pour se reconnaître
+* Retranchement (Eingraben)
+* « Champ de bataille vide » (leeres Schlachtfeld)
+- Retour de la tactique linéaire sur trois rangs
+> La chaîne d'effets : puissance de feu → formations dispersées et retranchement → champ de bataille vide. Les uniformes colorés disparaissent parce qu'il ne faut pas être vu ; la motivation au combat devient plus importante.
+
+?+ Quels rapports de potentiel Nord : Sud sont corrects ?
+* Population 2.5 : 1
+* Charbon 38 : 1
+- Coton 25 : 1 en faveur du Nord
+* Armes à feu 32 : 1
+- Réseau ferroviaire 1 : 2
+> Le Nord domine en population, fer (15:1), charbon (38:1), armes à feu (32:1) et chemins de fer (21'800 : 8'800 miles) ; le Sud seulement en coton (1:25). Le Sud mobilise toutefois 90 % des hommes libres contre 44 % pour le Nord.
+
+?+ Quels événements le cours désigne-t-il comme tournants (Wendepunkte) de la guerre ?
+* La Proclamation d'émancipation après Antietam (dès le 1.1.1863)
+- La première bataille de Bull Run (1861)
+* Gettysburg et Vicksburg en juillet 1863
+- La reddition d'Appomattox (1865)
+> Antietam (17.9.1862) met fin aux offensives du Sud et permet la Proclamation d'émancipation : 1er tournant. Gettysburg (1.–3.7.1863) et Vicksburg (4.7.1863) constituent le 2e tournant.
+
+? Par quel terme définit-on la guerre de Sécession dans les théories (Lynn, totalisation, révolutions militaires) ?
+= guerre charnière|Scharnierkrieg|guerre-charnière|hinge war|charnière|charniere|guerre charniere
+> La guerre de Sécession est un Scharnierkrieg entre la guerre napoléonienne et la guerre industrielle de masse ; c'est aussi la guerre la plus sanglante de l'histoire des États-Unis.
+
+? Quel commandant confédéré, sans formation militaire, fut élu capitaine par sa compagnie et dirigea de fait le IIe corps en 1865 ?
+= Gordon|John B. Gordon|John Gordon|J. B. Gordon
+> John B. Gordon (1832–1904) passe de capitaine élu à major general ; raisons : talent et caractère, bons supérieurs (Rhodes, Lee) et temps pour apprendre. C'est l'exemple du problème des commandants dans les armées de masse.
+
+? Lors de quelle bataille (septembre 1863) le Ier corps confédéré fut-il transporté par chemin de fer comme moyen de transport opératif ?
+= Chickamauga|bataille de Chickamauga
+> Chickamauga montre le chemin de fer comme moyen opératif : le rythme opératif et l'importance de la logistique augmentent, le niveau « opératif » de la conduite apparaît.
+
+? Expliquez le développement de la conduite de la guerre à travers la guerre de Sécession (Entwicklung der Kriegführung durch den Amerikanischen Bürgerkrieg).
+~ guerre charnière, guerre populaire + industrialisation, puissance de feu et retranchement, chemin de fer et télégraphe niveau opératif, usure Overland et Sherman, Petersburg, question sur 1914
+> La guerre de Sécession est une guerre charnière : guerre populaire + industrialisation = guerre de masse. Les armes rayées et à chargement par la culasse augmentent la puissance de feu → formations dispersées, retranchement, champ de bataille vide (Petersburg 1864/65 proche de la guerre de position ; Pickett's Charge à Gettysburg avec plus de 50 % de pertes). Le chemin de fer et le télégraphe accélèrent le rythme et créent le niveau opératif (Chickamauga 1863). Avec Grant (1864), l'usure l'emporte sur la bataille décisive (Overland Campaign, marche de Sherman). Reste la question : si tout était visible, pourquoi la surprise de 1914 ?
+
+? Décrivez la constitution des forces armées pendant la guerre de Sécession.
+~ problème de la montée en puissance Aufwuchs, armée régulière 16'000, volontariat et élection des officiers, problème des commandants Gordon, conscription 1862/1863, engagement à durée limitée, 2.1 millions contre 880'000
+> Les États-Unis avaient des forces fédérales minimes (environ 16'000 réguliers) et des milices d'État : le problème central est la montée en puissance (Aufwuchs). Un tiers des officiers passe au Sud ; on crée une armée de volontaires avec élection des officiers (guerre populaire), mais il faut de nombreux nouveaux commandants (exemple John B. Gordon). Pour maintenir les armées de masse, on introduit la conscription (Sud avril 1862, Nord mars 1863) avec remplacement payant et Draft Riots (1863) ; les engagements à durée limitée font partir les hommes expérimentés. Au total, l'Union mobilise environ 2.1 mio., la Confédération environ 880'000 soldats.
+
+? Décrivez l'évolution technique des armes pendant la guerre de Sécession et ses effets tactiques.
+~ mousquet à canon lisse, canon rayé et balle Minié, chargement par la culasse et cartouches 14–20 coups, artillerie rayée encore en tir direct, Gatling, retranchement et champ vide
+> On passe du mousquet à canon lisse (< 300 m) au fusil rayé avec balle Minié (350–450 m), puis aux armes à chargement par la culasse et à répétition avec cartouches (Spencer, 14–20 coups/min). L'artillerie devient plus légère et plus puissante (Parrott, Whitworth jusqu'à 2560 m) mais tire encore en tir direct ; les mitrailleuses (Gatling dès 1862) sont peu employées. Effet : la puissance de feu disperse les formations, oblige à se retrancher et vide le champ de bataille. Exemple : Petersburg/Richmond 1864/65 avec tranchées et mortiers, Battle of the Crater (30.7.1864).
+
+? Expliquez la stratégie d'usure de Grant à partir de 1864 à l'aide d'exemples.
+~ Grant commandant en chef mars 1864, offensive coordonnée de toutes les armées, Overland Campaign pertes 45 et 50 pour cent, marche de Sherman vers la mer, Petersburg, Appomattox 1865
+> En mars 1864, Grant devient commandant en chef et coordonne l'offensive de toutes les armées de l'Union : au lieu de chercher la bataille décisive, il use l'adversaire en exploitant la supériorité en hommes et en matériel. Dans l'Overland Campaign (4.5.–24.6.1864), il perd 65'000 hommes (45 %), Lee 35'000 (50 %). La marche de Sherman vers la mer (15.11.–21.12.1864) dévaste le cœur du Sud avec un effet psychologique. Le siège de Petersburg (1864/65) mène à la reddition de Lee à Appomattox (9.4.1865).
+
+? Décrivez la mobilisation économique du Nord et le rapport de potentiel entre le Nord et le Sud.
+~ population 2.5:1, charbon 38:1 et armes 32:1, blocus naval, Springfield de 20'000 à 200'000 fusils, machines et femmes, effondrement des exportations du Sud
+> Le Nord a 2.5 fois la population, 38 fois le charbon et 32 fois les armes à feu ; le Sud a le coton et des matières premières mais peu d'industrie. Le blocus naval (efficace dès 1863/64) fait chuter les exportations du Sud à 2 % (1864) et provoque l'inflation. Le Nord mobilise l'économie : la Springfield Armory passe de 20'000 à 200'000 fusils par an et, malgré 500'000 paysans enrôlés, le Nord produit en 1862 plus de blé qu'en 1859 grâce à des transports plus efficaces, aux machines et au travail des femmes. La guerre se décide ainsi par l'usure industrielle.
+
+## Chapitre 4 : Guerres avant 1914 (VL 4)
+
+? Selon Trevor Dupuy, quel est le rapport entre le commandant et l'état-major général (Generalstab) ?
+- L'état-major décide, le commandant exécute
+- Le commandant ne décide qu'en temps de paix, en guerre c'est l'état-major qui décide
+* Le commandant décide et ordonne ; l'état-major veille à ce que les décisions soient opportunes, fondées et efficaces
+- L'état-major ne s'occupe que de cartographie et d'archives
+> Dupuy (A Genius for War, 1977) : l'état-major est un groupe sélectionné de généralistes militaires qui soutient le commandement dans la planification, la conduite, la direction, la coordination et la surveillance. La décision reste au commandant.
+
+? Quand l'état-major prussien fut-il créé ?
+- En 1733, avec le système des cantons
+* En 1808, lors des réformes après 1806
+- En 1870, avant la guerre franco-prussienne
+- En 1816, en même temps que la Kriegsgeschichte
+> Après la défaite de 1806, la Prusse crée un ministère de la guerre, l'état-major (1808) et l'académie de guerre (Kriegsakademie). L'état-major passe du rôle de rédacteur d'ordres à celui de conseiller conceptuel du commandant.
+
+? Comment les Britanniques gagnèrent-ils la seconde guerre des Boers (1899–1902) ?
+- Par la bataille décisive de Spion Kop
+- Par une offensive de cavalerie rapide
+- Par le siège de Port-Arthur
+* Par la guerre de répression contre les civils (fortins, camps de concentration, terre brûlée)
+> Les Boers combattent surtout en défense et exploitent le terrain ; les Britanniques gagnent grâce au système des fortins (Blockhouse-System) et à l'internement des civils, non par une bataille décisive. À Spion Kop (1900), ce sont même les Britanniques qui rompirent le combat.
+
+? Qu'est-ce qui caractérise la bataille de Moukden (20.2.–10.3.1905) ?
+* Un front d'environ 140 km, des tentatives japonaises de débordement et l'effondrement russe
+- La victoire navale décisive japonaise
+- Un siège de quatre mois
+- La capitulation de Napoléon III
+> Moukden, avec environ 400'000 soldats, est la plus grande bataille terrestre livrée en un lieu jusqu'alors et clôt les opérations terrestres. Tsushima est la victoire navale, Port-Arthur le siège de quatre mois.
+
+?+ Quelles sont les caractéristiques de la guerre franco-prussienne de 1870/71 ?
+* L'initiative, la tactique par mission (Auftragstaktik) et la discipline d'attaque compensent le meilleur armement français
+* Des armées de conscription allemandes battent l'armée professionnelle française
+- La France possède un état-major avec une prétention de direction claire
+* Déploiement planifié par l'état-major
+- Succès opératifs obtenus avec des pertes tactiques très faibles
+> Les États allemands combattent avec conscription, réserves et état-major prussien ; la France a une armée professionnelle sans structure de paix au-dessus du régiment. Les succès opératifs allemands coûtent toutefois de lourdes pertes tactiques (Gravelotte–Saint-Privat).
+
+?+ Quelles « leçons de guerre » les armées européennes tirèrent-elles avant 1914 ?
+* Le moral et la discipline sont plus importants que la technique
+* On s'attend à des guerres relativement courtes
+- La guerre de position sera la norme
+* L'effet du feu est sous-estimé
+- La défensive est supérieure à l'offensive
+> Les leçons : offensive et attaque frontale possibles et nécessaires, moral au-dessus de la technique, guerre de position comme exception, feu sous-estimé, guerres courtes ; les leçons gênantes sont attribuées à la géographie ou au niveau inférieur d'autres armées.
+
+?+ Quelles tâches avait l'état-major prussien ?
+* Plans de mobilisation et d'opérations
+* Levés topographiques et cartographie
+- Commandement direct des troupes à la place du commandant
+* Apprendre des erreurs et développer la doctrine
+- Recrutement local des conscrits
+> Tâches : renseignement, cartographie, archives de guerre, planification des mouvements, exercices, plans de mobilisation et d'opérations, apprendre des erreurs, formation et doctrine. La rotation entre commandement et état-major était typique.
+
+? Lors de quelle bataille (1./2.9.1870) l'armée de MacMahon capitula-t-elle avec Napoléon III ?
+= Sedan|bataille de Sedan|Sedan 1870
+> À Sedan, les attaques et l'artillerie sont décisives ; la capitulation marque la fin de la monarchie française. Suivent le siège de Paris, la guerre des francs-tireurs et la Commune.
+
+? Quel historien a écrit « Kriegsbild und Rüstung vor 1914 » (1992) avec la formule « rendre possible l'impossible » ?
+= Storz|Dieter Storz|D. Storz
+> Pour Storz, le pouvoir et l'influence des commandements dépendaient de leur capacité à gagner des guerres rapidement et à un coût supportable ; le sens du devoir interdisait de déclarer la guerre irréalisable.
+
+? Combien de morts environ causèrent les camps de concentration britanniques pendant la seconde guerre des Boers ?
+= 30000|30'000|30.000|30 000|trente mille|30’000|trente-mille
+> Les camps faisaient partie de la guerre de répression ; les conditions choquantes étaient souvent le fruit de l'indifférence et les quelque 30'000 morts n'étaient pas intentionnelles.
+
+? Expliquez l'état-major général prussien (Generalstab) : origine, formation, tâches et effet.
+~ Dupuy généralistes militaires, le commandant décide, réformes après 1806 et état-major 1808, Kriegsakademie et rotation, Moltke, plans de mobilisation, guerres d'unification
+> La croissance des armées et des grandes unités rend la planification plus complexe ; après 1806, la Prusse crée l'état-major (1808) et la Kriegsakademie. Selon Dupuy, c'est un groupe sélectionné de généralistes qui soutient le commandant, lequel décide. Les officiers viennent de l'académie de guerre et alternent entre commandement et état-major ; Moltke en marque le style. Tâches : renseignement, cartographie, plans de mobilisation et d'opérations, exercices, leçons tirées des erreurs, doctrine. C'est le modèle de succès des guerres d'unification (1870/71) et il est copié (Autriche, Suisse), mais il pose le problème de la primauté entre politique et militaires.
+
+? Décrivez la guerre franco-prussienne de 1870/71 : constitution des forces armées et conduite de la guerre.
+~ armée professionnelle française, conscription et réserve allemandes, état-major prussien, Auftragstaktik, Gravelotte et Sedan 1870, francs-tireurs, lourdes pertes tactiques
+> La France combat avec une armée professionnelle sans structure au-dessus du régiment et sans état-major directeur ; les États allemands avec des contingents de conscrits et des réserves coordonnés par l'état-major prussien. La conduite allemande est une offensive stratégico-opérative avec déploiement planifié ; le meilleur fusil français est compensé par l'initiative, l'Auftragstaktik et une artillerie supérieure. Exemples : Gravelotte–Saint-Privat (18.8.1870, vagues aux pertes énormes) et Sedan (1./2.9.1870, capitulation de MacMahon et de Napoléon III). Après Sedan, la guerre des francs-tireurs et la Commune préfigurent la guerre populaire, point de référence pour 1914.
+
+? Expliquez les « leçons de guerre » avant 1914 et les barrières mentales systémiques.
+~ offensive possible et nécessaire, moral au-dessus de la technique, guerre de position exception, feu sous-estimé, guerres courtes, leçons attribuées à la géographie, Storz
+> Des guerres de 1870–1905, les armées européennes concluent que l'offensive et l'attaque frontale sont possibles et nécessaires et que le moral et la discipline comptent plus que la technique (Suisse : « moral, moral, moral »). La guerre de position (Port-Arthur, Petersburg) est écartée comme exception, le feu sous-estimé, les guerres attendues courtes. Les leçons gênantes de la guerre des Boers ou de la guerre russo-japonaise sont attribuées à la géographie ou à des armées de niveau inférieur. Storz l'explique : les commandements devaient promettre des victoires rapides et « rendre possible l'impossible ». Cela prépare le choc de 1914.
+
+? Décrivez la seconde guerre des Boers (1899–1902).
+~ milices boers contre troupes professionnelles britanniques, Spion Kop 1900, terrain et initiative individuelle, formations éclaircies, fortins, camps de concentration 30'000 morts, guerre de répression
+> Des milices boers combattent des troupes professionnelles britanniques ; les Boers restent presque uniquement sur la défensive, utilisent le terrain, des formations éclaircies et l'initiative individuelle avec des armes en partie modernes. À Spion Kop (23./24.1.1900), un assaut nocturne britannique échoue sous le feu de l'artillerie et des fusils de précision. Les Britanniques gagnent grâce au système des fortins et à la guerre de répression (camps de concentration, terre brûlée, environ 30'000 morts). On doute que ces leçons valent pour l'Europe.
+
+? Décrivez la guerre russo-japonaise de 1904/05 et les leçons qu'en tirèrent les Européens.
+~ offensive japonaise, Port-Arthur siège de quatre mois, Moukden 1905 front de 140 km, Tsushima, lourdes pertes, moral, Port-Arthur exception
+> Le Japon, avec la Prusse pour modèle, mène une offensive stratégico-opérative ; les Russes restent presque uniquement sur la défensive. Port-Arthur tombe après un siège de quatre mois ; à Moukden (20.2.–10.3.1905), sur un front d'environ 140 km, les débordements et l'attaque sur un large front font s'effondrer les Russes ; Tsushima décide sur mer. Les succès coûtent de lourdes pertes. Les leçons (exemple de la Suisse) : moral décisif, offensive possible avec des troupes disciplinées, guerre de mouvement ; Port-Arthur « exception évidente ».
+
+## Chapitre 5 : Première Guerre mondiale 1914–1916 (VL 5)
+
+? Que prévoyait le plan Schlieffen-Moltke ?
+* Battre d'abord la France en passant par la Belgique neutre (effort sur l'aile droite), puis la Russie
+- Battre d'abord la Russie, puis se défendre à l'ouest
+- Une offensive frontale en Alsace-Lorraine
+- Une guerre défensive sur les deux fronts
+> Le plan voulait éviter la guerre sur deux fronts en battant d'abord la France ; l'invasion de la Belgique fit entrer la Grande-Bretagne en guerre le 4.8.1914. L'offensive en Alsace-Lorraine est le Plan XVII français.
+
+? Quelle grande puissance n'introduisit la conscription qu'en 1916 ?
+- Russie
+- Autriche-Hongrie
+- Italie
+* Grande-Bretagne
+> Après 1871, la conscription s'applique dans tous les principaux États, à l'exception des États-Unis et de la Grande-Bretagne. La BEF était un mélange d'armée professionnelle, de Territorials et de volontaires ; la conscription britannique arrive en 1916.
+
+? Qu'exprime la formule de 1915 « l'artillerie conquiert, l'infanterie occupe » ?
+- Que l'infanterie doit attaquer sans attendre l'artillerie
+* Qu'en offensive on n'attaque pas avec l'infanterie sans l'artillerie
+- Que l'artillerie doit être répartie dans les bataillons d'infanterie
+- Que la cavalerie reste l'arme décisive
+> Dans la guerre de tranchées de 1915, l'offensive exige l'artillerie pour conquérir, l'infanterie occupe ; le problème non résolu était de coordonner les deux armes.
+
+? Pourquoi la bataille de la Somme (1916) fut-elle un désastre pour la BEF ?
+- En raison du manque d'artillerie et de munitions
+- En raison d'une attaque surprise allemande
+* En raison de la planification rigide : ordre de 57 pages, horaire, adaptations interdites, ennemi jugé sans importance
+- En raison de l'emploi de troupes d'assaut mal entraînées
+> Van Creveld la qualifie de « one of the most thoroughly organised battles in history » : la guerre était jugée planifiable, la radio inadaptée, les commandants à partir du bataillon se trouvaient à l'arrière. Le contrôle s'arrêtait au bout des lignes télégraphiques.
+
+?+ Quelles sont les caractéristiques de l'« offensive à outrance » de 1914 ?
+* Ligne de tirailleurs malgré l'artillerie renforcée
+* Presque aucune coopération entre les armes
+- Défense élastique en profondeur
+* Recherche de la bataille décisive
+- Infiltration par de petits groupes d'assaut
+> Greenhalgh : trop d'hommes mal instruits et mal commandés, sans artillerie ni reconnaissance. Les pertes les plus élevées de la guerre eurent lieu dans les premiers mois ; la leçon fut que la guerre à la manière du XIXe siècle ne fonctionnait plus.
+
+?+ Quelles batailles appartiennent aux « batailles de matériel » (Materialschlachten) de 1916 ?
+* Verdun
+* Somme
+- Tannenberg
+* Offensive Broussilov
+- Marne
+> 1916 est l'année des batailles de matériel : Verdun (21.2.–18.12.), Somme (1.7.–18.11.), Isonzo, offensive Broussilov (4.6.–20.9.). La Marne et Tannenberg datent de 1914.
+
+?+ Quelles affirmations sur l'armée russe en 1914 sont correctes ?
+* La conscription pesait surtout sur les paysans (85 %)
+* D'un tiers aux deux tiers des soldats étaient analphabètes
+- Elle disposait de nombreux sous-officiers issus de la classe moyenne
+* On craignait le « rouleau compresseur russe »
+- Elle avait le réseau ferroviaire le plus dense d'Europe
+> La Russie mobilisa 12–16 mio. d'hommes, mais avec une pratique inefficace, peu de sous-officiers (presque pas de classe moyenne), peu de chemins de fer et aucune identité nationale.
+
+? Quelle bataille de septembre 1914 arrêta l'avance allemande à l'ouest ?
+= Marne|bataille de la Marne|la Marne|Marneschlacht
+> La bataille de la Marne (5.–12.9.1914) fit échouer le plan Schlieffen ; suivirent la « course à la mer » et un front de la frontière suisse à la mer du Nord.
+
+? Lors de quelle bataille d'août 1914 Hindenburg encercla-t-il la 2e armée russe ?
+= Tannenberg|bataille de Tannenberg
+> Tannenberg (26.–31.8.1914), suivie des lacs de Mazurie, montra qu'à l'est la guerre de mouvement était encore possible.
+
+? Combien de pages comptait l'ordre britannique pour la bataille de la Somme ?
+= 57|cinquante-sept|cinquante sept
+> L'ordre de 57 pages fixait tout selon un horaire ; la communication ne circulait que de bas en haut et les adaptations étaient interdites.
+
+? Décrivez la constitution des forces armées en 1914 (Mass-Reserve).
+~ conscription après 1871 exceptions États-Unis et GB, armées de millions d'hommes, réserves et Landwehr 25 ans, division et chevaux, Reich cadre pour la montée en puissance, différences entre États, aucune expérience des grandes formations
+> La croissance démographique, l'industrie et les chemins de fer (290'000 km) permettent des armées de millions d'hommes : c'est le style Mass-Reserve. Après 1871, tous les principaux États sauf les États-Unis et la GB ont la conscription : officiers de carrière, conscrits 2–3 ans, réservistes et Landwehr, obligation d'environ 25 ans, mais aucune expérience des grandes formations. La division (16–21'000 hommes, plus de 4000 chevaux) porte le combat. Différences : le Reich utilise l'armée active comme cadre pour la montée en puissance (environ 13 mio. en service) ; la France une armée républicaine de conscription ; la GB seulement la BEF et la conscription en 1916 ; la Russie des paysans souvent analphabètes ; l'Autriche-Hongrie une armée multilingue. Tous tiennent pourtant quatre ans.
+
+? Expliquez pourquoi l'offensive à outrance échoua en 1914 et quelles en furent les conséquences.
+~ bataille décisive et moral, ligne de tirailleurs, artillerie renforcée, faible coopération des armes, pertes énormes, Marne 1914, retranchement et crise des munitions
+> Les armées entrent en guerre avec les leçons d'avant-guerre : moral et attaque au-dessus de la technique, recherche de la bataille décisive. Elles attaquent en lignes de tirailleurs et en formations lourdes contre les mitrailleuses et une artillerie renforcée, presque sans coopération entre les armes ; des hommes mal instruits, sans reconnaissance. Les pertes sont énormes dès les premiers mois ; sur la Marne (5.–12.9.1914), le plan allemand échoue. Fin 1914, tous se retranchent et éclate la crise des munitions : la guerre à la manière du XIXe siècle ne fonctionne plus, on passe à la guerre de position.
+
+? Décrivez la guerre de tranchées de 1915.
+~ année d'accoutumance et d'expériences, tenir ce qui peut être tenu, l'artillerie conquiert l'infanterie occupe, nouveaux moyens gaz et barbelés, logistique munitions et commandants à l'arrière, économie de guerre
+> 1915 est l'année de l'accoutumance et des expériences, encore sans nouvelle doctrine ; tous passent à l'économie de guerre. En défense prévaut « tenir ce qui peut être tenu » ; en attaque, pas d'infanterie sans artillerie (« l'artillerie conquiert, l'infanterie occupe »), mais la coordination reste non résolue. Arrivent les barbelés, les casques, les mitrailleuses, les gaz et les lance-mines. La logistique change : environ deux tiers des ravitaillements sont des munitions, des pièces de rechange et des matériaux de construction ; les commandants se déplacent de plus en plus vers l'arrière dans de grands quartiers généraux. Exemples : Neuve-Chapelle, Gorlice-Tarnów, Gallipoli.
+
+? Décrivez la bataille de la Somme (1916) comme exemple de la conduite britannique.
+~ guerre jugée planifiable, ordre de 57 pages, horaire, communication seulement de bas en haut, rigidité, ennemi sans importance, désastre, contrôle jusqu'aux lignes télégraphiques
+> En 1916, année des batailles de matériel, la BEF attaque sur la Somme (1.7.–18.11.) en partant de l'idée que la guerre est planifiable. L'ordre compte 57 pages ; la radio ne fonctionne pas, donc tout suit un horaire et la communication ne circule que de bas en haut. Les adaptations sont interdites, les commandants à partir du bataillon restent à l'arrière et l'ennemi est jugé sans importance : le résultat est un désastre. Mise en perspective : la guerre des machines exige une planification centralisée, mais le contrôle s'arrêtait au bout des lignes télégraphiques ; à Verdun, les Allemands puis les Français cherchent des approches différentes.
+
+? Décrivez le déploiement de 1914 (Aufmarsch) et le bilan provisoire 1914–1916.
+~ planification minutieuse d'une guerre courte, chemin de fer central mais rigide, 1168 voitures par corps, problème de communication, échec des plans, pas d'arme miracle, de la guerre de position à la guerre de mouvement
+> Les Allemands planifient minutieusement une guerre courte ; le chemin de fer est central mais rigide, depuis la gare terminale on marche à pied avec plus de matériel que jamais (1168 voitures par corps contre 457 en 1870). Un énorme problème de communication fait échouer tous les plans d'avant-guerre (Marne 1914). Le bilan 1914–16 : de nouvelles possibilités créent de nouveaux problèmes, il n'y a pas d'arme miracle, jusqu'à 10 % de la population est sous l'uniforme. Le nœud à défaire est le passage de la guerre de position à la guerre de mouvement.
+
+## Chapitre 6 : Première Guerre mondiale 1917/18 (VL 6)
+
+? Jusqu'à quelle profondeur s'étendait la défense élastique (elastische Verteidigung) allemande ?
+- 300 m
+- 1000 m
+* 3000 m
+- 30 km
+> La défense en profondeur (Tiefenverteidigung) s'articule en zone avancée, zone de combat principale et zone arrière, profondes jusqu'à 3000 m ; les premières lignes sont minces.
+
+? Qui formula la méthode britannique « Bite and Hold » (25.3.1915) ?
+* Rawlinson
+- Pétain
+- Nivelle
+- Foch
+> Rawlinson : « mordre » un morceau de la ligne ennemie (comme à Neuve-Chapelle) et le tenir contre les contre-attaques, en infligeant au moins le double de pertes ; cela exige beaucoup de munitions d'artillerie.
+
+? Qu'est-ce que le « jour noir de l'armée allemande » ?
+- L'échec de l'offensive de printemps le 21.3.1918
+- L'armistice du 11.11.1918
+* La bataille d'Amiens du 8.8.1918
+- La capitulation de Caporetto
+> À Amiens, les Alliés mènent des « inter-arms battles » avec une supériorité matérielle (plus de 1000 chars et 1700 avions). Caporetto (octobre 1917) fut au contraire une victoire des Empires centraux.
+
+? Qu'est-ce qui caractérise la nouvelle doctrine offensive française de Pétain (1917) ?
+- Des batailles décisives rapides et brutales sur le modèle de 1916
+- Des divisions d'élite « gladiatrices » pour la percée
+- Des attaques de masse sans préparation d'artillerie
+* Des offensives limitées avec des pauses et aucun objectif qui ne puisse être tenu sous la couverture de l'artillerie
+> Après l'échec de Nivelle et les mutineries, Pétain mise sur la méthode, l'instruction, la rotation des divisions, l'artillerie de destruction et de neutralisation (Flandres : 893 pièces sur 7 km). La méthode fonctionne relativement bien contre la défense élastique.
+
+?+ Quelles sont les caractéristiques des troupes d'assaut allemandes (Stosstrupps) de 1918 ?
+* Formations éclaircies, échelonnées en profondeur et commandées de l'avant
+* Infiltration qui contourne les points d'appui au lieu de les conquérir
+- Avance en vagues denses et alignées
+* Armement spécial comme les pistolets-mitrailleurs
+- Occupation systématique de chaque tranchée conquise
+> Les Stosstrupps (cap. Willy Rohr) combinent feu et choc avec tactique par mission et surprise ; ils ne conquièrent pas mais ouvrent la voie, en poussant le plus loin possible pour frapper les centres nerveux.
+
+?+ Quelles zones composent la défense élastique en profondeur allemande ?
+* Zone avancée (Vorfeldzone)
+* Zone de combat principale (Grosskampfzone)
+- Zone d'assaut (Sturmzone)
+* Zone de combat arrière (rückwärtige Kampfzone)
+> Dans la zone principale, l'attaquant n'a plus d'appui d'artillerie ni de communications et subit des contre-attaques (défense offensive) ; c'est la puissance de feu qui décide, non le nombre, et l'initiative reste au défenseur.
+
+?+ Pourquoi l'offensive de printemps allemande (21.3.–18.7.1918) fut-elle une défaite stratégique ?
+* Logistique insuffisante, presque sans motorisation
+* Front trop étendu et troupes épuisées
+- Manque de troupes d'assaut entraînées
+* Pertes élevées et artillerie trop lente
+- Les Alliés disposaient déjà de la défense élastique parfaite
+> L'offensive obtient au début d'énormes gains de terrain (succès tactique), mais les Alliés sont touchés et non battus ; « l'armée allemande s'est-elle saignée elle-même ? ». Les Alliés n'avaient copié la défense en profondeur qu'en partie.
+
+? Quel colonel allemand est appelé « fondateur du tir d'artillerie moderne ? » pour le feu bref, soudain et précis de 1918 ?
+= Bruchmüller|Georg Bruchmüller|G. Bruchmüller|Bruchmuller|Bruchmueller
+> Bruchmüller utilise des calculs précis, des obus à gaz, la Feuerwalze et la neutralisation de l'artillerie ennemie ; la coordination infanterie–artillerie reste toutefois problématique.
+
+? Quel capitaine commanda le premier « Sturmbataillon » allemand ?
+= Rohr|Willy Rohr|W. Rohr
+> Les premiers essais de troupes d'assaut remontent à août 1914 en Argonne ; Rohr développe la méthode qui devient en 1918 la doctrine d'attaque.
+
+? Qui devint généralissime allié en avril 1918 ?
+= Foch|Ferdinand Foch|F. Foch
+> Jusqu'en 1918, les Alliés menaient une « guerre parallèle » ; après le Supreme War Council (automne 1917) et l'offensive allemande, Foch coordonne en tant que généralissime.
+
+? Expliquez comment on passa de la guerre de position à la guerre de mouvement entre 1914 et 1918.
+~ offensive à outrance 1914, l'artillerie conquiert 1915, batailles de matériel et Somme 1916, défense élastique et Nivelle 1917, Pétain et Bite and Hold, Stosstrupps et Bruchmüller 1918, inter-arms battles Amiens
+> En 1914, l'offensive à outrance échoue et on creuse ; en 1915 prévaut « l'artillerie conquiert, l'infanterie occupe » ; 1916 apporte les batailles de matériel (Somme : planification sans communication). Dès décembre 1916, les Allemands adoptent la défense élastique en profondeur, contre laquelle échoue l'offensive Nivelle (avril 1917). Les Alliés répondent par la méthode Pétain, le Bite and Hold britannique et une artillerie qui neutralise. En 1918, les Allemands attaquent avec les Stosstrupps, le feu de Bruchmüller et l'Auftragstaktik (offensive de printemps : succès tactique, défaite stratégique). Les Alliés gagnent par des inter-arms battles (Amiens 8.8.1918) : naît la coopération interarmes moderne (Stachelbeck).
+
+? Expliquez la défense élastique en profondeur allemande et l'échec de l'offensive Nivelle.
+~ décembre 1916 Grundsätze, minimiser les pertes, zones jusqu'à 3000 m, contre-attaques défense offensive, ligne Hindenburg 1917, Nivelle avril 1917 échec, mutineries
+> Fin 1916, les Allemands abandonnent le principe de « tenir ce qui peut être tenu » pour minimiser les pertes (Grundsätze für die Führung in der Abwehrschlacht, déc. 1916) et se replient sur la ligne Hindenburg (Siegfriedstellung, printemps 1917). La défense s'articule en zone avancée, principale et arrière jusqu'à 3000 m : dans la zone principale, l'attaquant perd artillerie et communications et subit des contre-attaques ; c'est la puissance de feu qui décide. Nivelle (16.4.–9.5.1917) cherche une bataille décisive à la manière de 1916 sans s'adapter et échoue avec des pertes énormes ; suivent les mutineries et le virage prudent de Pétain.
+
+? Décrivez la nouvelle doctrine d'attaque allemande de 1918.
+~ Stosstrupps formations éclaircies commandées de l'avant, infiltration, Bruchmüller feu bref et précis, Feuerwalze et gaz, Auftragstaktik et décentralisation, command contre management, offensive de printemps 21.3.1918
+> Pour vaincre avant l'arrivée de l'AEF, le Reich combine trois éléments. Infanterie : Stosstrupps (Rohr) en formations éclaircies et profondes, commandées de l'avant, avec un armement spécial, qui s'infiltrent en contournant les points d'appui. Artillerie : Bruchmüller avec un feu bref, soudain et précis, gaz et Feuerwalze. Commandement : Auftragstaktik, décentralisation et improvisation par le bas, l'opposé du management britannique. Lors de l'offensive de printemps (21.3.1918), il obtient de grands gains tactiques, mais échoue stratégiquement à cause de la logistique, des pertes et d'un front trop étendu.
+
+? Décrivez le développement de la guerre aérienne pendant la Première Guerre mondiale.
+~ reconnaissance aérienne tâche la plus importante, réglage du tir, chasse et maîtrise de l'air, du combattant isolé à l'escadrille, invention et contre-invention, bombardement stratégique Trenchard effet psychologique
+> D'environ 200 avions par nation avant la guerre, on passe à 8000 sur le front occidental en 1918, plus rapides et spécialisés (invention et contre-invention, synchronisation avec l'hélice 1915). La tâche la plus importante est la reconnaissance aérienne avec photographie et réglage du tir ; pour l'infanterie aussi le ravitaillement et l'« artillerie volante ». La chasse lutte pour la maîtrise de l'air (Luftherrschaft) : des duels de 1916, on passe à l'escadrille. Le bombardement stratégique (Trenchard) détruit peu mais a un grand effet psychologique et fait naître la défense contre avions.
+
+? Expliquez la thèse de Stachelbeck sur la coopération interarmes systémique (systemischer Waffenverbund) comme résultat de la Première Guerre mondiale.
+~ infanterie artillerie chars ensemble, du groupe d'assaut aux opérations combinées, armes automatiques remplacent l'homme, troupes d'assaut au lieu de l'attaque de masse, professionnalisation et motivation, combattant individuel qualifié
+> Pour Stachelbeck, la Première Guerre mondiale marque le début de la coopération interarmes systémique moderne : infanterie, artillerie et chars agissent ensemble, du groupe d'assaut jusqu'aux opérations combinées terre, air et mer. Les armes automatiques remplacent l'homme dans le combat et le procédé des troupes d'assaut remplace l'attaque de masse. Cela exige professionnalisation et motivation : le fantassin devient un combattant individuel hautement qualifié. Les Stosstrupps de 1918 et les inter-arms battles alliées (Amiens) en sont des exemples ; c'est la base de la conduite de la Seconde Guerre mondiale.
+
+## Chapitre 7 : L'entre-deux-guerres (VL 7)
+
+? Quel auteur formule le « modern system of force employment » ?
+- Liddell Hart
+- Frieser
+* Biddle
+- Doughty
+> Stephen Biddle (Military Power, 2004) : depuis 1900, la létalité croissante domine le champ de bataille ; depuis 1918, les armées réduisent leur exposition par la couverture, la dissimulation, la dispersion, la neutralisation, la manœuvre des petites unités et la coopération interarmes.
+
+? Quelle séquence décrit les phases de l'opération en profondeur soviétique (Tiefe Operation) ?
+- Reconnaissance → bombardement de choc → poussée des chars → avance de l'infanterie
+- Bases → guérilla → guerre conventionnelle
+- Direct defense → deliberate escalation → general nuclear response
+* Percée tactique → changement d'échelon (Staffelwechsel) → poussée en profondeur
+> L'opération en profondeur élargit la percée tactique en percée opérative avec un nouvel échelon ; l'aviation frappe les réserves et les infrastructures en profondeur, les troupes aéroportées complètent le tableau. La première séquence est le schéma du « Blitzkrieg ».
+
+? Que désigne la doctrine française de la « bataille conduite » ?
+- L'emploi autonome de divisions blindées en profondeur
+* Une bataille étroitement contrôlée, par bonds entre des lignes de phase selon un horaire
+- Une offensive surprise à travers un terrain difficile
+- La guerre de mouvement avec initiative des échelons subordonnés
+> Doughty : la bataille conduite était pensée pour des réservistes incomplètement instruits. Avec la ligne Maginot (dès 1930), elle exprime le virage défensif français ; en 1940, elle se traduit par « réaction au lieu d'action ».
+
+? Dans quelle localité d'URSS la Reichswehr gérait-elle secrètement une école de chars ?
+* Kama
+- Lipetsk
+- Koursk
+- Kharkov
+> La collaboration secrète avec l'URSS comprenait l'école de chars de Kama et l'école d'aviation de Lipetsk, pour contourner les limites de Versailles.
+
+?+ Quels sont les éléments tactiques du « modern system » de Biddle ?
+* Couverture (Deckung) et dissimulation (Verschleierung)
+* Dispersion (Zerstreuung)
+- Concentration de masse sur un front étroit
+* Neutralisation (Niederhalten)
+- Tir par salves en ligne
+> Au niveau tactique : couverture, dissimulation, dispersion, neutralisation, manœuvre autonome des petites unités et coopération interarmes ; au niveau opératif : profondeur, réserves et concentration différenciée.
+
+?+ Quels penseurs soviétiques sont liés à l'opération en profondeur et à l'art opératif ?
+* Alexandre Svetchine
+* Vladimir Triandafillov
+- J.F.C. Fuller
+* Gueorgui Isserson
+- Hans von Seeckt
+> Svetchine (Strategija, 1926/27) forge l'« art opératif », Triandafillov (1929) et Isserson (1932/37) développent le concept, Toukhatchevski le promeut. Fuller est britannique, Seeckt dirige la Reichswehr.
+
+?+ Quelles affirmations sur le développement allemand de l'entre-deux-guerres sont correctes ?
+* La Reichswehr était une armée de cadres de haute qualité de 100'000 hommes
+* Le règlement « Führung und Gefecht der verbundenen Waffen » (F.u.G.) misait sur la coopération tactique interarmes
+- Dès 1930, elle construisit une ligne fortifiée défensive sur la frontière occidentale
+* Guderian conçut les divisions blindées comme moyen autonome de l'attaque opérative
+- Le char fut réparti dans l'infanterie comme simple arme d'appui
+> Avec Seeckt, la Reichswehr devient une armée de cadres sans ancrage démocratique ; dans les années 1930, Guderian, Volckheim et Lutz placent le char au centre, les autres armes à son service : des « troupes d'assaut à l'échelle opérative ». La ligne Maginot est française.
+
+? Qui forgea le concept d'« art opératif » (operative Kunst) ?
+= Svetchine|Svečin|Svechin|Alexandre Svetchine|Aleksandr Svečin|Alexander Svechin|Swetschin|Svecin
+> Alexandre Svetchine l'introduit dans Strategija (1926/27) ; l'art opératif devient la base de la doctrine soviétique de l'opération en profondeur.
+
+? Quelle guerre est qualifiée de « laboratoire de la guerre future » (Légion Condor, chars soviétiques) ?
+= guerre d'Espagne|guerre civile espagnole|Espagne|Spanischer Bürgerkrieg|guerre civile d'Espagne|guerre d'Espagne 1936
+> Pendant la guerre civile espagnole (1936–39), l'Allemagne, l'Italie et l'URSS testent moyens et méthodes ; à Brunete (1937), ce sont pourtant des combats de position avec attaques d'infanterie qui prévalent.
+
+? À partir de quelle année la France construisit-elle la ligne Maginot ?
+= 1930
+> La ligne Maginot (dès 1930) marque le passage à une stratégie défensive, déterminée par l'expérience des pertes de la Première Guerre mondiale et par les économies.
+
+? Comparez les doctrines terrestres de la France, de l'URSS et de l'Allemagne dans l'entre-deux-guerres.
+~ France défensive ligne Maginot, bataille conduite, char comme appui, URSS opération en profondeur et art opératif, Allemagne Reichswehr et F.u.G., divisions blindées Guderian, rôle du char tactique ou opératif
+> La question clé est de savoir si le char est une arme d'appui (tactique) ou une arme autonome (opérative). La France, marquée par les pertes de la Première Guerre mondiale, devient défensive (Maginot dès 1930) avec la bataille conduite pour réservistes ; l'arme blindée opérative de de Gaulle ne s'impose pas. L'URSS développe la doctrine pleinement opérative de l'opération en profondeur (Svetchine, Triandafillov, Isserson, Toukhatchevski) : percée, changement d'échelon, poussée en profondeur. L'Allemagne part de la Reichswehr de cadres (Seeckt, F.u.G., Kama/Lipetsk) et, avec Guderian, crée des divisions blindées comme troupes d'assaut à l'échelle opérative. La GB expérimente (Fuller, Liddell Hart, 1934) mais s'arrête. Résultat : défaite française de 1940, Bagration 1944.
+
+? Expliquez la doctrine soviétique de l'opération en profondeur (Tiefe Operation).
+~ Svetchine art opératif, Triandafillov Isserson Toukhatchevski, percée tactique, changement d'échelon et percée opérative, poussée en profondeur, aviation et troupes aéroportées, Bagration 1944
+> Dans les années 1920/30, les penseurs soviétiques (Svetchine avec le concept d'art opératif, Triandafillov, Isserson, promus par Toukhatchevski) cherchent une réponse à la guerre de position dans les grands espaces. L'opération en profondeur prévoit une percée tactique, puis le changement d'échelon qui l'élargit en percée opérative, enfin la poussée en profondeur ; l'aviation détruit réserves et infrastructures et les troupes aéroportées agissent sur les arrières. C'est la première doctrine pleinement développée de guerre mobile au niveau opératif. Elle est appliquée lors de l'opération Bagration (1944) et développée pendant la guerre froide (OMG).
+
+? Expliquez la thèse de Stephen Biddle sur le « modern system of force employment ».
+~ létalité croissante depuis 1900, réduire l'exposition, couverture dissimulation dispersion neutralisation, manœuvre des petites unités, coopération interarmes, profondeur réserves concentration différenciée
+> Biddle (2004) soutient que depuis 1900 environ, la létalité croissante des armes est le fait dominant du champ de bataille : les armées doivent réduire leur propre exposition. Depuis 1918, elles le font avec le modern system : tactiquement couverture, dissimulation, dispersion, neutralisation, manœuvre autonome des petites unités et coopération interarmes ; opérativement profondeur, réserves et concentration différenciée. Les racines se trouvent dans les Stosstrupps et la défense en profondeur de 1917/18. Cela explique pourquoi gagne celui qui emploie bien ses forces, et pas seulement celui qui a le plus de matériel.
+
+? Décrivez la situation politique et militaire après la Première Guerre mondiale.
+~ traités de Paris et 14 points de Wilson, autodétermination et violence sans fin, Société des Nations garant dépassé, ligue des vainqueurs, légende du coup de poignard dans le dos, traumatisme et revanchisme, corps francs
+> Les traités de Paris (pas seulement Versailles, 28.6.1919) suivent en partie les 14 points de Wilson, mais derrière une façade libérale la politique de puissance continue ; l'autodétermination produit une violence sans fin, surtout en Europe orientale. La Société des Nations est un garant dépassé, accusée d'être une ligue des vainqueurs ; le Reich y entre en 1926 et en sort en 1933. En Allemagne, la légende du coup de poignard dans le dos (Dolchstosslegende) et le traumatisme de guerre alimentent le revanchisme ; les corps francs (Freikorps) vivent des expériences de déchaînement de la violence (Berlin 1919, putsch de Kapp 1920).
+
+? Décrivez les guerres civiles russe et espagnole comme exemples de la guerre de l'entre-deux-guerres.
+~ Russie espace de violence 1917–1922, chemin de fer cavalerie chars dans les grands espaces, 10 millions de morts, fondation de l'URSS 1922, Espagne laboratoire, Légion Condor et chars soviétiques, Brunete 1937 combats de position
+> La guerre civile russe (1917–22) transforme la Russie en un espace de violence : interventions étrangères, offensives blanches et contre-attaque rouge, guerre soviéto-polonaise de 1920 et fondation de l'URSS le 30.12.1922. On combat de façon mobile avec chemin de fer, cavalerie et chars dans les grands espaces ; avec environ 10 mio. de morts, c'est un exemple extrême de violence idéologique. La guerre civile espagnole (1936–39) est le « laboratoire de la guerre future » avec la Légion Condor et les chars soviétiques. À Brunete (1937), dominent pourtant des combats de position avec attaques d'infanterie et appui aérien, jusqu'à l'épuisement.
+
+## Chapitre 8 : Seconde Guerre mondiale en Europe 1939–1942 (VL 8)
+
+? Où eut lieu la percée décisive de la campagne de l'Ouest de 1940 ?
+- Sur la ligne Maginot, percée en un jour
+- En Belgique, sur le canal Albert
+* À Sedan, avec le franchissement de la Meuse
+- À Dunkerque, sur la côte de la Manche
+> Les divisions blindées traversent les Ardennes et percent à Sedan sur la Meuse, à la jonction nord-sud du front français. La ligne Maginot fut contournée, non percée : c'est un piège classique.
+
+? Que montre Frieser (Blitzkrieg-Legende) sur les rapports de forces en 1940 ?
+- Une nette supériorité allemande en chars et en avions
+* Une infériorité allemande quantitative et qualitative
+- Un équilibre parfait entre les deux camps
+- Une supériorité allemande seulement dans l'infanterie
+> Les Allemands avaient moins dans presque tous les domaines ; furent décisifs le commandement, la vitesse, l'infanterie avec la tactique des troupes d'assaut, les sapeurs et l'aviation. Selon Olsansky, la clé fut la qualité des divisions d'infanterie.
+
+? Quelle leçon tire-t-on de l'opération Weserübung (avril 1940) ?
+* La maîtrise de l'air compte plus que la maîtrise de la mer
+- Les opérations amphibies sans aviation sont les plus efficaces
+- La marine allemande devient l'arme décisive
+- L'occupation de la Norvège exige peu de troupes
+> Weserübung est une opération combinée de la marine, de l'aviation (parachutistes) et de l'armée de terre sur 14 points de débarquement pour sécuriser le minerai de fer. La Kriegsmarine perd sa capacité d'action et l'occupation immobilise 350'000 hommes.
+
+? Combien de temps la directive n° 21 (18.12.1940) prévoyait-elle pour la décision contre l'URSS ?
+- 4–8 mois
+- 1 an
+- 2 semaines
+* 4–8 semaines
+> Barbarossa était un Blitzkrieg planifié : détruire l'armée soviétique à l'ouest de la Dvina et du Dniepr en 4–8 semaines, puis ratisser. Pendant l'hiver 1941/42, la guerre de position revint.
+
+?+ Quelles phases appartiennent au déroulement du « Blitzkrieg » selon la diapositive ?
+* Reconnaissance au sol et aérienne
+* Bombardements de choc sur les objectifs clés
+- Changement d'échelon avec de nouvelles armées
+* Poussée des chars avec génie, canons d'assaut et infanterie motorisée
+- Opérations aéroportées en profondeur
+> Déroulement : reconnaissance → bombardements de choc → poussée des chars → avance de l'infanterie. Le changement d'échelon appartient à l'opération en profondeur soviétique.
+
+?+ Quels éléments appartiennent à la guerre d'anéantissement idéologique et raciale (Vernichtungskrieg) à l'est ?
+* L'ordre des commissaires (Kommissarbefehl)
+* Le décret sur la juridiction de guerre
+- Le plan Challe
+* Le calcul de la faim envers la population et les prisonniers
+- La Directive #4
+> Avec l'ordre de Reichenau, l'accord Wagner-Heydrich, le décret sur la juridiction et l'ordre des commissaires, la Wehrmacht participe au crime ; les Einsatzgruppen sont les principaux exécutants. Environ 2 mio. de prisonniers soviétiques moururent de faim dans les premiers mois.
+
+?+ Quelles furent les raisons de la défaite française de 1940 ?
+* Commandement lourd et lent
+* Doctrine « réaction au lieu d'action ; initiative indésirable »
+- Infériorité numérique française en chars
+* Moyens non engagés au moment décisif
+- Ligne Maginot percée frontalement
+> En outre : nouvelle technique non comprise, plans allemands non identifiés, moral. La doctrine réactive rappelle la bataille conduite des années 1930.
+
+? Comment s'appelle le plan allemand pour la campagne de l'Ouest de 1940 (poussée à travers les Ardennes) ?
+= Sichelschnitt|coup de faucille|plan coup de faucille|Sichelschnittplan|Sichelschnitt-Plan|plan Sichelschnitt
+> Du « plan Schlieffen 2.0 », on passe au Sichelschnitt : poussée surprise à travers les Ardennes pour détruire les armées franco-britanniques en Flandre, en deux phases (Fall Gelb et Fall Rot).
+
+? Comment s'appela l'opération d'évacuation de Dunkerque ?
+= Dynamo|opération Dynamo|Operation Dynamo|operation Dynamo
+> Après le controversé ordre d'arrêt (Haltebefehl), 216'000 Britanniques et 123'000 Français furent évacués : la BEF fut chassée, mais resta intacte.
+
+? Quel facteur fut le principal succès de la défense britannique pendant la Battle of Britain ?
+= radar|le radar|Radar
+> La Luftwaffe échoua par manque de capacité de bombardement stratégique et en raison du rayon d'action limité des chasseurs ; le radar fut le principal facteur de la défense. Les attaques sur les villes à partir du 6.9.1940 renforcèrent la volonté britannique.
+
+? Qu'était le « Blitzkrieg » ? Discutez-le à l'aide de la campagne de l'Ouest de 1940.
+~ infériorité allemande selon Frieser, Sichelschnitt à travers les Ardennes, percée à Sedan sur la Meuse, couple char-avion, initiative des généraux de blindés, encerclement Dunkerque, pas une doctrine planifiée
+> Le « Blitzkrieg » réunit reconnaissance, bombardements de choc, poussée des chars et avance de l'infanterie ; ses caractéristiques sont la division blindée, le couple char–avion, les batailles d'encerclement, la vitesse et la surprise. En 1940, les Allemands sont inférieurs (Frieser), mais avec le Sichelschnitt ils traversent les Ardennes et percent à Sedan sur la Meuse grâce à une infanterie à tactique d'assaut, aux sapeurs et à l'aviation. Les généraux de blindés (Rommel, Guderian) agissent de leur propre initiative et atteignent la Manche le 20 mai ; l'encerclement à Dunkerque reste incomplet (Dynamo). Le point d'interrogation de la diapositive et Frieser indiquent que le Blitzkrieg fut le résultat des campagnes, non une doctrine planifiée.
+
+? Décrivez le réarmement allemand 1933–1939 et le problème de la montée en puissance (Aufwuchs).
+~ de 100'000 hommes à 3.7 millions, divisions d'infanterie de 7 à 86, corps des officiers de 4000 à 22'600, critères abaissés, hétérogénéité et baisse de qualité, problème principal de toute montée en puissance
+> À partir de 1933, la Wehrmacht passe de 100'000 hommes sans avions ni chars à 3.7 mio. (1939), environ 4300 avions, 3200 chars et 86 divisions d'infanterie mobilisées. Le corps des officiers passe de 4000 à 22'600 (besoin : 99'000) : on abaisse les critères, on promeut des sous-officiers, on réactive d'anciens officiers et on prend des policiers et des Autrichiens. Il en résulte hétérogénéité et baisse de qualité, le problème principal de toute montée en puissance. Leçon d'Olsansky : une armée ne s'agrandit pas rapidement en cas de besoin ; la performance de la Wehrmacht reste néanmoins remarquable.
+
+? Décrivez l'opération Barbarossa et la guerre d'anéantissement à l'est (1941/42).
+~ directive n° 21 Blitzkrieg planifié 4–8 semaines, apogée qualitative de l'armée, ordre des commissaires, Einsatzgruppen, calcul de la faim et prisonniers, Typhon et contre-offensive soviétique, retour de la guerre de position
+> Le front de l'Est est le théâtre décisif et une guerre entre deux régimes totalitaires. Barbarossa (directive n° 21, 18.12.1940) prévoit la décision en 4–8 semaines ; l'armée est à son apogée qualitative mais matériellement à peine plus forte qu'en 1940 (beaucoup de véhicules français de prise). C'est une guerre d'anéantissement : ordre des commissaires, décret sur la juridiction, Einsatzgruppen soutenues par la Wehrmacht, calcul de la faim (environ 2 mio. de prisonniers soviétiques morts). Après les batailles des frontières, Leningrad et Kiev, l'opération Typhon sur Moscou (30.9.–5.12.1941) s'arrête ; les contre-offensives soviétiques à partir du 27.11.1941 ramènent la guerre de position.
+
+? Décrivez la guerre aérienne 1939–1942.
+~ Luftwaffe arme d'appui de l'armée de terre, Rotterdam 1940, décision britannique 15.5.1940, Battle of Britain et radar, moral bombing sans effet, Trenchard Mitchell Harris, Casablanca et bombing around the clock
+> La Luftwaffe est surtout une arme d'appui de l'armée de terre, mais elle bombarde Varsovie et Rotterdam (14.5.1940) ; le 15.5.1940, le War Cabinet britannique décide du bombardement stratégique. Pendant la Battle of Britain (10.7.–31.10.1940), la Luftwaffe échoue par manque de bombardiers stratégiques et de chasseurs à long rayon d'action, tandis que le radar soutient la défense ; le moral bombing sur Londres et Coventry ne fonctionne pas. Les pères du bombardement stratégique sont Trenchard, Mitchell et Harris (bombardements de zone). Avec Casablanca (1943), les bombardiers à long rayon d'action et le « bombing around the clock » naît l'offensive alliée.
+
+? Décrivez la campagne de Pologne de 1939 et l'opération Weserübung de 1940.
+~ Fall Weiss tenaille sur la Vistule, invasion soviétique 17.9., absence d'effort principal polonais, supériorité dans le combat interarmes, crimes de guerre, Weserübung minerai de fer, opération combinée, maîtrise de l'air
+> En Pologne (Fall Weiss, septembre 1939), les Allemands mènent une opération en tenaille des deux côtés de la Vistule ; à partir du 17.9., l'URSS envahit aussi le pays. Ils gagnent grâce à l'absence d'effort principal de la défense polonaise trop étendue, à la manœuvre agressive, à l'appui aérien et à la supériorité interarmes ; des crimes de guerre sont déjà commis (Katyn du côté soviétique). Avec Weserübung (avril 1940), l'Allemagne envahit le Danemark et la Norvège pour le minerai de fer, dans une opération combinée sur 14 points de débarquement avec des combats jusqu'à Narvik. Leçon : la maîtrise de l'air compte plus que celle de la mer.
+
+## Chapitre 9 : Seconde Guerre mondiale en Asie 1937–1945 (VL 9)
+
+? Pourquoi la bataille de Midway (4.–6.6.1942) fut-elle importante ?
+- Les États-Unis y perdirent quatre porte-avions
+* Le Japon perdit quatre porte-avions avec pilotes et mécaniciens et sa force offensive fut brisée
+- Elle marqua la fin de la guerre du Pacifique
+- Ce fut la première bataille avec le radar japonais
+> Grâce aux interceptions (MAGIC), les États-Unis coulent quatre porte-avions japonais en en perdant un. Midway ne fut toutefois pas décisive à elle seule : suivit l'usure de Guadalcanal et la victoire vint de la production, de la logistique et de la stratégie.
+
+? Que désigne la stratégie de l'Island Hopping ?
+- Conquérir toutes les îles l'une après l'autre
+- Bombarder seulement les îles principales du Japon
+* Contourner les bases fortes en coupant leur ravitaillement et prendre les faibles comme tremplin
+- Débarquer seulement sur les plus grandes îles
+> L'Island Hopping neutralise les bases japonaises fortes sans les attaquer et transforme les bases faibles conquises en bases pour le saut suivant ; la lecture l'appelle « Blitzkrieg du Pacifique ».
+
+? Où combattait le gros de l'armée impériale japonaise (IJA) ?
+- Dans le Pacifique contre les États-Unis
+- En Birmanie contre les Britanniques
+* En Chine
+- En Mandchourie contre l'URSS
+> C'est un piège classique de penser que l'IJA combattait surtout contre les États-Unis ; la marine, en revanche, avait les États-Unis pour priorité.
+
+? Combien d'heures d'instruction les pilotes avaient-ils en 1945 ?
+* États-Unis 545 h, Japon 90 h
+- États-Unis 305 h, Japon 700 h
+- États-Unis 90 h, Japon 545 h
+- Les deux environ 300 h
+> En 1941, les pilotes japonais étaient mieux instruits (700 h contre 305) ; en 1945, le rapport s'était inversé : signe du déclin japonais à partir de 1944.
+
+?+ Quelles sont les caractéristiques de l'armée impériale japonaise ?
+* Seishin : volonté et esprit considérés comme décisifs
+* Loyauté directe envers l'empereur et disposition à mourir
+- De nombreuses divisions blindées
+* Doctrine d'attaque, surprise, vitesse et manœuvre
+- Une forte artillerie et défense contre avions
+> L'IJA (conscription dès 1873, environ 6 mio. jusqu'en 1945) était une armée d'infanterie avec « Eastern ethics, Western science » ; il lui manquait divisions blindées, armes antichars, défense contre avions et radio, mais cela ne comptait pas face à certains adversaires.
+
+?+ Quels éléments caractérisent le « Blitzkrieg » japonais de 1941/42 ?
+* Petits débarquements amphibies nocturnes en des points non défendus et éloignés les uns des autres
+* Encerclements avec des forces légères
+- Artillerie lourde concentrée pour la percée
+* Utilisation des aérodromes conquis
+- Divisions blindées en profondeur
+> Les Japonais détruisent avions et navires ennemis, utilisent les aérodromes conquis, contournent la résistance avec au maximum 4 divisions par opération. Le mythe des « guerriers nés de la jungle » est faux : beaucoup venaient de Chine.
+
+?+ Quels étaient les problèmes du Japon dans la guerre du Pacifique ?
+* « Aucune stratégie » comme problème de fond
+* Rivalité armée de terre/marine et développements en double
+- Une production de masse standardisée supérieure
+* Les cuirassés encore jugés trop importants
+- Un excès de radars
+> En outre : rigidité, négligence de la défense, du renseignement, de la guerre commerciale et de la logistique ; production orientée vers la qualité et le travail manuel, innovation tardive (radar).
+
+? Lors de quelle bataille de 1939 l'Armée rouge battit-elle l'IJA grâce à la coopération interarmes ?
+= Nomonhan|Khalkhin-Gol|Khalkhin Gol|Chalchin Gol|Halhin Gol|Khalkhin-Gol/Nomonhan
+> À Nomonhan, l'Armée rouge engage des moyens lourds en coopération interarmes et bat l'IJA, malgré des années de préparation japonaise contre l'URSS.
+
+? Quel théoricien naval défendait la bataille décisive des flottes de ligne (The Influence of Seapower upon History) ?
+= Mahan|Alfred Thayer Mahan|A. T. Mahan|A.T. Mahan
+> La Première Guerre mondiale déçut cette doctrine ; dans l'entre-deux-guerres, la nouveauté fut le porte-avions et en 1943 l'US Navy passa de la flotte de cuirassés aux Task Forces (« Mahan who? »).
+
+? Comment s'appelle la classe de porte-avions produite en série par les États-Unis ?
+= Essex|classe Essex|Essex-Klasse|Essex class
+> Les délais de construction passèrent de 33 à 15 mois ; les États-Unis eurent au total 151 porte-avions et leur nombre devint la mesure de la puissance navale.
+
+? Pourquoi le Japon perdit-il la guerre du Pacifique ?
+~ aucune stratégie, surestimation et Yamamoto, IJA surtout en Chine, production et logistique américaines, porte-avions et Task Forces, instruction des pilotes, Drea et Evans/Peattie
+> Le Japon attaque pour les matières premières et obtient de grands succès initiaux (Pearl Harbor 7.12.1941, Singapour 15.2.1942), mais surestime ses propres forces, comme le craignait Yamamoto. Il avait une armée d'infanterie engagée surtout en Chine, aucune stratégie de fond, une rivalité armée de terre/marine et une production non pensée pour l'usure. Les États-Unis croissent énormément (16 mio. en service, 151 porte-avions, Task Forces) et, après Midway et Guadalcanal, avancent par l'Island Hopping. Drea : les Alliés pensèrent, manœuvrèrent et combattirent mieux ; Evans/Peattie : décisive fut la capacité de produire, transporter et engager d'énormes quantités de matériel. La bombe atomique fut importante, mais pas décisive à elle seule.
+
+? Décrivez la constitution des forces armées et la doctrine de l'armée impériale japonaise.
+~ conscription 1873 et tirage au sort, loyauté envers l'empereur, Seishin, Eastern ethics Western science, attaque surprise vitesse manœuvre, armée d'infanterie sans divisions blindées, instruction brutale
+> L'IJA naît à partir de 1868 ; la conscription de 1873 (2 ans plus réserve, tirage au sort parmi les plus aptes) mène jusqu'en 1945 à environ 6 mio. de soldats. Les soldats doivent une loyauté directe à l'empereur et sont prêts à mourir ; l'instruction reflète hiérarchie, autodiscipline et violence « préventive ». La devise « Eastern ethics, Western science » et le Seishin rendent volonté et esprit décisifs. La doctrine mise sur l'attaque, la surprise, la vitesse et la manœuvre, sans défensive ; l'armée est d'infanterie, sans divisions blindées et avec peu d'artillerie et de radio. Cela suffisait en Chine et en 1941/42, pas contre la puissance matérielle américaine.
+
+? Expliquez la transformation de la guerre navale de Mahan aux porte-avions.
+~ du bois et du vent à l'acier et au moteur, Mahan bataille décisive, déception de la Première Guerre mondiale, porte-avions nouveauté de l'entre-deux-guerres, Midway, Task Forces 1943, nombre de porte-avions mesure de la puissance
+> Jusqu'en 1918, la guerre navale passe du bois à l'acier et du vent au moteur ; la doctrine de Mahan prévoit la bataille décisive des flottes, mais la Première Guerre mondiale déçoit. Dans l'entre-deux-guerres, la nouveauté est le porte-avions, développé surtout par les « newcomers » Japon et États-Unis (1941 : Japon 9 porte-avions, États-Unis 7). Midway (1942) et Guadalcanal montrent le poids des porte-avions et de l'usure. En 1943, l'US Navy abandonne la flotte de cuirassés pour les Task Forces ; avec la classe Essex et 151 porte-avions, leur nombre devient la mesure de la puissance navale.
+
+? Décrivez la stratégie alliée dans le Pacifique de 1942 à 1945.
+~ double avance MacArthur et Nimitz, Island Hopping, guerre sous-marine, golfe de Leyte, B-29 depuis les Mariannes, bombardement nocturne des villes, Hiroshima et Nagasaki, capitulation
+> À partir de 1942, les Alliés avancent sur deux axes : MacArthur dans le Pacifique sud-ouest et Nimitz dans le Pacifique central, avec rivalité mais aussi succès. Avec l'Island Hopping, ils contournent les bases fortes et prennent les faibles (Mariannes 1944) ; la guerre sous-marine frappe le commerce et à Leyte (octobre 1944) la flotte japonaise est battue. À partir de novembre 1944, les B-29 basés dans les Mariannes passent des attaques diurnes contre l'industrie aux attaques nocturnes sur les villes (60 % des 60 plus grandes villes brûlées). Suivent Hiroshima (6.8.) et Nagasaki (9.8.1945), August Storm et la capitulation (15.8., signature 2.9.1945).
+
+? Décrivez les phases de la guerre en Asie de 1937 à 1945.
+~ guerre contre la Chine depuis le pont Marco-Polo 1937, Nankin, ivresse de conquête Pearl Harbor et Singapour, impasse mer de Corail Midway Guadalcanal, contre-offensives et Island Hopping, guerre aérienne et bombes atomiques
+> Phase I : guerre contre la Chine depuis le pont Marco-Polo (7.7.1937), avec Nankin et un front presque immobile jusqu'en 1944, plus la défaite de Nomonhan (1939). Phase II : « ivresse de conquête » de Pearl Harbor (7.12.1941) à Singapour (15.2.1942) et aux Indes néerlandaises. Phase III : impasse avec la mer de Corail, Midway (juin 1942) et la bataille d'usure de Guadalcanal (1942/43). Phase IV : contre-offensives alliées avec Island Hopping, Leyte (1944), bombardements des B-29, Hiroshima et Nagasaki et capitulation en août/septembre 1945. La « Messy War » ne se réduit pas à Pearl Harbor.
+
+## Chapitre 10 : Seconde Guerre mondiale en Europe 1942–1945 (VL 10)
+
+? Qu'était l'opération soviétique « Uranus » (à partir du 18.11.1942) ?
+* L'encerclement de la 6e armée allemande à Stalingrad
+- L'offensive d'été allemande vers le Caucase
+- La défense de Moscou
+- L'offensive contre le groupe d'armées Centre en 1944
+> Uranus encercle la 6e armée, qui capitule le 2.2.1943. Le Fall Blau (28.6.1942) était l'offensive d'été allemande, Bagration (1944) l'offensive contre le groupe d'armées Centre.
+
+? En quoi l'opération Bagration (1944) différait-elle du modèle de l'opération en profondeur ?
+- Elle n'utilisa pas le changement d'échelon
+- Elle n'eut pas d'appui aérien
+* Il n'y eut pas d'opérations aéroportées
+- Elle fut menée sur un seul secteur de percée
+> Bagration applique l'opération en profondeur avec plusieurs secteurs de percée, changement d'échelon, armées blindées comme groupes de choc et attaque aérienne en profondeur, mais sans opérations aéroportées.
+
+? Qu'obtint la « Big Week » (20.–25.2.1944) ?
+- La destruction de Hambourg par la tempête de feu
+* La rupture de l'épine dorsale de la Luftwaffe grâce aux chasseurs d'escorte
+- La fin de la bataille de l'Atlantique
+- Le premier emploi du procédé « Window »
+> Avec les chasseurs d'escorte (P-38, P-47, P-51), les Alliés passent de la supériorité aérienne à la maîtrise de l'air (à partir de mars 1944) ; beaucoup de pertes allemandes surviennent désormais sans action ennemie, en raison de la baisse de qualité des pilotes.
+
+? Qu'était l'opération Gomorrhe (24.7.–3.8.1943) ?
+- Le bombardement de Berlin avec des pertes britanniques insoutenables
+- Une attaque de précision américaine sur l'industrie aéronautique
+- L'offensive allemande à Koursk
+* L'attaque surtout nocturne de la RAF sur Hambourg avec tempête de feu et environ 34'000 morts
+> Lors de Gomorrhe, la RAF utilise pour la première fois « Window » ; la tempête de feu du 27./28.7. a un énorme effet de choc, mais l'industrie est peu touchée.
+
+?+ Quels furent les effets indirects du bombardement stratégique sur l'Allemagne ?
+* Un tiers des chasseurs et 65 % de la défense contre avions engagés dans la défense du territoire
+* Des centaines de milliers d'auxiliaires, d'étudiants et de prisonniers dans la défense aérienne
+- L'effondrement de la production aéronautique allemande en 1944
+- La fin immédiate de la production de chars
+> La production aéronautique allemande augmenta même en 1944 (juillet 4219), mais le bombardement immobilisait des armes et du personnel (en 1944 plus de 1 mio. de personnes) qui manquaient au front.
+
+?+ Quels furent les facteurs de succès de l'opération Bagration ?
+* Engagement massif : 7.5 bataillons, 180 pièces et 20 chars par km
+* Camions fournis par les Alliés occidentaux
+- Opérations aéroportées en profondeur
+* « Places fortes » et ordres de tenir allemands
+- Supériorité aérienne allemande sur le front de l'Est
+> S'y ajoute la mauvaise appréciation de l'ennemi par les Allemands. Bagration coûte aux Allemands environ 390'000 pertes (diapositive ; lecture 400'000).
+
+?+ Quels problèmes les Alliés devaient-ils résoudre pour le débarquement en Normandie ?
+* Météo et marées
+* Nombre d'engins de débarquement
+* Dépendance envers des ports en eau profonde
+- Absence de toute reconnaissance aérienne
+- Supériorité de la Luftwaffe sur la Manche
+> L'opération était très risquée ; les Alliés réduisirent le risque par une désinformation massive (états-majors fictifs pour la Norvège et Calais), ULTRA, la Résistance, une offensive aérienne préparatoire et des solutions techniques.
+
+? Sous quel nom de code est connue l'offensive allemande de Koursk (5.7.1943) ?
+= Citadelle|Zitadelle|opération Citadelle|Citadel|Unternehmen Zitadelle|operation Citadelle
+> Après Zitadelle (Prokhorovka 12.7.), l'initiative passe définitivement à l'URSS.
+
+? Quel jour eut lieu le débarquement allié en Normandie (D-Day) ?
+= 6.6.1944|6 juin 1944|06.06.1944|6/6/1944|6.6.44
+> Le D-Day met à terre 132'000 hommes par mer et 24'000 par air ; jusqu'au 21.8., plus de 2 mio. d'hommes débarquent.
+
+? Par quel terme le cours décrit-il le tournant de 1942/43 comme un processus et non comme un point unique (Gezeitenwechsel) ?
+= renversement de la marée|Gezeitenwechsel|changement de marée|renversement de marée|turn of the tide|inversion de la marée
+> En 1943, les Alliés produisent 70'600 chars contre 12'100 pour l'Axe ; les opérations de l'Axe échouent à Stalingrad, El-Alamein, Midway et Guadalcanal.
+
+? Expliquez le tournant de la Seconde Guerre mondiale en 1942/43 comme « renversement de la marée » (Gezeitenwechsel).
+~ offensive d'été 1942 Fall Blau, Stalingrad et Uranus, logistique 9 trains par jour, armement soviétique 24'851 chars, Stalingrad El-Alamein Midway Guadalcanal, processus et non point unique, Koursk 1943
+> Avec le Fall Blau (28.6.1942), les Allemands se divisent vers Stalingrad et le Caucase, avec une logistique à la limite (9 trains de munitions par jour sur une ligne à voie unique). L'URSS, malgré les pertes territoriales et les évacuations, porte la production de chars à 24'851 (1942) contre 5530 allemands. Avec Uranus (18.11.1942), la 6e armée est encerclée (capitulation 2.2.1943) ; échouent aussi El-Alamein, Midway et Guadalcanal. En 1943, le rapport matériel est écrasant et après Koursk l'initiative reste à l'URSS. Ce n'est pas un point de bascule unique mais un processus entre l'été 1942 et l'hiver 1942/43.
+
+? Décrivez la guerre aérienne stratégique 1942–1945 et évaluez son efficacité.
+~ bombing around the clock États-Unis de jour GB de nuit, Gomorrhe Hambourg 1943 tempête de feu, la production aéronautique augmenta, effets indirects défense contre avions et chasseurs, chasseurs d'escorte et Big Week 1944, maîtrise de l'air
+> Les États-Unis attaquent de jour avec précision l'industrie, la RAF de nuit en tapis les villes pour frapper le moral ; le tonnage passe de 40'000 t (1942) à 120'000 t (1943). Gomorrhe (Hambourg, juillet 1943) provoque une tempête de feu et environ 34'000 morts, mais touche peu l'industrie ; la Battle of Berlin coûte aux Britanniques des pertes insoutenables. La production aéronautique allemande croît jusqu'en 1944, mais le bombardement immobilise un tiers des chasseurs, 65 % de la défense contre avions et plus de 1 mio. de personnes. Avec les chasseurs d'escorte et la Big Week (février 1944), la Luftwaffe est brisée et les Alliés obtiennent la maîtrise de l'air.
+
+? Expliquez l'opération Bagration (1944) comme application de l'opération en profondeur.
+~ plusieurs secteurs de percée, changement d'échelon et armées blindées, attaque aérienne en profondeur sans opérations aéroportées, 7.5 bataillons 180 pièces 20 chars par km, camions alliés, places fortes et ordres de tenir, 390'000 pertes
+> À l'été 1944, l'Armée rouge applique la doctrine des années 1930 : plusieurs secteurs de percée, changement d'échelon avec des armées blindées comme groupes de choc opératifs et attaque aérienne en profondeur, mais sans opérations aéroportées. L'engagement est massif (7.5 bataillons de fusiliers, 180 pièces et 20 chars par km) et les camions des Alliés occidentaux donnent la mobilité. Les Allemands se trompent dans l'appréciation de l'ennemi et, avec les places fortes et les ordres de tenir, favorisent les encerclements. Bagration coûte environ 390'000 pertes : c'est la « fracture de la nuque » de l'Ostheer.
+
+? Décrivez le double coup allié de l'été 1944 et les problèmes des deux camps.
+~ défense allemande sans reconnaissance et commandements compliqués, risque allié météo engins de débarquement ports, désinformation et ULTRA, D-Day 6.6.1944, Bagration, pertes allemandes des onze derniers mois
+> Les Allemands ne savent pas où ni quand aura lieu le débarquement, ont des commandements compliqués, combattent sur plusieurs fronts et disposent à l'ouest de troupes de moindre valeur. Les Alliés affrontent la météo, les marées, la pénurie d'engins de débarquement et la dépendance envers les ports ; ils réduisent le risque par une désinformation massive, ULTRA, la Résistance et l'offensive aérienne. Le D-Day (6.6.1944) met à terre 156'000 hommes et jusqu'en août plus de 2 mio. ; suit la percée d'Avranches. Presque simultanément, Bagration (à partir du 22.6.1944) détruit le groupe d'armées Centre. Au cours des onze derniers mois meurent autant de soldats allemands que pendant les 4¾ années précédentes.
+
+? Décrivez la situation de l'Ostheer allemand pendant la troisième année de guerre et le rôle de la logistique.
+~ pertes 1.9 million contre renforts 1.2 million, effectif de 3.14 à 2.37 millions, soldats surchargés, chars opérationnels seulement 32 pour cent, logistique ferroviaire et écartement des voies, résilience
+> De juillet 1943 à mai 1944, l'Ostheer perd environ 1.9 mio. d'hommes mais n'en reçoit que 1.24 mio. : l'effectif descend de 3.14 à 2.37 mio. Le grenadier se repose le jour à peine plus de 3 heures et est sollicité au-delà de ses capacités physiques. Dans le groupe d'armées Sud (novembre 1943), seuls environ 32 % des chars sont opérationnels parce que l'entretien ne suit pas. La logistique est décisive : dès 1942, il fallait 9 trains de munitions par jour sur des lignes à écartement soviétique. Les notes concluent : résilience allemande, importance de la logistique, changement comme processus.
+
+## Chapitre 11 : Guerres asymétriques de la guerre froide (VL 11)
+
+? Quelle est la thèse de Gil Merom (How Democracies Lose Small Wars, 2003) ?
+- Les démocraties perdent les small wars par infériorité technologique
+- Les guérillas sont par principe invincibles
+* Les démocraties perdent chez elles, parce qu'une minorité critique rejette la brutalité et les pertes de la contre-insurrection
+- Les démocraties perdent faute d'alliés
+> Merom : les démocraties ne trouvent pas d'équilibre entre l'opportunité et la tolérance morale des coûts ; le centre de gravité se déplace vers le « marché des idées » et l'État réagit de manière despotique. Selon la conclusion, la thèse n'explique l'issue qu'en partie.
+
+? Quelles sont les trois phases de la guerre selon Giap ?
+* Bases dans des zones sûres → guérilla → guerre ouverte avec des forces régulières
+- Guérilla → terrorisme → négociations
+- Percée → changement d'échelon → poussée en profondeur
+- Guerre conventionnelle → guérilla → insurrection urbaine
+> Les phases de Giap sont flexibles : selon le comportement de l'ennemi, on peut revenir à une phase précédente. Diên Biên Phu (1954) est la phase 3.
+
+? Comment le cours conclut-il sur l'issue des trois guerres ?
+- La France perd l'Indochine et l'Algérie seulement politiquement
+* La France perd l'Indochine surtout militairement et l'Algérie surtout politiquement ; les États-Unis perdent le Vietnam des deux manières
+- Les États-Unis perdent le Vietnam seulement militairement
+- Les trois guerres s'expliquent entièrement par Merom
+> L'adversaire reste l'« angle mort » de l'historiographie et de la science politique ; l'aversion pour les pertes et la brutalité n'explique qu'une partie.
+
+? Quelle fut l'issue de l'offensive du Têt (31.1.1968) ?
+- Une victoire militaire de la PLAF avec la prise de Saïgon
+- Un succès militaire et politique des États-Unis
+- Le retrait immédiat des États-Unis
+* Une défaite militaire de la PLAF avec de lourdes pertes, mais un tournant politique
+> Huế fut reprise le 24.2. ; mais avec My Lai, la demande de 200'000 soldats supplémentaires et les manifestations, 1968 devient le tournant de la guerre. Présenter le Têt comme une victoire militaire de la PLAF est un piège classique.
+
+?+ Quels éléments appartiennent au « plan Challe » (1959–61) ?
+* Isolement progressif des zones
+* Commandos de chasse héliportés
+- Retrait des troupes des campagnes
+* Sécurisation par l'armée et les harkis
+- Négociations directes avec le FLN
+> Environ 450'000 soldats français contre environ 90'000 FLN : de vastes zones « libérées », commandement militaire du FLN décimé. La victoire militaire resta toutefois sans valeur politique.
+
+?+ Quels étaient les principaux problèmes des États-Unis au Vietnam avant 1968 ?
+* Absence d'une stratégie de pacification
+* Disproportion entre troupes combattantes et non combattantes
+- Absence de supériorité aérienne
+* Guerre aérienne sans efficacité
+- Moins de 10'000 soldats dans le pays
+> En outre, l'ARVN était plutôt peu efficace. Avec le « search and destroy », l'ennemi revenait ; fin 1967, il y avait plus de 500'000 GI.
+
+?+ Quels théoriciens et praticiens sont liés à la « guerre contre-révolutionnaire » française ?
+* David Galula
+* Roger Trinquier
+- Võ Nguyên Giáp
+* Marcel Bigeard
+- William Westmoreland
+> Galula (Counterinsurgency Warfare, 1964) veut gagner la population (« préférer une ronéo à une mitrailleuse ») ; Trinquier (La guerre moderne, 1961) et Bigeard (Contre guérilla, 1957) visent à trouver et anéantir l'ennemi.
+
+? Lors de quelle bataille les Français capitulèrent-ils le 7.5.1954 ?
+= Diên Biên Phu|Dien Bien Phu|Điện Biên Phủ|Dien-Bien-Phu|Dien Bien Phu 1954
+> Le point d'appui aéroporté fut occupé le 20.11.1953 ; le Viêt-minh hissa l'artillerie sur les montagnes, attaqua le 13.3.1954 et dès le 27.3. l'aérodrome n'était plus utilisable.
+
+? Comment s'appelaient les supplétifs algériens de l'armée française ?
+= harkis|harki|Harkis|Harki
+> Après la guerre, jusqu'à 10'000 harkis furent tués ; la France les abandonna, un problème de politique mémorielle.
+
+? Sur quel parallèle le Vietnam fut-il divisé par la conférence de Genève de 1954 ?
+= 17e parallèle|17|17°|17° parallèle|dix-septième|17e|17. Breitengrad|17th parallel
+> La conférence de Genève (26.4.–20.7.1954) clôt la guerre d'Indochine ; en France suit la radicalisation des militaires contre la IVe République.
+
+? Comment les démocraties perdent-elles les petites guerres ? Discutez la thèse de Merom avec l'Indochine, l'Algérie et le Vietnam.
+~ Merom perdent chez elles, minorité critique et marché des idées, brutalité et pertes, Indochine perdue militairement Diên Biên Phu, Algérie gagnée militairement perdue politiquement, Vietnam militairement et politiquement, explique seulement en partie
+> Merom (2003) : les démocraties perdent les small wars chez elles, lorsqu'une minorité critique déplace la lutte vers le marché des idées et rejette à la fois la brutalité et les pertes. En Indochine, la France perd surtout militairement (Cao Bang 1950, Diên Biên Phu 7.5.1954). En Algérie, elle gagne militairement avec le plan Challe mais perd politiquement : torture pendant la bataille d'Alger (1957), opposition intérieure, putsch de 1961, indépendance 1962. Les États-Unis perdent le Vietnam militairement et politiquement (Têt 1968, manifestations, retrait 1973). Conclusion : Merom n'explique qu'en partie, car l'adversaire est l'angle mort de l'analyse.
+
+? Décrivez la guerre d'Indochine 1946–1954.
+~ Viêt-minh Hô Chi Minh et Giap, trois phases de Giap, défense statique française delta du Tonkin, Cao Bang 1950, ligne de Lattre et groupes mobiles, Diên Biên Phu 1954, Genève 17e parallèle
+> Le Viêt-minh (Hô Chi Minh au politique, Giap au militaire) combat le corps expéditionnaire français selon les trois phases de Giap : bases, guérilla, guerre conventionnelle. Jusqu'en 1950, les Français contrôlent les centres et le delta du Tonkin par la puissance de feu dans une défense statique ; à Cao Bang (8.10.1950), ils subissent une grave défaite en retraite. Ils répondent par la ligne de Lattre, les groupes mobiles et des bases aéroportées fortifiées. À Diên Biên Phu, le Viêt-minh construit logistique et artillerie et contraint 11'000 Français à capituler (7.5.1954). Genève divise le pays au 17e parallèle ; la France perd surtout militairement.
+
+? Décrivez la guerre d'Algérie 1954–1962 et la guerre contre-révolutionnaire.
+~ Algérie partie de la France, FLN, bataille d'Alger 1957 torture, plan Challe 1959–61, harkis, Galula Trinquier Bigeard, victoire militaire sans valeur, putsch 1961 OAS indépendance 1962
+> L'Algérie était considérée comme une partie de la France ; le FLN combat l'État et la société des colons. En ville, la bataille d'Alger (1957) est gagnée par les parachutistes au moyen d'interrogatoires et de la torture ; dans l'intérieur, le plan Challe (1959–61) isole les zones et utilise des commandos héliportés et des harkis, décimant le commandement militaire du FLN. Des théoriciens comme Galula, Trinquier et Bigeard formulent la guerre contre-révolutionnaire. Mais l'opposition en France rend la victoire militaire sans valeur : putsch d'Alger (1961), terreur de l'OAS, retrait et indépendance en 1962. La France perd l'Algérie surtout politiquement.
+
+? Décrivez la guerre du Vietnam (1956–1975) du point de vue des États-Unis.
+~ conseillers et counterinsurgency rejetée, incident du golfe du Tonkin 1964, Rolling Thunder et Da Nang 1965, usure search and destroy, problèmes de pacification et de guerre aérienne, Têt 1968 tournant, vietnamisation et chute de Saïgon 1975
+> Après la division de 1954, les États-Unis envoient des conseillers ; la counterinsurgency reste le domaine des services secrets et l'Army la rejette. Après l'incident du golfe du Tonkin (2.8.1964), Johnson a les mains libres : Rolling Thunder et débarquement à Da Nang (8.3.1965). Westmoreland passe à l'usure avec le « search and destroy » (plus de 500'000 GI fin 1967), mais il manque une stratégie de pacification et la guerre aérienne ne fonctionne pas ; la PLAF passe à la petite guerre. Le Têt (31.1.1968) est une défaite militaire de la PLAF mais le tournant politique. Avec Nixon arrive la vietnamisation, en 1973 le retrait et le 30.4.1975 la chute de Saïgon.
+
+? Expliquez les conséquences des guerres asymétriques pour la constitution des forces armées américaines.
+~ Vietnam perdu militairement et politiquement, manifestations et aversion pour les pertes, abolition de la conscription 1973, Volunteer-Technical de Lynn, volontaires bien instruits, électronique, armées plus petites
+> La guerre du Vietnam, perdue militairement et politiquement, montre les limites d'une armée de conscription dans une guerre longue et impopulaire : manifestations, aversion pour les pertes et rejet de la brutalité (Merom). La conséquence est un nouvel army style : en 1973, les États-Unis abolissent la conscription. Naît le style Volunteer-Technical de Lynn (1970–1995) : des armées plus petites de volontaires avec des standards d'instruction plus élevés, des engagements longs et des incitations, et une importance croissante de l'électronique. Ce modèle soutient ensuite la doctrine AirLand Battle et la guerre du Golfe de 1991.
+
+## Chapitre 12 : La guerre conventionnelle pendant la guerre froide (VL 12)
+
+? Que désigne la « Flexible Response » (Taylor, The Uncertain Trumpet, 1960) ?
+- La menace d'une riposte nucléaire massive à toute attaque
+* La capacité de réagir sur tout le spectre, de la guerre atomique aux infiltrations
+- La renonciation aux armes nucléaires tactiques
+- Une défense uniquement conventionnelle sans dissuasion nucléaire
+> Avec Kennedy, la Flexible Response remplace la Massive Retaliation d'Eisenhower ; l'armée se réorganise dans la division ROAD. L'OTAN l'adopte avec MC 14/3 (1968–1991).
+
+? Quelle séquence d'échelons prévoit la stratégie OTAN MC 14/3 ?
+- Massive retaliation → direct defense → forward defense
+- Deep attack → FOFA → general nuclear response
+- Deliberate escalation → direct defense → general nuclear response
+* Direct defense → deliberate escalation → general nuclear response
+> Direct defense : défense au même niveau, conventionnelle aussi longtemps que possible, avec forward defense ; puis escalade contrôlée avec emploi nucléaire sélectif ; enfin riposte nucléaire générale.
+
+? Qu'est-ce qui caractérisait la Pentomic Division de l'US Army dans les années 1950 ?
+- Cinq divisions blindées réunies en un corps
+- Une division aéroportée sans artillerie
+* Des battle groups autonomes capables de combattre même sans commandement supérieur sur un champ de bataille nucléaire
+- Une division composée uniquement de volontaires techniques
+> Avec des armes nucléaires tactiques (Davy Crockett), la Pentomic Division et l'Air Mobility, l'armée cherche un rôle dans la Massive Retaliation ; Ridgway s'y oppose et est remplacé en 1954 par Taylor.
+
+? Comment l'Égypte et la Syrie trompèrent-elles Israël avant la guerre du Kippour (1973) ?
+* Par une « fausse routine » d'escalade et de désescalade qui conduisit Israël à perdre confiance dans les alertes
+- Par une déclaration de guerre fictive
+- Par une attaque simultanée dans le Sinaï et en Jordanie
+- Par la mobilisation ouverte de toutes les réserves
+> À partir de décembre 1971, escalade et désescalade alternent ; le déploiement est camouflé en manœuvres d'automne, avec une OPSEC rigoureuse. Israël n'est averti que le matin du 6.10., avec une heure erronée (18:00 au lieu de 14:00).
+
+?+ Quels sont les éléments de la doctrine AirLand Battle (FM 100-5, 1982) ?
+* Synchronisation des arrières, du front et de la profondeur
+* Coopération Army + Air Force
+- Défense statique sur la frontière sans contre-attaque
+* Destruction du second échelon (deep attack, FOFA)
+- Renonciation à l'initiative des échelons subordonnés
+> Starry : « deep attack is not a luxury, it is an absolute necessity to winning ». Manœuvre et feu sont à égalité ; comptent l'élément humain, l'initiative et les décisions rapides (C3I).
+
+?+ Quelles critiques furent adressées à l'AirLand Battle ?
+* Le « syndrome du Fulda Gap » : l'ennemi attaquerait exactement comme le prévoit sa propre doctrine
+* La tendance à une approche fondée sur le feu
+- La contradiction avec la forward defense de l'OTAN
+* Une image du conflit différente de la réalité (Grenade 1983, Panama 1989)
+> L'AirLand Battle n'était pas en contradiction avec la forward defense de l'OTAN. À Grenade et au Panama, on eut surtout besoin de forces spéciales.
+
+?+ Quelles sont les lignes de développement centrales de la guerre conventionnelle pendant la guerre froide ?
+* Technicisation (électronique, traitement des données, accélération)
+* Nucléarisation (mobilité et capacité de survie)
+- Retour de la conscription de masse
+* Réduction des effectifs
+- Abandon des chars
+> L'effectif actif américain descend de 12.1 mio. (1945) à 1.6 mio. (1995), le soviétique de 12.5 à 1.4 mio. ; le char passe du T-54/55 (combat jusqu'à 1500 m) au T-80U (jusqu'à 4000 m).
+
+? Quel manuel de l'US Army (1982) introduisit l'AirLand Battle ?
+= FM 100-5|FM100-5|FM 100–5|Field Manual 100-5
+> Le FM 100-5 (1982) est lié au général Don A. Starry et à la synchronisation de la profondeur du champ de bataille.
+
+? Quel général américain est lié à l'AirLand Battle et à la phrase « deep attack is not a luxury » ?
+= Starry|Don A. Starry|Don Starry|D. A. Starry
+> Starry (1981) voit dans la destruction du second échelon soviétique la condition de la victoire.
+
+? Quel sigle désigne la réaction des adversaires à la révolution de la précision (Anti-Access/Area Denial) ?
+= A2/AD|A2AD|A2-AD|A2 AD
+> Krepinevich (2023) : le CEP passe d'environ 200 m à moins de 10 m ; la Chine et la Russie travaillent depuis 25 ans à des contre-mesures, tandis que l'armée américaine a pris de « bad habits » dans des environnements permissifs.
+
+? De la Massive Retaliation à l'AirLand Battle : comment la doctrine américaine changea-t-elle pendant la guerre froide ?
+~ New Look et Massive Retaliation Eisenhower, Air Force 1947, guerre de Corée guerre limitée, Pentomic Division, Flexible Response Taylor 1960 et MC 14/3, Volunteer-Technical 1973, AirLand Battle 1982 second échelon
+> Dans les années 1950, Eisenhower mise sur le New Look et la Massive Retaliation (« more bang for the buck ») : bombardiers, Air Force autonome depuis 1947, réduction de l'armée de terre et de la marine ; l'armée répond par la Pentomic Division et les armes nucléaires tactiques. La guerre de Corée (1950–53) et la bombe soviétique (1949) montrent qu'il faut pouvoir mener des guerres limitées : Taylor (1960) formule la Flexible Response, adoptée par l'OTAN avec MC 14/3 (1968). Après le Vietnam et l'abolition de la conscription (1973) naît une armée Volunteer-Technical avec les « Big Five ». L'AirLand Battle (FM 100-5, 1982, Starry) synchronise front et profondeur pour détruire le second échelon et est appliquée en 1991 lors de Desert Storm.
+
+? Décrivez le développement de la doctrine soviétique de l'opération en profondeur pendant la guerre froide.
+~ mécanisation complète, opérations de front 400–600 km, changement d'échelon, euphorie nucléaire et abandon de la pensée opérative, renaissance années 1970, vitesse contre la riposte nucléaire et premières 24 heures, OMG
+> À la fin des années 1940, l'Armée soviétique est entièrement mécanisée et développe l'opération en profondeur avec des encerclements tactiques et opératifs et des opérations successives de front profondes de 400–600 km, avec changement d'échelon. Dans les années 1950/60, l'euphorie nucléaire conduit à abandonner la pensée opérative au profit de la mobilité et de la dispersion. Au début des années 1970, la pensée opérative renaît : les forces conventionnelles doivent prendre de vitesse la riposte nucléaire occidentale, les premières 24 heures comptent, ainsi que les détachements avancés et les groupes de manœuvre opératifs (OMG). À partir des années 1970 croissent l'initiative des échelons subordonnés et le poids du premier échelon.
+
+? Décrivez la guerre du Kippour (1973).
+~ après la guerre des Six Jours manque de profondeur opérative, armes soviétiques Sagger et SA-6, déception stratégique fausse routine, OPSEC, franchissement du canal de Suez 6.10.1973, 80'000 hommes et 500 chars, Golan enclume et marteau
+> Après la guerre des Six Jours, Israël occupe des territoires mais manque de profondeur opérative ; l'Égypte et la Syrie s'arment de matériel soviétique (T-62, SA-6, AT-3 Sagger). Par une déception stratégique fondée sur la « fausse routine » et une OPSEC rigoureuse, elles surprennent Israël, qui n'est averti que le matin du 6.10.1973. Le franchissement du canal de Suez commence à 14:05 : en moins de 18 heures passent 80'000 hommes et 500 chars avec des pertes minimes du génie, notamment grâce à de faux ponts. Suivent la campagne du Sinaï et le front du Golan, où Israël utilise l'enclume et le marteau ; la mobilisation israélienne est rapide mais chaotique.
+
+? Décrivez la deuxième guerre du Golfe (1990/91) et ses leçons.
+~ invasion du Koweït 2.8.1990, Desert Shield, résolution 678 de l'ONU, Desert Storm offensive aérienne et terrestre 24.–28.2.1991, AirLand Battle appliquée, Precision-Warfare Revolution CEP, A2/AD et bad habits
+> Le 2.8.1990, l'Irak envahit le Koweït ; suivent Desert Shield et la résolution 678 de l'ONU. Desert Storm (16.1.–28.2.1991) combine une offensive aérienne jusqu'au 24.2. avec une offensive terrestre de seulement quatre jours : la doctrine AirLand Battle n'est réellement appliquée qu'après la chute du Mur. Krepinevich parle d'une Precision-Warfare Revolution : le CEP des bombes passe d'environ 200 m à moins de 10 m, les États-Unis choisissent la précision plutôt que la quantité. Mais les victoires de 1991–2001 furent remportées contre de petites puissances et des acteurs non étatiques ; les adversaires répondent par l'A2/AD et l'armée américaine a pris de « bad habits ».
+
+? Expliquez les lignes de développement centrales de la guerre conventionnelle pendant la guerre froide.
+~ technicisation électronique et accélération, nucléarisation mobilité et survie, réduction des effectifs États-Unis et URSS, T-54/55 contre T-80U, missiles guidés et appareils de vision nocturne, satellites
+> La guerre conventionnelle pendant la guerre froide est marquée par trois lignes. Technicisation : l'électronique et le traitement des données accélèrent tout ; le char passe du T-54/55 (100 mm, jusqu'à 1500 m) au T-80U (125 mm avec chargeur automatique, missiles guidés, jusqu'à 4000 m, blindage composite et combat de nuit) ; arrivent hélicoptères, microprocesseurs et satellites. Nucléarisation : le calcul du risque change et il faut mobilité et capacité de survie. Réduction des effectifs : les États-Unis passent de 12.1 mio. (1945) à 1.6 mio. (1995), l'URSS de 12.5 à 1.4 mio. Il en résulte le passage au style Volunteer-Technical.
+
+## Chapitre 13 : Les guerres des années 1990 (VL 13)
+
+? Quelle caractéristique appartient aux « nouvelles guerres » selon Kaldor et Münkler ?
+- Des armées de conscription nationales dans de grandes batailles décisives
+* La dépolitisation et l'économicisation de la violence
+- Des armes high-tech coûteuses et de précision
+- Le renforcement du monopole étatique de la violence
+> Les nouvelles guerres naissent de l'effondrement de l'État ; y agissent milices, mercenaires et seigneurs de la guerre avec des armes low-tech bon marché, par la terreur, les nettoyages ethniques et la destruction des moyens de subsistance.
+
+? Qu'était le « massacre de la Saint-Sylvestre » (31.12.1994) ?
+- Le massacre de civils tchétchènes à Boudionnovsk
+- La chute du palais présidentiel de Grozny
+* Les embuscades tchétchènes contre les colonnes russes à Grozny, avec environ 2000 pertes et l'effondrement du commandement russe
+- L'attaque tchétchène à la frontière du Daghestan
+> Après l'échec de l'attaque en colonnes, les Russes passent à partir du 4.1.1995 au bombardement massif (environ 30'000 obus par jour), à l'infiltration de forces spéciales et au combat pâté de maisons par pâté de maisons.
+
+? Qu'était l'opération Palliser (2000) ?
+* L'intervention britannique en Sierra Leone après la prise en otage d'environ 500 Casques bleus par le RUF
+- Une opération de l'ONU en Bosnie
+- L'offensive russe contre Grozny
+- Une mission de l'OTAN au Kosovo
+> Des parachutistes et des forces spéciales britanniques arrivent à Freetown le 7.5.2000 : évacuation, extension du mandat, RUF repoussé, puis passage à « Basilica » (instruction et stabilisation).
+
+? Comment les guerres yougoslaves (1991–2001) sont-elles classées dans le cours ?
+- Comme exemple pur de « nouvelle guerre »
+- Comme guerre conventionnelle classique entre États
+- Comme guerre de guérilla selon les phases de Giap
+* Comme forme mixte : plutôt conventionnelles avec des traits asymétriques, armées de conscription aux côtés de milices et de bandes
+> Guerre territoriale, d'agression et civile dans un État multiethnique en désagrégation, avec du low-tech à côté du high-tech, une intervention occidentale à moitié réussie, des massacres et des nettoyages ethniques.
+
+?+ Quels développements caractérisent la voie occidentale dans les années 1990 ?
+* Re-professionnalisation des forces armées
+* Modularisation et multinationalisation de formations ad hoc
+- Retour à la conscription de masse
+* Network-Centric Warfare portée par la RMA
+- Abandon des Peace Support Operations
+> Avec la fin de la bipolarité, les Peace Support Operations augmentent ; dans les sociétés post-héroïques s'imposent les professionnels (à partir des années 2000 aussi les PMC) et le spectre high-tech/low-tech s'élargit.
+
+?+ Quels acteurs sont typiques des « nouvelles guerres » ?
+* Milices
+* Seigneurs de la guerre (warlords)
+- États-majors généraux de type prussien
+* Mercenaires
+- Flottes de ligne
+> Avec la perte du monopole étatique de la violence combattent des fractions de forces armées, des milices, des mercenaires et des seigneurs de la guerre ; beaucoup de cela existait déjà auparavant (Seconde Guerre mondiale).
+
+?+ Quelles affirmations sur la première guerre de Tchétchénie (1994–96) sont correctes ?
+* Après l'échec initial, les Russes bombardèrent Grozny avec environ 30'000 obus par jour
+* On combattit pâté de maisons par pâté de maisons
+- La Russie gagna rapidement en quelques semaines
+* La guerre se termina par l'accord de Khassaviourt (1996) et le retrait russe
+> Les rebelles se retirèrent dans les montagnes et passèrent à la guérilla (Boudionnovsk 1995) ; les pertes russes furent de 6000–14'000, les civils morts environ 100'000.
+
+? Quelle auteure a écrit « New & Old Wars » ?
+= Kaldor|Mary Kaldor|M. Kaldor
+> Avec Herfried Münkler (Die neuen Kriege), Mary Kaldor décrit les nouvelles guerres : effondrement de l'État, acteurs non étatiques, économicisation, low-tech, terreur et nettoyages ethniques.
+
+? Quel sigle désigne la « Revolution in Military Affairs », moteur de la Network-Centric Warfare ?
+= RMA|Revolution in Military Affairs|révolution dans les affaires militaires
+> La technologie sert de « force multiplier and accelerator » ; dans les supports de cours, les diapositives sur la RMA et la NCW ne sont que des graphiques, sans définition précise.
+
+? Comment s'appellent les sociétés occidentales qui n'acceptent plus la mort de soldats de milice à l'étranger et passent à des armées professionnelles ?
+= post-héroïques|sociétés post-héroïques|post-heroiques|post héroïques|postheroisch|postheroische Gesellschaften|post-heroic
+> Dans les sociétés post-héroïques, la conscription disparaît et la mort de professionnels est mieux acceptée que celle de soldats de milice ; suit la re-professionnalisation des années 1990.
+
+? « Nouvelles guerres » : le concept de Kaldor et Münkler s'applique-t-il aux guerres des années 1990 ?
+~ effondrement de l'État, milices mercenaires warlords, dépolitisation et économicisation, low-tech et nettoyages ethniques, Sierra Leone, Yougoslavie forme mixte, Tchétchénie, beaucoup existait déjà auparavant
+> Kaldor et Münkler décrivent des guerres nées de l'effondrement de l'État, menées par des milices, des mercenaires et des seigneurs de la guerre avec des armes low-tech, dépolitisées et économicisées, avec terreur et nettoyages ethniques. La Sierra Leone (1991–2002 : RUF, compagnies militaires étrangères, opération Palliser 2000) se rapproche du modèle. Les guerres yougoslaves sont en revanche une forme mixte : plutôt conventionnelles avec des traits asymétriques, armées de conscription aux côtés de milices et de bandes, low-tech à côté du high-tech. La première guerre de Tchétchénie (1994–96) commence comme une guerre conventionnelle d'un État et devient une guérilla. En outre, beaucoup d'éléments « nouveaux » existaient déjà auparavant (Seconde Guerre mondiale) : le concept décrit des tendances, pas une rupture totale.
+
+? Décrivez la voie occidentale des années 1990 : RMA et retour du soldat de métier.
+~ fin de la bipolarité, Peace Support Operations, modularisation et multinationalisation, re-professionnalisation dans les sociétés post-héroïques, RMA et Network-Centric Warfare, divergence high-tech low-tech, PMC
+> Avec la fin de la bipolarité, les Peace Support Operations augmentent ; elles exigent des formations ad hoc modulaires et multinationales. Dans les sociétés post-héroïques, la conscription perd son sens : on revient au soldat de métier, à partir des années 2000 aussi avec des sociétés militaires privées (PMC). L'objectif technologique est la Network-Centric Warfare, portée par la RMA, avec l'information comme multiplicateur de force ; le but devient la sécurité et la stabilité d'un pays. Il en résulte une différenciation de l'emploi de la force et une divergence entre le high-tech occidental et le low-tech des adversaires. C'est le prolongement du style Volunteer-Technical.
+
+? Décrivez la première guerre de Tchétchénie (1994–1996).
+~ ordre d'Eltsine 11.12.1994, attaque en colonnes, massacre de la Saint-Sylvestre 31.12.1994, bombardement 30'000 obus par jour, pâté de maisons par pâté de maisons, guérilla dans les montagnes, Khassaviourt 1996 et retrait
+> Le 11.12.1994, Eltsine ordonne l'intervention avec une attaque en trois colonnes d'environ 20'000 hommes. Pendant la bataille de Grozny (22.12.1994–6.3.1995), les colonnes russes tombent dans des embuscades à la Saint-Sylvestre (31.12.) avec environ 2000 pertes et l'effondrement du commandement. À partir du 4.1.1995, les Russes bombardent la ville avec environ 30'000 obus par jour, infiltrent des forces spéciales et avancent pâté de maisons par pâté de maisons jusqu'au palais présidentiel (19.1.). Les rebelles passent à la guérilla dans les montagnes (Boudionnovsk 1995). Avec l'accord de Khassaviourt (août 1996), la Russie se retire ; environ 100'000 civils meurent.
+
+? Décrivez les guerres yougoslaves (1991–2001) comme forme mixte.
+~ État multiethnique en désagrégation, guerre territoriale d'agression et civile, conduite conventionnelle avec traits asymétriques, armées de conscription milices et bandes, low-tech et high-tech, intervention occidentale à moitié réussie, massacres et nettoyages ethniques
+> Les guerres yougoslaves mettent à l'épreuve le concept des nouvelles guerres. Dans l'État multiethnique en désagrégation se combinent guerre territoriale, guerre d'agression et guerre civile. La conduite est plutôt conventionnelle, mais avec des traits asymétriques : des armées de conscription combattent aux côtés de milices et de bandes, le low-tech coexiste avec le high-tech de l'intervention occidentale, qui ne réussit qu'en partie. Du point de vue normatif, la violence est sans limites, avec massacres et nettoyages ethniques. Ce sont donc une forme mixte entre anciennes et nouvelles guerres.
+
+? Expliquez l'évolution de « qui combat » du XVIIIe siècle aux années 1990 avec le modèle de Lynn.
+~ State-Commission mercenaires et professionnels, Popular-Conscript citoyen-soldat 1793, Mass-Reserve conscription et réserves armées de millions d'hommes, Volunteer-Technical depuis 1973, re-professionnalisation années 1990, contexte politique et social
+> Au XVIIIe siècle combattent les armées permanentes de professionnels et de mercenaires de l'absolutisme (State-Commission, tactique linéaire, Leuthen 1757). Avec la Révolution française, le citoyen-soldat et la conscription de 1793 créent le Popular-Conscript (Austerlitz 1805). À partir de 1866/1870, la conscription générale avec réserves produit les armées de millions d'hommes du Mass-Reserve (Sedan 1870, guerres mondiales). Après le Vietnam, les États-Unis abolissent la conscription (1973) : naît le Volunteer-Technical avec des volontaires instruits et l'électronique (Desert Storm 1991). Dans les années 1990, les sociétés post-héroïques re-professionnalisent les forces armées. Chaque passage reflète le changement politique, social et technique.

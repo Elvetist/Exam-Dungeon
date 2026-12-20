@@ -12,7 +12,7 @@ src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(here, '..', 'fantasia.h
 s = open(src, encoding='utf-8').read()
 rd = lambda f: open(os.path.join(here, f), encoding='utf-8').read()
 hero = rd('tdm-eroe.js')
-world = rd('tdm-mondo.js') + '\n' + '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(here, 'tdm-boss-*.js')))) + '\n' + rd('tdm-temi.js') + '\n' + rd('tdm-gran.js') + '\n' + rd('tdm-sfondo.js')
+world = rd('tdm-mondo.js') + '\n' + '\n'.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(here, 'tdm-boss-*.js')))) + '\n' + rd('tdm-temi.js') + '\n' + rd('tdm-gran.js') + '\n' + rd('tdm-luoghi.js') + '\n' + rd('tdm-sfondo.js')
 
 def rep(a, b, n=1):
     global s

@@ -1,0 +1,1114 @@
+# Materia: Militärökonomie I
+## Kapitel 1: Militärökonomie als Organisationsproblem (S. 5–21)
+
+? Wie war die militärische Leistungserbringung im Mittelalter (Sachsenspiegel, ca. 1225) laut den Folien organisiert?
+* Privat
+- Durch ein staatliches stehendes Heer
+- Durch börsenkotierte Private Military Companies
+- Durch ein zentralisiertes Kriegsministerium
+> Die Chronologie der Folien beginnt mit der privaten Organisation der militärischen Leistungserbringung im Mittelalter. Laut Lehrbuch war die militärische Macht dezentral und wurde aus den Renten der Fürsten finanziert; die Kriegskosten wirkten disziplinierend, weil jeder sein eigenes Heer bezahlte.
+
+? Wer baute im französischen Absolutismus ein staatliches stehendes Heer auf?
+- Justus Lipsius
+- Niccolò Machiavelli
+* Michel Le Tellier
+- Moritz von Oranien
+> Michel Le Tellier (1643 von Mazarin ernannt) baute unter Ludwig XIV. das stehende Nationalheer auf. Die Kriegskollegien des Absolutismus sind die Vorläufer der Ministerien; Lipsius ist dagegen der Vordenker der oranischen Heeresreformen.
+
+? Wie wird die Leistungserbringung im Militär im Unterschied zu anderen Organisationen koordiniert?
+- Über den Preis und freiwilligen Tausch
+- Über die Solidarität der Clans
+- Über befristete Verträge mit Söldnern
+* Über Befehl und Zwang
+> Im Militär wird nicht über den Preis, sondern über Befehl und Zwang koordiniert, also über die Hierarchie. Markt versus Hierarchie ist einer der zentralen Gegensätze des Kurses.
+
+? Was kennzeichnet die Produktionsmöglichkeit «Markt» (Söldner, PMC) auf Folie 21?
+- Dauerhafte Finanzierung aus dem Staatshaushalt
+* Die Leistung wird nur befristet erbracht, solange sie benötigt wird
+- Individuelle und dezentrale Produktion zur Selbstverteidigung
+- Verfassungsmässig garantierter Produktionszwang
+> Im Marktmodell treffen Angebot und Nachfrage nach militärischer Leistung aufeinander (Söldner, PMC); die Leistung dauert nur so lange, wie sie benötigt wird, das Militär ist ein Instrument. Die Finanzierung aus dem Staatshaushalt kennzeichnet hingegen den Staat, die Selbstsorge das Private.
+
+?+ Welches sind die drei Produktionsmöglichkeiten militärischer Leistung (S. 21)?
+* Privat
+- Supranationale Allianz
+* Markt
+* Staat
+- Nichtregierungsorganisationen
+> Folie 21 unterscheidet privat (Selbstsorge, Clans, Milizen, Städtebünde), Markt (Söldner, PMC) und Staat (Armee als Teil des Staates, aus dem Haushalt finanziert).
+
+?+ Welche Veränderungen bringt die Französische Revolution laut Kurs?
+* Bürokratisierung des Militärs
+- Rückkehr zu Söldnerheeren
+* Massenheer mit anderer Logistik und Wehrpflicht
+* Standardisierung der Ausrüstung
+- Privatisierung der Streitkräfte
+> Mit der Französischen Revolution wird der Bürger wehrpflichtig, und das Militär wird fester Bestandteil des Nationalstaates, verwaltet von dessen Bürokratie. Das Massenheer erfordert eine andere Logistik, andere Infrastrukturen und die Standardisierung der Ausrüstung.
+
+?+ Welche Aussagen des Lehrbuchs (Kap. 1) über Söldner und PMC sind korrekt?
+* Söldner waren Instrumente, die der Staat bei Bedarf einsetzte
+- Die heutigen PMC sind eine Innovation ohne historische Vorläufer
+* Die heutigen PMC sind eine Rückkehr zum ursprünglichen dezentralen Modell
+- Söldner wurden aus einem dauerhaften Staatshaushalt finanziert
+> Im Mittelalter und in der Renaissance waren Söldner bei Bedarf eingekaufte Instrumente, während die Untertanen als Steuerbasis zu Hause blieben. Deshalb sind PMC keine Innovation, sondern eine Rückkehr zum ursprünglichen dezentralen Modell.
+
+? Wer war der Vordenker der oranischen Heeresreformen?
+= Justus Lipsius|Lipsius
+> Die von Justus Lipsius entworfenen oranischen Heeresreformen waren eine Antwort auf die spanische Infanterie (Tercio): stehendes und ausgebildetes Heer, aber weiterhin Instrument des Herrschers.
+
+? Seit welchem Jahr wird die Schweizer Armee laut Lehrbuch zentral geführt?
+= 1852
+> Nach der Französischen Revolution wird das Militär Teil des Nationalstaates; in der Schweiz besteht die zentrale Führung seit 1852.
+
+? Mit welchem Begriff wird die dezentrale und individuelle Produktion militärischer Leistung (Spalte «Privat») bezeichnet?
+= Selbstsorge|Selbstverteidigung
+> In der Spalte «Privat» von S. 21 entsteht die Leistung aus Selbstsorge und freiwilliger Kooperation (Clans, Milizen, Städtebünde), koordiniert durch Solidarität und nicht durch Staat oder Markt.
+
+? Erkläre die drei Produktionsmöglichkeiten militärischer Leistung und nenne je ein Beispiel.
+~ privat Selbstsorge, Markt Söldner PMC, befristete Leistung, Staat stehendes Heer, Staatshaushalt, Koordination durch Befehl und Zwang
+> Militärische Leistung kann privat (Selbstsorge, freiwillige Kooperation: Clans, Milizen, Somalia ca. 1993), auf dem Markt (Söldner der italienischen Stadtstaaten, heutige PMC: Leistung nur befristet) oder durch den Staat (stehendes Heer als Teil des Staates, aus dem Haushalt finanziert) produziert werden. Der Staat koordiniert über Befehl und Zwang statt über den Preis. Die Wahl der Form bestimmt Finanzierung, Anreize und damit die Effizienz der Leistungserbringung.
+
+? Beschreibe die historische Entwicklung der Militärorganisation vom Mittelalter bis zum Nationalstaat.
+~ Mittelalter privat dezentral, Söldner Stadtstaaten, oranische Heeresreformen, Le Tellier stehendes Heer, Französische Revolution Bürokratisierung, PMC heute
+> Im Mittelalter war die Leistungserbringung privat und dezentral, finanziert aus den Renten der Fürsten; in der Renaissance setzten die italienischen Stadtstaaten Söldnerheere als Instrumente ein. Mit den oranischen Heeresreformen (Lipsius) und dem Absolutismus (Le Tellier, Kriegskollegien) entsteht das staatliche stehende Heer. Die Französische Revolution bringt Wehrpflicht, Massenheer und Bürokratisierung: Das Militär wird Teil des Nationalstaates. Heute markieren die PMC eine mögliche Rückkehr zur privaten Organisation.
+
+? Vergleiche das dezentrale Modell (Söldner der Renaissance) mit dem zentralisierten Modell des Nationalstaates.
+~ Söldner Markt, befristete Leistung, disziplinierende Kosten, stehendes Heer, Bürokratie, Planwirtschaft
+> Im dezentralen Modell kauft der Fürst militärische Leistung auf dem Markt (Söldner) nur bei Bedarf und zahlt aus eigener Tasche, sodass ihn die Kriegskosten disziplinieren. Im zentralisierten Modell unterhält der Staat ein stehendes Heer, verwaltet von der Bürokratie und finanziert durch Zwangsabgaben. So wird das Militär zu einer Insel der Planwirtschaft ohne Preise und ohne Kostendisziplin. Die ökonomische Folge ist eine Tendenz zur Ineffizienz, unabhängig vom politischen System.
+
+? Erkläre, warum für Keupp die Ursache der Probleme der Militärökonomie das Plansystem an sich und nicht das politische System ist.
+~ Planwirtschaft, unabhängig von Monarchie Diktatur Demokratie, keine Preise, Institutionen, Anreize, Ineffizienz
+> Das Lehrbuch argumentiert, dass die Probleme aus dem planwirtschaftlichen System an sich entstehen, ob in der Monarchie, in der Diktatur oder in der Demokratie. In der staatlichen Armee fehlen Preise, Eigentumsrechte und Wettbewerb, deshalb setzen die Institutionen für alle Akteure falsche Anreize. Beispiel: Auch die Schweizer Armee weist in einer Demokratie die Merkmale des Sozialismus auf (Quiz der S. 55–59). Die Folge sind Ineffizienz und Rent Seeking unabhängig vom Regime.
+
+? Welche militärischen Aufgaben müssen zwingend vom Staat erfüllt werden und welche könnten privat organisiert werden? Erkläre mit Beispielen.
+~ kritische Infrastrukturen, staatliche Effektoren, Cyber, Nachrichtendienst, Sensoren, privatisierbar
+> Die Leitfrage der Vorlesung ist, welche Aufgaben zwingend staatlich sind und welche sich über den Markt organisieren liessen. Laut Vorlesung bleiben kritische Infrastrukturen und die Effektoren, also die Gewaltanwendung, staatlich. Technisch privatisierbar sind dagegen Cyber, Nachrichtendienst und Sensoren. Die Wahl hat ökonomische Folgen: Mehr Markt bedeutet Preise und Wettbewerb, aber auch Abhängigkeiten von Lieferanten.
+
+## Kapitel 2: Der Leistungsbegriff: Güter, Versicherung, Fähigkeiten (S. 22–52)
+
+? Was misst die Effizienz?
+- Ob der Auftrag erfüllt wird
+* Das Verhältnis zwischen Leistung und eingesetzten Ressourcen
+- Die Menge des verfügbaren Materials
+- Die von der Bevölkerung wahrgenommene Sicherheit
+> Effizienz heisst «die Dinge richtig tun»: Verhältnis zwischen Leistung und eingesetzten Ressourcen. Die Effektivität fragt hingegen, ob der Zweck erreicht wird, also «die richtigen Dinge tun».
+
+? Was produziert das Militär nach der Position des Dozenten?
+- Das öffentliche Gut «Sicherheit»
+- Eine Quasi-Versicherungsleistung
+- Das Clubgut «Sicherheit»
+* Militärische Fähigkeiten
+> Von den vier Optionen (öffentliches Gut, Clubgut, Quasi-Versicherung, Fähigkeiten) wählt der Dozent die Fähigkeiten und wendet Ockhams Rasiermesser an: Man bevorzugt die naheliegendste Erklärung. Fähigkeiten garantieren den Erfolg im realen Konflikt nicht.
+
+? Wie heisst ein Gut, das ausschliessbar, aber nicht rival im Konsum ist?
+- Privates Gut
+- Allmendegut
+* Clubgut
+- Öffentliches Gut
+> Privates Gut: rival und ausschliessbar; Clubgut: ausschliessbar, nicht rival (z.B. Bündnisschutz nur für Mitglieder); Allmendegut: rival, nicht ausschliessbar; öffentliches Gut: weder rival noch ausschliessbar.
+
+? Welches NATO-Land hatte 2024 laut den Folien den tiefsten Anteil der Verteidigungsausgaben in % des BIP?
+- Italien
+- Kanada
+- Belgien
+* Spanien
+> Spanien war mit 1.28 % Schlusslicht; Polen mit 4.12 % an der Spitze, USA 3.38 %. Die USA tragen absolut den grössten Teil: Beispiel für Trittbrettfahren im Bündnis.
+
+?+ Welche Kritik übt der Dozent am Konzept des «öffentlichen Gutes Sicherheit» (S. 29)?
+* Schutz und Sicherheit sind vielleicht Folge der Leistung, nicht die Leistung selbst
+- Sicherheit ist zu leicht messbar
+* Die Zahlungsbereitschaft ist politisch und doktrinal willkürlich
+* Sicherheit ist kaum oder gar nicht messbar
+- Wer nicht zahlt, kann problemlos ausgeschlossen werden
+> Der Dozent kritisiert die Unschärfe des Begriffs («öffentlich» für wen?), die politische Willkür und die kaum mögliche Messbarkeit von Sicherheit. Vor allem sind Schutz, Sicherheit und Verteidigung höchstens Folge der militärischen Leistung, nicht die Leistung an sich.
+
+?+ Welches sind Probleme des Clubgut-Konzepts (S. 30)?
+* Das «Grosser-Bruder»-Problem: Wer nicht zahlt, ist trotzdem geschützt
+* Pooling & Sharing von Ressourcen ist noch keine Leistung
+- Die Mitglieder brauchen nie Interoperabilität
+* Bei knappen Ressourcen kehrt die Rivalität zwischen den Mitgliedern zurück
+- Das Clubgut ist per Definition nicht ausschliessbar
+> Das Clubgut leidet am «grossen Bruder» (faktisch nicht ausschliessbar), an unsicherer Qualität, daran, dass Pooling & Sharing keine Leistung ist, an Schnittstellenproblemen (Interoperabilität, Asset Specificity) und an der bei knappen Ressourcen wieder auftretenden Rivalität.
+
+?+ Welche Eigenschaften haben Fähigkeiten laut Folie 43?
+* Sie sind im Krieg und im Frieden sichtbar
+* Sie sind messbar (ef/nef, AAR, Verluste)
+- Sie hängen von den aktuellen politischen Meinungen ab
+* Sie sind eine Kombination aus materiellen und personellen Ressourcen
+- Sie existieren, sobald das Budget bewilligt ist
+> Fähigkeiten sind sichtbar, messbar, für das Militär Selbstzweck, unabhängig von politischen Meinungen und kombinieren materielle und personelle Ressourcen. Sie existieren nicht schon mit dem Budget: Sie müssen produziert werden.
+
+? Wie heisst der Fehler, den Materialbestand als Fähigkeit zu betrachten?
+= Giardino-Fehler|Giardino|Giardinofehler|Fehler Giardino
+> «Giardino-Fehler» (S. 47): Materialbestand ≠ Fähigkeit, «Präsenz ist nicht Produktivität». Russland hatte den grössten Panzerbestand, verlor aber bis September 2022 über 1000 davon in der Ukraine.
+
+? Wie heisst die Hypothese von Olson & Zeckhauser (1966), wonach in Bündnissen die Kleinen auf Kosten der Grossen Trittbrett fahren?
+= Ausbeutungshypothese|exploitation hypothesis|Ausbeutung
+> Allianztheorie: Die grossen Staaten tragen eine überproportionale Last, die kleinen nutzen den Schutz aus (Trittbrettfahren). Beispiel NATO: USA 3.38 % gegenüber Spanien 1.28 % des BIP.
+
+? Mit wie vielen Kampfpanzern hatte Russland in der NZZ-Grafik auf Folie 47 den grössten Bestand?
+= 2700|2'700|2.700|2 700
+> Russland hatte 2700 Panzer (USA 2384), aber die Zahl sagt nichts über den Einsatzwert: Oryx dokumentierte bis zum 3.9.2022 über 1000 verlorene russische Panzer.
+
+? Definiere öffentliches Gut und nenne ein militärisches Beispiel.
+~ nicht rival, nicht ausschliessbar, Free Rider, Trittbrettfahrer, NATO Spanien 1.28 %, Sicherheit als Folge
+> Ein öffentliches Gut ist nicht rival (der Konsum von A schmälert jenen von B nicht) und nicht ausschliessbar (wer nicht zahlt, kann nicht ausgeschlossen werden). Daraus entsteht das Trittbrettfahrerproblem (Free Rider): Alle nutzen das Gut, niemand will zahlen, und der Markt bietet zu wenig davon an. Beispiel: In der NATO profitiert Spanien (1.28 % des BIP) vom Schutz, den die USA bezahlen. Für den Dozenten ist «Sicherheit» jedoch Folge und nicht Leistung, deshalb ist das Konzept schwach.
+
+? Erkläre die Idee der Quasi-Versicherungsleistung und ihre Probleme.
+~ Kapitalstock Arbeit Technologie, Solow, kleine Wahrscheinlichkeit enormer Schaden, Franzoseneinfall 1798, kein Risikomarkt, Prämie nicht berechenbar
+> Die Armee würde wie eine Versicherung den Bestand der Volkswirtschaft (Kapital, Arbeit, Technologie) und deren Produktivität schützen (Solow 1956). Der Schaden ist unwahrscheinlich, aber enorm: Der Franzoseneinfall von 1798 kostete ca. 30 Mio. Pfund aus dem Berner Staatsschatz plus 16 Mio. Kontributionen. Das Problem ist, dass es keinen Risikomarkt gibt, daher lässt sich die Prämie nicht berechnen und die Monetarisierung ist spekulativ (50 oder 300 Mrd.?). Deshalb ist es nur «quasi» eine Versicherung und eignet sich für politische Scheinargumente.
+
+? Erkläre, warum für den Dozenten die militärische Leistung in den Fähigkeiten besteht, und welches die zwei typischen Fehler sind.
+~ Fähigkeiten produziert nicht bereitgestellt, Ressourcen Prozesse Zeit, Material = Fähigkeit, Giardino-Fehler, Budget Beschaffung Routine, Leistungskontrolle
+> Fähigkeiten sind sichtbar, messbar und unterliegen einer Leistungskontrolle (Konflikt, Ausbildung, AAR). Erster Fehler: Material = Fähigkeit; doch der Bestand allein sagt nichts aus (Giardino-Fehler: Russland 2700 Panzer, über 1000 verloren). Zweiter Fehler: Fähigkeiten werden «bereitgestellt»; in Wirklichkeit existieren sie anfangs nicht und müssen produziert werden (Budget → Beschaffung → Ausbildungsroutine). Ökonomisch entstehen Fähigkeiten erst aus Ressourcen, die mit Prozessen, Zeit und Energie transformiert werden.
+
+? Erkläre die Opportunitätskosten anhand der Produktionsmöglichkeitenkurve «guns vs. butter».
+~ knappe Ressourcen, beste nicht gewählte Alternative, zivile Güter, Punkte innerhalb ineffizient, Punkte ausserhalb unerreichbar, militärisches Beispiel
+> Opportunitätskosten sind der Wert der besten nicht gewählten Alternative. Da alle Ressourcen knapp sind, kostet jede Einheit Militär (guns) zivile Güter (butter); Punkte innerhalb der Kurve sind ineffizient, Punkte ausserhalb unerreichbar. Beispiel: Eine Milliarde für Kampfflugzeuge fehlt den Bodentruppen oder der Ausbildung. Jeder militärische Budgetentscheid hat somit einen Preis in zivilem Wohlstand.
+
+? Unterscheide Effektivität und Effizienz und nenne ein militärisches Beispiel.
+~ Effektivität die richtigen Dinge tun, Zweck erreicht, Effizienz Leistung/Ressourcen, die Dinge richtig tun, effektiv aber ineffizient, Opportunitätskosten
+> Die Effektivität fragt, ob die Leistung den Zweck erreicht (die richtigen Dinge tun), die Effizienz misst das Verhältnis zwischen Leistung und Ressourcen (die Dinge richtig tun). Eine Armee kann den Auftrag erfüllen, aber zu überhöhten Kosten (effektiv, aber ineffizient), oder günstig sein, ohne ihn zu erfüllen (effizient, aber ineffektiv). Beispiel: Eine Luftverteidigung, die den Luftraum schützt, aber mit überteuerten Systemen, ist effektiv, aber ineffizient. Im ersten Fall sind die Opportunitätskosten hoch, im zweiten ist die Ausgabe verschwendet.
+
+## Kapitel 3: Der Staat als Produzent: die Insel der Planwirtschaft (S. 53–70)
+
+? Was ist ein «Kredit» für die Schweizer Armee (S. 63)?
+- Eine frei verfügbare Bargeldfinanzierung
+- Ein Darlehen am Kapitalmarkt
+* Die Erlaubnis, Kosten zu verursachen
+- Eine Reserve, die frei ins Folgejahr übertragen werden kann
+> Der Kredit ist keine Finanzierung: Die Armee hat weder Eigentum noch Bargeld, die Beschaffungen werden gegen Steuergelder verbucht. Sie hat keinen Zugang zum Kapitalmarkt und ist von politisch kontrollierten Transfers abhängig.
+
+? Welches System beschrieben die Merkmale im Quiz der Folien 55–59 (keine Eigentumsrechte, Beschaffungen mit 8 Jahren Planung, Reformen von 10–15 Jahren)?
+- Die Sowjetunion
+- Die DDR
+- Nordkorea
+* Die Schweizer Armee
+> «Falsch, wieder falsch, völlig falsch»: Die Antwort lautete «Willkommen zu Hause, in der Schweizer Armee». Das Militär hat die Merkmale des Sozialismus und ist eine Insel der Planwirtschaft im marktwirtschaftlichen Privatsektor.
+
+? Welcher Artikel der Bundesverfassung legt fest, dass die Schweiz eine Armee hat (Produktionszwang und Bestandesgarantie)?
+- Art. 87a BV
+* Art. 58 BV
+- Art. 32a BV
+- Art. 21 BV
+> Art. 58 BV garantiert den Bestand der Armee. Art. 87a stammt aus dem deutschen Grundgesetz (GG), Art. 32a aus dem Finanzhaushaltgesetz des Bundes (FHG), Art. 21 aus dem BöB (freihändiges Verfahren).
+
+? Über welches persönliche Budget verfügt ein Schulkommandant laut Folie 70 («Ironie des Kämpfers»)?
+- Kein Budget
+* Fr. 1'000 pro Jahr
+- Fr. 10'000 pro Jahr
+- Fr. 100'000 pro Jahr
+> Der Kämpfer nutzt äusserst teure Güter, verfügt persönlich aber über kein Budget: Ein Schulkommandant hat Fr. 1'000 pro Jahr. Löhne und Preise werden vom Staat festgelegt, unabhängig von der Leistung.
+
+?+ Welches sind typische Kennzeichen der Planwirtschaft (S. 61)?
+* Staatliches Eigentum an den Produktionsmitteln
+- Freie Preisbildung am Markt
+* Zentrale Planung statt Unternehmertum
+* Produktions- und Konsumzwang
+- Freier Zugang zum Kapitalmarkt
+> Die sechs Kennzeichen: staatliches Eigentum an den Produktionsmitteln, zentrale Planung, keine wirtschaftliche Freiheit, Produktions- und Konsumzwang, staatliche Kontrolle von Löhnen und Preisen, staatliches Aussenhandelsmonopol.
+
+?+ Welches sind die Elemente des Staates nach Jellinek (S. 54)?
+* Staatsvolk
+* Staatsgebiet
+- Stehendes Heer
+* Staatsgewalt
+- Geschriebene Verfassung
+> Jellinek: Staatsvolk, Staatsgebiet, Staatsgewalt. Der Staat fragt militärische Leistung nach, um diese zu schützen, für die Produktivität der Volkswirtschaft (Steuerbasis), für Verpflichtungen gegenüber Dritten und zur Durchsetzung politischer Interessen.
+
+?+ Was gilt laut Folie 68 für eine staatliche Armee?
+* Sie kann sich weder selbst gründen noch selbst auflösen
+* Sie produziert «auf Vorrat»
+- Sie finanziert sich am Kapitalmarkt
+* Sie wird politisch, nicht ökonomisch kontrolliert
+- Sie wird durch Marktpreise koordiniert
+> Eine staatliche Armee kann sich weder selbst gründen noch auflösen, hat keinen Zugang zum Kapitalmarkt, produziert auf Vorrat, muss formale Regeln schaffen (Legalitätsprinzip) und wird von der Politik, nicht von der Ökonomie kontrolliert.
+
+? Welcher Artikel des Finanzhaushaltgesetzes des Bundes erlaubt seit 2014 zweckgebundene Reserven?
+= Art. 32a FHG|Art. 32a|32a|Artikel 32a
+> Seit 2014 erlaubt Art. 32a des Finanzhaushaltgesetzes projektgebundene Reserven: eine teilweise Abhilfe gegen «use it or lose it».
+
+? Auf wie viele Milliarden Franken wurde der Zahlungsrahmen 2017–2020 der Armee schliesslich (März 2017) festgelegt?
+= 19.3|19,3|19.3 Mrd|19.3 Milliarden|19.3 Mia
+> Der Rahmen begann bei 20.0 Mrd. (BB 5.12.2013), wurde mehrmals gekürzt (19.5 → 19.1 → 18.3), stieg wieder auf 18.8 und 20.0 und endete bei 19.3 Mrd. Das zeigt, dass die Mittel politisch und nicht planbar sind.
+
+? Welcher Artikel des deutschen Grundgesetzes (GG) legt fest, dass der Bund Streitkräfte zur Verteidigung aufstellt?
+= Art. 87a GG|Art. 87a|87a|Artikel 87a
+> Art. 87a GG ist das deutsche Gegenstück zu Art. 58 BV: Produktionszwang und Bestandesgarantie der Streitkräfte.
+
+? Zähle die Kennzeichen der Planwirtschaft im Militär auf und erkläre sie mit Beispielen.
+~ staatliches Eigentum an Produktionsmitteln, zentrale Planung, keine wirtschaftliche Freiheit, Produktions- und Konsumzwang, Kontrolle von Löhnen und Preisen, Aussenhandelsmonopol
+> Das Militär ist eine Insel der Planwirtschaft: staatliches Eigentum an den Produktionsmitteln (der «Kredit» ist nur die Erlaubnis, Kosten zu verursachen), zentrale Planung (Beschaffungen 8 Jahre im Voraus geplant), keine wirtschaftliche Freiheit, Produktions- und Konsumzwang (Art. 58 BV), staatliche Kontrolle von Löhnen und Preisen (ALLEGRA) und staatliches Aussenhandelsmonopol. Es fehlen Preise und Wettbewerb, also fehlen Signale und Anreize zur Effizienz. Die ökonomische Folge ist, dass sich die Armee nicht wie ein privates Unternehmen verhalten kann.
+
+? Erkläre das Fehlen von Eigentumsrechten in der Armee (Eigentums- vs. Verfügungsrechte) und dessen ökonomische Folge.
+~ Kredit Erlaubnis Kosten zu verursachen, kein Bargeld, kein Kapitalmarkt, nur Nutzungsrechte, Nutzer nicht Eigentümer, kein Interesse am Sparen
+> Eigentum ist das volle Recht, eine Sache zu nutzen, ihre Erträge zu behalten, sie zu verändern und zu verkaufen; die Armee hat höchstens Nutzungsrechte. Der Kredit ist nur die Erlaubnis, Kosten zu verursachen, es gibt kein Bargeld und keinen Zugang zum Kapitalmarkt, und die Kämpfer sind Nutzer, nicht Eigentümer. Beispiel: Einsparungen einer Einheit fliessen in den Bundeshaushalt zurück und nicht an sie. Ohne Rechte an den Erträgen besteht kein Interesse am Sparen, was das Dezemberfieber nährt.
+
+? Erkläre den Produktions- und Konsumzwang und die bedingte Staatsgarantie.
+~ politische Gründung, staatliches Monopol, Zwangsabgaben, Konsumzwang unabhängig von der Leistung, kann nicht stillgelegt werden, bedingte Garantie verkleinert aber nicht aufgelöst
+> Die Gründung der Armee folgt politischen Motiven, sie ist ein staatliches Monopol, finanziert durch Zwangsabgaben. Der Konsumzwang garantiert die Armee unabhängig von ihrer tatsächlichen Leistung, der Produktionszwang verhindert, dass sie «stillgelegt» wird (Art. 58 BV). Daraus ergibt sich eine bedingte Staatsgarantie: Die Organisation kann nicht aufgelöst, aber verkleinert werden (Bestände von 625'000 auf 100'000). Es fehlt somit die Drohung des Marktaustritts, die Unternehmen diszipliniert.
+
+? Erkläre das Informations- und Anreizproblem der zentralen Planung und den Unterschied zwischen negativer Freiheit und positivem Gestaltungsdruck.
+~ Planer kennt Marktpreise nicht, will sie nicht kennen, top-down Verfassung Gesetz Verordnung, Wachstum der Institutionen, negative Freiheit Unternehmer, positiver Gestaltungsdruck Staat
+> Der Planer kennt die Marktpreise nicht (Informationsproblem) und muss sie auch gar nicht kennen (Anreizproblem). Der Unternehmer geniesst negative Freiheit: Er darf alles tun, was nicht verboten ist; der Staat muss hingegen den Auftrag konkretisieren und darf nur tun, was erlaubt ist (positiver Gestaltungsdruck, top-down Verfassung → Gesetz → Verordnung). Beispiel: das exponentielle Wachstum der Institutionen (Sammlung 95.006). Ergebnis: Entscheide ohne Preissignale und steigende Bürokratiekosten.
+
+? Erkläre die staatliche Kontrolle von Löhnen und Preisen in der Armee und die «Ironie des Kämpfers».
+~ Löhne vom Staat festgelegt, unabhängig von der Leistung, ALLEGRA, keine Marktpreise, Bürokratie legt Preise für Dritte fest, Schulkommandant Fr. 1000
+> Alle Löhne werden vom Staat festgelegt und hängen nicht von der Leistung ab (die ALLEGRA-«Ziele»); die Beschaffungspreise sind selten Marktpreise, und die Bürokratie entscheidet, wie Leistungen an Dritte verrechnet werden. Die Ironie: Der Kämpfer nutzt äusserst teure Güter, hat aber ein minimales persönliches Budget (Schulkommandant Fr. 1'000/Jahr). So fehlen Leistungsanreize und Knappheitssignale. Die Ressourcen werden ohne Information über die tatsächlichen Kosten alloziert.
+
+## Kapitel 4: Institutionen und Verhalten, Transaktionskosten (S. 71–82)
+
+? Wie definiert North (1990) Institutionen?
+* Regeln, die menschliches Verhalten lenken, indem sie Anreize und Sanktionen festlegen
+- Organisationen wie die Armee oder armasuisse
+- Öffentliche Gebäude der Bundesverwaltung
+- Personen, die über das Staatsbudget entscheiden
+> Institutionen sind Regeln (Gesetze, Reglemente, soziale Normen). Die Organisation ist hingegen der Akteur, der nach diesen Regeln handelt, z.B. die Armee: Im Alltag werden die beiden Begriffe verwechselt.
+
+? Welcher Anteil der Regeln wird laut Folie 76 von der Organisation selbst geschaffen?
+- 2 %
+- 18 %
+- 50 %
+* 80 %
+> 80 % der Regeln werden von der Organisation geschaffen, 18 % von Bürokraten und nur 2 % von der Politik: Deshalb ist die Armee eine «Verwaltung mit angegliedertem Militärbetrieb».
+
+? Wie hoch sind die Regulierungskosten in der Schweiz laut Folie 81?
+- Ca. 1 % des BIP
+* Ca. 10 % des BIP, rund 60 Mrd. Fr. pro Jahr
+- Ca. 25 % des BIP
+- Ca. 3100 Mrd. Fr. pro Jahr
+> Studie HSG/Tages-Anzeiger: ca. 10 % des BIP, also ca. 60 Mrd. Fr. pro Jahr. Institutionen sind nicht gratis.
+
+? Welche Hierarchiestufe der Institutionen hat «mittlere» Änderungskosten (S. 76)?
+- Völkerrecht
+- Nationales Recht (Militärgesetz)
+* Verordnungen (z.B. VUM)
+- Informelle Regeln
+> Völkerrecht: sehr hoch; nationales Recht: hoch; Verordnungen (von Kommissionen/Organen beschlossen): mittel; Organisationsregeln: tief; informelle Regeln: sehr tief.
+
+?+ Welches sind Beispiele für informelle Institutionen?
+* Der Korpsgeist
+- Das Militärgesetz
+* «Das haben wir schon immer so gemacht»
+- Das Dienstreglement
+- armasuisse
+> Informelle Institutionen sind sozial konstruierte Normen: Überzeugungen einer Gruppe darüber, was «gut» oder «richtig» ist. Gesetze und Reglemente sind formelle Institutionen, armasuisse ist eine Organisation.
+
+?+ Welches sind Arten von Transaktionskosten?
+* Such- und Informationskosten
+- Produktionskosten
+* Kontroll- und Durchsetzungskosten
+* Anpassungskosten
+- Opportunitätskosten
+> Die vier Arten sind: Suche/Information, Verhandlung/Vertrag, Kontrolle/Durchsetzung, Anpassung. Produktionskosten betreffen die Herstellung, Opportunitätskosten die beste nicht gewählte Alternative.
+
+?+ Warum entstehen Transaktionskosten?
+* Informationen sind begrenzt und unvollständig
+* Die Akteure sind nur beschränkt rational
+- Die Marktpreise sind immer vollkommen bekannt
+* Die Akteure können sich opportunistisch verhalten
+- Regeln sind gratis
+> Transaktionskosten entstehen aus begrenzter Information, beschränkter Rationalität und Opportunismus. Wäre alles bekannt und würde niemand betrügen, kosteten Suchen, Verhandeln und Kontrollieren nichts.
+
+? Welche Abkürzung bezeichnet die «Weisungen über den Umgang mit legalen Hanfprodukten im Militärdienst» (2017), ein Beispiel für die Regeldichte?
+= WHANF
+> Die WHANF vom 18.05.2017 (S. 78) zeigen den Detaillierungsgrad der Regulierung: Auch Institutionen verursachen Kosten.
+
+? Wie definiert der Dozent die Armee, da 80 % der Regeln von der Organisation geschaffen werden?
+= Verwaltung mit angegliedertem Militärbetrieb|Verwaltung mit Militärbetrieb
+> Folie 77: Mit 80 % internen, 18 % bürokratischen und 2 % politischen Regeln ist die Armee eine Verwaltung mit angegliedertem Militärbetrieb.
+
+? Wie heissen die Kosten für die Nutzung von Märkten und Tauschbeziehungen (Fachbegriff)?
+= Transaktionskosten|TAK|Transaktionskost
+> Transaktionskosten (TAK) = Kosten für die Nutzung von Märkten und Tauschbeziehungen. An der Prüfung ist der Fachbegriff zu verwenden.
+
+? Erkläre den Mechanismus, mit dem Institutionen die ökonomischen Ergebnisse beeinflussen (S. 75), und nenne ein militärisches Beispiel.
+~ Institutionen, Anreize und Sanktionen, Verhalten, ökonomische Ergebnisse, schlechte Ergebnisse schlechte Regeln, Beispiel Dezemberfieber
+> Institutionen setzen Anreize und Sanktionen, diese prägen das Verhalten, und das Verhalten bestimmt die ökonomischen Ergebnisse. Somit lässt sich jedes ökonomische Problem auf Verhalten und Regeln zurückführen: Schlechte Ergebnisse sind Folge schlechter Regeln. Beispiel: Die Regel, dass nicht genutzte Kredite am Jahresende verfallen, treibt zu Ausgaben im Dezember (Dezemberfieber). Um die Effizienz zu verbessern, muss man die Regeln ändern, nicht nur die Personen.
+
+? Unterscheide Institution und Organisation sowie formelle und informelle Institutionen, mit militärischen Beispielen.
+~ Institution Regel, Organisation Akteur, North, formelle Gesetze Reglemente, informelle soziale Normen, Korpsgeist
+> Eine Institution ist eine Regel, die das Verhalten mit Anreizen und Sanktionen lenkt (North 1990), eine Organisation ist der Akteur, der nach den Regeln handelt (Armee, armasuisse). Formelle Institutionen sind geschrieben und sanktioniert (Militärgesetz, Dienstreglemente), informelle sind soziale Normen (Korpsgeist, «das haben wir schon immer so gemacht»). Wer sie verwechselt, reformiert die Organisation und lässt die Regeln unangetastet, die die falschen Anreize erzeugen.
+
+? Erkläre die Hierarchiestufen der Institutionen (S. 76) mit Beispielen und Änderungskosten.
+~ Völkerrecht, Militärgesetz, Verordnungen VUM, Reglemente, informelle Regeln, abnehmende Änderungskosten, 80/18/2 %
+> Von der höchsten zur tiefsten Stufe: Völkerrecht (Bündnisse, sehr hohe Änderungskosten), nationales Recht (Militärgesetz, hoch), Verordnungen (VUM, mittel), Organisationsregeln (Reglemente, tief), informelle Regeln («mit gutem Beispiel vorangehen», sehr tief). 80 % der Regeln entstehen jedoch in der Organisation, 18 % bei den Bürokraten und nur 2 % in der Politik. Beispiel: Die Frage, ob man eine Armee hat, wird in der Verfassung entschieden, die Beschaffungsregeln in einer Verordnung. Daraus folgt, dass ein Grossteil der Regulierungskosten von der Armee selbst verursacht wird.
+
+? Definiere die Transaktionskosten und erkläre die vier Arten mit militärischen Beispielen.
+~ Kosten der Marktnutzung, Suche und Information, Verhandlung und Vertrag, Kontrolle und Durchsetzung, Anpassung, Evaluation F-35
+> Transaktionskosten sind die Kosten für die Nutzung von Märkten und Tauschbeziehungen; sie entstehen aus begrenzter Information, beschränkter Rationalität und Opportunismus. Such- und Informationskosten: armasuisse evaluiert Kampfflugzeuge mit Testflügen; Verhandlungs- und Vertragskosten: Offset-Vereinbarungen zum F-35; Kontroll- und Durchsetzungskosten: Prüfungen der EFK und Abnahmetests; Anpassungskosten: Triebwerks-Update des F-35. Sie kommen zu den Produktionskosten hinzu und machen jede Beschaffung teurer als den Preis.
+
+? Erkläre, warum Institutionen nicht gratis sind, und nenne ein Beispiel.
+~ Regulierungskosten 10 % BIP, 60 Mrd., Bürokratie, Kontrollkosten, Regeldichte WHANF, Transaktionskosten
+> Jede Regel muss geschrieben, kommuniziert, kontrolliert und durchgesetzt werden: Mehr Regulierung bedeutet mehr Kosten. In der Schweiz betragen die Regulierungskosten ca. 10 % des BIP (60 Mrd. Fr. pro Jahr). Militärisches Beispiel: Die WHANF-Weisungen über den Umgang mit legalem Hanf zeigen die Regeldichte, die Personal und Zeit bindet. Institutionen erzeugen somit Transaktionskosten, die ihrem Nutzen gegenüberzustellen sind.
+
+## Kapitel 5: Die Politiker (S. 83–102)
+
+? Welcher Logik folgt der Politiker laut Folie 85?
+* Maximalprinzip: «Verteidigung nach Kassenlage»
+- Minimalprinzip: «Verteidigung gemäss Bedrohung»
+- Verursacherprinzip: Wer nutzt, zahlt
+- Legalitätsprinzip: Nur was erlaubt ist
+> Der Politiker gibt ein Budget vor und verlangt von der Armee, das Beste daraus zu machen (gegebene Mittel, maximales Ergebnis). Der Planer folgt dem Minimalprinzip: ein gegebenes Ergebnis (Verteidigung gegen die Bedrohung) mit minimalem Aufwand.
+
+? Was ist laut Folie 84 das wichtigste Eigeninteresse des Politikers?
+- Die militärische Effektivität maximieren
+* Machterhalt und Wiederwahl
+- Die Transaktionskosten minimieren
+- Das Budget der eigenen Bürokratie maximieren
+> Der Politiker ist ein Akteur mit Eigeninteressen: Machterhalt und Wiederwahl. Er bedient Wähler und Interessengruppen und haftet nicht persönlich für Fehlentscheide. Die Budgetmaximierung wird hingegen den Bürokratien zugeschrieben (Niskanen).
+
+? Wie hat sich der Anteil der Sicherheit am Bundeshaushalt zwischen 1990 und 2018 verändert (S. 95)?
+- Von 8.6 % auf 18.6 %
+- Von 31.7 % auf 21.7 %
+* Von 18.6 % auf 8.6 %
+- Er blieb stabil bei rund 12 %
+> Die Sicherheit sank von 18.6 % auf 8.6 %, während die soziale Wohlfahrt von 21.7 % auf 31.8 % stieg: Die Friedensdividende floss in die Umverteilung statt in Steuersenkungen.
+
+? Welchen Sollbestand hatte die Armee XXI (S. 93–94)?
+- 625'000
+- 400'000
+* 200'000
+- 100'000
+> Armee 61: 625'000 → Armee 95: 400'000 → Armee XXI: 200'000 → WEA: 100'000. Steuerung über Kürzungen seit dem Ende des Kalten Krieges.
+
+?+ Welche Folgen hat das Verhalten der Politiker für die Finanzierung des Militärs (S. 84)?
+* Die Finanzierung ist im Wesentlichen zufällig und politisch
+- Die Finanzierung ist stabil und an der Bedrohung bemessen
+* Die Finanzierung ist grundsätzlich nicht planbar (Planungsillusion)
+* Es lassen sich keine soliden Investitionsrechnungen vorlegen
+- Die Politiker haften persönlich für Fehlentscheide
+> Weil die Politiker Wähler und Interessengruppen bedienen, ist die Finanzierung zufällig, politisch und nicht planbar («Prinzip Hoffnung»). Das Lehrbuch fügt hinzu, dass die Politiker nicht für Fehlentscheide haften und dass das Budget theoretisch auf null sinken könnte.
+
+?+ Welche Aussagen zum Bundesvoranschlag 2026 (S. 86) sind korrekt?
+* Die Gesamtausgaben betragen rund 90.8 Mrd. Fr.
+- Die Sicherheit ist der grösste Ausgabenposten
+* Die soziale Wohlfahrt (ca. 31.7 Mrd.) ist der grösste Posten
+* Die Sicherheit erhält rund 7.77 Mrd. Fr.
+- Die Sicherheit erhält rund ein Drittel des Haushalts
+> Voranschlag 2026: ca. 90.8 Mrd. Ausgaben, davon ca. 7.77 Mrd. für die Sicherheit und ca. 31.7 Mrd. für die soziale Wohlfahrt, den grössten Posten.
+
+?+ Welche SIPRI-Daten 2025 zu den weltweiten Militärausgaben zeigen die Folien 96–99?
+* Die USA tätigen rund 37 % der weltweiten Ausgaben
+* China tätigt rund 12 %
+- Die Anteile der Grossmächte sind fast gleich (multipolare Welt)
+* Die Ausgaben der Ukraine stiegen zwischen 2021 und 2022 um rund 640 %
+- Die weltweiten Ausgaben sind nach 2022 gesunken
+> USA ca. 37 %, China ca. 12 % («von wegen multipolare Welt»). Ein Kriegsausbruch führt zu Sprüngen: Ukraine +640 % zwischen 2021 und 2022.
+
+? Wie hiess der deutsche Angriffsplan gegen die Schweiz vom 4.10.1940, der als Beispiel für die Unsicherheit von Prognosen genannt wird?
+= Tannenbaum|Unternehmen Tannenbaum|Operation Tannenbaum|Plan Tannenbaum
+> Folie 92 fragt, ob ein Plan wie «Tannenbaum» auch heute möglich wäre: Bedrohungen kommen unerwartet, das Budget wird aber politisch entschieden.
+
+? Auf welchem Konzept von Clausewitz beruhen Minimal- und Maximalprinzip?
+= Ökonomie der Kräfte|Oekonomie der Kräfte|Oekonomie der Kraefte|Kräfteökonomie
+> Clausewitz: Die Feldherren müssen den grösstmöglichen Erfolg anstreben oder bei festgelegten Zielen die knappen Kräfte sorgfältig einsetzen. Daraus folgen Maximal- und Minimalprinzip.
+
+? Mit welchem Schlagwort wird die Logik des Politikers (Maximalprinzip) bezeichnet?
+= Verteidigung nach Kassenlage|nach Kassenlage|Kassenlage
+> «Verteidigung nach Kassenlage» ist die Logik des Politikers (Maximalprinzip), «Verteidigung gemäss Bedrohung» jene des Planers (Minimalprinzip).
+
+? Erkläre die Interessen des Politikers und die Folgen für die Finanzierung der Armee.
+~ Machterhalt, Wiederwahl, Interessengruppen, keine Haftung, Finanzierung zufällig und politisch, Planungsillusion
+> Der Politiker ist ein Akteur mit Eigeninteressen: Macht und Wiederwahl. Er entscheidet über Finanzierung und Verteidigungssystem und verteilt den Haushalt zugunsten seiner Wähler und Interessengruppen, ohne für Fehlentscheide zu haften. Beispiel: Der Zahlungsrahmen 2017–2020 wurde mehrmals geändert (20.0 → 18.3 → 19.3 Mrd.). Die Finanzierung wird zufällig und nicht planbar, und solide Investitionsrechnungen sind nicht möglich.
+
+? Erkläre Maximal- und Minimalprinzip und ordne sie den Akteuren zu, mit Beispiel.
+~ Maximalprinzip gegebene Mittel maximales Ergebnis, Politiker, Kassenlage, Minimalprinzip gegebenes Ergebnis minimaler Aufwand, Planer, Bedrohung
+> Maximalprinzip: mit gegebenen Mitteln das maximale Ergebnis erzielen; das ist die Logik des Politikers («Verteidigung nach Kassenlage»). Minimalprinzip: ein gegebenes Ergebnis mit minimalem Aufwand; das ist die Logik des Planers («Verteidigung gemäss Bedrohung»). Beim ersten sind die Mittel fix und das Ziel variiert, beim zweiten umgekehrt. Beispiel: Das Parlament legt 7.77 Mrd. für die Sicherheit fest, während der Planer die gegen die Bedrohung nötigen Fähigkeiten berechnet; die beiden Ansätze geraten in Konflikt.
+
+? Erkläre, wie die Politik die Armee nach dem Kalten Krieg über Kürzungen steuert und mit welchen Daten.
+~ Bestände 625'000 400'000 200'000 100'000, Index 1990 = 100, Bundesausgaben fast 250, Budgetlimite, Armee erhält, was übrig bleibt
+> Die Bestände sanken von 625'000 (Armee 61) auf 400'000, 200'000 und 100'000 (WEA). Mit dem Index 1990 = 100 steigen die Bundesausgaben auf fast 250, jene für die Sicherheit bleiben bei rund 100. Die Armee erhält, was übrig bleibt (Budgetlimite, S. 91). Ökonomisch verliert die Sicherheit gegenüber den anderen Staatsausgaben relativ massiv.
+
+? Erkläre, warum die Friedensdividende laut Folie 95 zu Umverteilung statt zu Steuersenkungen geführt hat.
+~ Anteil Sicherheit 18.6 % 8.6 %, soziale Wohlfahrt 21.7 % 31.8 %, Umverteilung, Interessen der Politiker, Interessengruppen, keine Steuersenkung
+> Nach dem Kalten Krieg sank der Anteil der Sicherheit am Bundeshaushalt von 18.6 % (1990) auf 8.6 % (2018), während die soziale Wohlfahrt von 21.7 % auf 31.8 % stieg. Die militärischen Einsparungen flossen nicht als Steuersenkungen an die Steuerzahler zurück, sondern wurden auf andere Ausgaben umverteilt. Das entspricht dem Interesse des Politikers, Wählergruppen zu bedienen, um wiedergewählt zu werden. Das Militärbudget hängt somit vom politischen Wettbewerb zwischen Ausgabenposten ab, nicht von der Bedrohung.
+
+? Erkläre die Unsicherheit von Prognosen und warum die politische Finanzierung ein Problem für die Sicherheit ist.
+~ Tannenbaum 1940, unerwartete Bedrohungen, Prognose, politisches Budget, Budgetlimite, keine Haftung
+> Bedrohungen kommen oft unerwartet: Der deutsche Plan «Tannenbaum» von 1940 gegen die Schweiz ist ein Beispiel dafür. Das Budget wird aber von der Politik nach Kassenlage entschieden, und die Armee erhält, was übrig bleibt. Ändert sich die Bedrohung schneller als das Budget, fehlen die Fähigkeiten genau dann, wenn sie gebraucht werden. Die Politiker haften nicht persönlich dafür, daher fällt das Risiko auf Einwohner und Kämpfer zurück.
+
+## Kapitel 6: Die Planer (S. 103–116)
+
+? Welcher Logik folgt der Planer laut Folie 107?
+- Budget ⇒ Fähigkeiten ⇒ Lage ⇒ Prognose
+* Prognose ⇒ Lage ⇒ Fähigkeiten ⇒ Budget
+- Fähigkeiten ⇒ Prognose ⇒ Budget ⇒ Lage
+- Lage ⇒ Budget ⇒ Prognose ⇒ Fähigkeiten
+> Der Planer geht von der Bedrohung aus (Szenario UMBS), leitet die SOLL-Fähigkeiten ab, vergleicht sie mit den IST-Fähigkeiten und bewertet die Fähigkeitslücke in Kosten: Minimalprinzip.
+
+? Was muss der Planer tun, wenn die Fähigkeitsaufbauzeit länger ist als die Vorwarnzeit?
+- Die Vorwarnung abwarten und dann beschaffen
+- Auf die Fähigkeit verzichten
+* Die Fähigkeit muss bereits heute vorhanden sein
+- Die Fähigkeit einem Verbündeten überlassen
+> Übersteigt die Fähigkeitsaufbauzeit die Vorwarnzeit, reicht die Zeit nach der Vorwarnung nicht, um die Fähigkeit aufzubauen: Sie muss daher bereits heute verfügbar sein.
+
+? Um wie viel lagen die Zahlungen im Dezember 2013 laut GPK über dem Durchschnitt der übrigen Monate (S. 116)?
+- Um 23 %
+- Um 50 %
+* Um 89 %
+- Um 230 %
+> Die Geschäftsprüfungskommission stellte im Dezember 2013 Zahlungen fest, die 89 % über dem Durchschnitt lagen: das Dezemberfieber. Das Lehrbuch nennt zudem das 2.3-Fache im letzten Monat für die US-Streitkräfte.
+
+? Wie verhalten sich Beschaffungs- und Innovationszyklen laut Folie 113 (Bundeswehr 2018)?
+* Beschaffung 28 + X Jahre, Innovation rund 2 Jahre
+- Beschaffung rund 2 Jahre, Innovation 28 + X Jahre
+- Beschaffung und Innovation dauern beide rund 10 Jahre
+- Beschaffung 8 Jahre, Innovation 15 Jahre
+> Die Beschaffung dauert 28 + X Jahre, die Innovation rund 2: Die Systeme sind bei der Einführung bereits veraltet.
+
+?+ Welche Restriktionen kann der Planer nicht ändern (S. 104)?
+* Die Doktrin
+* Das Verteidigungssystem
+* Das Militärbudget
+- Die Ausführungsverordnungen, die er selbst ausarbeitet
+- Die interne Mehrjahresplanung
+> Der Planer handelt unter Doktrin, Verteidigungssystem, Budget und übergeordneten Institutionen (Verfassung, Gesetze), die er nicht ändern kann: Er kann nur umsetzen, nicht gestalten. Er konkretisiert jedoch die Vorgaben, indem er Verordnungen und Pläne erstellt.
+
+?+ Welche Aussagen zur Bürokratietheorie (Lehrbuch 2.2.2) sind korrekt?
+* Nach Niskanen (1971) maximieren Bürokratien ihr eigenes Budget
+- Nach Parkinson schrumpft die Verwaltung proportional zur Flotte
+* In der britischen Admiralität 1914–1928 sank die Flotte um zwei Drittel, die Verwaltung wuchs aber um 80 %
+- Nach Niskanen minimieren Bürokratien die Kosten, um den Steuerzahlern zu helfen
+* In der Schweiz sanken 1990–2014 die Kämpfer um 77.5 %, die Angestellten der Verteidigung nur um 21.5 %
+> Niskanen: Budgetmaximierung. Parkinsonsches Gesetz: Die Verwaltung wächst unabhängig von der Arbeit, Einstellen ist leichter als Entlassen (Admiralität +80 %; Schweiz −77.5 % Kämpfer gegenüber −21.5 % Angestellte).
+
+?+ Welchem Druck ist der Planer laut Folie 115 ausgesetzt?
+* Er muss etwas planen und kann nicht einfach «nicht investieren»
+- Er kennt die Zukunft mit Sicherheit
+* Er ist von schwankenden Transfers abhängig
+* Seine Arbeit ist oft vergeblich, wenn sich die Bedingungen ändern
+- Er kann die Einsparungen für die eigene Einheit behalten
+> Der Planer muss planen, ohne je die Zukunft zu kennen, ist von schwankenden Transfers abhängig und arbeitet oft vergeblich. Das Lehrbuch fügt hinzu, dass die Planungskosten Sunk Costs sind.
+
+? Wofür steht der Buchstabe «V» in den Fähigkeitsstufen K/M/T/V (S. 108)?
+= vollbefähigt|voll|volle Befähigung|vollbefaehigt
+> K/M/T/V = keine, minimal, teil-, vollbefähigt.
+
+? Welcher Autor (1984) hat laut Lehrbuch den Begriff «Dezemberfieber» geprägt?
+= Vaubel|Roland Vaubel
+> Vaubel (1984): Ohne Eigentumsrechte verhält sich der Planer wie bei einer «hundertprozentigen Erbschaftssteuer». Die US-Streitkräfte gaben am letzten Tag des Fiskaljahres 1983 noch 4.5 Mrd. USD aus.
+
+? Wie heisst der Effekt, bei dem Agenten Leistung zurückhalten, weil mehr Leistung heute zu höheren Anforderungen morgen führt?
+= Ratscheneffekt|Ratchet-Effekt|Ratchet-Effect|Sperrklinkeneffekt
+> Ratscheneffekt: Die Agenten halten Leistung zurück, weil mehr Leistung heute zu höheren Anforderungen morgen führt.
+
+? Erkläre das Dezemberfieber und nenne ein militärisches Beispiel.
+~ Kredite verfallen am Jahresende, use it or lose it, keine Eigentumsrechte, tieferes Budget im Folgejahr, Dezember 2013 +89 %, Verschwendung
+> Das Dezemberfieber ist der Anstieg der Ausgaben am Jahresende, weil nicht genutzte Kredite verfallen («use it or lose it»). Wer nicht ausgibt, riskiert im Folgejahr ein tieferes Budget, und ohne Eigentumsrechte hat er keinen Vorteil vom Sparen (Vaubel 1984). Beispiel: In der Schweiz lagen die Zahlungen im Dezember 2013 89 % über dem Durchschnitt; die US-Streitkräfte gaben am letzten Tag des Fiskaljahres 1983 4.5 Mrd. USD aus. Daraus folgen überstürzte und wenig effiziente Beschaffungen; die Reserven nach Art. 32a sind nur eine teilweise Abhilfe.
+
+? Erkläre den Vergleich zwischen Vorwarnzeit und Fähigkeitsaufbauzeit.
+~ Vorwarnzeit bis zur Bedrohung, Fähigkeitsaufbau, Aufbau länger Fähigkeit bereits heute, Stufen K M T V, Fähigkeitslücke, hybride Bedrohungen
+> Die Vorwarnzeit reicht vom Erkennen einer Bedrohung bis zu ihrem Eintreten, die Fähigkeitsaufbauzeit ist die Zeit, die nötig ist, um eine Fähigkeit zu schaffen. Dauert der Aufbau länger als die Vorwarnzeit, muss die Fähigkeit bereits heute vorhanden sein (Stufen K/M/T/V). Beispiel: Ein Luftverteidigungssystem erfordert Jahre für Beschaffung und Ausbildung, während sich die Lage in wenigen Monaten verschlechtern kann. Ökonomisch muss man daher investieren, bevor die Bedrohung sichtbar ist, was politisch schwer zu rechtfertigen ist.
+
+? Erkläre den Ratscheneffekt und nenne ein militärisches Beispiel.
+~ Leistung zurückhalten, strategische Gründe, mehr Leistung heute höhere Anforderungen morgen, Standard rastet nach oben ein, Budget gekürzt, Dezemberfieber
+> Der Ratscheneffekt beschreibt Agenten, die aus strategischen Gründen Leistung zurückhalten, weil eine bessere Leistung heute den geforderten Standard morgen erhöht, wie eine Ratsche, die nur nach oben einrastet. Beispiel: Eine Einheit meldet nicht, dass sie mit weniger Budget auskommen könnte, sonst wird es ihr gekürzt. Er ist mit dem Dezemberfieber verwandt. Der Prinzipal erfährt nie das wahre Sparpotenzial, und die Ressourcen bleiben fehlalloziert.
+
+? Erkläre die Budgetmaximierung (Niskanen) und das Parkinsonsche Gesetz mit Beispielen.
+~ Niskanen 1971, Bürokratie maximiert Budget, Parkinson, Verwaltung wächst unabhängig von der Arbeit, Admiralität +80 %, Schweiz −77.5 % −21.5 %
+> Nach Niskanen (1971) maximieren Bürokratien ihr eigenes Budget; laut Lehrbuch ist der militärische Planer stärker eingeschränkt, aber die Teilstreitkräfte konkurrieren um Anteile. Das Parkinsonsche Gesetz besagt, dass die Verwaltung unabhängig von der Arbeit wächst: In der britischen Admiralität 1914–1928 sank die Flotte um zwei Drittel, die Verwaltung wuchs aber um 80 %. In der Schweiz sanken 1990–2014 die Kämpfer um 77.5 %, die Angestellten der Verteidigung nur um 21.5 %. Die Folge ist eine im Verhältnis zur militärischen Leistung überdimensionierte Verwaltung.
+
+? Erkläre die Grenzen der militärischen Planung und den negativen Informationsnutzen.
+~ Beschaffungszyklen 28+X Jahre, Innovation 2 Jahre, hybride Bedrohungen, stabile Bedingungen angenommen, Preisinformation kostet, Einsparungen an den Staatshaushalt
+> Der Planer plant mechanisch über mehrere Jahre unter der vielleicht falschen Annahme stabiler Bedingungen; bei hybriden Bedrohungen ist nicht erkennbar, ob ein Angreifer Potenziale aufbaut. Die Beschaffung dauert 28 + X Jahre gegenüber Innovationszyklen von rund 2, die Systeme kommen also bereits veraltet an. Zudem kostet ihn die Suche nach Preisinformationen Zeit und Geld, während die Einsparungen ohne Prämie an den Staatshaushalt zurückfliessen: Die Information hat für ihn einen negativen Nutzen. Das Ergebnis sind teure und technologisch überholte Beschaffungen.
+
+## Kapitel 7: Die Einwohner und das Prinzipal-Agent-Problem (S. 117–136)
+
+? Wer sind die «Einwohner» im Sinne des Kurses?
+- Nur die stimmberechtigten Schweizer Bürger
+- Nur die Milizangehörigen
+* Alle, die das Militär mit Zwangsabgaben finanzieren
+- Die Mitglieder der parlamentarischen Kommissionen
+> Einwohner = alle, die das Militär mit Zwangsabgaben finanzieren, unabhängig von Staatsbürgerschaft und politischen Rechten. Sie können nicht direkt über das Armeebudget abstimmen.
+
+? Nach welchem Autor schliessen die Bürger einen Schutzvertrag, behalten aber ihre natürlichen Rechte, und wird eine Regierung, die sie nicht schützt, illegitim?
+- Hobbes
+* Locke
+- Hirschman
+- Jellinek
+> Locke: Der Staat ist ein aus der individuellen Freiheit abgeleitetes Organ, er schützt «Lives, Liberties and Estates». Hobbes sieht dagegen vor, dass alle ihre Rechte auf einen vollkommenen Souverän übertragen (Leviathan).
+
+? Mit welchem Anteil wurde die Gripen-Beschaffung in der Volksabstimmung abgelehnt (S. 128)?
+- 50.1 %
+* 53.4 %
+- 58.7 %
+- 61.2 %
+> Das Nein zum Gripen mit 53.4 % ist ein Beispiel für Voice: Die Einwohner üben die Kontrolle über die Abstimmung aus.
+
+? Welche Reaktion des Staates auf den Exit in den Zivildienst ist ein Beispiel für «raising rivals' costs» (S. 134)?
+- Die Löhne der Milizsoldaten erhöhen
+* Den Zivildienst mit 8 Massnahmen der ZDG-Revision unattraktiver machen
+- Die GI Bill in der Schweiz einführen
+- Die Dienstpflicht abschaffen
+> Statt das eigene Angebot zu verbessern, erhöht der Staat die Kosten der Alternative (Revision des Zivildienstgesetzes ZDG mit 8 Massnahmen).
+
+?+ Welches sind Formen von Voice (Widerspruch) laut Folie 122?
+* Formelle Kontrollorgane wie PUK und EFK
+* Medien
+- Wechsel in den Zivildienst
+* Abwahl und Stimmverhalten
+- Auswanderung
+> Voice: Die Kontrolle wird öffentlich oder politisch ausgeübt (PUK, EFK, Medien, Abstimmungen, Abwahl). Zivildienst und Auswanderung sind Formen von Exit.
+
+?+ Welches sind Formen von Exit (Abwanderung) laut Folie 122?
+* Verweigerung der Finanzierung
+* Wechsel zu alternativen Systemen (Zivildienst, Zivilschutz)
+- Parlamentarische Untersuchungskommission
+* Auswanderung
+- Kritische Presseartikel
+> Exit = «mit den Füssen abstimmen»: Verweigerung der Finanzierung, Wechsel zu alternativen Systemen, Auswanderung, Rückkehr zur Selbstverteidigung. PUK und Presse sind Voice.
+
+?+ Welches sind die generischen Auswege aus dem Prinzipal-Agent-Problem (S. 121)?
+* Leistungsziele definieren
+* Motivation durch Anreize (Prämie für effizientes Handeln)
+* Kontrolle durch Sanktionen (für ineffizientes Handeln)
+- Die Informationsasymmetrie erhöhen
+- Das staatliche Gewaltmonopol abschaffen
+> Ziele, Anreize und Kontrolle/Sanktionen. In der Privatwirtschaft nutzt man strikte Zielvereinbarungen, Bonus-Malus, Aktienoptionen und Entlassung; in der Armee ist die Kontrolle wegen der Transaktionskosten indirekt (Exit und Voice).
+
+? Welcher Autor (1970) hat Exit und Voice unterschieden?
+= Hirschman|Albert Hirschman|Albert O. Hirschman
+> Hirschman (1970): Exit (Abwanderung) und Voice (Widerspruch) als Formen indirekter Kontrolle; Vaubel (1989) wendet sie auf den Wettbewerb zwischen politischen Entscheidungsträgern an.
+
+? Wie heisst das US-Programm «You served – get benefits», das als institutionelle Innovation genannt wird (S. 135)?
+= GI Bill|G.I. Bill|GI-Bill
+> Die GI Bill bietet Ausbildungsleistungen als Anreiz: Statt die Kosten der Alternative zu erhöhen, verbessert sie das Angebot des Militärs.
+
+? Auf wie viele Millionen Franken belief sich das in den Medien berichtete Debakel des FIS Heer (S. 125–127)?
+= 750|750 Mio|750 Millionen
+> Die Medien berichten über das FIS-Heer-Debakel von 750 Mio., das Radarsystem von 296 Mio. und ERP/SAP von 240 Mio.: Beispiele für Voice über die Medien.
+
+? Erkläre das Prinzipal-Agent-Problem zwischen Einwohnern und Militär und nenne ein Beispiel.
+~ Einwohner Prinzipal, Militär Agent, Delegation der Gewalt, Gewaltmonopol, Informationsasymmetrie, Zielkonflikt, Ziele Anreize Kontrolle
+> Die Einwohner (Prinzipal) finanzieren das Militär und delegieren ihm die Gewaltanwendung (staatliches Gewaltmonopol); das Militär (Agent) weiss mehr als sie und hat Eigeninteressen. Das Problem entsteht aus Informationsasymmetrie und Zielkonflikt. Beispiel: Die Einwohner können nicht prüfen, ob eine Beschaffung wie das FIS Heer (750 Mio.) sinnvoll ist. Die Auswege sind Ziele, Anreize und Kontrolle, wegen der Transaktionskosten ist die Kontrolle aber nur indirekt (Exit und Voice).
+
+? Erkläre Exit und Voice als Formen der Kontrolle des Militärs und nenne Beispiele.
+~ Hirschman, Exit mit den Füssen abstimmen, Zivildienst, Voice Widerspruch, EFK Medien, Nein zum Gripen 53.4 %, indirekte Kontrolle
+> Wegen der Transaktionskosten kontrollieren die Einwohner das Militär indirekt (Hirschman 1970). Exit bedeutet, das System zu verlassen: Verweigerung der Finanzierung, Wechsel in den Zivildienst (ca. 5'100–6'800 Zulassungen pro Jahr), Abgänge von Kadern. Voice bedeutet, zu widersprechen und zu bleiben: Prüfungen der EFK, Medien (FIS-Heer-Debakel von 750 Mio.), Abstimmungen wie das Nein zum Gripen (53.4 %). Beide erhöhen den Effizienzdruck, reagieren aber erst, nachdem der Schaden eingetreten ist.
+
+? Unterscheide adverse Selektion und sinkende Auswahlstandards, mit militärischem Beispiel.
+~ adverse Selektion unfreiwillig, Informationsasymmetrie, Qualität nicht erkannt, Standards absichtlich gesenkt, Zahlen erreichen, ASVAB nur 1 %
+> Adverse Selektion ist eine unfreiwillige Fehlauswahl vor Vertragsabschluss, weil man wegen Informationsasymmetrie die Qualität des Bewerbers oder Lieferanten nicht erkennt. Sinkende Auswahlstandards sind hingegen ein bewusster Entscheid: Man senkt die Anforderungen, um bei Personalmangel die Zahlen zu erreichen. Beispiel: In den USA wäre gemäss ASVAB-Test nur 1 % geeignet, eine militärische Ausbildung zu beginnen, daher steigt der Druck, die Standards zu senken. In beiden Fällen sinkt die Qualität des Personals, aber Ursachen und Abhilfen sind verschieden.
+
+? Erkläre das Konzept «raising rivals' costs» und nenne ein militärisches Beispiel.
+~ Kosten der Konkurrenz erhöhen, statt eigenes Angebot verbessern, Zivildienst, ZDG-Revision 8 Massnahmen, Exit, GI Bill Alternative
+> Raising rivals' costs bedeutet, die eigene Position zu verbessern, indem man die Kosten der Alternative erhöht, statt das eigene Angebot zu verbessern. Beispiel: Der Staat reagiert auf den Exit in den Zivildienst mit 8 Massnahmen der ZDG-Revision, um ihn unattraktiver zu machen. Die Alternative wäre eine institutionelle Innovation wie die US-amerikanische GI Bill, die den Dienst attraktiver macht. Ökonomisch bleibt das Anreizproblem ungelöst, und die Wahlfreiheit der Einwohner wird eingeschränkt.
+
+? Erkläre das rationale Desinteresse der Einwohner und die Rolle von Medien und Kontrollorganen.
+~ Transaktionskosten, Information öffentliches Gut, Koordinationsversagen, Delegation, EFK Kommissionen Medien, Effektivität und Effizienz
+> Die Einwohner wollen sowohl Effektivität als auch Effizienz, aber für den Einzelnen ist die Kontrolle des Militärs zu teuer: Die Information wäre ein öffentliches Gut für alle, also trägt niemand die Kosten (Koordinationsversagen). Deshalb wird Voice anfangs nur von wenigen getragen (rationales Desinteresse). Die Einwohner delegieren die Kontrolle daher an Medien und Organe wie EFK und Kommissionen, die das Koordinationsproblem lösen. Beispiel: die Prüfungen der EFK zur Aufklärungsdrohne; ohne diese Organe bliebe die Informationsasymmetrie bestehen.
+
+## Kapitel 8: Interessengruppen und Rent Seeking (S. 137–153)
+
+? Wie definiert Folie 138 Rent Seeking?
+- Die Bestechung von Beamten
+- Der durch bessere Leistung im Wettbewerb erzielte Gewinn
+* Die Realisierung wirtschaftlicher Vorteile auf Kosten des Militärs
+- Lobbying, das Entscheidungsträger ohne Kosten für Dritte informiert
+> Rent Seeking = wirtschaftliche Vorteile durch politische und institutionelle Einflussnahme statt durch Wertschöpfung, auf Kosten des Militärs. Es ist meist legal und deshalb nicht mit Korruption gleichzusetzen.
+
+? Welche Formel fasst das Modell von Olson (1965) zum kollektiven Handeln zusammen?
+* «Benefits concentrated, costs dispersed»
+- «Costs concentrated, benefits dispersed»
+- «Use it or lose it»
+- «Ends, ways and means»
+> Rent Seeking entsteht, wenn eine gut organisierte Gruppe Planer und Politiker beeinflussen und die Kosten breit verteilen kann: Der einzelne Steuerzahler verliert wenig und wehrt sich nicht.
+
+? Wie viel bezahlte armasuisse für die Migration auf SAP S/4HANA mit nur einem Anbieter (S. 144)?
+- 8.5 Mio. Fr.
+- 28 Mio. Fr.
+* 85 Mio. Fr.
+- 850 Mio. Fr.
+> 85 Mio. Fr. mit nur einem Anbieter: Beispiel für wenig Wettbewerb, der hohe Preise und Rent Seeking begünstigt.
+
+? Wie viel kostete ein F-35 Deutschland laut Folie 150 ungefähr (35 Flugzeuge für 10 Mrd. €)?
+- Rund 167 Mio. € pro Stück
+- Rund 100 Mio. € pro Stück
+- Rund 450 Mio. € pro Stück
+* Rund 286 Mio. € pro Stück
+> Deutschland: ca. 286 Mio. € pro Stück; Schweiz (36 Flugzeuge für ca. 6 Mrd. Fr.): ca. 167 Mio. €. In beiden Fällen schafft die Wartung ausschliesslich durch US-Firmen Abhängigkeit.
+
+?+ Welche Interessengruppen stehen auf der Nachfrageseite (S. 138)?
+- Zivile Lieferanten
+* Regional- und Lokalpolitiker
+- Rüstungsindustrie
+* Private Akteure (Unternehmer, Verbände, Stiftungen)
+> Angebotsseite: zivile Lieferanten und Rüstungsindustrie, die das Militär beliefern wollen. Nachfrageseite: Regional-/Lokalpolitiker und private Akteure, die militärische Leistung gratis oder fast gratis konsumieren wollen.
+
+?+ Warum ist die Planwirtschaft ideal für Rent Seeking (S. 139)?
+* Der Planer kennt die Marktpreise nicht
+- Es herrscht starker Marktwettbewerb zwischen den Anbietern
+* Ohne Eigentumsrechte besteht kein Interesse am Sparen
+* Das Dezemberfieber erzeugt Zeitdruck
+- Politiker und Planer haften persönlich für Fehler
+> Informationsproblem, teure Bewertung der Angebote, kein Interesse am Sparen, Zeitdruck, Eigeninteressen ohne Haftung und politischer statt marktlicher Wettbewerb.
+
+?+ Welches sind Formen des Rent Seeking der Lieferanten laut Folie 142?
+* Abrechnung nach Stunden statt zum Festpreis
+* Qualität minimieren
+- Transparente Festpreise anbieten
+* Preise und Absatzmengen maximieren
+- Auf Outsourcing verzichten
+> Typische Formen: «Beratung» und «Qualitätsmanagement», Government Outsourcing maximieren, Leistungen einer Einheit auf die ganze Armee ausdehnen, Preise und Mengen maximieren, Qualität minimieren, nach Stunden abrechnen.
+
+? Wie viel kostete die vom Bundesrechnungshof kritisierte Strickleiter der Bundeswehr (S. 145)?
+= 7000|7'000|7000 €|7.000|7 000
+> Eine Strickleiter für 7'000 €: Beispiel für überhöhte Preise ziviler Lieferanten.
+
+? Wie viel kostete der private Spion des NDB ohne «nachvollziehbare und sinnvolle Leistungen» (S. 149)?
+= 280000|280'000|280.000|280 000|280'000 Fr.
+> 280'000 Fr. für einen privaten Spion: Beispiel für Rent Seeking über Beratungen und externe Mandate.
+
+? Welcher Rüstungschef sagte zum F-35 «Vertrag ist Vertrag» (S. 152–153)?
+= Loher|Urs Loher
+> Trotz Mehrkosten von 650 Mio. bis 1.3 Mrd. Fr. und Baukosten von 750 Mio. bis 1.35 Mrd. bleibt ein Verzicht die «allerletzte» Option: ein Fall von Lock-in.
+
+? Definiere Rent Seeking und nenne ein militärisches Beispiel.
+~ wirtschaftliche Vorteile auf Kosten des Militärs, politische Einflussnahme statt Wertschöpfung, Angebot und Nachfrage, legal keine Korruption, WEF, Offset
+> Rent Seeking ist die Realisierung wirtschaftlicher Vorteile auf Kosten des Militärs durch politische und institutionelle Einflussnahme statt durch Wertschöpfung. Es wird sowohl von Lieferanten (Angebotsseite) als auch von Kantonen und Privaten (Nachfrageseite) betrieben. Beispiel: Das WEF wälzt drei Viertel der Sicherheitskosten auf die öffentliche Hand ab; oder Offset-Geschäfte, die den Preis aufblähen. Das Ergebnis ist ein zusätzlicher Ressourcenverbrauch und eine Verzerrung der Ressourcenallokation.
+
+? Erkläre das Modell von Olson (1965) und wende es auf die Militärökonomie an.
+~ gut organisierte Gruppe, Einfluss auf Planer und Politiker, verteilte Kosten, benefits concentrated costs dispersed, rationales Desinteresse, Beispiel
+> Nach Olson entsteht Rent Seeking, wenn eine gut organisierte Gruppe Planer und Politiker beeinflussen und die Kosten breit verteilen kann: «benefits concentrated, costs dispersed». Der einzelne Steuerzahler verliert wenig und wehrt sich aus rationalem Desinteresse nicht. Beispiel: Die Rüstungsindustrie erhält Offset-Geschäfte und freihändige Aufträge, während die Mehrkosten (5–15 %) auf alle Steuerzahler verteilt werden. Daraus folgt eine systematische Überrepräsentation organisierter Interessen.
+
+? Unterscheide Rent Seeking von regulärem Gewinn, Korruption und legitimem Lobbying.
+~ Gewinn aus besserer Leistung, Rente ohne Mehrleistung, Rent Seeking oft legal, keine Korruption, legitimes Lobbying informiert, Kosten auf Dritte
+> Regulärer Gewinn entsteht aus besserer Leistung im Wettbewerb, die Rente aus politisch geschaffenen Vorteilen ohne Mehrleistung. Rent Seeking ist oft legal und daher keine Korruption. Legitimes Lobbying informiert die Entscheidungsträger; zum Rent Seeking wird es, wenn es Renten sichert und die Kosten auf Dritte abwälzt. Beispiel: Ein Lieferant, der eine offene Ausschreibung gewinnt, erzielt Gewinn; einer, der dank politischer Kontakte einen freihändigen Auftrag erhält, erzielt eine Rente.
+
+? Erkläre den Mechanismus des Rent Seeking von der Regulierung bis zur Verzerrung der Ressourcenallokation.
+~ staatliche Regulierung, Rente, Wettbewerb um die Rente Lobbying, Ressourcenverbrauch, Verzerrung der Allokation, militärisches Beispiel
+> Die staatliche Regulierung schafft eine mögliche ökonomische Rente; die Interessengruppen konkurrieren darum (Lobbying). Dieser Wettbewerb verbraucht zusätzliche Ressourcen, ohne Wert zu schaffen. Am Ende fliessen die Ressourcen nicht dorthin, wo sie am produktivsten sind, sondern zu denen mit dem meisten Einfluss. Beispiel: Die Offset-Regeln schaffen Renten für die einheimische Industrie und treiben die Unternehmen zum Lobbying, um Kompensationsaufträge zu erhalten.
+
+? Erkläre den Fall F-35 als Beispiel für Rent Seeking und Abhängigkeit.
+~ Deutschland 286 Mio. €, Schweiz 167 Mio. €, Offset, Wartung nur USA, kein Zugang zum geistigen Eigentum, Mehrkosten, Vertrag ist Vertrag
+> Deutschland zahlt ca. 286 Mio. € pro Flugzeug, die Schweiz ca. 167 Mio. €; Deutschland verzichtete auf Offset-Geschäfte, die Schweiz sicherte sich einen Rückfluss. In beiden Fällen erfolgt die Wartung nur durch US-Firmen, ohne Zugang zum geistigen Eigentum, daher entsteht Abhängigkeit. In der Schweiz kommen ein veraltetes Triebwerk und Mehrkosten hinzu (650 Mio.–1.3 Mrd. Fr., plus Baukosten), aber «Vertrag ist Vertrag». Der Lieferant nutzt seine Position nach Vertragsabschluss aus, und die tatsächlichen Kosten übersteigen den Beschaffungspreis bei Weitem.
+
+## Kapitel 9: Die zivilen Lieferanten: Beschaffung, Outsourcing, PPP (S. 154–177)
+
+? Was kennzeichnet das freihändige Verfahren (Art. 21 BöB)?
+- Öffentliche Ausschreibung, alle können ein Angebot einreichen
+- Öffentliche Ausschreibung mit Präqualifikation nach Eignung
+- Einladung von mindestens drei Anbietern ohne Ausschreibung
+* Direkte Vergabe ohne Ausschreibung
+> Art. 18 offenes Verfahren, Art. 19 selektives, Art. 20 Einladungsverfahren, Art. 21 freihändiges Verfahren: direkte Vergabe ohne Ausschreibung.
+
+? Ab welchem Schwellenwert muss der Bund für Lieferungen das offene oder selektive Verfahren anwenden (Art. 16, S. 160)?
+- Ab CHF 23'000
+* Ab CHF 230'000
+- Ab CHF 700'000
+- Ab CHF 8.7 Mio.
+> Auftraggeber nach Art. 4 Abs. 1 (Bund): Lieferungen und Dienstleistungen ab CHF 230'000, Bauleistungen ab CHF 8.7 Mio.; für Art. 4 Abs. 2 Lieferungen und Dienstleistungen ab CHF 700'000.
+
+? Welches war der grösste Lieferant des Bundes (Ø 2015–2019, S. 165)?
+- Mowag
+- Implenia
+* RUAG
+- Marti
+> RUAG 710 Mio. Fr., Marti 202, Implenia 114, Mowag 98: Fünf der zehn grössten Lieferanten stammen aus dem Bereich Sicherheit/Verteidigung («Hoflieferanten»).
+
+? Wie lange dauert eine Public-Private-Partnership (PPP) laut Folie 168 typischerweise?
+- 1–2 Jahre
+- 2–5 Jahre
+* 5–25 Jahre
+- 50–100 Jahre
+> Die PPP dauert 5–25 Jahre, also den Lebenszyklus des Systems; die Armee bleibt nur Gewährleisterin der Leistung mit Aufsichtsfunktion.
+
+?+ In welchen Fällen erlaubt Art. 21 Abs. 2 BöB das freihändige Verfahren unabhängig vom Schwellenwert (S. 158)?
+* Es kommt nur ein Anbieter in Frage (Technik, geistiges Eigentum)
+* Dringlichkeit wegen unvorhersehbarer Ereignisse
+- Der Auftraggeber bevorzugt einen bereits bekannten Lieferanten
+* Prototypen und Neuentwicklungen
+- Der Auftragswert übersteigt den Schwellenwert
+> Zu den Fällen gehören: kein geeignetes Angebot, Verdacht auf Abreden, nur ein möglicher Anbieter, unvorhersehbare Dringlichkeit, unmöglicher Wechsel bei Ersatz/Erweiterung, Prototypen. Abs. 3 erlaubt zudem das freihändige Verfahren zur Erhaltung inländischer, für die Landesverteidigung wichtiger Unternehmen.
+
+?+ Welche Risiken der PPP nennt Folie 169?
+* Abhängigkeiten und Verlust von Fähigkeiten
+* Subventionierung des privaten Partners mit Steuergeldern
+- Fehlen jeglicher Aufsichtskosten
+- Vertraglich garantierte Einsparungen
+* Nach dem «Prinzip Hoffnung» berechnete Potenziale
+> Fazit: «Der Agent nutzt (fast immer) den Prinzipal aus». Risiko 1: Abhängigkeiten, Verlust von Fähigkeiten, Opportunitätskosten; Risiko 2: Subventionierung des Privaten. Entscheidend sind gute Ausgestaltung, Anreize und Sanktionen.
+
+?+ Welche Verfahren sieht Art. 17 BöB vor?
+* Offenes Verfahren
+* Selektives Verfahren
+* Einladungsverfahren
+- Parlamentarisches Dringlichkeitsverfahren
+- Obligatorische elektronische Rückwärtsauktion
+> Die vier Verfahren sind das offene, das selektive, das Einladungs- und das freihändige Verfahren. Für Waffen, Munition und Kriegsmaterial gilt das Einladungsverfahren ohne Berücksichtigung der Schwellenwerte (Art. 20 Abs. 3).
+
+? Wie hoch war die freihändige Vergabe an die Nexplore AG, ein Beispiel für die Umgehung des Schwellenwerts (S. 161)?
+= 340000|340'000|340.000|340 000|CHF 340'000
+> CHF 340'000, über dem Schwellenwert von 230'000, freihändig vergeben mit Begründung Art. 13 Abs. 1 Bst. c VöB.
+
+? Ab welchem Schwellenwert (in Millionen CHF) müssen Bauaufträge des Bundes im offenen oder selektiven Verfahren ausgeschrieben werden?
+= 8.7|8,7|8.7 Mio|8.7 Millionen|CHF 8.7 Mio.
+> Bauleistungen ab CHF 8.7 Mio. für beide Arten von Auftraggebern; Lieferungen und Dienstleistungen ab 230'000 bzw. 700'000.
+
+? Welche IT-Gesellschaft gründete die Bundeswehr 2006 im Outsourcing (7.1 Mrd. €), die 2016 wieder verstaatlicht wurde?
+= BWI|BWI Informationstechnik|BWI Informationstechnik GmbH|BWI GmbH
+> Die BWI Informationstechnik GmbH zeigt, dass die Auflösung langer Kooperationen teuer ist: Sie wurde 2016 wieder verstaatlicht.
+
+? Definiere die freihändige Vergabe und nenne ein Beispiel.
+~ ohne Ausschreibung, Art. 21 BöB, nur ein Anbieter Dringlichkeit Prototypen, Art. 20 Abs. 3 Rüstung, Nexplore 340'000, weniger Wettbewerb
+> Die freihändige Vergabe ist die direkte Vergabe eines Auftrags ohne Ausschreibung (Art. 21 BöB). Sie ist unabhängig vom Schwellenwert zulässig, wenn nur ein Anbieter in Frage kommt, bei unvorhersehbarer Dringlichkeit, bei Prototypen oder zur Erhaltung inländischer, für die Landesverteidigung wichtiger Unternehmen (Abs. 3). Beispiel: CHF 340'000 an die Nexplore AG, über dem Schwellenwert von 230'000. Ohne Wettbewerb steigen die Preise, und dem Rent Seeking der «Hoflieferanten» werden Tür und Tor geöffnet.
+
+? Unterscheide Outsourcing und Public-Private-Partnership (PPP), mit militärischen Beispielen.
+~ Outsourcing Leistung an Dritte vergeben, über 3000 Beschaffungen, PPP lange Partnerschaft 5–25 Jahre, geteilte Verantwortung, Armee Gewährleisterin, BWI
+> Beim Outsourcing vergibt die Armee eine einzelne Leistung an Dritte (Schweizer Armee 2018: über 3000 Beschaffungen von Informatik, Logistik, Beratungen). Die PPP ist eine langfristige Partnerschaft (5–25 Jahre) mit geteilter Verantwortung über den Lebenszyklus; die Armee bleibt nur Gewährleisterin und Aufsicht (New Public Management). Beispiel: die BWI der Bundeswehr (7.1 Mrd. €). Die PPP bindet tiefer, daher ist ihre Auflösung teuer (BWI 2016 wieder verstaatlicht).
+
+? Erkläre, warum sich bei PPP die versprochenen Einsparungen oft nicht realisieren (Rechnung des Lehrbuchs), und die Rolle des Lock-in.
+~ Gewinnmarge, MWST 7.7 %, 17.7 % Kostensenkung, versprochene Synergien, Pfadabhängigkeit, Lock-in Arthur
+> Die Rechnung des Privaten enthält zusätzlich Gewinnmarge und Mehrwertsteuer: Mit 7.7 % MWST und 10 % Gewinn verbessert die Armee ihre Lage nicht einmal dann, wenn der Private die Kosten um 17.7 % senkt. Die «Synergien» bleiben somit Versprechen. Die langen Bindungen schaffen Pfadabhängigkeit und Lock-in (Arthur 1989): Bei der Neubeschaffung entscheidet die bestehende Beziehung statt die beste Technologie. Beispiel: die BWI, 2016 teuer wieder verstaatlicht.
+
+? Erkläre die Kollusion zwischen Planern und Lieferanten und das Phänomen der «Hoflieferanten» mit Beispielen.
+~ Kollusion, Duro Mowag 100 Mio. teurer, Airbus Planungsunterlagen, RUAG 710 Mio., drei Offerten nicht eingehalten, Rent Seeking
+> Kollusion bedeutet, dass Planer und Lieferanten zulasten des Wettbewerbs zusammenarbeiten. Beispiel: Die Werterhaltung der Duro wurde an Mowag vergeben, während Aebi Schmidt sie 100 Mio. Fr. günstiger erledigt hätte; Airbus war im Besitz von Planungsunterlagen der Bundeswehr. Hoflieferanten sind wenige feste Lieferanten (RUAG 710 Mio. Fr. pro Jahr), und der Standard von drei Offerten wird nicht immer eingehalten. Daraus folgen höhere Preise und Renten auf Kosten der Steuerzahler.
+
+? Erkläre das strategische Risiko des Outsourcings der Instandhaltung und nenne militärische Beispiele.
+~ externe Instandhaltung, F/A-18 Puma F-5, Leim aus Kanada, Grounding, strategische Abhängigkeit, Verlust von Fähigkeiten
+> Das strategische Risiko besteht darin, dass die Armee eigene Fähigkeiten verliert und von externen Lieferanten abhängig wird. Die Instandhaltung der meisten Systeme (F/A-18, Puma/Super Puma, F-5 Tiger) erfolgt überwiegend extern. Beispiel: «Nur dieser» Spezialleim aus Kanada verhindert das Grounding der F/A-18; die Werft der Gorch Fock wollte Insolvenz anmelden. In der Krise hängt die Leistung somit von Dritten ab, die die Armee nicht kontrolliert.
+
+## Kapitel 10: Die Rüstungsindustrie (S. 178–207)
+
+? Was ist ein Monopson?
+- Ein Markt mit nur einem Verkäufer
+- Ein Markt mit wenigen Verkäufern
+* Ein Markt mit nur einem Käufer
+- Ein Markt mit einem Verkäufer und einem Käufer
+> Monopson: nur ein Käufer, nämlich der Staat bei Rüstungsgütern. Monopol = ein Verkäufer, Oligopol = wenige Verkäufer, bilaterales Monopol = ein Verkäufer und ein Käufer.
+
+? Wie sind die Reparaturkosten der Gorch Fock gestiegen (S. 187–188)?
+- Von 1 auf 13 Mio. €
+- Von 35 auf 135 Mio. €
+- Von 100 auf 135 Mio. €
+* Von ca. 10 (9.6) auf 135 Mio. €
+> «Dreizehnmal so viel»: von 9.6 auf 135 Mio. €. Der Wehrbeauftragte spricht von Verantwortungsdiffusion in einer zersplitterten Zuständigkeitskultur.
+
+? Welche Marge von RUAG Aviation 2013–2017 auf Bundesaufträgen schätzte die EFK (S. 192)?
+- 2–4 %, vereinbart max. 8 %
+* 11.6–14.6 %, vereinbart max. 8 %
+- 8 %, genau wie vereinbart
+- 25–30 %, vereinbart max. 15 %
+> Geschätzte Marge 11.6–14.6 % statt der vereinbarten maximal 8 %: Beispiel für intransparente Abrechnung.
+
+? Welche Mehrkosten von Offset-Geschäften gegenüber dem freien Einkauf stellte die EFK 2007 fest (28 Offsets 1995–2005)?
+- 0–2 %
+* 5–15 %
+- 30–40 %
+- 100 %
+> EFK 2007: Mehrkosten von 5–15 %. Der Pilatus-Chef spricht sogar von Aufschlägen von 15–20 %.
+
+?+ Welche zusätzlichen Probleme haben Rüstungsgüter (S. 191)?
+* Kaum Sekundärmarkt (Sunk-Cost-Problem)
+- Vollständige und transparente Märkte
+* Die WTO-Regeln gelten nicht
+* Informationsdefizit des Käufers (Black Box)
+- Viele Käufer im Wettbewerb
+> Unvollständige und intransparente Märkte, starke staatliche Beteiligungen, Informationsdefizit, kaum Sekundärmarkt, keine WTO-Regeln, taktischer Vorteil des Lieferanten und Interesse an «grossen Paketen für lange Zeit».
+
+?+ Welche Probleme der Offset-Geschäfte betonen Folien und Ergänzung?
+* Sie sind in Wirklichkeit Subventionen (Giesskanne statt gezielt)
+* Moral Hazard: Die Wirkungen sind schwer beobachtbar
+- Sie fördern die schöpferische Zerstörung nach Schumpeter
+* Sie zementieren ineffiziente Strukturen
+- Sie senken den Beschaffungspreis
+> Offset-Geschäfte sind versteckte Subventionen, begünstigen Opportunismus (Moral Hazard) und verhindern die schöpferische Zerstörung: Wer zum Überleben Staatsaufträge braucht, ist nicht wettbewerbsfähig. Zudem erhöhen sie den Preis um 5–20 %.
+
+?+ Welches sind die Schlussfolgerungen der Ergänzung zum Rüstungsmarkt?
+* Der Markt ist von gegenseitigen Abhängigkeiten geprägt
+* Man muss betriebliche Ineffizienz von sicherheitspolitisch begründeten Mehrkosten unterscheiden
+- Der Beschaffungspreis zeigt immer die tatsächlichen Kosten
+* Die tatsächlichen Kosten sind im Beschaffungspreis oft nicht sichtbar
+> Drei Schlussfolgerungen: gegenseitige Abhängigkeiten; Ineffizienz von begründeten Kosten unterscheiden (nationale Fähigkeiten, Vorräte, Reserven); die tatsächlichen Kosten (Instandhaltung, Ausbildung, Ersatzteile, Wechsel) sind nicht im Preis enthalten, daher zählt der Lebenszyklus.
+
+? Wie heisst das im Fall Gorch Fock festgestellte Phänomen, dass sich niemand verantwortlich fühlt, weil Entscheidungsbefugnis und Risiko auseinanderfallen?
+= Verantwortungsdiffusion|Diffusion von Verantwortung
+> Verantwortungsdiffusion: Entscheidungsbefugnis und Risiko fallen nicht zusammen, daher fühlt sich niemand verantwortlich (Gorch Fock 10 → 135 Mio. €).
+
+? Wie hoch war das Offset-Volumen in der Schweiz 2023 (in Milliarden Franken)?
+= 1.94|1,94|1.94 Mia|1.94 Mrd|1.94 Milliarden|Fr. 1.94 Mia.
+> Volumen 2023: Fr. 1.94 Mia. Seit 2010 gibt es das Offsetbüro von armasuisse, finanziert mit 1 Promille der Firmen.
+
+? Um wie viel erhöht laut Pilatus-Chef den Beschaffungspreis, wer Kompensationen gewähren muss (S. 203–204)?
+= 15-20 %|15–20 %|15-20|15–20|15 bis 20 %|15-20%
+> Pilatus-Chef Schwenk: Wer Offsets gewähren muss, erhöht den Preis um 15–20 %. Offset-Geschäfte sind somit eine vom Käufer bezahlte Subvention.
+
+? Definiere Offset-Geschäfte (Kompensationsgeschäfte) und erkläre, warum sie problematisch sind.
+~ Aufträge an die Industrie des Käuferlandes, WTO-Verbot Ausnahme Rüstung, Subvention, Aufschlag 5–20 %, Moral Hazard, keine schöpferische Zerstörung
+> Beim Offset-Geschäft vergibt das Lieferland Aufträge an die Industrie des Käuferlandes im Umfang des Rüstungsgeschäfts; die WTO verbietet sie, macht aber eine Ausnahme für Rüstung (Schweiz 100 %, F-35 60 %). In Wirklichkeit sind sie im Preis versteckte Subventionen: Die EFK stellte Mehrkosten von 5–15 % fest, Pilatus spricht von 15–20 %. Sie begünstigen Moral Hazard (schwer überprüfbare Wirkungen) und zementieren ineffiziente Strukturen, indem sie die schöpferische Zerstörung (Schumpeter) verhindern. Wer am meisten profitiert, etwa RUAG, erzielt eine Rente auf Kosten der Steuerzahler.
+
+? Erkläre das Monopson und die gegenseitige Abhängigkeit im Rüstungsmarkt (bilaterales Monopol).
+~ nur ein Käufer, wenige spezialisierte Hersteller, Exportbeschränkungen, grosse Pakete für lange Zeit, bilaterales Monopol, wechselnde Verhandlungsmacht, Hold-up
+> Der Staat ist der einzige Käufer (Monopson), und die Hersteller haben wegen der Exportbeschränkungen wenige alternative Märkte. Die Beschaffungen sind gross und selten, mit langen Pausen sowie hohen Fixkosten und Sunk Costs; der Staat braucht spezialisierte Hersteller und diese brauchen Staatsaufträge, so entsteht faktisch ein bilaterales Monopol. Vor dem Vertrag liegt die Macht beim Staat, nach den spezifischen Investitionen steigt das Hold-up-Risiko. Beispiel: 30 Flugzeuge mit Wartung über 30 Jahre binden beide Seiten für Jahrzehnte.
+
+? Unterscheide Lock-in und Hold-up und nenne ein militärisches Beispiel.
+~ Lock-in Bindung wegen hoher Wechselkosten, Hold-up nachträgliche Ausbeutung, spezifische Investitionen, Ersatzteile, Wartung F-35, Situation vs. Ausbeutung
+> Lock-in ist die Bindung an ein System oder einen Lieferanten, weil ein Wechsel zu teuer wäre; Hold-up ist die nachträgliche Ausnutzung dieser Lage durch den Lieferanten. Der Lock-in ist der Zustand, der Hold-up dessen Missbrauch. Beispiel: Nach der Beschaffung des F-35 ist die Wartung nur mit US-Firmen möglich (Lock-in), die dann die Preise für Ersatzteile und Updates erhöhen können (Hold-up). Deshalb sinkt die Verhandlungsmacht des Staates nach der Unterzeichnung.
+
+? Erkläre die Preisdifferenzierung und die Querfinanzierung mit Beispielen.
+~ gleiche Güter unterschiedliche Preise je Land, Zahlungsbereitschaft, Schweiz Rekordpreise, Querfinanzierung, RUAG VBS-Geschäft, Aufteilung 2018
+> Bei der Preisdifferenzierung kostet dasselbe Gut je nach Land unterschiedlich viel, weil die Anbieter die Zahlungsbereitschaft ausnutzen; die Schweiz zahlt oft Rekordpreise. Bei der Querfinanzierung finanzieren die Gewinne eines Geschäfts ein anderes: Der CEO von RUAG gab zu, dass die Gewinne aus dem Geschäft mit dem VBS das Zusatzgeschäft finanzierten. Deshalb wurde RUAG 2018 in MRO CH (für die Armee) und RUAG International aufgeteilt. In beiden Fällen zahlt die Armee mehr als die tatsächlichen Kosten.
+
+? Erkläre die Lebenszykluskosten und warum der Beschaffungspreis täuscht.
+~ alle Kosten von der Beschaffung bis zur Entsorgung, Instandhaltung Ausbildung Ersatzteile Updates, Ergänzung Punkt 3, Pfadabhängigkeit, Wechselkosten, F-35
+> Die Lebenszykluskosten umfassen alle Kosten eines Systems von der Beschaffung bis zur Entsorgung: Instandhaltung, Modernisierung, Ausbildung, Ersatzteile. Laut Ergänzung sind die tatsächlichen Kosten im Beschaffungspreis oft nicht sichtbar, weil Rent Seeking, Pfadabhängigkeit und Wechselkosten hinzukommen. Beispiel: Beim F-35 ist der Beschaffungspreis kleiner als die Kosten über 30 Jahre, mit Triebwerks-Updates und zusätzlichen Baukosten. Ein reiner Preisvergleich führt daher zu Fehlentscheiden.
+
+## Kapitel 11: Die Regional- und Lokalpolitiker (S. 208–214)
+
+? Was hat der Zentralisierungsversuch «Logistik XXI» bewirkt (S. 211)?
+- Eine starke Senkung der Transportkosten
+* Eine «unechte Zentralisierung»
+- Die Schliessung aller regionalen Standorte
+- Die Übertragung der Logistik an eine PMC
+> Die regionalen Interessen haben die Konzentration verhindert: Die Verteilung in der Fläche blieb faktisch bestehen, mit höheren Betriebs- und Transportkosten.
+
+? Welches ökonomische Gesetz nennt Folie 212, um die lokale Nachfrage nach militärischen Leistungen zu erklären?
+- Parkinsonsches Gesetz
+- Goodharts Gesetz
+* Saysches Theorem: Das Angebot schafft sich seine eigene Nachfrage
+- Olsons Gesetz: benefits concentrated, costs dispersed
+> Da die Armee vor dem Konflikt dauerhaft Fähigkeiten anbieten muss, erzeugt das verfügbare Angebot lokale Nachfrage (Saysches Theorem): Für den Lokalpolitiker ist sie eine Gratisressource.
+
+? Welche Kantone profitieren vor allem vom Subventionseffekt der Katastropheneinsätze (S. 213)?
+- ZH, BE, GE
+- TI, VD, NE
+* GR, UR, VS
+- BS, ZG, SZ
+> Die Katastropheneinsätze gehen vor allem an GR, UR und VS: ein Subventionseffekt für Berggebiete.
+
+? Warum zählt für den Regionalpolitiker die lokale Klientel mehr als die Bundespolitik (S. 209)?
+- Weil er direkt über das Armeebudget entscheidet
+* Weil er regional wiedergewählt wird und wenig Einfluss auf die höheren Ebenen hat
+- Weil er vom Bundesrat ernannt wird
+- Weil er persönlich für die Kosten der Armee haftet
+> Der Regionalpolitiker hat in Bern wenig Einfluss, muss aber in der Region wiedergewählt werden: Er will deshalb Arbeitsplätze und lokale Nachfrage und verschiebt die Kosten auf die höheren Ebenen.
+
+?+ Welche Ziele verfolgen die Regional- und Lokalpolitiker (S. 209)?
+* Die Nachfrage nach lokalen Gütern und Dienstleistungen erhöhen
+* Arbeitsplätze schaffen («künstliches Wachstum»)
+- Militärische Standorte zentralisieren, um zu sparen
+* Kosten auf höhere Ebenen verschieben
+- Die Bundessubventionen für die eigene Region senken
+> Die Regionalpolitiker wollen lokale Nachfrage, Arbeitsplätze und Subventionen («Strukturpolitik») und wälzen die Kosten auf Bund und Steuerzahler ab.
+
+?+ Welches sind Folgen der «unechten Zentralisierung» laut Folie 211?
+* Die Verteilung in der Fläche bleibt faktisch bestehen
+* Höhere Betriebskosten
+* Höhere Transportkosten
+- Konzentration der Standorte in einem einzigen Logistikzentrum
+- Einsparungen in geplanter Höhe
+> Die unechte Zentralisierung lässt die Standorte verteilt, weil die regionalen Interessen die Konzentration blockieren; daher steigen die Betriebs- und Transportkosten, statt zu sinken.
+
+?+ Welche Aussagen zu Zentralisierung und Dezentralisierung (Kernbegriff) sind korrekt?
+* Zentralisierung senkt die Fixkosten
+- Dezentralisierung senkt immer alle Kosten
+* Dezentralisierung schafft Resilienz und Redundanz
+- Zentralisierung schafft Redundanz
+> Zentralisieren senkt die Fixkosten, Dezentralisieren schafft Resilienz und Redundanz. Der Zielkonflikt zwischen beiden ist mit Effizienz- und Sicherheitsargumenten zu entscheiden, nicht mit regionalen Interessen.
+
+? Wie nennt der Kurs das Ergebnis von Logistik XXI: formell zentralisiert, faktisch weiterhin in der Fläche verteilt?
+= unechte Zentralisierung|unechte Zentralisation
+> Unechte Zentralisierung (Logistik XXI): formell zentralisiert, faktisch weiterhin in der Fläche verteilt.
+
+? Welches Abgeltungsprinzip schlägt der Kurs für die von den Regionen genutzten militärischen Leistungen vor (S. 212)?
+= Verursacherprinzip|user pays|user-pays|Nutzerprinzip
+> User-pays / Verursacherprinzip: Wer militärische Leistungen nutzt, sollte sie bezahlen, statt die Armee als Gratisressource zu behandeln.
+
+? Welches Beispiel eines von der Armee gebauten, dauerhaften Werks, das der Region bleibt, nennt die Zusammenfassung (S. 214)?
+= Seilbahnen|Seilbahn|Luftseilbahn|Luftseilbahnen
+> Dauerhafte Werke wie Seilbahnen oder von der Armee gebaute Infrastrukturen bleiben der Region: ein lokaler Nutzen, den der Bund bezahlt.
+
+? Erkläre die Interessen der Regional- und Lokalpolitiker in der Militärökonomie und nenne ein Beispiel.
+~ regionale Wiederwahl, lokale Klientel, Arbeitsplätze, Nachfrage nach lokalen Gütern, Kosten nach oben verschieben, Strukturpolitik, Standorte in schwachen Regionen
+> Der Regionalpolitiker hat wenig Einfluss auf die höheren Ebenen, muss aber in der Region wiedergewählt werden, daher zählt die lokale Klientel. Er will Nachfrage nach lokalen Gütern und Dienstleistungen, Arbeitsplätze («künstliches Wachstum») und Subventionen und versucht, die Kosten durch Lobbying in Bern auf die höheren Ebenen zu verschieben. Beispiel: Waffenplätze und Logistikstandorte liegen oft in strukturschwachen Regionen. Die Standortentscheide folgen so politischen Interessen und nicht der Effizienz.
+
+? Erkläre die «unechte Zentralisierung» von Logistik XXI.
+~ Zentralisierungsversuch, regionale Interessen, Standorte bleiben, höhere Betriebs- und Transportkosten, regionales Rent Seeking, Ineffizienz
+> Mit Logistik XXI wollte man die Logistik der Armee zentralisieren, um Kosten zu senken. Die regionalen Interessen haben die Konzentration jedoch verhindert: Formell zentralisiert, blieb die Logistik faktisch in der Fläche verteilt. So werden die Einsparungen der Zentralisierung nicht erzielt, und die Betriebs- und Transportkosten steigen. Es ist ein Beispiel für Rent Seeking auf der Nachfrageseite.
+
+? Erkläre, warum das Militär für den Lokalpolitiker eine «stets verfügbare Gratisressource» ist und welche Lösung der Kurs vorschlägt.
+~ Leistung vor dem Konflikt verfügbar, dauerhaftes Angebot, Saysches Theorem, keine Kosten für den Lokalpolitiker, tiefe lokale Steuern, user pays Verursacherprinzip
+> Die Armee muss Fähigkeiten vor dem Konflikt verfügbar haben, daher bietet sie dauerhaft Fähigkeiten an, die auch zivil nutzbar sind. Dieses Angebot schafft lokale Nachfrage (Saysches Theorem), und für den Lokalpolitiker kostet es nichts, sodass die lokalen Steuern tief bleiben. Beispiel: Katastropheneinsätze und von der Armee gebaute Werke. Der Kurs schlägt die Abgeltung nach dem User-pays- bzw. Verursacherprinzip vor, damit die Ressource nicht übernutzt wird.
+
+? Erkläre den Subventionseffekt militärischer Katastropheneinsätze und dauerhafter Werke.
+~ Katastropheneinsätze, GR UR VS, implizite Subvention, dauerhafte Werke Seilbahnen, Kosten beim Bund, keine Abgeltung
+> Die Katastropheneinsätze liefern Gratisleistungen vor allem an GR, UR und VS: eine implizite Subvention des Bundes an diese Regionen. Dasselbe gilt für dauerhafte Werke wie Seilbahnen und Infrastrukturen, die der Region bleiben. Die Kosten trägt das Militärbudget und damit alle Steuerzahler. Ohne Abgeltung haben die Regionen einen Anreiz, immer mehr Leistungen zu verlangen.
+
+? Erkläre den Zielkonflikt zwischen Zentralisierung und Dezentralisierung in der Militärorganisation mit einem Beispiel.
+~ Zentralisierung senkt Fixkosten, Dezentralisierung Resilienz Redundanz, Logistikstandorte, regionale Interessen, Logistik XXI, Trade-off
+> Die Zentralisierung senkt die Fixkosten, indem Standorte und Personal konzentriert werden; die Dezentralisierung schafft Resilienz und Redundanz, weil ein Angriff auf einen Standort nicht alles lahmlegt. Beispiel: Logistik XXI wollte die Logistik zentralisieren, aber die regionalen Interessen führten zu einer unechten Zentralisierung. Das Problem ist, dass die Wahl nicht nach Effizienz oder Resilienz getroffen wurde, sondern aus lokalen Interessen. So erhält man die Kosten der Dezentralisierung, ohne deren Nutzen bewusst gewählt zu haben.
+
+## Kapitel 12: Die privaten Akteure (S. 215–233)
+
+? Was bezahlt der Gesuchsteller nach Art. 9 VUM?
+- Den vollen Marktpreis der Leistung
+* Nur die Mehrkosten (Verpflegung, Unterkunft, Treibstoff)
+- Eine feste Gebühr pro eingesetzten Soldaten
+- Nichts, in keinem Fall auch nur die Mehrkosten
+> Der Gesuchsteller bezahlt nur die Mehrkosten; das Material für ausserdienstliche Tätigkeiten ist gratis, und Art. 10 erlaubt sogar den Erlass der Kosten: minimale Abgeltung, wenn überhaupt.
+
+? Wie viel kostet der Armeeeinsatz am WEF laut den Folien 219–225 ungefähr?
+- Ca. Fr. 4.3 Mio.
+* Ca. Fr. 43 Mio.
+- Ca. Fr. 430 Mio.
+- Ca. Fr. 2.25 Mio.
+> Der Armeeeinsatz kostet ca. 43 Mio., während die Stiftung WEF nur ca. 2.25 Mio. Sicherheitskosten bezahlt.
+
+? Welchen Anteil der Sicherheitskosten des WEF bezahlt die öffentliche Hand?
+- Ein Viertel
+- Die Hälfte
+* Drei Viertel
+- Alles
+> Die öffentliche Hand bezahlt drei Viertel (der Bund die Hälfte), das WEF ein Viertel: «Kosten sozialisiert, Gewinne privatisiert».
+
+? Welches Gericht hat der Armee erlaubt, den Namen «Swiss Military» gegen Charmex zu schützen (2018)?
+- Das Bundesgericht
+* Das Bundesverwaltungsgericht
+- Der Europäische Gerichtshof für Menschenrechte
+- Das Militärkassationsgericht
+> Das Bundesverwaltungsgericht gab der Armee recht: Rechte an geistigem Eigentum müssen durchgesetzt werden.
+
+?+ Welche Interessen haben private Akteure gegenüber dem Militär (S. 216)?
+* Soldaten als billige Arbeitskräfte nutzen
+* Das geistige Eigentum der Armee gratis nutzen
+* Image und Reputation verbessern
+- Marktpreise für die Leistungen bezahlen
+- Die Armee mit freiwilligen Beiträgen finanzieren
+> Die Privaten wollen Kosten senken, indem sie militärische Ressourcen nutzen, und Erträge steigern. Das Problem ist nicht die Leistung an sich, sondern dass sie gratis oder weit unter den tatsächlichen Kosten erbracht wird.
+
+?+ Welche Schlussfolgerungen zieht Folie 226 zu den Leistungen zugunsten Dritter?
+* «Ohne Bezahlung keine Leistung»
+* Gratisleistungen verdrängen zivile Anbieter (Crowding-out)
+- Tribünenbau ist ein öffentliches Gut der äusseren Sicherheit
+* Einsätze für Dritte sollten zu Marktpreisen verrechnet werden, wie bei der REGA
+- Die Kantone unterstützen die Verrechnung vorbehaltlos
+> Tribünenbau oder Katastrophenschutz betreffen nicht die äussere Sicherheit und sind keine öffentlichen Güter: Sie sollten eingestellt oder verrechnet werden. Es gibt jedoch politischen Widerstand der Kantone.
+
+?+ Welche Daten zum WEF zeigen die Folien?
+* Das Eigenkapital der Stiftung beträgt ca. 321 Mio. Fr.
+* Ein «Strategic Partner» bezahlt ca. 600'000 Fr.
+- Das WEF bezahlt drei Viertel der Sicherheitskosten
+* Die Kosten der Bündner Polizei stiegen von 7.7 auf 9.5 Mio.
+- Ein Mitglied bezahlt ca. 6'000 Fr. pro Jahr
+> Eigenkapital 321 Mio., Mitglied 60'000 Fr. pro Jahr plus Ticket, strategischer Partner 600'000 Fr.; das WEF bezahlt nur ein Viertel der Sicherheitskosten.
+
+? Wie heisst die Verdrängung ziviler Anbieter durch kostenlose militärische Leistungen?
+= Crowding-out|crowding out|Verdrängung|Verdrängungseffekt|Verdraengung
+> Crowding-out (S. 226): Das Gratisangebot der Armee verdrängt private Unternehmen, z.B. beim Tribünenbau.
+
+? Welche Organisation nennt Folie 226 als Vorbild für die Verrechnung von Einsätzen für Dritte zu Marktpreisen?
+= REGA|Rega
+> Wie die REGA sollte die Armee Einsätze für Dritte zu Marktpreisen verrechnen.
+
+? In welchem Ort räumte der Zivilschutz einen privaten Bauernhof (45 Schutzdienstleistende, Juni 2023), «ein Schlag ins Gesicht»?
+= Eschenbach|Eschenbach SG
+> Eschenbach SG: Leistung zugunsten Privater, Beispiel für die Gratisnutzung öffentlicher Ressourcen.
+
+? Erkläre das Problem militärischer Leistungen zugunsten privater Akteure am Beispiel des WEF.
+~ Leistung gratis oder unter Kosten, WEF 43 Mio., öffentliche Hand drei Viertel, Eigenkapital 321 Mio., Kosten sozialisiert Gewinne privatisiert, Blankoscheck
+> Das Problem ist nicht die Leistung an sich, sondern dass sie gratis oder weit unter den tatsächlichen Kosten erbracht wird. Am WEF kostet der Armeeeinsatz ca. 43 Mio., die öffentliche Hand bezahlt drei Viertel der Sicherheitskosten, während die Stiftung ein Eigenkapital von 321 Mio. hat und 600'000 Fr. pro strategischen Partner einnimmt. Die Kosten werden sozialisiert und die Gewinne privatisiert: Rent Seeking auf der Nachfrageseite. Die Botschaft des Bundesrates, die die Hoheit erklärt, wirkt wie ein Blankoscheck.
+
+? Erkläre die VUM und warum sie zu einer minimalen Abgeltung führt.
+~ Verordnung Unterstützung ziviler und ausserdienstlicher Tätigkeiten, Art. 9 nur Mehrkosten, Material gratis, Art. 10 Erlass, Art. 11 Rechte an den Werken, Subvention
+> Die VUM regelt die Unterstützung ziviler und ausserdienstlicher Tätigkeiten mit militärischen Mitteln. Nach Art. 9 bezahlt der Gesuchsteller nur die Mehrkosten (Verpflegung, Unterkunft, Treibstoff), das Material für ausserdienstliche Tätigkeiten ist gratis, und Art. 10 erlaubt sogar den Erlass der Kosten. Beispiel: Sportanlässe, die mit Soldaten und Mitteln der Armee unterstützt werden. Die Abgeltung ist minimal, daher schafft die Regel selbst eine Subvention und einen Anreiz, immer mehr Leistungen zu verlangen.
+
+? Erkläre das Crowding-out und nenne ein militärisches Beispiel.
+~ kostenloses staatliches Angebot, verdrängt private Anbieter, Tribünenbau, Marktpreise REGA, kein öffentliches Gut, einstellen oder verrechnen
+> Crowding-out ist die Verdrängung privater Anbieter durch ein kostenloses oder unter den Kosten liegendes staatliches Angebot. Beispiel: Wenn die Armee Tribünen für einen Anlass baut, verliert ein privates Unternehmen den Auftrag. Solche Leistungen betreffen nicht die äussere Sicherheit und sind keine öffentlichen Güter. Deshalb schlägt der Kurs vor, sie einzustellen oder zu Marktpreisen zu verrechnen, wie es die REGA tut.
+
+? Erkläre das Common-Pool-Problem angewandt auf die Armee als Gratisressource.
+~ Allmenderessource, privater Nutzen, gemeinsame Kosten, Übernutzung, Kantone WEF Verbände, user pays
+> Eine Allmenderessource wird übernutzt, wenn der Nutzen privat und die Kosten gemeinsam sind. Die Armee wird so zur Gratisressource für Kantone, WEF und Verbände, die ihre Leistungen nutzen, ohne sie zu bezahlen (VUM: nur Mehrkosten). Die Kosten fallen auf das Militärbudget und damit auf alle Steuerzahler. Die Lösung ist, die Nutzer zahlen zu lassen (user pays, Marktpreise), damit die Nachfrage auf das sinkt, was ihren Preis wirklich wert ist.
+
+? Erkläre, wie Private das geistige Eigentum der Armee ausnutzen und wie sich die Armee wehren kann.
+~ Gratisnutzung geistiges Eigentum, Militärdecke 149 229 €, Marke Swiss Army, Swiss Military, Bundesverwaltungsgericht Charmex, Rechte müssen durchgesetzt werden
+> Private Akteure steigern ihre Erträge, indem sie das geistige Eigentum der Armee gratis nutzen. Beispiel: Das Design der Militärdecke wird von Privaten für 149 oder 229 € verkauft (in der Schweiz CHF 69.–), oder die Marke Swiss Army wird genutzt. Die Armee kann den Namen «Swiss Military» schützen, wie das Bundesverwaltungsgericht 2018 gegen Charmex bestätigt hat. Ökonomisch existieren Rechte nur, wenn sie durchgesetzt werden, sonst fliesst der Wert an die Privaten.
+
+## Kapitel 13: Die Kämpfer und die Kernbegriffe (S. 235 + Kernbegriffe)
+
+? Woran sind die Kämpfer laut Folie 235 vor allem interessiert?
+* An der Effektivität
+- An der Effizienz
+- An den Beschaffungskosten
+- An der Budgetmaximierung
+> Die Kämpfer sind vor allem an der Effektivität interessiert, weniger an der Effizienz oder an den Beschaffungskosten, auch wegen der Karriereanreize.
+
+? Was bedeutet «Haftung mit dem Leben» für die Kämpfer?
+- Sie haften strafrechtlich für die Beschaffungskosten
+- Sie müssen verlorenes Material aus eigener Tasche bezahlen
+* Sie bezahlen Fehlbeschaffungen mit einem höheren Todesrisiko
+- Sie sind für die Mehrjahresplanung verantwortlich
+> Anders als die Politiker, die für ihre Entscheide nicht haften, bezahlen die Kämpfer Fehlbeschaffungen mit dem Risiko ihres eigenen Lebens.
+
+? Was beschreibt die Pfadabhängigkeit?
+- Dass jeder Entscheid jederzeit kostenlos revidiert werden kann
+- Die Wahl des kürzesten Logistikwegs
+* Dass vergangene Entscheide wegen hoher Wechselkosten künftige einschränken
+- Das Wachstum der Verwaltung unabhängig von der Arbeit
+> Pfadabhängigkeit: Vergangene Entscheide schränken künftige ein. Beispiel: Das gewählte Flugzeugsystem bestimmt Instandhaltung, Ausbildung und Infrastruktur für Jahrzehnte.
+
+? Wozu führt die Bedingung der Hidden Characteristics (versteckte Eigenschaften) vor Vertragsabschluss?
+* Zur adversen Selektion
+- Zum Moral Hazard
+- Zum Ratscheneffekt
+- Zum Dezemberfieber
+> Hidden Characteristics vor Vertragsabschluss → adverse Selektion; Hidden Action/Information nach Vertragsabschluss → Moral Hazard; Hidden Intention → Hold-up.
+
+?+ Welche Merkmale der Kämpfer nennt Folie 235?
+* Sie stehen «am Ende der Kette» und schaffen ihrerseits Institutionen
+* Sie sind Lohnempfänger des Staates
+- Sie sind Eigentümer der militärischen Ressourcen
+* Sie sind nur Nutzer der militärischen Ressourcen
+- Sie sind vor allem an den Beschaffungskosten interessiert
+> Die Kämpfer setzen unter Restriktionen um und schaffen Befehle, Reglemente und Weisungen; sie sind Lohnempfänger («Krieg macht nicht mehr reich»), Nutzer und nicht Eigentümer und an der Effektivität interessiert.
+
+?+ Welche Zuordnungen von Begriffen sind korrekt?
+* Maximalprinzip → Logik des Politikers
+* Minimalprinzip → Logik des Planers
+- Institution → Akteur, der nach den Regeln handelt
+* Effektivität → den Zweck erreichen
+- Effizienz → den Zweck um jeden Preis erreichen
+> Der Politiker folgt dem Maximalprinzip, der Planer dem Minimalprinzip. Die Institution ist die Regel, die Organisation der Akteur; Effektivität heisst den Zweck erreichen, Effizienz ist das Verhältnis Leistung/Ressourcen.
+
+?+ Welche Aussagen zum Moral Hazard sind korrekt?
+* Er tritt nach Vertragsabschluss auf
+* Er entsteht aus Hidden Action oder Hidden Information
+- Er tritt vor Vertragsabschluss auf
+- Er entsteht aus Hidden Characteristics
+* Beispiel: Ein Lieferant senkt nach Vertragsabschluss die Qualitätsstandards
+> Moral Hazard ist nachvertraglich: Der Prinzipal kann das Verhalten des Agenten nicht beobachten, der opportunistisch handelt. Hidden Characteristics führen hingegen zur adversen Selektion, vor Vertragsabschluss.
+
+? Wie heisst das Gesetz «Wenn eine Kennzahl zum Ziel wird, hört sie auf, eine gute Kennzahl zu sein»?
+= Goodharts Gesetz|Goodhart's law|Goodhart|Goodhart-Gesetz
+> Goodharts Gesetz (in der Vorlesung zitiert): Wird ein Indikator zum Ziel, verliert er an Aussagekraft, z.B. Bestände zählen statt Fähigkeiten messen.
+
+? Wie heissen Investitionen, die nur in einer bestimmten Beziehung Wert haben und Abhängigkeit sowie Hold-up-Risiko schaffen?
+= spezifische Investitionen|asset specificity|Faktorspezifität|Spezifität
+> Spezifische Investitionen (Asset Specificity): z.B. Werkzeuge nur für die Instandhaltung der F/A-18 oder Investitionen für die Interoperabilität. Sind sie getätigt, geht die Verhandlungsmacht auf den Lieferanten über.
+
+? Wie heissen bereits angefallene, irreversible Kosten, die für künftige Entscheide irrelevant sind?
+= Sunk Costs|versunkene Kosten|sunk cost|irreversible Kosten
+> Sunk Costs: z.B. die Planungskosten eines nicht beschafften Systems oder die von den Einwohnern bereits bezahlten Abgaben. Für den Entscheid zählen nur die künftigen Kosten.
+
+? Erkläre die Stellung der Kämpfer in der Militärökonomie laut Folie 235.
+~ Ende der Kette, schaffen weitere Institutionen, Lohnempfänger des Staates, Haftung mit dem Leben, an Effektivität interessiert, Nutzer nicht Eigentümer
+> Die Kämpfer stehen am Ende der Kette: In die Institutionen eingebunden, müssen sie unter Restriktionen umsetzen und schaffen dazu weitere Institutionen (Befehle, Reglemente). Sie sind Lohnempfänger des Staates, haften mit dem Leben für Fehlbeschaffungen und sind vor allem an der Effektivität interessiert, weniger an der Effizienz. Sie sind nur Nutzer, nicht Eigentümer der Ressourcen. Deshalb haben sie keine Anreize zum Sparen, aber das grösste Interesse, effektives Material zu erhalten.
+
+? Unterscheide Sunk Costs und künftige Kosten und erkläre die Sunk-Cost-Fallacy mit einem militärischen Beispiel.
+~ Sunk Costs irreversibel, irrelevant, künftige Kosten beeinflussbar, nur künftige Kosten relevant, Sunk-Cost-Fallacy, F-35 nicht verzichten
+> Sunk Costs sind bereits angefallene, irreversible Kosten (z.B. Planungskosten), künftige Kosten sind noch beeinflussbar. Für den Entscheid zählen nur die künftigen Kosten; wer die Sunk Costs berücksichtigt, erliegt der Sunk-Cost-Fallacy, d.h. er führt ein Projekt weiter, «weil man schon so viel investiert hat». Beispiel: Trotz Mehrkosten von Hunderten Millionen nicht auf den F-35 verzichten, weil der Vertrag unterzeichnet und schon viel ausgegeben ist. Die Folge ist, dass Ressourcen in Projekte gesteckt werden, die nicht weitergeführt werden sollten.
+
+? Unterscheide adverse Selektion und Moral Hazard mit militärischen Beispielen.
+~ adverse Selektion vor Vertragsabschluss, Hidden Characteristics, Moral Hazard nach Vertragsabschluss, Hidden Action Hidden Information, Lieferant senkt Qualität, Informationsasymmetrie
+> Adverse Selektion ist eine Fehlauswahl vor Vertragsabschluss, weil der Prinzipal die Eigenschaften des Agenten nicht kennt (Hidden Characteristics); Beispiel: Ein Lieferant verschweigt Qualitätsmängel während der Evaluation. Moral Hazard ist ein Fehlverhalten nach Vertragsabschluss, weil der Prinzipal den Agenten nicht beobachten kann (Hidden Action/Information); Beispiel: Der Lieferant senkt die Qualitätsstandards, und es braucht mehr Instandhaltung. Beide entstehen aus Informationsasymmetrie. Sie erhöhen die Kosten und erfordern Kontrollen, die Transaktionskosten verursachen.
+
+? Erkläre die Pfadabhängigkeit und den Lock-in mit einem militärischen Beispiel.
+~ vergangene Entscheide schränken künftige ein, Wechselkosten, Lock-in, gefestigte Beziehung, Flugzeugsystem, Instandhaltung Ausbildung Infrastruktur
+> Pfadabhängigkeit bedeutet, dass vergangene Entscheide künftige einschränken, weil ein Wechsel zu teuer wäre; daraus ergibt sich ein Lock-in. Beispiel: Ein einmal gewähltes Flugzeugsystem bestimmt für Jahrzehnte Instandhaltung, Ausbildung und Infrastruktur. Bei PPP führen die langen Bindungen dazu, dass bei der Neubeschaffung die gefestigte Beziehung statt der besten Technologie entscheidet (Arthur 1989). Die Folge sind hohe Wechselkosten und eine geringere Verhandlungsmacht des Staates.
+
+? Erkläre als Synthese des Kurses, warum die Institutionen der staatlichen Armee die Akteure zu Ineffizienz und Rent Seeking treiben.
+~ Insel der Planwirtschaft, Institutionen Anreize Verhalten, Politiker Planer Einwohner Interessengruppen Kämpfer, keine Eigentumsrechte, Informationsasymmetrie, Rent Seeking
+> Die staatliche Armee ist eine Insel der Planwirtschaft: Ohne Preise, Eigentumsrechte und Wettbewerb setzen ihre Institutionen falsche Anreize. Die Politiker entscheiden nach Kassenlage und ohne Haftung, die Planer geben im Dezember aus und halten Leistung zurück, die Einwohner kontrollieren wegen der Informationsasymmetrie nur indirekt, die Interessengruppen suchen Renten (Offset-Geschäfte, WEF) und die Kämpfer sind nur Nutzer. Da schlechte Ergebnisse aus schlechten Regeln folgen, liegt die Abhilfe in der Änderung der Institutionen. Andernfalls bleiben Ineffizienz und Rent Seeking systematisch.
