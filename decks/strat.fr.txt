@@ -129,13 +129,13 @@
 - Elle s'obtient seulement par l'anéantissement de l'adversaire
 > Victoire stratégique : « a positive assessment of the postwar political situation in terms of achievement and decisiveness that is acknowledged, sustainable, and resolves underlying political issues ». La victoire est une évaluation, pas un fait ; entre victoire et défaite il y a un continuum.
 
-?+ Quel exemple des diapositives illustre le « managed problem » (McDonnell) ?
-- Rome contre Carthage
-* Corée du Sud et Corée du Nord
-- Changement de régime en Irak et en Libye
-- Soudan, Haïti, Mauritanie
-- Talibans contre États-Unis avant 2021
-> Managed problem : le risque est accepté car il n'est pas immédiatement menaçant (exemples : Israël et Gaza avant octobre 2023, Corée du Sud et du Nord). Rome–Carthage = bitter end, Irak/Libye = internal political shift, Soudan/Haïti = imploding triangle, Talibans = rational calculation.
+?+ Quels sont les trois symptômes de la « Victory Disease » (Karcher 2003 ; Mearsheimer 2025) ?
+* Arrogance (hybris)
+* Autosatisfaction
+- Prudence excessive envers l'adversaire
+* Attachement rigide aux procédures habituelles
+- Infériorité matérielle
+> La Victory Disease part de la force militaire : elle mène à des erreurs d'appréciation, à un excès de confiance et à la sous-estimation de l'adversaire, jusqu'à la défaite. Symptômes : arrogance, autosatisfaction et attachement rigide aux procédures habituelles. La prudence excessive en est le contraire.
 
 ? À quel animal Clausewitz compare-t-il la guerre, qui change un peu de nature dans chaque cas ?
 = Chamäleon|camaleonte|caméléon|Chamaeleon|chameleon
@@ -250,8 +250,8 @@
 > La guerre hybride combine différentes dimensions (militaire, économique, information, cyber), des tactiques régulières et irrégulières et des acteurs étatiques et non étatiques, pour obtenir surprise et moindre attribuabilité. Pour Scheipers, elle n'est pas nouvelle, mais seulement la dernière variante d'approches indirectes comme la guerre populaire de Clausewitz, le bombardement stratégique, Mao et AirLand Battle. Elle relie toutefois deux branches peut-être inconciliables, celle qui raccourcit et celle qui prolonge la guerre. Le concept est donc peut-être incohérent, et ce que « gagner » signifie reste ouvert.
 
 ? Appliquez les critiques de Schwartz à l'approche indirecte au cas de Midway 1942.
-~ plan complexe avec diversion sur les Aléoutiennes, dispersion des forces, secret envers Nagumo, code JN25 cassé, quatre porte-avions perdus
-> Le Japon voulait surprendre la flotte américaine avec un plan complexe : diversion sur les Aléoutiennes, forces dispersées sur environ 300 milles, secret tel que Yamamoto n'informa pas complètement Nagumo. Cela réduisit l'efficacité et la coordination (deuxième critique). Les États-Unis avaient cassé le code JN25, les informations japonaises étaient insuffisantes et la surprise échoua (première critique). Le Japon perdit 4 porte-avions, les États-Unis le Yorktown ; les limites de Schwartz sont la circularité et la sélection des cas.
+~ plan complexe avec diversion sur les Aléoutiennes, dispersion des forces, secret qui entrave la coordination, code JN25 cassé, quatre porte-avions perdus
+> Le Japon voulait surprendre la flotte américaine avec un plan complexe : diversion sur les Aléoutiennes, forces dispersées (les cuirassés de Yamamoto à environ 300 milles des porte-avions de Nagumo) et un secret qui entravait la coordination. Cela réduisit l'efficacité (deuxième critique). Les États-Unis avaient en partie cassé le code JN25, la surprise échoua (première critique). Le Japon perdit 4 porte-avions, les États-Unis seulement le Yorktown. Schwartz examine aussi des explications alternatives et discute l'objection de circularité.
 
 ## Chapitre 4 : Jomini et Clausewitz (V4)
 

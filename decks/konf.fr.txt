@@ -77,12 +77,13 @@
 * Groupes raciaux
 > Génocide : intention de détruire, en tout ou en partie, un groupe national, ethnique, racial ou religieux comme tel. Les groupes politiques et les classes sociales ne font pas partie de la définition.
 
-?+ Quels sont les sous-types des conflits étatiques (staatlich bedingte Konflikte) selon l'UCDP ?
-* Extrasystémiques
-- Interétatiques internationalisés
-- Communautaires (kommunal)
-* Intra-étatiques
-> Sous-types : extrasystémique, interétatique, intra-étatique, intra-étatique internationalisé. Le conflit communautaire est un sous-type du conflit non étatique.
+?+ Quelles distinctions faites en cours (W2) sont correctes ?
+* Un conflit suppose au moins deux acteurs, alors que la violence peut aussi être unilatérale
+* Si l'État combat lui-même les cartels de la drogue, il y a, en plus du conflit non étatique, un conflit intra-étatique
+* Le nettoyage ethnique (ethnische Säuberung) peut se faire en tuant, mais aussi par des déportations de masse
+- Dans les guerres de sécession, l'incompatibilité porte sur le gouvernement, pas sur le territoire
+- Les guerres entre cartels sont toujours des conflits étatiques, car elles touchent indirectement le gouvernement
+> D'après les notes du cours W2 : le conflit exige deux acteurs, la violence non. Les guerres de sécession (p. ex. Kurdes) ont une incompatibilité territoriale. Les guerres entre cartels restent non étatiques tant que le gouvernement ne soutient aucune partie ; si l'État combat les cartels, un conflit intra-étatique s'y ajoute. Le nettoyage ethnique chasse un groupe d'un territoire, en tuant ou en déportant.
 
 ?+ Quelles affirmations sur la violence unilatérale (OSV) selon l'UCDP sont correctes ?
 * L'auteur est un gouvernement ou un groupe formellement organisé qui attaque intentionnellement des civils
@@ -469,7 +470,7 @@
 - La logique des Grievances est confirmée
 - La logique organisationnelle est confirmée
 - Une forte inégalité entre les groupes augmente les émeutes
-> Le résultat soutient la logique instrumentale : des intérêts de classe transversaux menacent de créer des coalitions entre groupes, et les élites répondent par la violence.
+> Le résultat soutient la logique instrumentale : des intérêts de classe transversaux menacent de créer des coalitions entre groupes, et les élites répondent par la violence. Tutorat W6 : la violence coûte cher, donc les élites n'interviennent que si c'est nécessaire ; si la tension entre les groupes est déjà forte, le conflit éclate aussi sans elles.
 
 ?+ Quelles caractéristiques a la violence communautaire selon les diapositives ?
 * Elle est souvent moins intense et plus épisodique que les guerres civiles
@@ -746,7 +747,7 @@
 * Sans maintien de la paix, le risque de contagion est environ 70 % plus élevé ; l'effet apparaît à partir d'environ 1000 soldats
 - Le maintien de la paix double le risque de contagion car il pousse les rebelles vers les pays voisins
 - Quelques observateurs non armés suffisent à arrêter la contagion
-> Walter, Howard & Fortna 2021 citent Beardsley 2011 : sans maintien de la paix, risque de contagion environ 70 % plus élevé, effet à partir d'environ 1000 soldats.
+> Walter, Howard & Fortna 2021 citent Beardsley 2011 : sans maintien de la paix, risque de contagion environ 70 % plus élevé, effet à partir d'environ 1000 soldats. Le Tutorat W9 souligne toutefois qu'il n'existe pas de seuils universels : les études sont en partie contradictoires.
 
 ? Pourquoi une comparaison naïve sous-estime-t-elle l'effet du maintien de la paix ?
 - Parce que les Casques bleus sont surtout envoyés dans les cas les plus faciles

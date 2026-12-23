@@ -129,13 +129,13 @@
 - Er wird nur durch Vernichtung des Gegners erreicht
 > Strategischer Sieg: «a positive assessment of the postwar political situation in terms of achievement and decisiveness that is acknowledged, sustainable, and resolves underlying political issues». Sieg ist eine Bewertung, keine Tatsache; zwischen Sieg und Niederlage liegt ein Kontinuum.
 
-?+ Welches Beispiel der Folien illustriert das «managed problem» (McDonnell)?
-- Rom gegen Karthago
-* Südkorea und Nordkorea
-- Regime Change in Irak und Libyen
-- Sudan, Haiti, Mauretanien
-- Taliban gegen USA vor 2021
-> Managed problem: Das Risiko wird hingenommen, weil es nicht unmittelbar bedrohlich ist (Beispiele: Israel und Gaza vor Okt. 2023, Süd- und Nordkorea). Rom–Karthago = bitter end, Irak/Libyen = internal political shift, Sudan/Haiti = imploding triangle, Taliban = rational calculation.
+?+ Welches sind die drei Symptome der «Victory Disease» (Karcher 2003; Mearsheimer 2025)?
+* Arroganz (Hybris)
+* Selbstzufriedenheit
+- Übertriebene Vorsicht gegenüber dem Gegner
+* Starres Festhalten am gewohnten Vorgehen
+- Materielle Unterlegenheit
+> Die Victory Disease geht von militärischer Stärke aus: Sie führt zu Fehleinschätzung, Selbstüberschätzung und Unterschätzung des Gegners bis zur Niederlage. Symptome: Arroganz, Selbstzufriedenheit und starres Festhalten am gewohnten Vorgehen. Übertriebene Vorsicht ist das Gegenteil.
 
 ? Mit welchem Tier vergleicht Clausewitz den Krieg, der in jedem Fall seine Natur etwas ändert?
 = Chamäleon|camaleonte|caméléon|Chamaeleon|chameleon
@@ -250,8 +250,8 @@
 > Hybride Kriegführung kombiniert verschiedene Dimensionen (militärisch, wirtschaftlich, Information, Cyber), reguläre und irreguläre Taktiken sowie staatliche und nichtstaatliche Akteure, um Überraschung und geringere Zurechenbarkeit zu erreichen. Für Scheipers ist sie nicht neu, sondern nur die neueste Variante indirekter Ansätze wie Clausewitz' Volkskrieg, strategische Bombardierung, Mao und AirLand Battle. Sie verbindet aber zwei womöglich unvereinbare Zweige, den kriegsverkürzenden und den kriegsverlängernden. Deshalb ist das Konzept womöglich inkohärent, und offen bleibt, was «gewinnen» heisst.
 
 ? Wenden Sie Schwartz' Kritik am indirekten Ansatz auf den Fall Midway 1942 an.
-~ komplexer Plan mit Ablenkung auf die Aleuten, Dispersion der Kräfte, Geheimhaltung gegenüber Nagumo, Code JN25 gebrochen, vier Flugzeugträger verloren
-> Japan wollte die US-Flotte mit einem komplexen Plan überraschen: Ablenkungsangriff auf die Aleuten, Kräfte über ca. 300 Meilen verteilt, Geheimhaltung so weit, dass Yamamoto Nagumo nicht vollständig informierte. Das minderte Effektivität und Koordination (zweite Kritik). Die USA hatten den Code JN25 gebrochen, Japans Informationen waren unzureichend und die Überraschung scheiterte (erste Kritik). Japan verlor 4 Flugzeugträger, die USA die Yorktown; Grenzen von Schwartz sind Zirkularität und Fallauswahl.
+~ komplexer Plan mit Ablenkung auf die Aleuten, Dispersion der Kräfte, Geheimhaltung behindert Koordination, Code JN25 gebrochen, vier Flugzeugträger verloren
+> Japan wollte die US-Flotte mit einem komplexen Plan überraschen: Ablenkungsangriff auf die Aleuten, verteilte Kräfte (Yamamotos Schlachtschiffe rund 300 Meilen von Nagumos Trägern entfernt) und eine Geheimhaltung, die die Koordination behinderte. Das minderte die Effektivität (zweite Kritik). Die USA hatten den Code JN25 teilweise gebrochen, die Überraschung scheiterte (erste Kritik). Japan verlor 4 Flugzeugträger, die USA nur die Yorktown. Schwartz prüft auch alternative Erklärungen und diskutiert den Einwand der Zirkularität.
 
 ## Kapitel 4: Jomini und Clausewitz (V4)
 

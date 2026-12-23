@@ -77,12 +77,13 @@
 * Gruppi razziali
 > Genocidio: intenzione di distruggere in tutto o in parte un gruppo nazionale, etnico, razziale o religioso in quanto tale. Gruppi politici e classi sociali non sono nella definizione.
 
-?+ Quali sono sottotipi dei conflitti statali (staatlich bedingte Konflikte) secondo l'UCDP?
-* Extrasistemici
-- Interstatali internazionalizzati
-- Comunali (kommunal)
-* Intrastatali
-> Sottotipi: extrasistemico, interstatale, intrastatale, intrastatale internazionalizzato. Il conflitto comunale è un sottotipo del conflitto non statale.
+?+ Quali distinzioni fatte a lezione (W2) sono corrette?
+* Un conflitto presuppone almeno due attori, la violenza invece può essere anche unilaterale
+* Se lo Stato stesso combatte i cartelli della droga, oltre al conflitto non statale c'è anche un conflitto intrastatale
+* La pulizia etnica (ethnische Säuberung) può avvenire uccidendo, ma anche con deportazioni di massa
+- Nelle guerre di secessione l'incompatibilità riguarda il governo, non il territorio
+- Le guerre tra cartelli sono sempre conflitti statali, perché toccano indirettamente il governo
+> Dagli appunti della lezione W2: il conflitto richiede due attori, la violenza no. Le guerre di secessione (p. es. curdi) hanno un'incompatibilità territoriale. Le guerre tra cartelli restano non statali finché il governo non sostiene nessuna parte; se lo Stato combatte i cartelli si aggiunge un conflitto intrastatale. La pulizia etnica allontana un gruppo da un territorio, uccidendo o deportando.
 
 ?+ Quali affermazioni sulla violenza unilaterale (OSV) secondo l'UCDP sono corrette?
 * L'autore è un governo o un gruppo formalmente organizzato che colpisce intenzionalmente civili
@@ -469,7 +470,7 @@
 - La logica delle Grievances è confermata
 - La logica organizzativa è confermata
 - Un'alta disuguaglianza tra i gruppi aumenta le sommosse
-> Il risultato sostiene la logica strumentale: interessi di classe trasversali minacciano coalizioni tra gruppi, e le élite rispondono con violenza.
+> Il risultato sostiene la logica strumentale: interessi di classe trasversali minacciano coalizioni tra gruppi, e le élite rispondono con violenza. Tutorat W6: la violenza costa, quindi le élite intervengono solo se serve; se la tensione tra i gruppi è già alta, il conflitto nasce anche senza di loro.
 
 ?+ Quali caratteristiche ha la violenza comunale secondo le slide?
 * Spesso è meno intensa e più episodica delle guerre civili
@@ -746,7 +747,7 @@
 * Senza peacekeeping il rischio di contagio è circa il 70 % più alto; l'effetto si vede a partire da circa 1000 soldati
 - Il peacekeeping raddoppia il rischio di contagio perché attira i ribelli nei paesi vicini
 - Bastano pochi osservatori disarmati per fermare il contagio
-> Walter, Howard & Fortna 2021 citano Beardsley 2011: senza peacekeeping il rischio di contagio è di circa il 70 % più alto, con effetto a partire da circa 1000 soldati.
+> Walter, Howard & Fortna 2021 citano Beardsley 2011: senza peacekeeping il rischio di contagio è di circa il 70 % più alto, con effetto a partire da circa 1000 soldati. Il Tutorat W9 avverte però che non esistono soglie universali: gli studi sono in parte contraddittori.
 
 ? Perché un confronto ingenuo sottovaluta l'effetto del peacekeeping?
 - Perché i peacekeeper vengono inviati soprattutto nei casi più facili

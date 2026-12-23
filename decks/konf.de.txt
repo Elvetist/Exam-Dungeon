@@ -77,12 +77,13 @@
 * Rassische Gruppen
 > Genozid: Absicht, eine nationale, ethnische, rassische oder religiöse Gruppe als solche ganz oder teilweise zu zerstören. Politische Gruppen und soziale Klassen sind nicht Teil der Definition.
 
-?+ Welches sind laut UCDP Untertypen staatlich bedingter Konflikte?
-* Extrasystemisch
-- Internationalisiert zwischenstaatlich
-- Kommunal
-* Innerstaatlich
-> Untertypen: extrasystemisch, zwischenstaatlich, innerstaatlich, internationalisiert innerstaatlich. Der kommunale Konflikt ist ein Untertyp des nichtstaatlichen Konflikts.
+?+ Welche Unterscheidungen aus der Vorlesung (W2) sind korrekt?
+* Ein Konflikt setzt mindestens zwei Akteure voraus, Gewalt kann dagegen auch einseitig sein
+* Bekämpft der Staat selbst die Drogenkartelle, liegt neben dem nichtstaatlichen Konflikt auch ein innerstaatlicher Konflikt vor
+* Ethnische Säuberung kann durch Töten, aber auch durch Massendeportationen geschehen
+- Bei Sezessionskriegen betrifft die Unvereinbarkeit die Regierung, nicht das Territorium
+- Kartellkriege sind immer staatlich bedingte Konflikte, weil sie die Regierung indirekt berühren
+> Aus den Vorlesungsnotizen W2: Ein Konflikt braucht zwei Akteure, Gewalt nicht. Sezessionskriege (z. B. Kurden) haben eine territoriale Unvereinbarkeit. Kartellkriege bleiben nichtstaatlich, solange die Regierung keine Seite unterstützt; bekämpft der Staat die Kartelle, kommt ein innerstaatlicher Konflikt hinzu. Ethnische Säuberung entfernt eine Gruppe aus einem Gebiet, durch Töten oder Deportation.
 
 ?+ Welche Aussagen zur einseitigen Gewalt (OSV) laut UCDP sind richtig?
 * Täter ist eine Regierung oder eine formell organisierte Gruppe, die vorsätzlich Zivilisten angreift
@@ -469,7 +470,7 @@
 - Die Grievance-Logik wird bestätigt
 - Die organisatorische Logik wird bestätigt
 - Hohe Ungleichheit zwischen den Gruppen erhöht die Zahl der Riots
-> Das Ergebnis stützt die instrumentelle Logik: Gruppenübergreifende Klasseninteressen drohen Koalitionen zu schaffen, Eliten reagieren mit Gewalt.
+> Das Ergebnis stützt die instrumentelle Logik: Gruppenübergreifende Klasseninteressen drohen Koalitionen zu schaffen, Eliten reagieren mit Gewalt. Tutorat W6: Gewalt ist kostspielig, darum greifen Eliten nur ein, wenn es nötig ist; ist die Spannung zwischen den Gruppen schon hoch, entsteht der Konflikt auch ohne sie.
 
 ?+ Welche Merkmale hat kommunale Gewalt laut Folien?
 * Sie ist oft geringer und episodischer als Bürgerkriege
@@ -746,7 +747,7 @@
 * Ohne Peacekeeping ist das Ansteckungsrisiko rund 70 % höher; der Effekt zeigt sich ab etwa 1000 Truppen
 - Peacekeeping verdoppelt das Ansteckungsrisiko, weil es Rebellen in Nachbarländer drängt
 - Schon wenige unbewaffnete Beobachter stoppen die Ansteckung
-> Walter, Howard & Fortna 2021 zitieren Beardsley 2011: ohne Peacekeeping rund 70 % höheres Ansteckungsrisiko, Effekt ab etwa 1000 Truppen.
+> Walter, Howard & Fortna 2021 zitieren Beardsley 2011: ohne Peacekeeping rund 70 % höheres Ansteckungsrisiko, Effekt ab etwa 1000 Truppen. Das Tutorat W9 betont aber: Es gibt keine universellen Schwellenwerte, die Studien sind teils widersprüchlich.
 
 ? Warum unterschätzt ein naiver Vergleich die Wirkung von Peacekeeping?
 - Weil Peacekeeper vor allem in die einfachsten Fälle geschickt werden

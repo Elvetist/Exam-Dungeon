@@ -129,13 +129,13 @@
 - Si ottiene solo con l'annientamento dell'avversario
 > Vittoria strategica: «a positive assessment of the postwar political situation in terms of achievement and decisiveness that is acknowledged, sustainable, and resolves underlying political issues». La vittoria è una valutazione, non un fatto, e tra vittoria e sconfitta c'è un continuum.
 
-?+ Quale esempio delle slide illustra il «managed problem» (McDonnell)?
-- Roma contro Cartagine
-* Corea del Sud e Corea del Nord
-- Regime change in Iraq e Libia
-- Sudan, Haiti, Mauritania
-- Talebani contro USA prima del 2021
-> Managed problem: il rischio è accettato perché non immediatamente minaccioso (esempi: Israele e Gaza prima di ottobre 2023, Corea del Sud e del Nord). Roma–Cartagine = bitter end, Iraq/Libia = internal political shift, Sudan/Haiti = imploding triangle, Talebani = rational calculation.
+?+ Quali sono i tre sintomi della «Victory Disease» (Karcher 2003; Mearsheimer 2025)?
+* Arroganza (hybris)
+* Compiacimento
+- Eccessiva prudenza verso l'avversario
+* Attaccamento rigido alle procedure abituali
+- Inferiorità materiale
+> La Victory Disease parte dalla forza militare: porta a errori di valutazione, eccesso di fiducia e sottovalutazione dell'avversario, fino alla sconfitta. Sintomi: arroganza, compiacimento e rigido attaccamento alle procedure abituali. L'eccessiva prudenza ne è l'opposto.
 
 ? Con quale animale Clausewitz paragona la guerra, che in ogni caso cambia un po' la sua natura?
 = Chamäleon|camaleonte|caméléon|Chamaeleon|chameleon
@@ -250,8 +250,8 @@
 > La guerra ibrida combina diverse dimensioni (militare, economica, informazione, cyber), tattiche regolari e irregolari e attori statali e non statali, per ottenere sorpresa e minore attribuibilità. Per Scheipers non è nuova, ma solo l'ultima variante di approcci indiretti come la guerra popolare di Clausewitz, il bombardamento strategico, Mao e AirLand Battle. Unisce però due rami forse inconciliabili, quello che accorcia e quello che allunga la guerra. Per questo il concetto è forse incoerente, e resta aperto cosa significhi «vincere».
 
 ? Applica le critiche di Schwartz all'approccio indiretto al caso di Midway 1942.
-~ piano complesso con diversione sulle Aleutine, dispersione delle forze, segretezza verso Nagumo, codice JN25 decifrato, quattro portaerei perse
-> Il Giappone voleva sorprendere la flotta USA con un piano complesso: diversione sulle Aleutine, forze disperse su circa 300 miglia, segretezza tale che Yamamoto non informò pienamente Nagumo. Ciò ridusse l'efficacia e il coordinamento (seconda critica). Gli USA avevano decifrato il codice JN25, quindi le informazioni giapponesi erano insufficienti e la sorpresa fallì (prima critica). Il Giappone perse 4 portaerei, gli USA la Yorktown; i limiti di Schwartz sono circolarità e selezione dei casi.
+~ piano complesso con diversione sulle Aleutine, dispersione delle forze, segretezza che ostacola il coordinamento, codice JN25 decifrato, quattro portaerei perse
+> Il Giappone voleva sorprendere la flotta USA con un piano complesso: diversione sulle Aleutine, forze disperse (le corazzate di Yamamoto a circa 300 miglia dalle portaerei di Nagumo) e una segretezza che ostacolava il coordinamento. Ciò ridusse l'efficacia (seconda critica). Gli USA avevano decifrato in parte il codice JN25, quindi la sorpresa fallì (prima critica). Il Giappone perse 4 portaerei, gli USA solo la Yorktown. Schwartz esamina anche spiegazioni alternative e discute l'obiezione della circolarità.
 
 ## Capitolo 4: Jomini e Clausewitz (V4)
 
