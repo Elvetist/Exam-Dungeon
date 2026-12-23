@@ -517,12 +517,12 @@
 - Ein Wirtschaftsabkommen mit Verteidigungsklauseln
 > Rynning & Schmitt: enge Definition, militärische Gewalt nach aussen gerichtet. Walt (1987) ist viel weiter: jede Sicherheitskooperation. Sicherheit unter den Mitgliedern ist kollektive Sicherheit (UNO).
 
-? Der Kriegseintritt Italiens an Deutschlands Seite im Juni 1940 ist ein Beispiel für …
-- Balancing
-* Bandwagoning
-- Tethering
-- Kollektive Sicherheit
-> Bandwagoning: Anschluss an die stärkere bzw. bedrohende Macht statt Gegenwehr, zum Überleben oder für einen Anteil an der Beute (Schweller).
+? Welches Ziel für die Verteidigungsausgaben haben die NATO-Staaten am Gipfel von Den Haag 2025 beschlossen?
+- 2 % des BIP bis 2035
+* 5 % des BIP bis 2035
+- 5 % des BIP bis 2030
+- 10 % des BIP bis 2035
+> Den Haag 2025: 5 % des BIP bis 2035; in Ankara (2026) bekräftigten die Verbündeten Art. 5. Die NATO wuchs von 12 Gründungsstaaten (1949) auf 32 Mitglieder. Streitpunkte: Verlässlichkeit der USA und Lastenteilung (Burden Sharing). Fazit der Vorlesung: ungewöhnlich langlebige Allianz mit ungewisser Zukunft.
 
 ? Was bezeichnet «Entrapment» im Allianz-Sicherheitsdilemma nach Snyder (1984)?
 - Die Kleinen fürchten, allein gelassen zu werden (Tschechoslowakei 1938)
@@ -561,9 +561,9 @@
 - Strategische Partnerschaft (USA–Indien)
 > Falle: Allianz ≠ kollektive Sicherheit. Die Allianz richtet sich gegen Dritte (aussen), kollektive Sicherheit nach innen. Die zwei Fragen: Gegen wen? Wie verbindlich?
 
-? Welche Autorin formulierte das Allianzparadox: «Je stärker die Allianz, desto unsicherer das System»?
-= Weitsman|Patricia Weitsman
-> Weitsman (2004): Das Allianzparadox gehört zu den Kosten von Allianzen, neben Souveränitätsverlust, Free-Riding und Sicherheitsdilemma.
+? In welchem Jahr hat die NATO Art. 5 zum ersten (und bisher einzigen) Mal ausgelöst?
+= 2001|im Jahr 2001|September 2001|11. September 2001|11.9.2001|einmal 2001|nur einmal 2001|settembre 2001|11 settembre 2001|septembre 2001|11 septembre 2001
+> Einzige Auslösung von Art. 5 (Angriff auf einen = Angriff auf alle; jeder trifft die Massnahmen, «die sie für erforderlich erachtet», einschliesslich Waffengewalt): nach den Anschlägen vom 11. September 2001. Phasen der NATO: Abschreckung im Kalten Krieg → Krisenmanagement in den 1990ern (Balkan) → Afghanistan 2001–2021 → seit 2014 wieder Russland und kollektive Verteidigung. Haltbarkeit von Allianzen allgemein (ATOP v5.0, 1815–2018): 789 neue Allianzen mit Ø 2.86 Mitgliedern, 417 nach Ø 10.6 Jahren beendet.
 
 ? Wie heisst Allisons (2017) Konzept, wonach der Aufstieg einer Macht und die Furcht der dominanten Macht zum Krieg führen (Athen/Sparta, heute USA/China?)?
 = trappola di Tucidide|Thukydides-Falle|Thucydides trap|piège de Thucydide|Thukydidesfalle|Thucydides's Trap
@@ -753,8 +753,8 @@
 > Die RMA besagt, dass neue Waffen in Synchronisation mit neuer Doktrin, Strategie und Organisation die Kriegführung revolutionär verändern. Stephen Biddle kritisiert: Kriegführung entwickelt sich evolutionär, es gibt keine Wunderwaffen. Cohen hält fest, dass Präzision seit 1991 nur gegen ungleiche Gegner getestet wurde. Die heutige Forschung stellt die RMA als dominanten Ansatz vermehrt infrage.
 
 ? Wenden Sie das Konzept der strategischen Kultur auf Russland, Japan und die USA an.
-~ Russland Umzingelung, Rückkehr zum bewährten Ansatz nach 2022, Japan antimilitaristisch, Umdenken nach 9/11, USA Technologie und Präzision statt Masse
-> Russland: Bedrohungswahrnehmung (politische Stabilität, Umzingelung) aus der Geschichte, materielle Grundlagen (Rohstoffe, Humankapital) und Rückkehr zum bewährten Ansatz nach dem initialen Scheitern 2022. Japan: antimilitaristisch als Folge des 2. Weltkriegs, Umdenken nach 9/11, dem nordkoreanischen Nuklearprogramm und chinesischen Ambitionen. USA: globale Interessen, technologische Überlegenheit und Präzision statt Masse, Unilateralismus und Präemption nach 9/11.
+~ Russland Umzingelung, Rückkehr zum bewährten Ansatz nach 2022, Japan antimilitaristisch, Umdenken nach 9/11, USA Technologie und Präzision statt Masse, Unilateralismus und Präemption
+> Russland: Bedrohungswahrnehmung (politische Stabilität, Umzingelung) aus der Geschichte, materielle Grundlagen (Rohstoffe, Humankapital) und Rückkehr zum bewährten Ansatz nach dem initialen Scheitern 2022. Japan: antimilitaristisch als Folge des 2. Weltkriegs, Umdenken nach 9/11, dem nordkoreanischen Nuklearprogramm und chinesischen Ambitionen. USA: globale Interessen, technologische Überlegenheit und Präzision statt Masse, Unilateralismus und Präemption nach 9/11. Achtung: Auf der Folie steht «Präemption», nicht Prävention; in der Vorlesung (V2) ist Präemption viel kurzfristiger, gegen eine bereits unmittelbare Gefahr, Prävention dagegen gegen eine künftige Bedrohung. Die Bush-Doktrin (2002) bezeichnete sich als präemptiv; dass Irak 2003 faktisch ein Präventivkrieg war, ist eine verbreitete Kritik, steht aber nicht auf der Folie.
 
 ? Woher kommt Militärtechnologie nach Cohen? Erklären Sie die vier Erklärungen.
 ~ zivile Industrie, form follows function, form follows failure, nicht-rationale Erklärungen
@@ -815,7 +815,7 @@
 - Tanks ab 1912
 * Chemiewaffen ab 1914
 - Flexible Flächenverteidigung ab 1918
-> Chemiewaffen ab 1914, Stosstruppen ab 1915, Tanks und «flexible Flächenverteidigung» ab 1916.
+> Chemiewaffen ab 1914, Stosstruppen ab 1915, Tanks und «flexible Flächenverteidigung» (elastische Verteidigung in der Tiefe, d. h. gestaffelt in der Fläche statt in einer starren Linie) ab 1916, nicht erst ab 1918.
 
 ? Welcher Autor schrieb: «To attack the nerves of an army, and through its nerves the will of its commander, is more profitable than battering to pieces the bodies of its men»?
 = Fuller|J. F. C. Fuller|John Frederick Charles Fuller

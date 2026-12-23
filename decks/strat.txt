@@ -517,12 +517,12 @@
 - Un accordo economico con clausole di difesa
 > Rynning & Schmitt: definizione stretta, forza militare rivolta verso l'esterno. Walt (1987) è molto più ampio: ogni cooperazione per la sicurezza. La sicurezza tra membri è la sicurezza collettiva (ONU).
 
-? L'ingresso in guerra dell'Italia a fianco della Germania nel giugno 1940 è un esempio di…
-- Balancing
-* Bandwagoning
-- Tethering
-- Sicurezza collettiva
-> Bandwagoning: unirsi alla potenza più forte o minacciosa invece di opporsi, per sopravvivere o per una parte del bottino (Schweller).
+? Quale obiettivo di spesa per la difesa hanno fissato gli alleati NATO al vertice dell'Aia del 2025?
+- 2 % del PIL entro il 2035
+* 5 % del PIL entro il 2035
+- 5 % del PIL entro il 2030
+- 10 % del PIL entro il 2035
+> L'Aia 2025: 5 % del PIL entro il 2035; ad Ankara (2026) gli alleati hanno riaffermato l'art. 5. La NATO è passata dai 12 Stati fondatori del 1949 a 32 membri. Punti di attrito: affidabilità degli USA e ripartizione degli oneri (burden sharing). Bilancio della lezione: alleanza insolitamente longeva, ma con un futuro incerto.
 
 ? Che cosa indica l'«entrapment» nel dilemma di sicurezza dell'alleanza di Snyder (1984)?
 - I piccoli temono di essere lasciati soli (Cecoslovacchia 1938)
@@ -561,9 +561,9 @@
 - Partenariato strategico (USA–India)
 > Trappola: alleanza ≠ sicurezza collettiva. L'alleanza è diretta contro terzi (esterno), la sicurezza collettiva verso l'interno. Le due domande: contro chi? quanto vincolante?
 
-? Quale autrice ha formulato il paradosso dell'alleanza: «più forte è l'alleanza, più insicuro è il sistema»?
-= Weitsman|Patricia Weitsman
-> Weitsman (2004): il paradosso dell'alleanza è tra i costi delle alleanze, accanto a perdita di sovranità, free riding e dilemma della sicurezza.
+? In che anno la NATO ha attivato l'art. 5 per la prima (e finora unica) volta?
+= 2001|nel 2001|nell'anno 2001|settembre 2001|11 settembre 2001|11.9.2001|una volta nel 2001|una sola volta nel 2001|September 2001|11. September 2001|septembre 2001|11 septembre 2001
+> Unica attivazione dell'art. 5 (attacco contro uno = attacco contro tutti; ognuno prende le misure «che ritiene necessarie», compreso l'uso della forza armata): dopo gli attentati dell'11 settembre 2001. Fasi della NATO: deterrenza nella Guerra fredda → gestione delle crisi negli anni '90 (Balcani) → Afghanistan 2001–2021 → dal 2014 di nuovo Russia e difesa collettiva. Durata delle alleanze in generale (dati ATOP v5.0, 1815–2018): 789 nuove alleanze con in media 2,86 membri, 417 sciolte dopo in media 10,6 anni.
 
 ? Come si chiama il concetto di Allison (2017) secondo cui l'ascesa di una potenza e la paura di quella dominante portano alla guerra (Atene/Sparta, oggi USA/Cina?)?
 = trappola di Tucidide|Thukydides-Falle|Thucydides trap|piège de Thucydide|Thukydidesfalle|Thucydides's Trap
@@ -753,8 +753,8 @@
 > L'RMA afferma che nuove armi, in sincronia con nuova dottrina, strategia e organizzazione, cambiano la guerra in modo rivoluzionario. Stephen Biddle critica: la guerra evolve, non ci sono armi miracolose. Cohen nota che la precisione dal 1991 è stata testata solo contro avversari inferiori. La ricerca attuale mette sempre più in dubbio l'RMA come approccio dominante.
 
 ? Applica il concetto di cultura strategica a Russia, Giappone e Stati Uniti.
-~ Russia accerchiamento, ritorno all'approccio collaudato dopo il 2022, Giappone antimilitarista, ripensamento dopo l'11 settembre, USA tecnologia e precisione invece della massa
-> Russia: percezione di minaccia (stabilità politica, accerchiamento) dalla storia, basi materiali (risorse, capitale umano) e ritorno all'approccio collaudato dopo il fallimento iniziale del 2022. Giappone: antimilitarista come conseguenza della Seconda guerra mondiale, ripensamento dopo l'11 settembre, il programma nucleare nordcoreano e le ambizioni cinesi. USA: interessi globali, superiorità tecnologica e precisione invece della massa, unilateralismo e prelazione dopo l'11 settembre.
+~ Russia accerchiamento, ritorno all'approccio collaudato dopo il 2022, Giappone antimilitarista, ripensamento dopo l'11 settembre, USA tecnologia e precisione invece della massa, unilateralismo e preemption
+> Russia: percezione di minaccia (stabilità politica, accerchiamento) dalla storia, basi materiali (risorse, capitale umano) e ritorno all'approccio collaudato dopo il fallimento iniziale del 2022. Giappone: antimilitarista come conseguenza della Seconda guerra mondiale, ripensamento dopo l'11 settembre, il programma nucleare nordcoreano e le ambizioni cinesi. USA: interessi globali, superiorità tecnologica e precisione invece della massa, unilateralismo e preemption (Präemption) dopo l'11 settembre. Attenzione: sulla slide c'è «Präemption», non prevenzione; nella lezione (V2) la preemption è più a breve termine, contro una minaccia già imminente, mentre la prevenzione colpisce una minaccia futura. La dottrina Bush (2002) si definiva preemptive; che l'Iraq 2003 fosse nei fatti una guerra preventiva è una critica diffusa, ma non è sulla slide.
 
 ? Da dove viene la tecnologia militare secondo Cohen? Spiega le quattro spiegazioni.
 ~ industria civile, form follows function, form follows failure, spiegazioni non razionali
@@ -815,7 +815,7 @@
 - Carri armati dal 1912
 * Armi chimiche dal 1914
 - Difesa elastica in profondità dal 1918
-> Armi chimiche dal 1914, truppe d'assalto dal 1915, carri e «difesa flessibile di superficie» dal 1916.
+> Armi chimiche dal 1914, truppe d'assalto dal 1915, carri e «difesa elastica in profondità» (sulla slide «flexible Flächenverteidigung»: difesa scaglionata su un'area invece che su una linea rigida) dal 1916, non dal 1918.
 
 ? Quale autore scrisse: «Attaccare i nervi di un esercito, e attraverso di essi la volontà del suo comandante, è più redditizio che fare a pezzi i corpi dei suoi uomini»?
 = Fuller|J. F. C. Fuller|John Frederick Charles Fuller

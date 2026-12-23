@@ -517,12 +517,12 @@
 - Un accord économique avec des clauses de défense
 > Rynning & Schmitt : définition étroite, force militaire tournée vers l'extérieur. Walt (1987) est beaucoup plus large : toute coopération de sécurité. La sécurité entre membres est la sécurité collective (ONU).
 
-? L'entrée en guerre de l'Italie aux côtés de l'Allemagne en juin 1940 est un exemple de…
-- Balancing
-* Bandwagoning
-- Tethering
-- Sécurité collective
-> Bandwagoning : se rallier à la puissance la plus forte ou menaçante au lieu de s'y opposer, pour survivre ou pour une part du butin (Schweller).
+? Quel objectif de dépenses de défense les alliés de l'OTAN ont-ils fixé au sommet de La Haye en 2025 ?
+- 2 % du PIB d'ici 2035
+* 5 % du PIB d'ici 2035
+- 5 % du PIB d'ici 2030
+- 10 % du PIB d'ici 2035
+> La Haye 2025 : 5 % du PIB d'ici 2035 ; à Ankara (2026), les alliés ont réaffirmé l'art. 5. L'OTAN est passée de 12 États fondateurs (1949) à 32 membres. Points de friction : fiabilité des États-Unis et partage du fardeau (burden sharing). Bilan du cours : alliance d'une longévité inhabituelle, mais à l'avenir incertain.
 
 ? Que désigne l'« entrapment » dans le dilemme de sécurité de l'alliance de Snyder (1984) ?
 - Les petits craignent d'être abandonnés (Tchécoslovaquie 1938)
@@ -561,9 +561,9 @@
 - Partenariat stratégique (États-Unis–Inde)
 > Piège : alliance ≠ sécurité collective. L'alliance est dirigée contre des tiers (extérieur), la sécurité collective vers l'intérieur. Les deux questions : contre qui ? avec quel degré d'engagement ?
 
-? Quelle autrice a formulé le paradoxe de l'alliance : « plus l'alliance est forte, plus le système est instable » ?
-= Weitsman|Patricia Weitsman
-> Weitsman (2004) : le paradoxe de l'alliance figure parmi les coûts des alliances, avec la perte de souveraineté, le free riding et le dilemme de sécurité.
+? En quelle année l'OTAN a-t-elle déclenché l'art. 5 pour la première (et jusqu'ici unique) fois ?
+= 2001|en 2001|septembre 2001|11 septembre 2001|11.9.2001|une fois en 2001|une seule fois en 2001|September 2001|11. September 2001|settembre 2001|11 settembre 2001
+> Seul déclenchement de l'art. 5 (attaque contre un = attaque contre tous ; chacun prend les mesures « qu'il jugera nécessaires », y compris l'emploi de la force armée) : après les attentats du 11 septembre 2001. Phases de l'OTAN : dissuasion pendant la guerre froide → gestion de crise dans les années 1990 (Balkans) → Afghanistan 2001–2021 → depuis 2014, de nouveau la Russie et la défense collective. Durée des alliances en général (ATOP v5.0, 1815–2018) : 789 nouvelles alliances avec en moyenne 2,86 membres, 417 dissoutes après en moyenne 10,6 ans.
 
 ? Comment s'appelle le concept d'Allison (2017) selon lequel l'ascension d'une puissance et la peur de la puissance dominante mènent à la guerre (Athènes/Sparte, aujourd'hui États-Unis/Chine ?) ?
 = trappola di Tucidide|Thukydides-Falle|Thucydides trap|piège de Thucydide|Thukydidesfalle|Thucydides's Trap
@@ -753,8 +753,8 @@
 > La RMA affirme que de nouvelles armes, synchronisées avec une nouvelle doctrine, stratégie et organisation, changent la guerre de façon révolutionnaire. Stephen Biddle critique : la guerre évolue, il n'y a pas d'armes miracles. Cohen note que la précision depuis 1991 n'a été testée que contre des adversaires inégaux. La recherche actuelle remet de plus en plus en question la RMA comme approche dominante.
 
 ? Appliquez le concept de culture stratégique à la Russie, au Japon et aux États-Unis.
-~ Russie encerclement, retour à l'approche éprouvée après 2022, Japon antimilitariste, réorientation après le 11 septembre, États-Unis technologie et précision plutôt que masse
-> Russie : perception de menace (stabilité politique, encerclement) issue de l'histoire, bases matérielles (ressources, capital humain) et retour à l'approche éprouvée après l'échec initial de 2022. Japon : antimilitariste comme conséquence de la Seconde Guerre mondiale, réorientation après le 11 septembre, le programme nucléaire nord-coréen et les ambitions chinoises. États-Unis : intérêts globaux, supériorité technologique et précision plutôt que masse, unilatéralisme et préemption après le 11 septembre.
+~ Russie encerclement, retour à l'approche éprouvée après 2022, Japon antimilitariste, réorientation après le 11 septembre, États-Unis technologie et précision plutôt que masse, unilatéralisme et préemption
+> Russie : perception de menace (stabilité politique, encerclement) issue de l'histoire, bases matérielles (ressources, capital humain) et retour à l'approche éprouvée après l'échec initial de 2022. Japon : antimilitariste comme conséquence de la Seconde Guerre mondiale, réorientation après le 11 septembre, le programme nucléaire nord-coréen et les ambitions chinoises. États-Unis : intérêts globaux, supériorité technologique et précision plutôt que masse, unilatéralisme et préemption après le 11 septembre. Attention : la diapositive dit « Präemption », pas prévention ; dans le cours (V2), la préemption est beaucoup plus à court terme, contre une menace déjà imminente, tandis que la prévention vise une menace future. La doctrine Bush (2002) se disait préemptive ; que l'Irak 2003 ait été de fait une guerre préventive est une critique répandue, mais ne figure pas sur la diapositive.
 
 ? D'où vient la technologie militaire selon Cohen ? Expliquez les quatre explications.
 ~ industrie civile, form follows function, form follows failure, explications non rationnelles
@@ -815,7 +815,7 @@
 - Chars dès 1912
 * Armes chimiques dès 1914
 - Défense élastique en profondeur dès 1918
-> Armes chimiques dès 1914, troupes d'assaut dès 1915, chars et « défense flexible de surface » dès 1916.
+> Armes chimiques dès 1914, troupes d'assaut dès 1915, chars et « défense élastique en profondeur » (sur la diapositive : « flexible Flächenverteidigung », c.-à-d. une défense échelonnée sur une zone plutôt que sur une ligne rigide) dès 1916, et non dès 1918.
 
 ? Quel auteur a écrit : « Attaquer les nerfs d'une armée, et à travers eux la volonté de son commandant, est plus profitable que de mettre en pièces les corps de ses hommes » ?
 = Fuller|J. F. C. Fuller|John Frederick Charles Fuller
